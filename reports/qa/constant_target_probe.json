@@ -1,0 +1,6 @@
+{
+  "family": "catboost",
+  "all_zero_portfolio": "rejected",
+  "exception": "CatBoostError",
+  "message": "catboost/libs/metrics/metric.cpp:7011: All train targets are equal"
+}

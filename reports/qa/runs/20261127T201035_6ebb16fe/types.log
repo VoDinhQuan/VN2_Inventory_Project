@@ -1,0 +1,2 @@
+src\qa.py:76: error: Generator has incompatible item type "Path"; expected "str"  [misc]
+Found 1 error in 1 file (checked 28 source files)

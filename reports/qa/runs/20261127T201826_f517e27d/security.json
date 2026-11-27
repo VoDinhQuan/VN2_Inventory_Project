@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "files_scanned": 259,
+  "potential_secrets": [],
+  "limitations": "Pattern scan only, no guarantee of no secrets; pip check separately, no CVE/penetration certification."
+}

@@ -11,6 +11,7 @@ import time
 import urllib.request
 import urllib.error
 import sys
+import argparse
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from src.config import ROOT
 
@@ -21,8 +22,15 @@ def nodes(node: dict):
 
 
 def main() -> None:
-    base='http://127.0.0.1:8765'
-    folder=ROOT/'reports/dashboard';folder.mkdir(exist_ok=True,parents=True)
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--base-url',default='http://127.0.0.1:8765')
+    parser.add_argument('--output-dir',type=Path,default=ROOT/'reports/dashboard')
+    args=parser.parse_args()
+    base=args.base_url.rstrip('/')
+    from urllib.parse import urlparse
+    address=urlparse(base)
+    if address.scheme!='http' or address.hostname not in {'127.0.0.1','localhost'}:raise ValueError('Smoke tool only targets local test servers')
+    folder=args.output_dir;folder.mkdir(exist_ok=True,parents=True)
     api=json.load(urllib.request.urlopen(base+'/_stcore/agent/openapi.json'))
     assert api['info']['x-streamlit-agent-api']=='available'
     (folder/'agent_openapi.json').write_text(json.dumps(api,indent=2),encoding='utf-8')

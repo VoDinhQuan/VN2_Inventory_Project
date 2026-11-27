@@ -1,0 +1,28 @@
+initial ready
+page: ready
+page:explore ready
+page:quality ready
+page:demand ready
+page:forecast ready
+page:inventory ready
+page:orders ready
+page:policies ready
+page:compare ready
+page:whatif ready
+page:explain ready
+page:export ready
+store filter ready
+product filter ready
+forecast filtered ready
+orders filtered ready
+whatif form ready
+whatif actual simulation ready
+policies filtered ready
+finite grid actual simulation ready
+quality filtered ready
+checksum actual scan ready
+export filtered ready
+model selection persists ready
+date filter set ready
+inventory after date and model filters ready
+export after date and model filters ready

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-28 — Phase 11
+
+- Review 25 lĩnh vực, lưu severity/evidence/impact và limitations; thêm strict journal/hash/metric/training/data reconciliation, safe import boundary và isolated reproduction runner. Giữ nguyên bytes frozen source/models/results/reference/DB.
+- Sửa dashboard empty filter, ghi rõ importance/SHAP rolling version; sửa missing ADI bằng feature panel v2 riêng. Guard canonical frozen training config; không đổi phương pháp để che hạn chế CatBoost constant targets hoặc YAML knobs legacy.
+- Full218tests đạt ở cả hai venv,15regressions mới,mypy28sources; real-server28checks/6downloads. Giữ failed first QA run do mypy, chạy lại final toàn bộ đạt.
+- Cleanvenv thực chạy data/baseline/train/evaluate,1.297.434OOF predictions/maxdiff0 và selectedparams khớp;165bundle training eligibility,192metrics,36quantilechecks,DB818metrics và16same-order parity sets được kiểm lại.
+- Thêm README, dependency entry requirements, REPRODUCIBILITY_GUIDE/KNOWN_LIMITATIONS/TEST_REPORT/CODE_REVIEW/DATA_LEAKAGE_AUDIT. Cập nhật status/acceptance, không phát sinh Official Test decisions, dừng trước Phase12.
+
 ## 2026-11-28 — Phase 10
 
 - Xây Streamlit12trang tiếng Việt/native enterprise theme/Plotly, global filters session-persistent, loading/empty/error states và read-only cached services tách UI.

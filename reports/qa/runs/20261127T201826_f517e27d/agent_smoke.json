@@ -1,0 +1,462 @@
+{
+  "status": "passed",
+  "base_url": "http://127.0.0.1:51446",
+  "checks": [
+    {
+      "check": "initial",
+      "status": "ready",
+      "seconds": 6.072107300002244,
+      "actions": [
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "page:",
+      "status": "ready",
+      "seconds": 0.8166037999981199,
+      "actions": [
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "page:explore",
+      "status": "ready",
+      "seconds": 2.7323978999993415,
+      "actions": [
+        "explore_download",
+        "explore_level",
+        "explore_test",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "page:quality",
+      "status": "ready",
+      "seconds": 0.2972252999970806,
+      "actions": [
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store",
+        "validate_sources"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "page:demand",
+      "status": "ready",
+      "seconds": 1.1676135000016075,
+      "actions": [
+        "demand_class",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "page:forecast",
+      "status": "ready",
+      "seconds": 1.5404617000021972,
+      "actions": [
+        "forecast_lookback",
+        "forecast_origin",
+        "forecast_pair",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "page:inventory",
+      "status": "ready",
+      "seconds": 0.18880739999440266,
+      "actions": [
+        "inventory_week",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "page:orders",
+      "status": "ready",
+      "seconds": 4.185829699999886,
+      "actions": [
+        "orders_download",
+        "orders_origin",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "page:policies",
+      "status": "ready",
+      "seconds": 2.103610199999821,
+      "actions": [
+        "policy_grid",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "page:compare",
+      "status": "ready",
+      "seconds": 3.027417699995567,
+      "actions": [
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "page:whatif",
+      "status": "ready",
+      "seconds": 0.12309140000434127,
+      "actions": [
+        "run_whatif",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store",
+        "whatif_coverage",
+        "whatif_holding",
+        "whatif_lead",
+        "whatif_policy",
+        "whatif_quantile",
+        "whatif_safety",
+        "whatif_shortage",
+        "whatif_weeks"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "page:explain",
+      "status": "ready",
+      "seconds": 0.12395119999564486,
+      "actions": [
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "page:export",
+      "status": "ready",
+      "seconds": 0.9223483000023407,
+      "actions": [
+        "export_manifest",
+        "export_report",
+        "manual_download",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "store filter",
+      "status": "ready",
+      "seconds": 0.7516287000034936,
+      "actions": [
+        "export_manifest",
+        "export_report",
+        "manual_download",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "product filter",
+      "status": "ready",
+      "seconds": 0.6647977999964496,
+      "actions": [
+        "export_manifest",
+        "export_report",
+        "manual_download",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "forecast filtered",
+      "status": "ready",
+      "seconds": 0.21586760000354843,
+      "actions": [
+        "forecast_lookback",
+        "forecast_origin",
+        "forecast_pair",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "orders filtered",
+      "status": "ready",
+      "seconds": 0.16105430000607157,
+      "actions": [
+        "orders_download",
+        "orders_origin",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "whatif form",
+      "status": "ready",
+      "seconds": 0.1092306999998982,
+      "actions": [
+        "run_whatif",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store",
+        "whatif_coverage",
+        "whatif_holding",
+        "whatif_lead",
+        "whatif_policy",
+        "whatif_quantile",
+        "whatif_safety",
+        "whatif_shortage",
+        "whatif_weeks"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "whatif actual simulation",
+      "status": "ready",
+      "seconds": 0.7823537000003853,
+      "actions": [
+        "run_whatif",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store",
+        "whatif_coverage",
+        "whatif_download",
+        "whatif_holding",
+        "whatif_lead",
+        "whatif_policy",
+        "whatif_quantile",
+        "whatif_safety",
+        "whatif_shortage",
+        "whatif_weeks"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "policies filtered",
+      "status": "ready",
+      "seconds": 0.6499198000019533,
+      "actions": [
+        "policy_grid",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "finite grid actual simulation",
+      "status": "ready",
+      "seconds": 2.128704300004756,
+      "actions": [
+        "grid_download",
+        "policy_grid",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "quality filtered",
+      "status": "ready",
+      "seconds": 0.1946209999950952,
+      "actions": [
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store",
+        "validate_sources"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "checksum actual scan",
+      "status": "ready",
+      "seconds": 0.5052305000062915,
+      "actions": [
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store",
+        "validate_sources"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "export filtered",
+      "status": "ready",
+      "seconds": 0.6093546000047354,
+      "actions": [
+        "export_manifest",
+        "export_report",
+        "manual_download",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "model selection persists",
+      "status": "ready",
+      "seconds": 0.7008550999962608,
+      "actions": [
+        "export_manifest",
+        "export_report",
+        "manual_download",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "date filter set",
+      "status": "ready",
+      "seconds": 0.6503045000063139,
+      "actions": [
+        "export_manifest",
+        "export_report",
+        "manual_download",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "inventory after date and model filters",
+      "status": "ready",
+      "seconds": 0.23238680000213208,
+      "actions": [
+        "inventory_week",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    },
+    {
+      "check": "export after date and model filters",
+      "status": "ready",
+      "seconds": 0.6472943000044324,
+      "actions": [
+        "export_manifest",
+        "export_report",
+        "manual_download",
+        "scope_dates",
+        "scope_product",
+        "scope_run",
+        "scope_store"
+      ],
+      "known_windows_transport_disconnects_in_log": 0
+    }
+  ],
+  "page_count": 12,
+  "checks_count": 28,
+  "downloads_verified": [
+    {
+      "key": "orders_download",
+      "filename": "VN2_2024-04-15_Order.csv",
+      "bytes": 5856,
+      "sha256": "0ce0cd1545b04f91d8fc569cbc95c50444d72fd07c66b85b28d4a740cc32cdc3",
+      "http_status": 200
+    },
+    {
+      "key": "whatif_download",
+      "filename": "VN2_WHATIF_historical.zip",
+      "bytes": 1285,
+      "sha256": "9fe5fd1223014872c3bcad4c1f7d09b051a61e4a6e8d632bfd266061e7585605",
+      "http_status": 200
+    },
+    {
+      "key": "export_report",
+      "filename": "VN2_decision_report.zip",
+      "bytes": 2862,
+      "sha256": "759d5e8e55536b100b3be8a58023568753bd3eec697897348f72f4b146836602",
+      "http_status": 200
+    },
+    {
+      "key": "export_manifest",
+      "filename": "VN2_provenance.json",
+      "bytes": 950,
+      "sha256": "50d2438208fd13880451b892eeccbcb418b9a37a39ed4e24e24962b84923aeca",
+      "http_status": 200
+    },
+    {
+      "key": "manual_download",
+      "filename": "VN2_USER_MANUAL.md",
+      "bytes": 12658,
+      "sha256": "ebe12556647a2d5829347234050ddf649085e6c8cfb57e751edd82455d5e155e",
+      "http_status": 200
+    },
+    {
+      "key": "export_manifest",
+      "filename": "VN2_provenance.json",
+      "bytes": 916,
+      "sha256": "8c95f000917c5b5040db42cb9076add2e0bb318ed235ded4869ae2170513870c",
+      "http_status": 200
+    }
+  ],
+  "browser_visual_verified": false,
+  "note": "Real runtime/agent checks; browser evidence is separate. No DB/model/result writes."
+}

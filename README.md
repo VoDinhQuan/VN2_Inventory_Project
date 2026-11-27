@@ -1,0 +1,98 @@
+# Retail Inventory Intelligence — VN2
+
+Hệ thống hỗ trợ quyết định tồn kho bán lẻ bằng tiếng Việt: audit dữ liệu, dự báo H1–H3, mô phỏng lost sales, so sánh chính sách và dashboard Streamlit. Đây là hệ thống nghiên cứu chạy local; tồn kho và đơn hàng hiển thị là kết quả mô phỏng, không phải trạng thái doanh nghiệp thời gian thực.
+
+Workspace đã thực hiện Phase 0–11. Xem [PROJECT_STATUS.md](PROJECT_STATUS.md), [báo cáo QA](reports/qa/TEST_REPORT.md) và [giới hạn](docs/KNOWN_LIMITATIONS.md). Kết quả chạy thật và số công bố được phân biệt trong báo cáo thực nghiệm; không cam kết mô hình ML luôn thắng baseline.
+
+## Cài đặt từ môi trường sạch
+
+Môi trường đã kiểm chứng: Windows, Python **3.11.9**, SQLite đi kèm Python. Cần Git, kết nối package index và đủ dung lượng cho môi trường, dữ liệu, database (~670 MiB) và sandbox tái lập. Linux/macOS chưa được chứng nhận bằng lần chạy này.
+
+```powershell
+Set-Location C:\duong-dan\VN2_Inventory_Project
+py -3.11 --version
+py -3.11 -m venv .venv
+.venv/Scripts/python.exe -m pip install -r requirements-qa.txt
+.venv/Scripts/python.exe -m pip check
+```
+
+Kiểm tra đúng Python 3.11.9 trước khi tạo môi trường. `requirements-runtime.txt` dành cho chạy ứng dụng; `requirements-qa.txt` thêm pytest/mypy/notebook validator và smoke client. Các dependency gián tiếp được ràng buộc bởi `requirements-phase10-lock.txt`; đây là khóa phiên bản quan sát được, chưa có wheel hashes hay đảm bảo package index còn cung cấp wheel mãi mãi. Các lock phase trước được giữ để truy xuất lịch sử.
+
+**Git clone đơn thuần chưa đủ.** Dữ liệu `reference/`, model binaries, database và một phần artifacts không được lưu toàn bộ trong Git. Phải nhận bộ tài sản VN2 hợp lệ đã bàn giao, giữ nguyên đường dẫn tương đối, so SHA-256 với manifest. Không thay file thiếu bằng dữ liệu giả hoặc model mới tùy ý.
+
+Các thành phần cần có để xem đầy đủ dashboard/QA:
+
+- `reference/`: tài liệu/source chính thức và các CSV gốc; xem `docs/DATA_DICTIONARY.md` và `reports/data_audit/`.
+- `data/processed/historical_long.parquet`: dữ liệu lịch sử chuẩn hóa, có thể tạo lại bằng Data Audit.
+- `models/phase6/*.joblib`, `results/baselines/`, `results/forecasting/`, `results/policy_validation/`: artifacts lịch sử và model được chọn.
+- `results/official_test/20261127T195727_7863611b/`, `latest.json` và `reports/final_experiments/` tương ứng: manifest, journal, đơn, dự báo, kết quả và checksums.
+- `database/vn2.sqlite3`, `reports/database/`: projection SQLite và provenance. Có thể tạo DB mới từ các nguồn đầy đủ đã xác minh.
+
+Chỉ load `.joblib` từ bộ tài sản tin cậy và đúng hash: định dạng pickle có khả năng thực thi mã. Không tải file model bất kỳ lên ứng dụng.
+
+## Chạy ứng dụng
+
+```powershell
+.venv/Scripts/python.exe -m streamlit run dashboard/app.py --server.address=127.0.0.1
+```
+
+Mở địa chỉ localhost do Streamlit in ra. [Hướng dẫn 12 trang](docs/USER_MANUAL.md) giải thích bộ lọc, đơn vị KPI, xuất VN2 CSV và phạm vi What-if. Không fit lại model khi đổi bộ lọc. Agent API chỉ được bật bằng CLI khi kiểm thử; không cần bật để sử dụng. Cấu hình đường dẫn qua `VN2_DATA_DIR` và `VN2_DB_PATH` theo [hướng dẫn tái lập](docs/REPRODUCIBILITY_GUIDE.md).
+
+## Kiểm thử và audit không phá hủy
+
+```powershell
+.venv/Scripts/python.exe -X utf8 scripts/run_all_checks.py
+```
+
+Runner tạo thư mục mới `reports/qa/runs/<UTC_timestamp>_<id>/`, kiểm tra dependency, manifest/journal, OOF/metrics/cutoff, parity cùng đơn đã lưu, DB, secrets pattern, mypy, toàn bộ pytest và server Streamlit thật. `summary.json` ghi exit/status từng bước; `reports/qa/latest_checks.json` trỏ lần mới nhất. Thiếu tài sản hoặc dùng `--skip-tests`/`--skip-dashboard` không được coi là nghiệm thu đầy đủ. Không chạy Python `-O`.
+
+```powershell
+.venv/Scripts/python.exe -m pytest -q
+```
+
+Tests gồm unit, integration, regression và AppTest. QA Phase11 đã thực chạy cả môi trường dự án và môi trường mới; số lượng/bằng chứng cuối cùng nằm trong TEST_REPORT, không nhúng metric thực nghiệm vào UI.
+
+## Tái lập data → train → evaluate
+
+Cách khuyến nghị là sandbox riêng, giữ nguyên artifacts đã đóng băng:
+
+```powershell
+.venv/Scripts/python.exe -m venv reports/qa/clean_env
+reports/qa/clean_env/Scripts/python.exe -m pip install -r requirements-qa.txt
+.venv/Scripts/python.exe -X utf8 scripts/reproduce_isolated.py --python reports/qa/clean_env/Scripts/python.exe --stages data baselines train evaluate
+```
+
+Script lấy snapshot Git local, kiểm tra và chép source frozen/reference theo hash, chạy các entry point trong `reports/qa/work/reproduce_<id>/`. Không tạo đơn Official Test mới. Đọc log và `reports/qa/isolated_reproduction.json`; cần đủ tất cả stage mới gọi là full historical retraining. Không lặp lệnh tạo venv lên môi trường đang dùng.
+
+Trong **bản copy nghiên cứu mới**, các entry point riêng là:
+
+```powershell
+.venv/Scripts/python.exe scripts/run_data_audit.py
+.venv/Scripts/python.exe scripts/run_eda.py
+.venv/Scripts/python.exe scripts/build_feature_samples.py
+.venv/Scripts/python.exe scripts/run_baselines.py
+.venv/Scripts/python.exe scripts/train_models.py
+.venv/Scripts/python.exe scripts/evaluate_forecasts.py
+.venv/Scripts/python.exe scripts/optimize_policies.py
+```
+
+Các entry point cũ ghi output cố định: không chạy vào workspace nghiệm thu để tránh ghi đè bằng chứng. Runner huấn luyện v1 có các knob bị hardcode; guard Phase11 chỉ cho phép cấu hình canonical, xem CODE_REVIEW. Thay seed/window/trees cần implementation và protocol phiên bản mới, không chỉ sửa YAML.
+
+Không chạy lại `run_experiments.py` hoặc `run_official_test.py` như bước kiểm tra cài đặt. Chúng thuộc protocol final test đã đóng băng; mọi lần đánh giá mới phải có run/version/lý do và công khai test đã được quan sát. QA hiện tại chỉ replay những đơn cũ để kiểm tra parity.
+
+## Tạo database mới khi đã có đủ artifacts
+
+```powershell
+.venv/Scripts/python.exe scripts/init_database.py --db database/rebuilt.sqlite3
+.venv/Scripts/python.exe scripts/import_results.py --db database/rebuilt.sqlite3 --include-validation --report reports/qa/rebuilt_import.json
+$env:VN2_DB_PATH = 'database/rebuilt.sqlite3'
+.venv/Scripts/python.exe -m streamlit run dashboard/app.py --server.address=127.0.0.1
+```
+
+CLI import sử dụng validation boundary Phase11, kiểm tra journal đầy đủ và đối soát values khi reuse. Core importer v1 giữ nguyên vì provenance; không gọi trực tiếp helper legacy để bỏ qua chốt kiểm tra. DB là projection hậu nghiệm, training vẫn đọc artifacts file. Không có incremental migration tự động cho snapshot mới.
+
+## Cấu trúc và tài liệu
+
+`src/`: data/features/forecast/policy/simulator/metrics/repositories tách lớp; `scripts/`: orchestration; `configs/`: protocol/config; `database/`: schema/projection; `dashboard/`: UI/services/components; `tests/`: kiểm thử; `results/`: artifacts; `reports/`: bằng chứng; `docs/`: phương pháp và thiết kế.
+
+[SRS](docs/SRS.md) · [Kiến trúc](docs/SYSTEM_ARCHITECTURE.md) · [Data Dictionary](docs/DATA_DICTIONARY.md) · [Protocol](docs/EXPERIMENT_PROTOCOL.md) · [Kết quả](docs/EXPERIMENT_RESULTS.md) · [Tái lập](docs/REPRODUCIBILITY_GUIDE.md) · [Leakage audit](reports/qa/DATA_LEAKAGE_AUDIT.md).

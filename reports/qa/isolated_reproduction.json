@@ -1,0 +1,48 @@
+{
+  "status": "passed",
+  "python": "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\qa\\clean_env\\Scripts\\python.exe",
+  "source_commit": "40ec6438123678d546519f24fe4de28ae630f840",
+  "sandbox": "reports\\qa\\work\\reproduce_91310bb3c8",
+  "source_bytes": "Git archive plus SHA-verified frozen byte overlay; data copied from supplied reference bundle",
+  "stages": [
+    {
+      "stage": "data",
+      "exit_code": 0,
+      "seconds": 11.1184712999966,
+      "log": "reports\\qa\\work\\reproduce_91310bb3c8\\qa_data.log"
+    },
+    {
+      "stage": "baselines",
+      "exit_code": 0,
+      "seconds": 57.47332689999894,
+      "log": "reports\\qa\\work\\reproduce_91310bb3c8\\qa_baselines.log"
+    },
+    {
+      "stage": "train",
+      "exit_code": 0,
+      "seconds": 500.1432771999971,
+      "log": "reports\\qa\\work\\reproduce_91310bb3c8\\qa_train.log"
+    },
+    {
+      "stage": "evaluate",
+      "exit_code": 0,
+      "seconds": 12.281960299995262,
+      "log": "reports\\qa\\work\\reproduce_91310bb3c8\\qa_evaluate.log"
+    }
+  ],
+  "comparisons": {
+    "baselines": {
+      "rows": 546288,
+      "max_prediction_absolute_difference": 0.0
+    },
+    "forecasting": {
+      "rows": 751146,
+      "max_prediction_absolute_difference": 0.0
+    },
+    "hyperparameters_identical": true
+  },
+  "seconds": 583.0141576999958,
+  "original_reference_unchanged": true,
+  "official_test_rerun": false,
+  "note": "No Official Test decisions; research outputs exist only in sandbox. Not a bare git-clone-only reconstruction."
+}

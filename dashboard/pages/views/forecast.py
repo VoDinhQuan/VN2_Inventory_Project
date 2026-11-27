@@ -37,4 +37,7 @@ meta=data.run(stamp,scope['run_id'])
 importance=data.csv('results/forecasting/feature_importance.csv')
 importance=importance.loc[importance.model.eq(meta['model_name'])].sort_values('importance',ascending=False).head(15)
 if importance.empty:st.caption('Baseline không có feature importance dạng cây; xem công thức ở trang Giải thích mô hình.')
-else:bar(importance,'importance','feature','Feature importance toàn mô hình — không phải theo riêng SKU đang chọn','forecast_importance',orientation='h')
+else:
+    provenance=data.explanation_provenance(meta['model_name'])
+    st.caption(f"Importance từ rolling OOF block fit đến {provenance['fit_cutoff']}, mẫu origin {provenance['sample_origin']}; không phải importance của final weights đang dùng cho Official Test.")
+    bar(importance,'importance','feature','Feature importance rolling OOF H1 — không phải theo riêng SKU đang chọn','forecast_importance',orientation='h')

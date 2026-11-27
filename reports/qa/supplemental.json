@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "notebooks": [
+    {
+      "path": "notebooks\\01_data_audit.ipynb",
+      "code_cells": 5,
+      "schema_and_python_syntax": "passed"
+    },
+    {
+      "path": "notebooks\\02_eda.ipynb",
+      "code_cells": 10,
+      "schema_and_python_syntax": "passed"
+    },
+    {
+      "path": "notebooks\\03_stockout_analysis.ipynb",
+      "code_cells": 5,
+      "schema_and_python_syntax": "passed"
+    }
+  ],
+  "notebooks_executed_in_phase11": false,
+  "independent_quantile_metric_checks": 36,
+  "max_abs_difference": 0.0,
+  "ordered_quantile_vectors": 68286,
+  "reproduced_completed_trials": {
+    "lightgbm": 2,
+    "catboost": 2
+  },
+  "complete_data_feature_equivalence": [
+    {
+      "method": "raw",
+      "scaling": false,
+      "rows": 282129,
+      "complete_history_v1_v2_equal": true
+    },
+    {
+      "method": "raw",
+      "scaling": true,
+      "rows": 282129,
+      "complete_history_v1_v2_equal": true
+    },
+    {
+      "method": "mask",
+      "scaling": false,
+      "rows": 282129,
+      "complete_history_v1_v2_equal": true
+    },
+    {
+      "method": "mask",
+      "scaling": true,
+      "rows": 282129,
+      "complete_history_v1_v2_equal": true
+    }
+  ]
+}

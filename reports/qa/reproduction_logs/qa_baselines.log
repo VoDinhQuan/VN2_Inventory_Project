@@ -1,0 +1,58 @@
+         model     n      MAE     RMSE     WAPE      Bias     MASE  valid_mase_count  actual_sum
+           sba 68286 2.035464 7.406277 0.614850 -0.163441 1.048669             68286    226061.0
+       ets_ann 68286 2.059334 7.390413 0.622061  0.035527 1.056392             68286    226061.0
+       croston 68286 2.069398 7.398415 0.625101  0.002194 1.059602             68286    226061.0
+         ma_26 68286 2.074075 7.553153 0.626514 -0.026806 1.057898             68286    226061.0
+         ma_13 68286 2.139405 7.662666 0.646248  0.106363 1.086646             68286    226061.0
+          ma_4 68286 2.197804 7.985627 0.663888  0.041432 1.122713             68286    226061.0
+seasonal_naive 68286 2.399262 6.798935 0.724742 -0.108866 1.269723             68286    226061.0
+         naive 68286 2.439783 8.726184 0.736982  0.023651 1.266285             68286    226061.0
+         model  holding_cost  shortage_cost  total_cost  lost_sales  fill_rate  average_inventory  order_quantity  terminal_pipeline                              scope
+       croston       14677.8        19442.0     34119.8       19442   0.752857           3.062980           58951               2529 historical_simulation_not_official
+         ma_26       14702.0        19483.0     34185.0       19483   0.752336           3.068030           59549               2576 historical_simulation_not_official
+           sba       13319.8        20919.0     34238.8       20919   0.734082           2.779591           57206               2481 historical_simulation_not_official
+       ets_ann       15928.2        18452.0     34380.2       18452   0.765442           3.323915           59984               2490 historical_simulation_not_official
+         ma_13       16711.6        18738.0     35449.6       18738   0.761806           3.487396           59378               2242 historical_simulation_not_official
+seasonal_naive       18219.8        20803.0     39022.8       20803   0.735556           3.802129           58082               2465 historical_simulation_not_official
+          ma_4       22050.4        17855.0     39905.4       17855   0.773031           4.601503           60399               2249 historical_simulation_not_official
+         naive       48586.4        13134.0     61720.4       13134   0.833043          10.139065           68965               2391 historical_simulation_not_official
+{
+  "run_time": "2026-11-28T03:07:26.290604+07:00",
+  "input": {
+    "source_sha256": "db5a2348abd3adf58b7aaf02e684615c37342a921b264eb1ceefeaf3443a1333",
+    "audit_manifest_sha256": "b36c053f13b9f6762264ef9eed111b1308df088db5681486eaad2c3e7ecc6127"
+  },
+  "config": {
+    "initial_training": 117,
+    "validation_weeks": 40,
+    "horizons": [
+      1,
+      2,
+      3
+    ],
+    "moving_average_windows": [
+      4,
+      13,
+      26
+    ],
+    "season_length": 52,
+    "alpha": 0.1,
+    "warmup_weeks": 26
+  },
+  "protocol_sha256": "34dcde2f9d789ce78bae0018a9f907f481a8cbf09b95ee842f1acc51bff088a9",
+  "config_sha256": "855667f624d46732d8692f0eac79e58e0d619d0297b0b21c3b6c852990867aa1",
+  "origins": 38,
+  "prediction_rows": 546288,
+  "first_origin": "2023-07-03 00:00:00",
+  "last_origin": "2024-03-18 00:00:00",
+  "first_target": "2023-07-10 00:00:00",
+  "last_target": "2024-04-08 00:00:00",
+  "all_zero_training_series_origins": 0,
+  "nonnegative_predictions": true,
+  "reference_unchanged": true,
+  "code_hashes": {
+    "src/baselines.py": "a602360697d9c493f385e8fa979d5496df5d03359fe37ac28d2705cfd2860a4f",
+    "src/backtesting.py": "06b71abe12fdc2358b48c32bbc09f4ff1db9828e8f7e9a887dfaf5a3f3857339",
+    "src/metrics.py": "3234f084d55a0c2fa29a660bb5cd5005a8c49b5cc2de333a413e646c531f4764"
+  }
+}

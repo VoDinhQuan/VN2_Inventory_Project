@@ -21,4 +21,7 @@ database/*.sqlite3
 database/*.sqlite3-wal
 database/*.sqlite3-shm
 Orders - */
+reports/qa/work/
+reports/qa/clean_env/
+reports/qa/wheelhouse/
 # Raw/reference are intentionally visible to Git. Review redistribution rights before publishing.

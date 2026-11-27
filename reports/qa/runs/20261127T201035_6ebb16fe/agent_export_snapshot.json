@@ -1,0 +1,700 @@
+{
+  "schema_version": 1,
+  "session_id": "s_bec25d35a2ddb2fb3fa265a745cd67a9",
+  "status": "ready",
+  "observed_at": "2026-11-27T20:17:26Z",
+  "page": {
+    "url_path": "export",
+    "title": "Xuất báo cáo và giới thiệu",
+    "icon": ":material/description:",
+    "help": "Xuất báo cáo và giới thiệu: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+  },
+  "pages": [
+    {
+      "url_path": "",
+      "title": "Tổng quan hệ thống",
+      "icon": ":material/dashboard:",
+      "help": "Tổng quan hệ thống: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+    },
+    {
+      "url_path": "explore",
+      "title": "Khám phá dữ liệu",
+      "icon": ":material/table_chart:",
+      "help": "Khám phá dữ liệu: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+    },
+    {
+      "url_path": "quality",
+      "title": "Chất lượng dữ liệu",
+      "icon": ":material/fact_check:",
+      "help": "Chất lượng dữ liệu: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+    },
+    {
+      "url_path": "demand",
+      "title": "Phân tích nhu cầu",
+      "icon": ":material/bar_chart:",
+      "help": "Phân tích nhu cầu: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+    },
+    {
+      "url_path": "forecast",
+      "title": "Dự báo nhu cầu",
+      "icon": ":material/timeline:",
+      "help": "Dự báo nhu cầu: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+    },
+    {
+      "url_path": "inventory",
+      "title": "Quản lý tồn kho",
+      "icon": ":material/inventory_2:",
+      "help": "Quản lý tồn kho: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+    },
+    {
+      "url_path": "orders",
+      "title": "Đề xuất đặt hàng",
+      "icon": ":material/shopping_cart:",
+      "help": "Đề xuất đặt hàng: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+    },
+    {
+      "url_path": "policies",
+      "title": "Mô phỏng và tối ưu chính sách",
+      "icon": ":material/tune:",
+      "help": "Mô phỏng và tối ưu chính sách: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+    },
+    {
+      "url_path": "compare",
+      "title": "So sánh mô hình",
+      "icon": ":material/compare_arrows:",
+      "help": "So sánh mô hình: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+    },
+    {
+      "url_path": "whatif",
+      "title": "Phân tích What-if",
+      "icon": ":material/science:",
+      "help": "Phân tích What-if: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+    },
+    {
+      "url_path": "explain",
+      "title": "Giải thích mô hình",
+      "icon": ":material/psychology:",
+      "help": "Giải thích mô hình: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+    },
+    {
+      "url_path": "export",
+      "title": "Xuất báo cáo và giới thiệu",
+      "icon": ":material/description:",
+      "help": "Xuất báo cáo và giới thiệu: tra cứu dữ liệu và kết quả VN2 có nguồn gốc rõ ràng."
+    }
+  ],
+  "query_params": {},
+  "tree": {
+    "type": "root",
+    "children": [
+      {
+        "type": "main",
+        "children": [
+          {
+            "type": "caption",
+            "props": {
+              "body": "RETAIL INVENTORY INTELLIGENCE / VN2"
+            }
+          },
+          {
+            "type": "title",
+            "props": {
+              "body": "Xuất báo cáo và giới thiệu"
+            }
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "Xuất dữ liệu trong phạm vi đã chọn kèm provenance. Đây là báo cáo nghiên cứu/simulation, không phải báo cáo tồn kho realtime."
+            }
+          },
+          {
+            "type": "download_button",
+            "key": "export_report",
+            "props": {
+              "label": "Tải gói báo cáo và provenance",
+              "type": "secondary",
+              "disabled": false,
+              "url": "../../media/9fd2ed6cdbf26c3b3ec2170462672e06.zip",
+              "file_name": "VN2_decision_report.zip",
+              "mime": "application/zip",
+              "on_click": "rerun"
+            }
+          },
+          {
+            "type": "download_button",
+            "key": "export_manifest",
+            "props": {
+              "label": "Tải provenance JSON",
+              "type": "secondary",
+              "disabled": false,
+              "url": "../../media/b50f04980568ea62e3a2c6de34bd3772.json",
+              "file_name": "VN2_provenance.json",
+              "mime": "application/json",
+              "on_click": "rerun"
+            }
+          },
+          {
+            "type": "subheader",
+            "props": {
+              "body": "Hướng dẫn và phạm vi hệ thống"
+            }
+          },
+          {
+            "type": "download_button",
+            "key": "manual_download",
+            "props": {
+              "label": "Tải hướng dẫn sử dụng tiếng Việt",
+              "type": "secondary",
+              "disabled": false,
+              "url": "../../media/a86956dbbc6aabf89537d3699a879a33.markdown",
+              "file_name": "VN2_USER_MANUAL.md",
+              "mime": "text/markdown",
+              "on_click": "rerun"
+            }
+          },
+          {
+            "type": "markdown",
+            "props": {
+              "body": "Ứng dụng local hỗ trợ đọc dữ liệu, dự báo đã lưu, đề xuất đặt hàng có giải thích và mô phỏng lịch sử.\n\n- Các bộ lọc chung áp dụng Store–Product và khoảng tuần; cost giữ score window, phân tích nhu cầu chỉ dùng historical.\n- Forecast origin là tuần gần nhất đã biết. Actual sau origin chỉ để hậu kiểm.\n- Submission ở trang Đề xuất luôn gồm toàn bộ template; bảng phân tích có thể lọc subset.\n- What-if dùng historical MA26 và warm-up; không thay đổi Official Test hoặc model/policy đã khóa.\n- Không có ERP, thanh toán, khách hàng, đăng nhập/RBAC hoặc đơn mua hàng thật."
+            }
+          },
+          {
+            "type": "expander",
+            "props": {
+              "label": "Provenance thực nghiệm và giới hạn nghiên cứu",
+              "expanded": false,
+              "type": "default"
+            },
+            "children": [
+              {
+                "type": "json",
+                "props": {
+                  "body": {
+                    "application": "Retail Inventory Intelligence — VN2",
+                    "data_kind": "observed sales + generated forecasts + simulated inventory",
+                    "run_id": "20261127T195727_7863611b/EXP03",
+                    "model_id": "algorithm:croston",
+                    "policy_id": "order_up_to:f79db12baf494391",
+                    "filter": {
+                      "run_id": "20261127T195727_7863611b/EXP03",
+                      "store": 61,
+                      "product": 124,
+                      "start": "2024-04-29",
+                      "end": "2024-05-06"
+                    },
+                    "score_start": "2024-04-29",
+                    "score_end": "2024-06-03",
+                    "source_manifest_sha256": "4cc0ccb72f540795f6dd13794a21f0126c00a9ee7b53b264c7cc312fe2c03f9b",
+                    "forecast_origins": [
+                      "2024-04-08",
+                      "2024-04-15",
+                      "2024-04-22",
+                      "2024-04-29"
+                    ],
+                    "flags_mode": "updated",
+                    "git_commit_experiment": "92b01fb2dc8498a37f4081a0a861b8d889f4abb6",
+                    "disclosure": "Official Test already observed; no retraining or selection from dashboard. Phase8 technical rerun retained and documented."
+                  },
+                  "expanded": true
+                }
+              },
+              {
+                "type": "caption",
+                "props": {
+                  "body": "Test VN2 ngắn; cost thấp có thể làm fill rate giảm. Có prior test exposure và technical rerun Phase8 đã công khai; không tuyên bố kiểm thử hoàn toàn chưa phơi lộ hoặc global optimum."
+                }
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "page_complete",
+            "children": [
+              {
+                "type": "caption",
+                "props": {
+                  "body": "VN2 · Dữ liệu có nguồn · Dự báo và tồn kho mô phỏng phục vụ nghiên cứu."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "sidebar",
+        "children": [
+          {
+            "type": "markdown",
+            "props": {
+              "body": "### Retail Inventory\nIntelligence"
+            }
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "VN2 · HỖ TRỢ QUYẾT ĐỊNH"
+            }
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "BỘ LỌC DÙNG CHUNG"
+            }
+          },
+          {
+            "type": "selectbox",
+            "key": "scope_run",
+            "props": {
+              "label": "Mô hình / chính sách",
+              "options": [
+                "EXP01 · official · Benchmark chính thức",
+                "EXP02 · ma_26 · Order-up-to",
+                "EXP03 · croston · Order-up-to",
+                "EXP03B · sba · Order-up-to",
+                "EXP04 · lightgbm_raw_scale0 · Order-up-to",
+                "EXP04S · lightgbm_raw_scale1 · Order-up-to",
+                "EXP05 · catboost_raw_scale0 · Order-up-to",
+                "EXP05MS · catboost_mask_scale1 · Order-up-to",
+                "EXP05S · catboost_raw_scale1 · Order-up-to",
+                "EXP06 · lightgbm_mask_scale0 · Order-up-to",
+                "EXP06S · lightgbm_mask_scale1 · Order-up-to",
+                "EXP07 · lightgbm_mask_scale0 · Tồn kho an toàn",
+                "EXP08 · lightgbm_mask_scale0 · Theo phân vị",
+                "EXP08N · lightgbm_mask_scale0 · Theo phân vị",
+                "EXP10 · lightgbm_raw_scale0 · Tồn kho dự kiến",
+                "EXP11 · lightgbm_raw_scale0 · Weeks of supply cố định"
+              ],
+              "disabled": false,
+              "required": false,
+              "label_visibility": "visible",
+              "accept_new_options": false,
+              "filter_mode": "fuzzy",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": "EXP03 · croston · Order-up-to"
+          },
+          {
+            "type": "selectbox",
+            "key": "scope_store",
+            "props": {
+              "label": "Cửa hàng",
+              "options": [
+                "Tất cả cửa hàng",
+                "Cửa hàng 0",
+                "Cửa hàng 1",
+                "Cửa hàng 2",
+                "Cửa hàng 3",
+                "Cửa hàng 4",
+                "Cửa hàng 5",
+                "Cửa hàng 6",
+                "Cửa hàng 7",
+                "Cửa hàng 8",
+                "Cửa hàng 9",
+                "Cửa hàng 10",
+                "Cửa hàng 11",
+                "Cửa hàng 12",
+                "Cửa hàng 13",
+                "Cửa hàng 14",
+                "Cửa hàng 15",
+                "Cửa hàng 16",
+                "Cửa hàng 17",
+                "Cửa hàng 18",
+                "Cửa hàng 19",
+                "Cửa hàng 20",
+                "Cửa hàng 21",
+                "Cửa hàng 22",
+                "Cửa hàng 23",
+                "Cửa hàng 24",
+                "Cửa hàng 25",
+                "Cửa hàng 26",
+                "Cửa hàng 27",
+                "Cửa hàng 28",
+                "Cửa hàng 29",
+                "Cửa hàng 30",
+                "Cửa hàng 31",
+                "Cửa hàng 32",
+                "Cửa hàng 33",
+                "Cửa hàng 34",
+                "Cửa hàng 35",
+                "Cửa hàng 36",
+                "Cửa hàng 37",
+                "Cửa hàng 38",
+                "Cửa hàng 39",
+                "Cửa hàng 40",
+                "Cửa hàng 41",
+                "Cửa hàng 42",
+                "Cửa hàng 43",
+                "Cửa hàng 44",
+                "Cửa hàng 45",
+                "Cửa hàng 46",
+                "Cửa hàng 47",
+                "Cửa hàng 48",
+                "Cửa hàng 49",
+                "Cửa hàng 50",
+                "Cửa hàng 51",
+                "Cửa hàng 52",
+                "Cửa hàng 53",
+                "Cửa hàng 54",
+                "Cửa hàng 55",
+                "Cửa hàng 56",
+                "Cửa hàng 57",
+                "Cửa hàng 58",
+                "Cửa hàng 59",
+                "Cửa hàng 60",
+                "Cửa hàng 61",
+                "Cửa hàng 62",
+                "Cửa hàng 63",
+                "Cửa hàng 64",
+                "Cửa hàng 65",
+                "Cửa hàng 66"
+              ],
+              "disabled": false,
+              "required": false,
+              "label_visibility": "visible",
+              "accept_new_options": false,
+              "filter_mode": "fuzzy",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": "Cửa hàng 61"
+          },
+          {
+            "type": "selectbox",
+            "key": "scope_product",
+            "props": {
+              "label": "Sản phẩm",
+              "options": [
+                "Tất cả sản phẩm",
+                "Sản phẩm 0",
+                "Sản phẩm 2",
+                "Sản phẩm 3",
+                "Sản phẩm 4",
+                "Sản phẩm 5",
+                "Sản phẩm 7",
+                "Sản phẩm 8",
+                "Sản phẩm 9",
+                "Sản phẩm 10",
+                "Sản phẩm 11",
+                "Sản phẩm 12",
+                "Sản phẩm 13",
+                "Sản phẩm 14",
+                "Sản phẩm 15",
+                "Sản phẩm 19",
+                "Sản phẩm 20",
+                "Sản phẩm 21",
+                "Sản phẩm 22",
+                "Sản phẩm 23",
+                "Sản phẩm 24",
+                "Sản phẩm 26",
+                "Sản phẩm 27",
+                "Sản phẩm 29",
+                "Sản phẩm 30",
+                "Sản phẩm 31",
+                "Sản phẩm 32",
+                "Sản phẩm 33",
+                "Sản phẩm 34",
+                "Sản phẩm 35",
+                "Sản phẩm 36",
+                "Sản phẩm 37",
+                "Sản phẩm 38",
+                "Sản phẩm 39",
+                "Sản phẩm 42",
+                "Sản phẩm 43",
+                "Sản phẩm 44",
+                "Sản phẩm 45",
+                "Sản phẩm 46",
+                "Sản phẩm 47",
+                "Sản phẩm 48",
+                "Sản phẩm 49",
+                "Sản phẩm 50",
+                "Sản phẩm 51",
+                "Sản phẩm 52",
+                "Sản phẩm 53",
+                "Sản phẩm 54",
+                "Sản phẩm 57",
+                "Sản phẩm 58",
+                "Sản phẩm 59",
+                "Sản phẩm 60",
+                "Sản phẩm 61",
+                "Sản phẩm 62",
+                "Sản phẩm 63",
+                "Sản phẩm 64",
+                "Sản phẩm 65",
+                "Sản phẩm 66",
+                "Sản phẩm 67",
+                "Sản phẩm 68",
+                "Sản phẩm 69",
+                "Sản phẩm 70",
+                "Sản phẩm 71",
+                "Sản phẩm 73",
+                "Sản phẩm 75",
+                "Sản phẩm 76",
+                "Sản phẩm 78",
+                "Sản phẩm 79",
+                "Sản phẩm 80",
+                "Sản phẩm 81",
+                "Sản phẩm 82",
+                "Sản phẩm 83",
+                "Sản phẩm 85",
+                "Sản phẩm 87",
+                "Sản phẩm 88",
+                "Sản phẩm 89",
+                "Sản phẩm 91",
+                "Sản phẩm 92",
+                "Sản phẩm 94",
+                "Sản phẩm 95",
+                "Sản phẩm 98",
+                "Sản phẩm 99",
+                "Sản phẩm 100",
+                "Sản phẩm 101",
+                "Sản phẩm 105",
+                "Sản phẩm 107",
+                "Sản phẩm 108",
+                "Sản phẩm 109",
+                "Sản phẩm 110",
+                "Sản phẩm 113",
+                "Sản phẩm 114",
+                "Sản phẩm 115",
+                "Sản phẩm 119",
+                "Sản phẩm 120",
+                "Sản phẩm 121",
+                "Sản phẩm 123",
+                "Sản phẩm 124",
+                "Sản phẩm 126",
+                "Sản phẩm 127",
+                "Sản phẩm 128",
+                "Sản phẩm 129",
+                "Sản phẩm 130",
+                "Sản phẩm 131",
+                "Sản phẩm 132",
+                "Sản phẩm 133",
+                "Sản phẩm 134",
+                "Sản phẩm 135",
+                "Sản phẩm 136",
+                "Sản phẩm 137",
+                "Sản phẩm 138",
+                "Sản phẩm 139",
+                "Sản phẩm 140",
+                "Sản phẩm 141",
+                "Sản phẩm 142",
+                "Sản phẩm 144",
+                "Sản phẩm 145",
+                "Sản phẩm 146",
+                "Sản phẩm 148",
+                "Sản phẩm 149",
+                "Sản phẩm 150",
+                "Sản phẩm 152",
+                "Sản phẩm 153",
+                "Sản phẩm 154",
+                "Sản phẩm 155",
+                "Sản phẩm 156",
+                "Sản phẩm 157",
+                "Sản phẩm 158",
+                "Sản phẩm 166",
+                "Sản phẩm 167",
+                "Sản phẩm 168",
+                "Sản phẩm 173",
+                "Sản phẩm 175",
+                "Sản phẩm 178",
+                "Sản phẩm 179",
+                "Sản phẩm 180",
+                "Sản phẩm 181",
+                "Sản phẩm 183",
+                "Sản phẩm 184",
+                "Sản phẩm 185",
+                "Sản phẩm 187",
+                "Sản phẩm 188",
+                "Sản phẩm 190",
+                "Sản phẩm 192",
+                "Sản phẩm 194",
+                "Sản phẩm 195",
+                "Sản phẩm 196",
+                "Sản phẩm 197",
+                "Sản phẩm 198",
+                "Sản phẩm 199",
+                "Sản phẩm 200",
+                "Sản phẩm 201",
+                "Sản phẩm 202",
+                "Sản phẩm 208",
+                "Sản phẩm 210",
+                "Sản phẩm 211",
+                "Sản phẩm 212",
+                "Sản phẩm 213",
+                "Sản phẩm 214",
+                "Sản phẩm 215",
+                "Sản phẩm 216",
+                "Sản phẩm 217",
+                "Sản phẩm 218",
+                "Sản phẩm 219",
+                "Sản phẩm 220",
+                "Sản phẩm 221",
+                "Sản phẩm 222",
+                "Sản phẩm 223",
+                "Sản phẩm 224",
+                "Sản phẩm 226",
+                "Sản phẩm 230",
+                "Sản phẩm 231",
+                "Sản phẩm 232",
+                "Sản phẩm 233",
+                "Sản phẩm 234",
+                "Sản phẩm 238",
+                "Sản phẩm 239",
+                "Sản phẩm 241",
+                "Sản phẩm 242",
+                "Sản phẩm 244",
+                "Sản phẩm 245",
+                "Sản phẩm 246",
+                "Sản phẩm 247",
+                "Sản phẩm 248",
+                "Sản phẩm 249",
+                "Sản phẩm 251",
+                "Sản phẩm 252",
+                "Sản phẩm 253",
+                "Sản phẩm 254",
+                "Sản phẩm 255",
+                "Sản phẩm 256",
+                "Sản phẩm 257",
+                "Sản phẩm 258",
+                "Sản phẩm 259",
+                "Sản phẩm 260",
+                "Sản phẩm 261",
+                "Sản phẩm 262",
+                "Sản phẩm 263",
+                "Sản phẩm 264",
+                "Sản phẩm 265",
+                "Sản phẩm 266",
+                "Sản phẩm 267",
+                "Sản phẩm 268",
+                "Sản phẩm 269",
+                "Sản phẩm 271",
+                "Sản phẩm 272",
+                "Sản phẩm 273",
+                "Sản phẩm 274",
+                "Sản phẩm 275",
+                "Sản phẩm 276",
+                "Sản phẩm 277",
+                "Sản phẩm 278",
+                "Sản phẩm 279",
+                "Sản phẩm 280",
+                "Sản phẩm 281",
+                "Sản phẩm 282",
+                "Sản phẩm 284",
+                "Sản phẩm 285",
+                "Sản phẩm 286",
+                "Sản phẩm 287",
+                "Sản phẩm 288",
+                "Sản phẩm 289",
+                "Sản phẩm 291",
+                "Sản phẩm 292",
+                "Sản phẩm 293",
+                "Sản phẩm 295",
+                "Sản phẩm 296"
+              ],
+              "disabled": false,
+              "required": false,
+              "label_visibility": "visible",
+              "accept_new_options": false,
+              "filter_mode": "fuzzy",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": "Sản phẩm 124"
+          },
+          {
+            "type": "date_input",
+            "key": "scope_dates",
+            "props": {
+              "label": "Phạm vi tuần",
+              "min_value": "2021-04-12",
+              "max_value": "2024-06-03",
+              "format": "YYYY/MM/DD",
+              "help": "Lọc các tuần trong khoảng này. Chi phí tiếp tục giới hạn theo score window của run; phân tích nhu cầu chỉ dùng lịch sử.",
+              "disabled": false,
+              "required": false,
+              "label_visibility": "visible",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "format": "date"
+              },
+              "maxItems": 2
+            },
+            "value": [
+              "2024-04-29",
+              "2024-05-06"
+            ]
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "Dữ liệu nghiên cứu VN2 · Không phải tồn kho doanh nghiệp thời gian thực."
+            }
+          }
+        ]
+      },
+      {
+        "type": "event",
+        "children": []
+      },
+      {
+        "type": "bottom",
+        "children": []
+      }
+    ]
+  },
+  "actions": [
+    {
+      "key": "export_report",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải gói báo cáo và provenance"
+    },
+    {
+      "key": "export_manifest",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải provenance JSON"
+    },
+    {
+      "key": "manual_download",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải hướng dẫn sử dụng tiếng Việt"
+    },
+    {
+      "key": "scope_run",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Mô hình / chính sách"
+    },
+    {
+      "key": "scope_store",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Cửa hàng"
+    },
+    {
+      "key": "scope_product",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Sản phẩm"
+    },
+    {
+      "key": "scope_dates",
+      "kind": "value",
+      "type": "date_input",
+      "label": "Phạm vi tuần"
+    }
+  ]
+}

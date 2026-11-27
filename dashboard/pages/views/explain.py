@@ -15,6 +15,8 @@ if importance.empty:
         'sba':'SBA: hiệu chỉnh bias của Croston bằng hệ số (1 − alpha/2), alpha theo protocol đã khóa.'}
     st.markdown(explanations.get(model['name'],'Mô hình không có feature importance dạng cây được lưu.'))
 else:
+    provenance=data.explanation_provenance(model['name'])
+    st.info(f"Importance/SHAP từ rolling OOF block fit đến {provenance['fit_cutoff']}, mẫu origin {provenance['sample_origin']}. Đây không phải final weights; metadata final bên dưới được trình bày riêng.")
     choice=st.selectbox('Thước đo giải thích',['mean_abs_shap','importance'],format_func=lambda x:'Mean |SHAP| — mẫu đánh giá đã lưu' if x=='mean_abs_shap' else 'Feature importance của mô hình',key='explain_metric')
     ranked=importance.sort_values(choice,ascending=False).head(20)
     bar(ranked,choice,'feature','20 đặc trưng quan trọng — global model, horizon đã lưu','explain_importance',orientation='h')

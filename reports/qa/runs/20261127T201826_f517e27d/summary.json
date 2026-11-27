@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "python": "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+  "checks": [
+    {
+      "name": "dependencies",
+      "exit_code": 0,
+      "status": "passed",
+      "seconds": 0.8228186999986065
+    },
+    {
+      "name": "provenance",
+      "exit_code": 0,
+      "status": "passed",
+      "seconds": 1.7021803000025102
+    },
+    {
+      "name": "research",
+      "exit_code": 0,
+      "status": "passed",
+      "seconds": 6.751128099997004
+    },
+    {
+      "name": "parity",
+      "exit_code": 0,
+      "status": "passed",
+      "seconds": 6.60368720000406
+    },
+    {
+      "name": "database",
+      "exit_code": 0,
+      "status": "passed",
+      "seconds": 131.89960229999997
+    },
+    {
+      "name": "security",
+      "exit_code": 0,
+      "status": "passed",
+      "seconds": 2.4278688999984297
+    },
+    {
+      "name": "types",
+      "exit_code": 0,
+      "status": "passed",
+      "seconds": 1.7537586000034935
+    },
+    {
+      "name": "pytest",
+      "exit_code": 0,
+      "status": "passed",
+      "seconds": 216.6255478000021
+    },
+    {
+      "name": "dashboard",
+      "status": "passed",
+      "interactions": 28,
+      "seconds": 36.690437800003565
+    },
+    {
+      "name": "immutable_inputs",
+      "status": "passed"
+    }
+  ],
+  "seconds": 407.53015989999403,
+  "output_dir": "reports\\qa\\runs\\20261127T201826_f517e27d",
+  "original_inputs_unchanged": true,
+  "reproduction": "Separate opt-in scripts/reproduce_isolated.py; not silently claimed by this runner",
+  "official_test": "Fixed saved-order parity only; no new forecast/policy selection or new proposed orders"
+}

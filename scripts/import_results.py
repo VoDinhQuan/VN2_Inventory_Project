@@ -7,7 +7,7 @@ import time
 import sys
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from src.config import ROOT
-from src.repositories.importer import import_project
+from src.repositories.validated_import import import_project
 
 
 def main() -> None:

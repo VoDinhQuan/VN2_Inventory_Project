@@ -82,6 +82,7 @@ def forecasts(stamp: Revision, run_id: str) -> pd.DataFrame:
 
 
 def select(frame: pd.DataFrame, scope: dict, date_col: str | None='week_start') -> pd.DataFrame:
+    if frame.empty:return frame.copy()
     selected=frame
     if scope.get('store') is not None:selected=selected.loc[selected.store_id.eq(scope['store'])]
     if scope.get('product') is not None:selected=selected.loc[selected.product_id.eq(scope['product'])]
@@ -172,3 +173,14 @@ def model_info(stamp: Revision, run_id: str) -> dict[str,Any]:
     frame=query('SELECT * FROM Models WHERE model_id=?',(meta['primary_model_id'],),stamp)
     result=frame.iloc[0].to_dict();result['config']=json.loads(result.pop('config_json'))
     return result
+
+
+def explanation_provenance(model_name: str) -> dict[str,str]:
+    """Phase6 SHAP/importance came from the last rolling block, not final weights."""
+    fits=csv('results/forecasting/fit_log.csv')
+    rows=fits.loc[fits.model.eq(model_name)&fits.horizon.eq(1)]
+    if rows.empty:return {}
+    cutoff=pd.to_datetime(rows.cutoff).max()
+    samples=csv(f'results/forecasting/shap_rows_{model_name}_h1.csv')
+    return {'fit_cutoff':cutoff.strftime('%Y-%m-%d'),'sample_origin':str(samples.forecast_origin.iloc[0])[:10],
+            'version_scope':'rolling_oof','horizon':'H1'}

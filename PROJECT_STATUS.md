@@ -2,7 +2,22 @@
 
 Cập nhật: 28/11/2026, Asia/Saigon.
 
-Phase 0–10 hoàn thành trong phạm vi đã yêu cầu; dừng trước Phase 11. Đã xây ứng dụng Streamlit tiếng Việt 12 trang trên database/artifacts thật, chạy server/smoke/browser tests. Không huấn luyện hoặc chọn lại model/policy từ Official Test; dữ liệu mô phỏng luôn được ghi nhãn, không phải kho realtime.
+Phase 0–11 hoàn thành trong phạm vi đã yêu cầu; dừng trước Phase 12. Phase11 đã review code, kiểm thử và tái lập historical pipeline trong môi trường Python mới. Không đổi mô hình/chính sách đã đóng băng, không phát sinh quyết định Official Test mới. Các hạn chế được giữ công khai, không tuyên bố chứng nhận production hoặc sẵn sàng bảo vệ.
+
+## Kết quả Phase 11
+
+- Review 25 lĩnh vực, thêm `src/qa.py`, boundary import an toàn, feature panel v2 cho missing ADI; sửa empty-filter crash và ghi đúng provenance rolling OOF của importance/SHAP trên UI. Không thay source frozen, core importer v1, raw/model/DB/canonical results.
+- Phân loại 10 findings: 0 Critical được xác minh, 2 High (journal thiếu completeness và knobs YAML bị bỏ qua), 5 Medium, 3 Low. High đã chặn ở QA/sandbox/supported import CLI; legacy internals vẫn có giới hạn, không gọi là sửa hoàn toàn mọi API. Global CatBoost constant target chưa có fallback; v1 missing ADI không dùng cho nguồn missing mới mà chưa xử lý contract.
+- Full suite **218 passed / 0 failed / 0 skipped**, 3 warnings legacy, ở cả venv dự án và clean venv. Có 15 regression tests mới, mypy 28 source đạt. Runner cuối `reports/qa/runs/20261127T201826_f517e27d/` tất cả bước pass, tổng407,53 giây; lần trước fail mypy của mã QA mới được giữ và giải thích.
+- Real server Streamlit: 28 interactions và 6 HTTP downloads đạt; AppTest kiểm tra empty selection, missing model và chưa có experiments. Không chạy lại kiểm tra trực quan browser Phase11; bằng chứng browser thuộc Phase10.
+- Đối soát 1.297.434 OOF rows, 192 forecast metric checks, training eligibility của165 bundles; thêm36 pinball/coverage checks và68.286 quantile vectors ordered. Toàn599cặp được bảo toàn; v1/v2 complete-data features bằng nhau ở4raw/mask×scale configs.
+- Parity replay16bộ đơn cũ/96CSV: 47.920cells/bộ,0mismatch, costtolerance1e−9; không tạo order mới. DB integrityok/FK0,372artifacthashes và raw/factvalues khớp,818metrics đối chiếu nguồn. Supported import CLI reuse thật pass136,85giây, không thêm/sửa dữ liệu.
+- Clean Windows Python3.11.9 venv không system-site-packages cài thật với constraints, pipcheck đạt. Git archive+verified frozen source overlay+supplied reference bundle chạy Data Audit/baseline/train/evaluate: 583,01giây,546.288baseline+751.146ML predictions khớp original,maxdiff0,selectedparams bằng nhau,2COMPLETEtrials/family. Không phải bareclone/offline/crossplatform/fullOfficialTest reproduction.
+- Tạo README, requirements-runtime/qa, REPRODUCIBILITY_GUIDE, KNOWN_LIMITATIONS và bộ báo cáo `reports/qa/`. Notebook schema/syntax20cells đạt, không execute kernels lại. Local secret pattern scan không có hit, chưa CVE/pentest. Raw/model/DB/canonical artifact checksums trước/sau không đổi; DB SHA giữ `3d2c374a32bc3bdbdc9f774a4e68f63b20607a8f97d0356e8f8a60d3c3e5d4c7`.
+
+### Giới hạn sau Phase 11
+
+Xem `reports/qa/CODE_REVIEW.md` và `docs/KNOWN_LIMITATIONS.md`: frozen knobs/legacy import bypass, missing ADI v1, all-constant CatBoost, metadata Master không có effective dates, prior test exposure/aborted Phase8 run, chưa standalone asset distribution hoặc production security/concurrency. UI local research DSS; What-if historical riêng. Không có bằng chứng cần thay score hoặc rerun quyết định Official Test. Dừng sau Phase11, chỉ sang giai đoạn mới khi có yêu cầu.
 
 ## Kết quả Phase 10
 

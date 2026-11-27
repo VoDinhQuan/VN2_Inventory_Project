@@ -96,3 +96,5 @@ Cache data có TTL900giây, bounded entries và DB revision key; mỗi query m�
 ```
 
 Kết quả AppTest, real-server smoke, browser verification (nếu thực hiện được), runtime và giới hạn thực tế được ghi trong `docs/PHASE10_REPORT.md` và `reports/dashboard/`. Headless test không tự chứng minh chất lượng trực quan; báo cáo sẽ phân biệt rõ từng mức kiểm tra.
+
+Phase11 làm rõ provenance: importance/SHAP hiện lưu từ **rolling OOF H1**, fit cutoff 11/03/2024, sample origin 18/03/2024; không phải importance của final weights dù metadata final model xuất hiện cùng trang. Xem caption phiên bản tại trang Dự báo/Giải thích và `reports/qa/CODE_REVIEW.md`. Empty selection và thiếu model/results đã được thêm regression tests; không tạo dữ liệu thay thế.

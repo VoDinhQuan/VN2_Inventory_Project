@@ -1,0 +1,11 @@
+{
+  "empty_filtered_frame": {
+    "exception": "AttributeError",
+    "message": "'DataFrame' object has no attribute 'store_id'"
+  },
+  "legacy_journal_accepts_missing_all_orders": true,
+  "missing_adi_fast_vs_reference": {
+    "fast": 2.0,
+    "reference_is_missing": true
+  }
+}

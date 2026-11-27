@@ -100,7 +100,16 @@
 - [x]203fulltests pass/3legacywarnings, mypy25files; real-server28checks/6downloads, Chrome12desktop+mobileoverview/13screenshots, no app errors; raw/model/DB hashes unchanged.
 - [x] USER_MANUAL/PHASE10_REPORT/status/changelog cập nhật, testserverAgentAPI dừng và không bật mặc định; dừng trước Phase11. Chưa exhaustive mobile/browser/a11y/load/HA testing.
 
-## Phase 11 trở đi — Chưa thực hiện
+## Phase 11 — Đã thực hiện trong phạm vi kiểm chứng
+
+- [x] Kế hoạch, Git/raw/model/DB/artifact baseline và review25lĩnh vực; severity/impact/fix/remaining limits có evidence, không mặc định code cũ đúng.
+- [x] Full218tests/0fail/0skip ở venv dự án và cleanvenv,15regressions mới; mypy28sources, realStreamlit28interactions/6downloads, error/empty states thật.
+- [x] 165bundle training eligibility,1.297.434OOF/192metricchecks,36pinball/calibrationchecks,599pairs và cutoff/horizon/futureperturbation được kiểm lại.
+- [x] Official parity cùng16bộ đơn cũ,khôngnewdecisions; DBintegrity/FK/value/artifact/818metricchecks và supportedCLIreuse đạt; immutable hashes khớp.
+- [x] CleanWindowsvenv chạy data/baseline/train/evaluate thật,diff0/params khớp,giới hạn suppliedassetbundle được công khai. Không tuyên bố fullOfficialTest/crossplatform/notebookkernel/browservisual rerun.
+- [x] README/reproducibility/knownlimitations và3báocáoQA, runner non-destructive/status/changelog hoàn tất. Legacy knobs/missingADIv1/constantCatBoost/prior test exposure vẫn ghi rõ.
+
+## Phase 12 — Chưa thực hiện
 
 So sánh hiệu quả stockout ablation trên forecast/inventory thuộc các phase thực nghiệm sau; Phase4chỉ triển khai và kiểm chứng cơ chế.
 
