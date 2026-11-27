@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="16" skipped="0" tests="33" time="43.168" timestamp="2026-11-28T02:24:05.495547+07:00" hostname="EBG5BI1"><testcase classname="tests.test_dashboard_data" name="test_real_kpis_match_database_artifacts" time="1.475" /><testcase classname="tests.test_dashboard_data" name="test_filters_and_demand_weighted_service" time="0.503" /><testcase classname="tests.test_dashboard_data" name="test_forecast_metrics_independent_values_and_zero_denominator" time="0.005" /><testcase classname="tests.test_dashboard_data" name="test_order_trace_parity_and_full_export[EXP01]" time="0.779" /><testcase classname="tests.test_dashboard_data" name="test_order_trace_parity_and_full_export[EXP03]" time="0.586" /><testcase classname="tests.test_dashboard_data" name="test_order_trace_parity_and_full_export[EXP06S]" time="0.296" /><testcase classname="tests.test_dashboard_data" name="test_order_trace_parity_and_full_export[EXP07]" time="0.243" /><testcase classname="tests.test_dashboard_data" name="test_order_trace_parity_and_full_export[EXP08]" time="0.135" /><testcase classname="tests.test_dashboard_data" name="test_order_trace_parity_and_full_export[EXP08N]" time="6.097" /><testcase classname="tests.test_dashboard_data" name="test_export_provenance_is_real_and_scope_labelled" time="0.004" /><testcase classname="tests.test_dashboard_data" name="test_candidate_order_independent_arithmetic" time="0.013" /><testcase classname="tests.test_dashboard_data" name="test_real_scenario_cost_changes_and_future_perturbation" time="0.827" /><testcase classname="tests.test_dashboard_data" name="test_compatible_warmup_and_no_backorders[1]" time="0.271" /><testcase classname="tests.test_dashboard_data" name="test_compatible_warmup_and_no_backorders[2]" time="0.351" /><testcase classname="tests.test_dashboard_data" name="test_compatible_warmup_and_no_backorders[3]" time="0.261" /><testcase classname="tests.test_dashboard_data" name="test_no_silent_missing_or_fractional_demand" time="0.029" /><testcase classname="tests.test_streamlit_app" name="test_all_pages_render_without_errors[compare]" time="4.479"><failure message="AssertionError: assert 0 == 1&#10; +  where 0 = len(ElementList())&#10; +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+page = 'compare'
+
+    @pytest.mark.parametrize('page',sorted(p.stem for p in (ROOT/'dashboard/pages').glob('*.py')))
+    def test_all_pages_render_without_errors(app,page):
+        app.switch_page(f'pages/{page}.py').run()
+        assert not app.exception and not app.error
+&gt;       assert len(app.title)==1
+E       AssertionError: assert 0 == 1
+E        +  where 0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title
+
+tests\test_streamlit_app.py:18: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_all_pages_render_without_errors[demand]" time="2.181"><failure message="AssertionError: assert 0 == 1&#10; +  where 0 = len(ElementList())&#10; +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+page = 'demand'
+
+    @pytest.mark.parametrize('page',sorted(p.stem for p in (ROOT/'dashboard/pages').glob('*.py')))
+    def test_all_pages_render_without_errors(app,page):
+        app.switch_page(f'pages/{page}.py').run()
+        assert not app.exception and not app.error
+&gt;       assert len(app.title)==1
+E       AssertionError: assert 0 == 1
+E        +  where 0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title
+
+tests\test_streamlit_app.py:18: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_all_pages_render_without_errors[explain]" time="1.020"><failure message="AssertionError: assert 0 == 1&#10; +  where 0 = len(ElementList())&#10; +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+page = 'explain'
+
+    @pytest.mark.parametrize('page',sorted(p.stem for p in (ROOT/'dashboard/pages').glob('*.py')))
+    def test_all_pages_render_without_errors(app,page):
+        app.switch_page(f'pages/{page}.py').run()
+        assert not app.exception and not app.error
+&gt;       assert len(app.title)==1
+E       AssertionError: assert 0 == 1
+E        +  where 0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title
+
+tests\test_streamlit_app.py:18: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_all_pages_render_without_errors[explore]" time="1.375"><failure message="AssertionError: assert 0 == 1&#10; +  where 0 = len(ElementList())&#10; +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+page = 'explore'
+
+    @pytest.mark.parametrize('page',sorted(p.stem for p in (ROOT/'dashboard/pages').glob('*.py')))
+    def test_all_pages_render_without_errors(app,page):
+        app.switch_page(f'pages/{page}.py').run()
+        assert not app.exception and not app.error
+&gt;       assert len(app.title)==1
+E       AssertionError: assert 0 == 1
+E        +  where 0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title
+
+tests\test_streamlit_app.py:18: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_all_pages_render_without_errors[export]" time="1.652"><failure message="AssertionError: assert 0 == 1&#10; +  where 0 = len(ElementList())&#10; +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+page = 'export'
+
+    @pytest.mark.parametrize('page',sorted(p.stem for p in (ROOT/'dashboard/pages').glob('*.py')))
+    def test_all_pages_render_without_errors(app,page):
+        app.switch_page(f'pages/{page}.py').run()
+        assert not app.exception and not app.error
+&gt;       assert len(app.title)==1
+E       AssertionError: assert 0 == 1
+E        +  where 0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title
+
+tests\test_streamlit_app.py:18: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_all_pages_render_without_errors[forecast]" time="1.068"><failure message="AssertionError: assert 0 == 1&#10; +  where 0 = len(ElementList())&#10; +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+page = 'forecast'
+
+    @pytest.mark.parametrize('page',sorted(p.stem for p in (ROOT/'dashboard/pages').glob('*.py')))
+    def test_all_pages_render_without_errors(app,page):
+        app.switch_page(f'pages/{page}.py').run()
+        assert not app.exception and not app.error
+&gt;       assert len(app.title)==1
+E       AssertionError: assert 0 == 1
+E        +  where 0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title
+
+tests\test_streamlit_app.py:18: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_all_pages_render_without_errors[inventory]" time="1.075"><failure message="AssertionError: assert 0 == 1&#10; +  where 0 = len(ElementList())&#10; +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+page = 'inventory'
+
+    @pytest.mark.parametrize('page',sorted(p.stem for p in (ROOT/'dashboard/pages').glob('*.py')))
+    def test_all_pages_render_without_errors(app,page):
+        app.switch_page(f'pages/{page}.py').run()
+        assert not app.exception and not app.error
+&gt;       assert len(app.title)==1
+E       AssertionError: assert 0 == 1
+E        +  where 0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title
+
+tests\test_streamlit_app.py:18: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_all_pages_render_without_errors[orders]" time="0.969"><failure message="AssertionError: assert 0 == 1&#10; +  where 0 = len(ElementList())&#10; +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+page = 'orders'
+
+    @pytest.mark.parametrize('page',sorted(p.stem for p in (ROOT/'dashboard/pages').glob('*.py')))
+    def test_all_pages_render_without_errors(app,page):
+        app.switch_page(f'pages/{page}.py').run()
+        assert not app.exception and not app.error
+&gt;       assert len(app.title)==1
+E       AssertionError: assert 0 == 1
+E        +  where 0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title
+
+tests\test_streamlit_app.py:18: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_all_pages_render_without_errors[overview]" time="1.555"><failure message="AssertionError: assert 0 == 1&#10; +  where 0 = len(ElementList())&#10; +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+page = 'overview'
+
+    @pytest.mark.parametrize('page',sorted(p.stem for p in (ROOT/'dashboard/pages').glob('*.py')))
+    def test_all_pages_render_without_errors(app,page):
+        app.switch_page(f'pages/{page}.py').run()
+        assert not app.exception and not app.error
+&gt;       assert len(app.title)==1
+E       AssertionError: assert 0 == 1
+E        +  where 0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title
+
+tests\test_streamlit_app.py:18: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_all_pages_render_without_errors[policies]" time="1.629"><failure message="AssertionError: assert 0 == 1&#10; +  where 0 = len(ElementList())&#10; +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+page = 'policies'
+
+    @pytest.mark.parametrize('page',sorted(p.stem for p in (ROOT/'dashboard/pages').glob('*.py')))
+    def test_all_pages_render_without_errors(app,page):
+        app.switch_page(f'pages/{page}.py').run()
+        assert not app.exception and not app.error
+&gt;       assert len(app.title)==1
+E       AssertionError: assert 0 == 1
+E        +  where 0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title
+
+tests\test_streamlit_app.py:18: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_all_pages_render_without_errors[quality]" time="1.088"><failure message="AssertionError: assert 0 == 1&#10; +  where 0 = len(ElementList())&#10; +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+page = 'quality'
+
+    @pytest.mark.parametrize('page',sorted(p.stem for p in (ROOT/'dashboard/pages').glob('*.py')))
+    def test_all_pages_render_without_errors(app,page):
+        app.switch_page(f'pages/{page}.py').run()
+        assert not app.exception and not app.error
+&gt;       assert len(app.title)==1
+E       AssertionError: assert 0 == 1
+E        +  where 0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title
+
+tests\test_streamlit_app.py:18: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_all_pages_render_without_errors[whatif]" time="0.944"><failure message="AssertionError: assert 0 == 1&#10; +  where 0 = len(ElementList())&#10; +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+page = 'whatif'
+
+    @pytest.mark.parametrize('page',sorted(p.stem for p in (ROOT/'dashboard/pages').glob('*.py')))
+    def test_all_pages_render_without_errors(app,page):
+        app.switch_page(f'pages/{page}.py').run()
+        assert not app.exception and not app.error
+&gt;       assert len(app.title)==1
+E       AssertionError: assert 0 == 1
+E        +  where 0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).title
+
+tests\test_streamlit_app.py:18: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_shared_store_product_filters_and_run_switch" time="1.838"><failure message="KeyError: 'scope_product'">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+
+    def test_shared_store_product_filters_and_run_switch(app):
+        app.selectbox(key='scope_store').select(61).run()
+&gt;       app.selectbox(key='scope_product').select(124).run()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_streamlit_app.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WidgetList(), key = 'scope_product'
+
+    def __call__(self, key: str) -&gt; El_co:
+        """Return the first element in this collection with the given user key.
+    
+        The same key can appear on different element types, so this returns the
+        first match in this collection. Use ``get_by_key`` when an ambiguous
+        key should raise.
+        """
+        for e in self._list:
+            if getattr(e, "key", None) == key:
+                return e
+&gt;       raise KeyError(key)
+E       KeyError: 'scope_product'
+
+.venv\Lib\site-packages\streamlit\testing\v1\element_tree.py:602: KeyError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_empty_state_and_date_scope" time="2.298"><failure message="AssertionError: assert (not ElementList() and not ElementList() and 0 &gt; 0)&#10; +  where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).exception&#10;[+3 more lines; full report in element text]">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+
+    def test_empty_state_and_date_scope(app):
+        app.date_input(key='scope_dates').set_value((date(2021,4,12),date(2021,5,3))).run()
+&gt;       assert not app.exception and not app.error and len(app.info)&gt;0
+E       AssertionError: assert (not ElementList() and not ElementList() and 0 &gt; 0)
+E        +  where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).exception
+E        +  and   ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).error
+E        +  and   0 = len(ElementList())
+E        +    where ElementList() = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',\n    default_timeout...SpecialBlock(\n            type='sidebar'\n        ),\n        2: SpecialBlock(\n            type='event'\n        )\n    }\n).info
+
+tests\test_streamlit_app.py:43: AssertionError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_whatif_submit_recomputes_and_marks_stale" time="2.171"><failure message="KeyError: 'scope_store'">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+
+    def test_whatif_submit_recomputes_and_marks_stale(app):
+        app.switch_page('pages/whatif.py').run()
+        app.number_input(key='whatif_holding').set_value(.4)
+        app.selectbox(key='whatif_lead').select(3)
+        app.selectbox(key='whatif_policy').select('safety_stock')
+        app.number_input(key='whatif_safety').set_value(.5)
+        app.button(key='run_whatif').click().run(timeout=90)
+        assert not app.exception and not app.error and len(app.success)&gt;0
+        result=app.session_state['whatif_result']
+        assert result['candidate']['config']['holding_cost']==.4
+        assert result['candidate']['config']['lead_time']==3
+        assert result['candidate']['config']['safety_factor']==.5
+        assert result['candidate']['scope']=='historical_what_if_not_official'
+&gt;       app.selectbox(key='scope_store').select(61).run()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_streamlit_app.py:61: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WidgetList(_list=[Selectbox(key='whatif_lead', _value=InitialValue(), label='Lead time (tuần)', options=['1', '2', '3'...if_weeks', _value=InitialValue(), label='Số tuần đánh giá lịch sử', options=['8', '13', '20'], form_id='whatif_form')])
+key = 'scope_store'
+
+    def __call__(self, key: str) -&gt; El_co:
+        """Return the first element in this collection with the given user key.
+    
+        The same key can appear on different element types, so this returns the
+        first match in this collection. Use ``get_by_key`` when an ambiguous
+        key should raise.
+        """
+        for e in self._list:
+            if getattr(e, "key", None) == key:
+                return e
+&gt;       raise KeyError(key)
+E       KeyError: 'scope_store'
+
+.venv\Lib\site-packages\streamlit\testing\v1\element_tree.py:602: KeyError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_grid_and_checksum_buttons_work" time="1.692"><failure message="KeyError: 'scope_product'">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\app.py',
+    default_timeout...SpecialBlock(
+            type='sidebar'
+        ),
+        2: SpecialBlock(
+            type='event'
+        )
+    }
+)
+
+    def test_grid_and_checksum_buttons_work(app):
+        app.selectbox(key='scope_store').select(0).run()
+&gt;       app.selectbox(key='scope_product').select(126).run()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_streamlit_app.py:67: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = WidgetList(), key = 'scope_product'
+
+    def __call__(self, key: str) -&gt; El_co:
+        """Return the first element in this collection with the given user key.
+    
+        The same key can appear on different element types, so this returns the
+        first match in this collection. Use ``get_by_key`` when an ambiguous
+        key should raise.
+        """
+        for e in self._list:
+            if getattr(e, "key", None) == key:
+                return e
+&gt;       raise KeyError(key)
+E       KeyError: 'scope_product'
+
+.venv\Lib\site-packages\streamlit\testing\v1\element_tree.py:602: KeyError</failure></testcase><testcase classname="tests.test_streamlit_app" name="test_missing_database_shows_actionable_error" time="0.364" /></testsuite></testsuites>

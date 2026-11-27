@@ -91,7 +91,16 @@
 - [x] 160 full tests pass/3 legacy warnings; independent integrity/FK/checksums/96 orders/pipeline đạt, 512 metrics recomputed khớp, dữ liệu nguồn không đổi.
 - [x] Báo cáo/status/changelog cập nhật; không replay/tune OfficialTest; dừng trước Phase 10. Mermaid renderer riêng chưa chạy, không giả đã xuất PNG/SVG.
 
-## Phase 10 trở đi — Chưa thực hiện
+## Phase 10 — Đã kiểm chứng
+
+- [x]12trang tiếng Việt, native navy/white/gray/green theme, Plotly, sidebar/shared filters/persisted scopes, KPI unit/help, loading/empty/error states.
+- [x] Data/models/results thật; cache/read-only query services và frozen inference riêng UI, không fit trên filter, không fake/random metrics hoặc giả stock realtime.
+- [x] Forecast H1–H3/actual/q khi có/metric/importance; as-of inventory/order trace khớp saved orders, full599templateCSV dưới subsetfilter; 8experiments×2origins paritytests.
+- [x] What-if controls và finitecandidategrid chạy lịch sử thật, warm-up/leadtime phù hợp; exports scope riêng, không retuneofficial/globaloptimum claim.
+- [x]203fulltests pass/3legacywarnings, mypy25files; real-server28checks/6downloads, Chrome12desktop+mobileoverview/13screenshots, no app errors; raw/model/DB hashes unchanged.
+- [x] USER_MANUAL/PHASE10_REPORT/status/changelog cập nhật, testserverAgentAPI dừng và không bật mặc định; dừng trước Phase11. Chưa exhaustive mobile/browser/a11y/load/HA testing.
+
+## Phase 11 trở đi — Chưa thực hiện
 
 So sánh hiệu quả stockout ablation trên forecast/inventory thuộc các phase thực nghiệm sau; Phase4chỉ triển khai và kiểm chứng cơ chế.
 

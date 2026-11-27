@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-28 — Phase 10
+
+- Xây Streamlit12trang tiếng Việt/native enterprise theme/Plotly, global filters session-persistent, loading/empty/error states và read-only cached services tách UI.
+- Thêm as-of order explanation với parity guard/full VN2export, artifacts forecasts/metrics/SHAP, historical MA26What-if và finite5candidategrid; không train/reselect theo test hoặc sửa DB/model/results.
+- Full203tests pass/3legacywarnings;43dashboardtests mới, mypy25files clean; real-server28checks/6HTTPdownloads, Chrome12desktop+mobileoverview/13screenshots và input integrity đạt.
+- Sửa legacy pages auto-discovery bằng pages/views; native real-session tests phát hiện/reset shared store, đã thêm persist_state=session và verify exportscope. Dev failures/log transport disconnect được giữ/phân loại, không che app error.
+- Tạo USER_MANUAL/PHASE10_REPORT/requirements-phase10-lock, cập nhật status/acceptance; dừng testserver/AgentAPI, dừng trước Phase11.
+
 ## 2026-11-28 — Phase 9
 
 - Phân tích nghiệp vụ/SRS, 7 use cases, architecture và logical/physical schema; tạo 9 Mermaid sources cùng preview, không thêm ERP/auth/dashboard.

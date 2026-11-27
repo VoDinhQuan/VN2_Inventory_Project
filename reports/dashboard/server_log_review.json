@@ -1,0 +1,7 @@
+{
+  "health_before_stop": "ok",
+  "application_error_logged": false,
+  "known_windows_disconnects_final_log": 0,
+  "known_windows_disconnects_development_log": 1,
+  "agent_api_enabled_in_deploy_config": false
+}

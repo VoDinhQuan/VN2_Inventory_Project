@@ -1,0 +1,7 @@
+{
+  "stopped": {
+    "8765": true,
+    "9223": true
+  },
+  "agent_api_in_config": false
+}

@@ -2,7 +2,22 @@
 
 Cập nhật: 28/11/2026, Asia/Saigon.
 
-Phase 0–9 hoàn thành trong phạm vi đã yêu cầu; dừng trước Phase 10. Đã thiết kế hệ thống và triển khai SQLite/repositories/import trên dữ liệu và kết quả thật. Không huấn luyện/chọn lại mô hình hoặc policy, không replay Official Test trong Phase 9; chưa xây dashboard.
+Phase 0–10 hoàn thành trong phạm vi đã yêu cầu; dừng trước Phase 11. Đã xây ứng dụng Streamlit tiếng Việt 12 trang trên database/artifacts thật, chạy server/smoke/browser tests. Không huấn luyện hoặc chọn lại model/policy từ Official Test; dữ liệu mô phỏng luôn được ghi nhãn, không phải kho realtime.
+
+## Kết quả Phase 10
+
+- Tạo `dashboard/app.py`, 12 scripts dưới `dashboard/pages/views/`, components/services/styles/utils và `.streamlit/config.toml`. Native enterprise theme navy/trắng/xám/xanh lá, Plotly, shared run/store/product/date filters có session persistence, loading/empty/error states và KPI có đơn vị/công thức.
+- Tổng quan đọc đúng dữ liệu thật (default benchmark4.334,0EUR, holding3.256,0/shortage1.078,0, fill89,7490%, 67stores/297products/599pairs). Không hardcode metrics; metrics/reduction tính theo cùng phạm vi. Historical/test/generated/simulated và dates/origins được phân biệt.
+- Forecast H1–H3/actual/quantile khi có, metrics/importance/SHAP từ artifacts. Order trace as-of khớp submission trước xuất CSV full template; test8experiments ×2origins gồm EXP08N frozen flags. Không dùng realized future để dựng order, không tự tạo q artifact thiếu.
+- What-if thực trên historical MA26, 26donor+26warm-up thích hợp L1–3; đủ controls holding/shortage/lead/safety/coverage/q/policy. Finite grid5candidate historical hoạt động; scope riêng, không global optimum hoặc ML interval calibrated, không thay official configuration.
+- Full **203 tests pass, 0fail/skip**, 3 legacy deprecation warnings; 43test dashboard mới (26data/services+17AppTest). Mypy25dashboard sources không lỗi. Real localhost server **28 interactions pass**, kiểm tra giữ model/date/store/product qua pages, actual scenario/grid/checksum và 6HTTP downloads; VN2CSV599rows có SHA trùng file đơn gốc.
+- Chrome local headless/profile riêng: 12desktop routes, 13screenshots (12desktop1512×1100 +overview mobile390×844); no observed Runtime JS exceptions, mobile width390 không tràn ngang. Đã xem ảnh thực các trang chính; không claim exhaustive cross-browser/a11y/user acceptance. Dev log giữ một Windows Proactor WinError10054 disconnect; không phải lỗi app/calculation, final server log không có application error.
+- Database SHA vẫn `3d2c374a32bc3bdbdc9f774a4e68f63b20607a8f97d0356e8f8a60d3c3e5d4c7`, raw/model/original frozen inputs không đổi. Cache theo revision/TTL/bounded entries; readonly connections riêng mỗi query; frozen resource inference có lock, không fit khi filter. Thêm mypy dev tool/requirements-phase10-lock, giữ locks cũ.
+- Hướng dẫn `docs/USER_MANUAL.md`, báo cáo `docs/PHASE10_REPORT.md`, XML/agent/download/browser/typecheck/integrity evidence trong `reports/dashboard/`. Đã dừng server AgentAPI8765/Chrome kiểm thử; config mặc định không bật AgentAPI. Chạy app: `.venv/Scripts/python.exe -m streamlit run dashboard/app.py`. Dừng Phase10, trước Phase11.
+
+### Giới hạn Phase 10
+
+App local/read-only research DSS, không auth/RBAC/ERP/gửi đơn thật hoặc public deployment. UI so sánh16official experiments đã lưu; What-if dùng MA26/empirical past uncertainty trên lịch sử, không final-model backcast, không tự tối ưu lại test. Global importance/SHAP không là local explanation từng SKU; quantile chỉ khi có artifact hoặc inference frozen có parity guard. Chỉ overview được kiểm tra mobile, chưa load/concurrency/HA/SLA production. Prior test exposure/technical rerun Phase8 vẫn công khai; không có kiểm thử khoa học độc lập mới.
 
 ## Kết quả Phase 9
 

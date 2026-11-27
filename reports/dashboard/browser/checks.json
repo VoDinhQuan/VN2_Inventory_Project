@@ -1,0 +1,129 @@
+{
+  "status": "passed",
+  "browser": "Installed Chrome, isolated headless profile",
+  "desktop": [
+    {
+      "page": "overview",
+      "title": "Tổng quan hệ thống",
+      "errors": 0,
+      "plotly": 1,
+      "viewport": 1512,
+      "width": 1512,
+      "downloads": []
+    },
+    {
+      "page": "explore",
+      "title": "Khám phá dữ liệu",
+      "errors": 0,
+      "plotly": 2,
+      "viewport": 1512,
+      "width": 1512,
+      "downloads": [
+        "Tải toàn bộ dữ liệu đang lọc"
+      ]
+    },
+    {
+      "page": "quality",
+      "title": "Chất lượng dữ liệu",
+      "errors": 0,
+      "plotly": 1,
+      "viewport": 1512,
+      "width": 1512,
+      "downloads": []
+    },
+    {
+      "page": "demand",
+      "title": "Phân tích nhu cầu",
+      "errors": 0,
+      "plotly": 4,
+      "viewport": 1512,
+      "width": 1512,
+      "downloads": []
+    },
+    {
+      "page": "forecast",
+      "title": "Dự báo nhu cầu",
+      "errors": 0,
+      "plotly": 1,
+      "viewport": 1512,
+      "width": 1512,
+      "downloads": []
+    },
+    {
+      "page": "inventory",
+      "title": "Quản lý tồn kho",
+      "errors": 0,
+      "plotly": 1,
+      "viewport": 1512,
+      "width": 1512,
+      "downloads": []
+    },
+    {
+      "page": "orders",
+      "title": "Đề xuất đặt hàng",
+      "errors": 0,
+      "plotly": 0,
+      "viewport": 1512,
+      "width": 1512,
+      "downloads": [
+        "Tải submission VN2 đầy đủ 599 cặp"
+      ]
+    },
+    {
+      "page": "policies",
+      "title": "Mô phỏng và tối ưu chính sách",
+      "errors": 0,
+      "plotly": 1,
+      "viewport": 1512,
+      "width": 1512,
+      "downloads": []
+    },
+    {
+      "page": "compare",
+      "title": "So sánh mô hình",
+      "errors": 0,
+      "plotly": 2,
+      "viewport": 1512,
+      "width": 1512,
+      "downloads": []
+    },
+    {
+      "page": "whatif",
+      "title": "Phân tích What-if",
+      "errors": 0,
+      "plotly": 0,
+      "viewport": 1512,
+      "width": 1512,
+      "downloads": []
+    },
+    {
+      "page": "explain",
+      "title": "Giải thích mô hình",
+      "errors": 0,
+      "plotly": 0,
+      "viewport": 1512,
+      "width": 1512,
+      "downloads": []
+    },
+    {
+      "page": "export",
+      "title": "Xuất báo cáo và giới thiệu",
+      "errors": 0,
+      "plotly": 0,
+      "viewport": 1512,
+      "width": 1512,
+      "downloads": [
+        "Tải gói báo cáo và provenance",
+        "Tải provenance JSON",
+        "Tải hướng dẫn sử dụng tiếng Việt"
+      ]
+    }
+  ],
+  "mobile": {
+    "viewport": 390,
+    "width": 390
+  },
+  "runtime_js_exceptions": [],
+  "screenshots": 13,
+  "visual_inspection": "Screenshots require separate human/agent image inspection; DOM checks alone do not prove visual quality."
+}
