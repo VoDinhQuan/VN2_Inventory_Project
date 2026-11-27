@@ -1,0 +1,19 @@
+flowchart TD
+  CLI["CLI scripts / Python calls — existing entrypoints"]
+  RAW[("Immutable reference CSV / official source")]
+  LOAD["Data loader / audit — schema and split gate"]
+  FEAT["Preprocessing / features / targets — causal as-of"]
+  FC["Baselines / LightGBM / CatBoost / quantile registry"]
+  POL["Policies / inventory state and pipeline"]
+  SIM["Inventory engine / official adapter / submission"]
+  EV["Backtesting / metrics / experiment tracking"]
+  ART[("Historical / models / OOF / orders / results / manifest files")]
+  IMP["Phase9 importer — verify / transaction / reconcile"]
+  DB[("SQLite STRICT / FK / WAL / indexed facts")]
+  REPO["ObservationRepository / ExperimentRepository"]
+  REP["CLI / SQL / Vietnamese docs and reports"]
+  CLI --> LOAD & FC & EV & IMP
+  RAW --> LOAD --> FEAT --> FC --> POL --> SIM --> EV
+  FC & LOAD & EV --> ART
+  ART & RAW --> IMP --> DB --> REPO --> REP
+  ART --> REP

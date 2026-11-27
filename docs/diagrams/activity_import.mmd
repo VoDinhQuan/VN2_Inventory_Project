@@ -1,0 +1,22 @@
+flowchart TD
+  S(["Bắt đầu CLI import"])
+  V["Verify manifest, raw/model hashes và journal hoàn chỉnh"]
+  G{"Schema/version và fingerprint hợp lệ?"}
+  E(["Báo lỗi; không sửa nguồn"])
+  I{"Đã có đúng fingerprint?"}
+  C["Kiểm tra counts/integrity; không insert"]
+  B["BEGIN IMMEDIATE"]
+  L["Import artifacts, dimensions, observations, contexts và result facts"]
+  Q["Đối soát raw/generated values, metrics, FK và hashes sau import"]
+  P{"Tất cả đạt?"}
+  R["ROLLBACK toàn batch"]
+  W["COMMIT; ghi report JSON"]
+  F(["Kết thúc"])
+  S --> V --> G
+  G -- "Không" --> E
+  G -- "Có" --> I
+  I -- "Có" --> C --> F
+  I -- "Chưa" --> B --> L --> Q --> P
+  P -- "Lỗi" --> R --> E
+  L -. "exception" .-> R
+  P -- "Đạt" --> W --> F

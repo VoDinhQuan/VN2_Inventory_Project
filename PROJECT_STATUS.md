@@ -1,8 +1,23 @@
 # Trạng thái dự án VN2
 
-Cập nhật: 27/11/2026, Asia/Saigon.
+Cập nhật: 28/11/2026, Asia/Saigon.
 
-Phase 0–8 hoàn thành trong phạm vi đã yêu cầu; dừng sau Final Experiments, trước Phase 9. Đã chạy 16 experiment trên Official Test với cấu hình đóng băng từ historical validation. Không dùng Official Test chọn lại preprocessing, feature, mô hình hoặc policy; chưa xây dashboard.
+Phase 0–9 hoàn thành trong phạm vi đã yêu cầu; dừng trước Phase 10. Đã thiết kế hệ thống và triển khai SQLite/repositories/import trên dữ liệu và kết quả thật. Không huấn luyện/chọn lại mô hình hoặc policy, không replay Official Test trong Phase 9; chưa xây dashboard.
+
+## Kết quả Phase 9
+
+- Tạo SRS tiếng Việt: bài toán/stakeholders/actors, 7 BR/13 FR/10 NFR và business rules/traceability; 7 use cases chi tiết; architecture/logical/physical database design. Có 9 Mermaid sources sửa được và README preview: use case, 2 activity, 2 sequence, DFD context/level1, architecture, ERD.
+- Triển khai `src/database.py`, repositories observations/experiments/importer, `database/schema.sql`, CLI init/import/verify. SQLite 3.45.1, 22 STRICT tables/3 views, composite SP/context FKs, unique/index/checks, schema version/hash, WAL/timeout và atomic transaction. Không có auth/RBAC giả hoặc chức năng ERP.
+- Database `database/vn2.sqlite3` đã nhập thật: 67 stores/297 products/599 cặp; 94.043 historical + 4.792 official observations mỗi bảng sales/flags; 599 source initial snapshots tách generated states. NULL/zero/False riêng; không sinh Cartesian product hoặc điền dữ liệu gốc.
+- 35 runs =16 official +19 historical OOF; 29 model registry entries/165 model artifacts, 7 policy entries; 1.502.292 forecast rows, 76.672 states/results, 153.344 pipeline rows, 57.504 simulated order lines, 818 metric rows. Models final/rolling OOF, source/generated/simulated và business dates/record timestamps được phân biệt.
+- Batch fingerprint `95e8cf60763568a0d7ac2aba624ad6576c5e33b45bb35e920889303b81ea506c`. Input 372 artifact hashes/reference trước-sau khớp. Đối soát từng khóa/value observations/official/OOF, raw initial/Master, pipeline/cumulative, 96 submission files/template order; tính lại 512 MAE/RMSE/WAPE/Bias, max difference 8,882e-16. Cost SQL benchmark vẫn 4.334 EUR, không phải lần chạy model/test mới.
+- Full suite **160 tests pass, 0 fail/skip**, 3 deprecation warnings cũ; 18 database tests gồm expected arithmetic, constraints, cutoff/missing, idempotence và injected rollback. Read-only independent verifier đạt integrity_check=ok/FK violations=0; import lặp lại không thêm dòng.
+- Import đầy đủ 205,69 giây; independent verification 56,85 giây; idempotence check 54,46 giây trên máy hiện tại. DB 702.697.472 bytes (~670,14 MiB), SHA-256 `3d2c374a32bc3bdbdc9f774a4e68f63b20607a8f97d0356e8f8a60d3c3e5d4c7`. Binary DB không commit; code/schema/report/checksum lưu riêng. Raw/model/frozen Phase8 inputs không đổi.
+- Báo cáo `docs/PHASE9_REPORT.md`; chi tiết schema introspected/SQL CSV/audit/test XML tại `reports/database/`. Dừng sau Phase 9, trước Phase 10.
+
+### Giới hạn Phase 9
+
+SQLite là projection hậu nghiệm; training/runner hiện hữu vẫn đọc file artifacts, chưa dùng DB làm input. Phase7/ablation/sensitivity được catalogue, không gộp thành official facts; không bịa quantile artifact riêng cho EXP08N. Một local writer, không HA/login/RBAC/dashboard/API hoặc gửi đơn thật; direct SQL có thể bypass scientific API gate. Importer v1 giữ một immutable input snapshot, snapshot/options mới cần DB mới/migration rõ ràng; chưa incremental append. Mermaid đã có source/preview và kiểm tra tên ERD với SQL, chưa chạy renderer riêng. Không đổi các kết luận trade-off/prior exposure của Phase8.
 
 ## Kết quả Phase 8
 

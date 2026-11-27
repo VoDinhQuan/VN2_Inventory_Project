@@ -1,0 +1,63 @@
+erDiagram
+  ImportBatches ||--o{ Artifacts : fingerprints
+  ImportBatches ||--o{ SimulationRuns : imports
+  Artifacts ||--o{ Stores : source
+  Artifacts ||--o{ Products : source
+  Stores ||--o{ StoreProducts : carries
+  Products ||--o{ StoreProducts : stocked_at
+  StoreProducts ||--o{ WeeklySales : observed
+  StoreProducts ||--o{ StockAvailability : flagged
+  StoreProducts ||--o{ RawInitialStates : source_snapshot
+  Weeks ||--o{ WeeklySales : dates
+  Weeks ||--o{ StockAvailability : dates
+  Models ||--o{ ModelArtifacts : version_files
+  Artifacts ||--o{ ModelArtifacts : checksum
+  Models ||--o{ SimulationRuns : primary_model
+  InventoryPolicies ||--o{ SimulationRuns : selected_policy
+  SimulationRuns ||--o{ RunModels : permits_context
+  Models ||--o{ RunModels : primary_or_auxiliary
+  SimulationRuns ||--o{ RunArtifacts : provenance
+  Artifacts ||--o{ RunArtifacts : linked
+  RunModels ||--o{ Forecasts : contextualizes
+  RunModels ||--o{ InventoryStates : contextualizes
+  RunModels ||--o{ PurchaseOrders : contextualizes
+  RunModels ||--o{ SimulationResults : contextualizes
+  RunModels ||--o{ ExperimentMetrics : contextualizes
+  StoreProducts ||--o{ Forecasts : predicted
+  StoreProducts ||--o{ InventoryStates : simulated
+  StoreProducts ||--o{ PurchaseOrders : simulated_order
+  InventoryStates ||--o{ InventoryPipeline : future_arrivals
+  InventoryStates ||--o| SimulationResults : weekly_outcome
+  Artifacts ||--o{ Forecasts : source
+  Artifacts ||--o{ ExperimentMetrics : source
+  SimulationRuns {
+    TEXT run_id PK
+    TEXT source_run_id
+    TEXT experiment_id
+    TEXT primary_model_id FK
+    TEXT policy_id FK
+    TEXT scope
+    TEXT score_start FK
+    TEXT score_end FK
+  }
+  Forecasts {
+    TEXT run_id PK,FK
+    TEXT model_id PK,FK
+    TEXT policy_id PK,FK
+    INTEGER store_id PK,FK
+    INTEGER product_id PK,FK
+    TEXT forecast_origin PK,FK
+    INTEGER horizon PK
+    REAL quantile PK
+    TEXT target_week FK
+    REAL prediction
+    TEXT fit_cutoff FK
+  }
+  InventoryPipeline {
+    TEXT run_id PK,FK
+    INTEGER store_id PK,FK
+    INTEGER product_id PK,FK
+    TEXT as_of_week PK,FK
+    TEXT arrival_week PK,FK
+    INTEGER quantity
+  }

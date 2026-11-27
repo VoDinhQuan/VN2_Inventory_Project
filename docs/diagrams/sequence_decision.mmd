@@ -1,0 +1,27 @@
+sequenceDiagram
+  actor A as Analyst
+  participant R as Official runner
+  participant F as FrozenForecaster / FeaturePipeline
+  participant P as Policy / state copy
+  participant J as Submission / hash journal
+  participant D as Raw week reader
+  participant S as InventoryEngine
+  A->>R: Frozen config / initial state / model artifacts
+  loop Weeks 1-8
+    alt Weeks 1-6
+      R->>F: History through k-1; flags cutoff
+      F-->>R: H1-H3 / quantiles
+      R->>P: Forecast, on-hand, pipeline
+      P-->>R: Integer nonnegative order
+      R->>J: Write 16 orders and decisions_committed
+    else Weeks 7-8
+      R->>J: decisions_committed with no new orders
+    end
+    R->>D: Read current demand and stock flags only now
+    D-->>R: Revealed observation
+    R->>S: Prior state, revealed demand, committed order
+    S-->>R: Receipts / served / lost / end / pipeline / costs
+    R->>J: week_revealed_and_simulated
+  end
+  R-->>A: Score Week3-8, setup, parity, artifacts
+  Note over R,S: Existing Phase8 flow; Phase9 import does not replay this.

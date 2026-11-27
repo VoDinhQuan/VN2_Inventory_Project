@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-28 — Phase 9
+
+- Phân tích nghiệp vụ/SRS, 7 use cases, architecture và logical/physical schema; tạo 9 Mermaid sources cùng preview, không thêm ERP/auth/dashboard.
+- Triển khai SQLite 22 STRICT tables/3 views, FK/context/unique/index/checks, version/hash/WAL/transaction, as-of repositories và CLI init/import/verify portable.
+- Import thật 599 cặp, 98.835 observations mỗi loại, 35 runs/29 models/165 bundles, 1.502.292 forecasts, 76.672 simulation results, 57.504 simulated order lines/818 metrics; raw/source/generated tách riêng, OOF không mang provenance final weights.
+- Full160tests pass/3 legacy warnings; đối soát raw/OOF/official values, 512 forecast metrics, source hashes, 96 submissions/pipeline; independent read-only integrity/FK checks đạt và import lặp không nhân bản.
+- Ghi runtime/DB size/hash, physical schema introspection và báo cáo tiếng Việt. Không refit/tune/replay Official Test; dừng trước Phase 10.
+
 ## 2026-11-27 — Phase 8
 
 - Khóa 16 experiment/seed/selection rationale, snapshot Git và manifest checksum trước sequential Official Test; weights cố định, decisions trước reveal, Week 1–6 đặt hàng/Week 3–8 score.

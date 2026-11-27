@@ -1,0 +1,30 @@
+sequenceDiagram
+  actor O as Operator
+  participant CLI as import_results.py
+  participant V as Frozen artifact validators
+  participant I as repositories.importer
+  participant DB as SQLite
+  O->>CLI: --db / --run-dir / --include-validation
+  CLI->>I: import_project(options)
+  I->>V: Verify manifest, journal, input values, hashes
+  V-->>I: Frozen inputs và completed run
+  I->>DB: initialize; check version/schema hash
+  I->>DB: Query fingerprint
+  alt Cùng snapshot đã import
+    DB-->>I: Stored summary
+    I->>DB: Counts / integrity check
+    I-->>CLI: idempotent_reuse = true
+  else DB mới
+    I->>DB: BEGIN IMMEDIATE
+    I->>DB: Parameter-bound bulk inserts
+    I->>DB: Reconciliation queries / FK / integrity
+    I->>V: Recheck all input SHA-256
+    alt Passed
+      I->>DB: Save summary; COMMIT
+      I-->>CLI: Actual audit counts / differences
+    else Error
+      I->>DB: ROLLBACK
+      I-->>CLI: Exception, no partial batch
+    end
+  end
+  CLI-->>O: JSON report or explicit failure

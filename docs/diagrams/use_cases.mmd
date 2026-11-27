@@ -1,0 +1,22 @@
+flowchart LR
+  A["Analyst / Planner"]
+  O["Operator"]
+  R["Reviewer"]
+  subgraph SYS["VN2 DSS — CLI, Python và SQLite local"]
+    U1(["UC01 Audit / load dữ liệu"])
+    U2(["UC02 Init / import SQLite"])
+    U3(["UC03 Query history as-of"])
+    U4(["UC04 Forecast / OOF"])
+    U5(["UC05 Policy / simulation / export"])
+    U6(["UC06 Compare / trace experiments"])
+    U7(["UC07 Query orders / position"])
+    V(["Verify manifest / hashes / integrity"])
+  end
+  A --> U1 & U3 & U4 & U5 & U6 & U7
+  O --> U1 & U2 & U5
+  R --> U6 & U7
+  U2 -. "include" .-> V
+  U5 -. "include: freeze và parity" .-> V
+  U4 -. "cùng quy tắc past-only" .-> U3
+  U5 -. "include" .-> U4
+  U7 -. "truy nguồn" .-> U6

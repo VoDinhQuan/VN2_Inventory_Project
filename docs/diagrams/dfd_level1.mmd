@@ -1,0 +1,24 @@
+flowchart LR
+  E1["E1 Analyst / Operator"]
+  E2["E2 Reviewer"]
+  D0[("D0 Reference raw / official code")]
+  P1(("P1 Validate / normalize"))
+  D1[("D1 Historical long / audit")]
+  P2(("P2 Causal features / train / forecast"))
+  D2[("D2 Models / OOF / frozen config")]
+  P3(("P3 Policy / simulation / evaluation"))
+  D3[("D3 Completed results / orders / manifests")]
+  P4(("P4 Verify / import / reconcile"))
+  D4[("D4 SQLite observations / registry / facts / lineage")]
+  P5(("P5 Parameterized queries / reports"))
+  E1 -- "Cutoffs, config, CLI" --> P1 & P2 & P3 & P4
+  D0 -- "Observed data and schema" --> P1
+  P1 --> D1 --> P2
+  P2 --> D2 --> P3
+  D0 -- "Initial state / sequential reveal / rules" --> P3
+  P3 --> D3 --> P4
+  D0 & D1 & D2 -- "Verified inputs / metadata" --> P4
+  P4 --> D4 --> P5
+  D3 -- "Plots / reports / source trace" --> P5
+  E2 -- "Run / SKU / date query" --> P5
+  P5 -- "Metrics / lineage / cost-service trade-off" --> E1 & E2

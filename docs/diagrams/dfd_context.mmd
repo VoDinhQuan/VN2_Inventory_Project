@@ -1,0 +1,10 @@
+flowchart LR
+  E1["E1 Analyst / Operator"]
+  E2["E2 Reviewer"]
+  E3["E3 VN2 reference và official source local"]
+  P0(("P0 Inventory Decision Support"))
+  E1 -- "Config / cutoff / CLI commands" --> P0
+  E3 -- "CSV / hierarchy / initial / simulator rules" --> P0
+  P0 -- "Audit, forecast, simulated orders, cost/service reports" --> E1
+  P0 -- "Manifest, evidence và read-only result queries" --> E2
+  E2 -- "Run / SKU / horizon selection" --> P0

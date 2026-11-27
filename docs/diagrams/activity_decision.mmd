@@ -1,0 +1,20 @@
+flowchart TD
+  S(["Runner đã có model/policy/manifest khóa"])
+  K["Chọn Week k; history chỉ tới k-1"]
+  T{"k <= 6?"}
+  F["Dự báo direct H1-H3 bằng weights cố định"]
+  P["Tính position/projection với pipeline và lost sales"]
+  O["Order = ceil max target - base, 0"]
+  X["Export đúng template và journal hash cho mọi experiment"]
+  Z["Order = 0; ghi decisions event"]
+  D["Sau commit mới reveal demand/flags tuần k"]
+  R["Nhận hàng đến hạn; bán; lost sales; tồn cuối; lên lịch hàng mới"]
+  N{"k < 8?"}
+  C["Score Week 3-8; setup riêng; official parity; reports"]
+  E(["Kết thúc — giữ artifacts bất biến"])
+  S --> K --> T
+  T -- "Có" --> F --> P --> O --> X --> D
+  T -- "Không" --> Z --> D
+  D --> R --> N
+  N -- "Có: k=k+1" --> K
+  N -- "Không" --> C --> E

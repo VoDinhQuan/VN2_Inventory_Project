@@ -82,7 +82,16 @@
 - [x] Báo trade-off Croston cost giảm 7,4204%/fill giảm 9,4618 điểm %, ML tốt nhất vẫn thua Croston; không retune test/global optimum claim hoặc bịa Monte Carlo.
 - [x] Technical rerun được giữ/công khai, 54 primary order files không đổi; final hash/integrity checks đạt, báo cáo/status/changelog cập nhật. Dừng trước Phase 9.
 
-## Phase 9 trở đi — Chưa thực hiện
+## Phase 9 — Đã kiểm chứng
+
+- [x] SRS có bài toán/stakeholders/actors/BR/FR/NFR/business rules/traceability; 7 use cases đủ main/alternative/error/postconditions.
+- [x] 9 Mermaid sources/preview: use case/activity/sequence/DFD/architecture/ERD; logical/physical schema bám 22 STRICT tables/3 views và PRAGMA inventory thật.
+- [x] SQLite init/version/hash/FK/unique/index/checks, atomic/idempotent import, as-of/test opt-in và read-only repositories triển khai thật; không auth/ERP/dashboard giả.
+- [x] Import verified observations và 35 experiment runs, 1.502.292 forecasts; source initial/raw/generated/OOF/final tách rõ; đầy đủ run/model/policy và forecast/fit/flags dates.
+- [x] 160 full tests pass/3 legacy warnings; independent integrity/FK/checksums/96 orders/pipeline đạt, 512 metrics recomputed khớp, dữ liệu nguồn không đổi.
+- [x] Báo cáo/status/changelog cập nhật; không replay/tune OfficialTest; dừng trước Phase 10. Mermaid renderer riêng chưa chạy, không giả đã xuất PNG/SVG.
+
+## Phase 10 trở đi — Chưa thực hiện
 
 So sánh hiệu quả stockout ablation trên forecast/inventory thuộc các phase thực nghiệm sau; Phase4chỉ triển khai và kiểm chứng cơ chế.
 

@@ -17,5 +17,8 @@ data/interim/
 data/processed/
 /models/
 results/
+database/*.sqlite3
+database/*.sqlite3-wal
+database/*.sqlite3-shm
 Orders - */
 # Raw/reference are intentionally visible to Git. Review redistribution rights before publishing.
