@@ -73,7 +73,16 @@
 - [x] Báo trade-off cost−0,654%/fill−6,0868điểm%, không claimglobaloptimum; dừng trước OfficialTest cho policy mới.
 - MonteCarlooptional chưa triển khai, jointscenario/convergence là công việc riêng được ghi rõ trong methodology.
 
-## Phase 8 trở đi — Chưa thực hiện
+## Phase 8 — Đã kiểm chứng
+
+- [x] Preflight 142 tests pass, leakage/feature checks và artifact/selection integrity; snapshot commit/config/seed/checksums/metric protocol đóng băng trước replay.
+- [x] 16 experiments chạy thật, đủ 599 cặp, 96 orders ghi trước reveal, chỉ đặt Week 1–6 và score Week 3–8; 16 simulator parity pass.
+- [x] Bảng comparison/policy/week/horizon, forecast/quantile/inventory artifacts, SKU distribution/failure cases, 9 figures và manifest/journal xuất đầy đủ.
+- [x] Ablation chung điều kiện, 5 historical stability blocks; cost sensitivity cố định orders và lead-time historical scenarios có warm-up phù hợp; không bootstrap sai độc lập.
+- [x] Báo trade-off Croston cost giảm 7,4204%/fill giảm 9,4618 điểm %, ML tốt nhất vẫn thua Croston; không retune test/global optimum claim hoặc bịa Monte Carlo.
+- [x] Technical rerun được giữ/công khai, 54 primary order files không đổi; final hash/integrity checks đạt, báo cáo/status/changelog cập nhật. Dừng trước Phase 9.
+
+## Phase 9 trở đi — Chưa thực hiện
 
 So sánh hiệu quả stockout ablation trên forecast/inventory thuộc các phase thực nghiệm sau; Phase4chỉ triển khai và kiểm chứng cơ chế.
 

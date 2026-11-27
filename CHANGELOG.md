@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-27 — Phase 8
+
+- Khóa 16 experiment/seed/selection rationale, snapshot Git và manifest checksum trước sequential Official Test; weights cố định, decisions trước reveal, Week 1–6 đặt hàng/Week 3–8 score.
+- Chạy thật 599 SKU: benchmark 4.334,0 EUR; Croston + Order-up-to 4.012,4 EUR (−7,4204%, fill giảm 9,4618 điểm %); ML mask+scale tốt nhất 4.065,0 EUR, không thắng Croston. Giữ đầy đủ kết quả thua benchmark.
+- 142 tests pass/3 warnings; 16 official parity pass, 0 mismatched cells. Kiểm tra cuối manifest/raw/model/source/test hashes, 96 orders, journal, conservation, lead time và forecast support đạt.
+- Xuất final reports, 9 figures/16 heatmaps, SKU failures, historical stability, paired ablation, cost/lead-time sensitivity và measured runtime. Không MC giả, không row-independent bootstrap/global optimum/significance claim.
+- Giữ run dở và công khai technical rerun: sửa EXP08N quantile flags route, không đổi params/model/config; 54 primary order files cũ giống run mới. Không mô tả kết quả là hoàn toàn chưa tiếp xúc test.
+- Cập nhật status/acceptance và dừng sau Phase 8, chưa xây dashboard hoặc chuyển Phase 9.
+
 ## 2026-11-27 — Phase 7
 
 - Triển khai6policyfamilies và22candidategrid, tách20tuần historicaltuning/20evaluation với common26/46week MA13warmup và frozen selections.

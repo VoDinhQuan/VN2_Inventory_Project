@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "frozen_manifest_verified": true,
+  "git_commit": "92b01fb2dc8498a37f4081a0a861b8d889f4abb6",
+  "manifest_sha256": "4cc0ccb72f540795f6dd13794a21f0126c00a9ee7b53b264c7cc312fe2c03f9b",
+  "raw_model_source_hashes_unchanged": true,
+  "journal_events": 18,
+  "decision_reveal_pairs": 8,
+  "order_files_verified": 96,
+  "inventory_rows": 76672,
+  "forecast_rows": 172512,
+  "actual_rows": 4792,
+  "quantile_rows": 32346,
+  "series": 599,
+  "experiments": 16,
+  "parity_passed": 16,
+  "max_quantity_difference": 0.0,
+  "max_weekly_cost_difference": 2.2737367544323206e-13,
+  "tests_passed": 142,
+  "conservation_nonnegative_integer_leadtime_and_cost_checks": true,
+  "old_primary_orders_identical": 54,
+  "quantile_crossings_before_repair": 7
+}

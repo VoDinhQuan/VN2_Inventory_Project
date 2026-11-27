@@ -2,7 +2,22 @@
 
 Cập nhật: 27/11/2026, Asia/Saigon.
 
-Phase 0–7 hoàn thành trong phạm vi chính sách cơ bản; dừng trước Official Test. Đã tối ưu finite policy grid trên historical validation, chưa chạy policy vừa chọn trên test hoặc xây dashboard. Official Test không dùng chọn preprocessing, feature, mô hình hay policy.
+Phase 0–8 hoàn thành trong phạm vi đã yêu cầu; dừng sau Final Experiments, trước Phase 9. Đã chạy 16 experiment trên Official Test với cấu hình đóng băng từ historical validation. Không dùng Official Test chọn lại preprocessing, feature, mô hình hoặc policy; chưa xây dashboard.
+
+## Kết quả Phase 8
+
+- Protocol `docs/PHASE8_PROTOCOL.md` và 16 experiment được khóa trước chạy. Hyperparameters từ Phase 5–7 validation, seed 2026; snapshot Git `92b01fb2dc8498a37f4081a0a861b8d889f4abb6`. Manifest lưu môi trường, checksum source/config/raw/33 final model artifacts, selection evidence, Git dirty state và prior runs.
+- Run hoàn chỉnh `20261127T195727_7863611b`, manifest SHA-256 `4cc0ccb72f540795f6dd13794a21f0126c00a9ee7b53b264c7cc312fe2c03f9b`. Sequential Week 1–8, chỉ đặt Week 1–6; 96 file đơn/hash được ghi trước reveal. Đủ 599 Store–Product, 76.672 inventory rows, 172.512 forecast rows; không loại SKU khó, không sửa raw hoặc refit/tune trên test.
+- Official Benchmark score Week 3–8 **4.334,0 EUR**, setup Week 1–2 **913,8 EUR**. Croston + Order-up-to thấp nhất tập đã khóa: **4.012,4 EUR, giảm 7,4204%**, nhưng fill **80,2872% so 89,7490%**, giảm 9,4618 điểm phần trăm. Không thắng mọi chỉ tiêu hoặc global optimum.
+- ML tốt nhất về cost: LightGBM mask+scaling **4.065,0 EUR, giảm 6,2067%**, fill 78,2712%; vẫn thua Croston. Mask/no-scale 4.853,6 EUR và quantile hybrid 4.750,6 EUR không vượt benchmark. Safety k=0 trùng policy cơ sở; không thay k sau score. EXP09 Monte Carlo không triển khai, không tạo kết quả giả.
+- Full preflight **142 tests pass**, 3 deprecation warnings đã biết, 0 failure/skip; XML/hash giữ kèm run. Tất cả **16 official parity pass**, 0 ô SKU-week lệch, max sai số weekly cost 2,274e-13 EUR < 1e-9. Sau chạy verified frozen hashes, event-chain, order hashes, integer/nonnegative/conservation/lead-time/common demand, target alignment và support.
+- Xuất bảng tất cả model/policy/week/horizon, forecast/quantile/inventory Parquet, SKU effects/failure cases, 9 biểu đồ chính, 16 sensitivity heatmaps, paired ablations, 5 historical stability blocks, runtime và validation JSON. Cost sensitivity giữ nguyên orders; lead-time 1/2/3 là historical MA26 với warm-up/pipeline phù hợp, không official score. Không bootstrap từng dòng độc lập; không claim significance.
+- **Technical rerun công khai:** run `20261127T195213_368dcc4b` dừng sau reveal Week 1–3, partial Week 4 orders vì nhánh quantile EXP08N chưa che cờ mới. Chưa xem score khi sửa route/cache; thêm regression test rồi freeze run mới. Run cũ được giữ; 54 file primary orders đã ghi (trừ EXP08N) giống hoàn toàn, config/model hashes không đổi. Prior benchmark/audit/parity và lần chạy dở đã tiếp xúc test; không gọi run cuối là kiểm thử hoàn toàn chưa phơi lộ. Xem `technical_correction_audit.json`.
+- Báo cáo tiếng Việt `docs/EXPERIMENT_RESULTS.md`, results trong `results/official_test/`, `results/ablation/`, `results/sensitivity/`; kiểm tra cuối `reports/final_experiments/20261127T195727_7863611b/VALIDATION.json`. Dừng Phase 8, không tự chuyển Phase 9.
+
+### Giới hạn Phase 8
+
+Test chỉ 8 tuần/6 tuần score, một seed, budget ML nhỏ, finite candidate grid; observed sales không phải true demand. Các stability folds đã có thể dùng trong selection, chỉ là diagnostic. Forecast error pooled và official cost khác phạm vi tuần; tương quan mô tả không nhân quả. Chi phí tốt hơn đi cùng mức phục vụ thấp hơn, nhạy với shortage penalty; không khẳng định triển khai thực tế hoặc phục hồi chính xác nhu cầu bị censoring.
 
 ## Kết quả Phase 7
 
