@@ -57,3 +57,23 @@ def test_reveal_only_after_decisions_committed(tmp_path,monkeypatch):
     monkeypatch.setattr(runner.pd,'read_csv',reveal); monkeypatch.setattr(adapter_module,'OfficialAdapter',FakeAdapter)
     result=runner.run_official(tmp_path)
     assert result['experiments']==1 and calls==[w for w in range(1,9) for _ in range(2)]
+
+
+def test_no_updated_flags_quantile_branch_and_cache(monkeypatch):
+    import scripts.run_official_test as runner
+    index=pd.MultiIndex.from_tuples([(1,2)],names=['Store','Product'])
+    p=runner.FrozenForecaster(index)
+    history=pd.DataFrame({'date':pd.to_datetime(['2024-04-22'])})
+    routes=[]
+    def ml(known,variant,flags='updated'):
+        routes.append(flags)
+        rows=pd.DataFrame({'Store':1,'Product':2,'horizon':[1,2,3],'scale':1.,'flag_marker':0. if flags=='frozen_week0' else 1.})
+        p.inputs[known.date.max(),'raw','scale0',flags]=rows
+        return np.ones((1,3))
+    monkeypatch.setattr(p,'ml',ml)
+    monkeypatch.setattr(runner,'load_bundle',lambda path:{})
+    monkeypatch.setattr(runner,'predict',lambda bundle,rows:rows.flag_marker.to_numpy())
+    frozen,_=p.quantiles(history,'frozen_week0')
+    updated,_=p.quantiles(history)
+    assert routes==['frozen_week0','updated']
+    assert (frozen[.9]==0).all() and (updated[.9]==1).all()

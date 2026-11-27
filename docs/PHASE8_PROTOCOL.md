@@ -15,3 +15,7 @@ Phân phối SKUcost và pairedcostdifference giữ đủ599cặp. Tương quan 
 Sensitivitycost: holding0,1/0,2/0,4 × shortage0,5/1/2, lead2, giữ nguyên đơn/states official đã khóa, chỉ tái tính cost. Không reopt theo scenario. Sensitivityleadtime: riêng historicalbaselineMA26, L1/2/3, protection L+1, zero state trước26tuần MA13warmup hợp L, score8tuần lịch sử cuối. Không tái dùng official2-slotinitial choLkhác2; không giả MLH4từmodelH1–H3. Leadtime scenario là baselinewhat-if có warm-up và protection rule tương thích, không officialscore và không claim pureMLleadtimeeffect.
 
 Sau score chỉ phân tích lỗi/outliers/limitations, không đổi params để cải thiện kết quả rồi gọi độc lập. Run thất bại phải lưu fail event/partial outputs; sửa lỗi kỹ thuật nếu cần tạo run mới với lý do, giữ run cũ, không âm thầm ghi đè. Outputs trong unique run folder. Runtime dùng wallclock từngstage/decision, không bịa trainingtime của model cũ.
+
+## Technical amendment trước lần chạy lại
+
+Run20261127T195213_368dcc4b đã bị dừng có journal run_aborted_technical vì EXP08N chỉ che cờ pointbranch, chưa che quantilebranch. Không có model/policy parameter thay đổi, không xem score trước sửa; giữ các tuần và đơn đã ghi để audit exposure. Run mới phải freeze cả hai nhánh khi thiếu cờ, thêm regressiontest route/caches, tạo commit/manifest mới. Các primary decisions đã commit của run cũ sẽ đối chiếu với run mới để xác nhận không đổi ngoài scenario lỗi. Không gọi lần chạy lại là độc lập chưa phơi lộ; prior run được liệt kê trong manifest mới.

@@ -42,10 +42,10 @@ class FrozenForecaster:
             self.predictions[prediction_key]=np.column_stack(result)
         return self.predictions[prediction_key]
 
-    def quantiles(self,history: pd.DataFrame) -> tuple[dict,int]:
-        self.ml(history,'lightgbm_raw_scale0')
-        origin=history.date.max(); rows=self.inputs[origin,'raw','scale0','updated']
-        key=(origin,'quantiles','updated')
+    def quantiles(self,history: pd.DataFrame,flags='updated') -> tuple[dict,int]:
+        self.ml(history,'lightgbm_raw_scale0',flags)
+        origin=history.date.max(); rows=self.inputs[origin,'raw','scale0',flags]
+        key=(origin,'quantiles',flags)
         if key not in self.predictions:
             matrices={q:[] for q in [.1,.5,.9]}; crossing=0
             for h in [1,2,3]:
@@ -96,7 +96,8 @@ def run_official(run: Path) -> dict:
                     f=forecast(wide.to_numpy(dtype=float),e['model'])
                 else: f=predictor.ml(history,e['model'],e.get('flags','updated'))
                 spec=PolicySpec(e['policy'],e.get('coverage',config['point_coverage']),config['safety_factor'],config['quantile'])
-                order=decide(spec,state,f,q).Orders
+                policy_quantiles=predictor.quantiles(history,'frozen_week0')[0] if e.get('flags')=='frozen_week0' else q
+                order=decide(spec,state,f,policy_quantiles).Orders
             orders[name]=order
             if week<=6:
                 path=run/'orders'/name/f'Week {week} - {week_date(week)} - Order.csv'
