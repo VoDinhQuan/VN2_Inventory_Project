@@ -1,0 +1,82 @@
+# Tiêu chí nghiệm thu
+
+## Phase 0
+
+- [x] Kiểm kê toàn bộ cây workspace nghiệp vụ và metadata .venv/.git; không đọc secrets hay toàn bộ mã thư viện phụ thuộc.
+- [x] Đọc README và ba script tham chiếu; không thực thi benchmark/simulator.
+- [x] Có 13 CSV, 3 script, README, 1 PDF; ghi size/SHA-256/schema/khóa/thứ tự trong reports/phase0_audit.json.
+- [x] Xác nhận 599 khóa duy nhất, 67 cửa hàng, 297 sản phẩm; history 157 tuần, test thêm 8 tuần bằng header.
+- [x] Python/venv/Git, pip check, import 8 thư viện và lock được kiểm tra thực tế.
+- [x] Có AGENTS, trạng thái, kế hoạch, thiết kế nghiên cứu, nguồn, gitignore và changelog.
+- [x] Chỉ kiểm tra cấu trúc; không tính metric demand test, huấn luyện hay xây dashboard.
+- [x] Báo cáo thiếu tài liệu, giả định và hướng dẫn kiểm tra.
+
+## Phase 1 — Đã kiểm chứng
+
+- [x] Đọc lại nguồn VN2 và checksum khớp Phase 0.
+- [x] Audit đủ 13 CSV về schema, dtype, encoding, missing, khóa, duplicate, numeric domain, cờ và calendar.
+- [x] Đối chiếu snapshot, template, hierarchy; tách zero với missing; không impute hoặc xóa outlier.
+- [x] Loader portable, historical/test API riêng; không phân tích nhu cầu test để chọn mô hình.
+- [x] Long 94.043 hàng, đủ 599 cặp, join theo khóa/thời gian, xuất CSV/Parquet.
+- [x] Dictionary, quality report, notebook và bảng thống kê có provenance.
+- [x] 31 pytest pass, 11 audit checks đạt, 5 notebook code cells chạy thành công.
+
+## Phase 2 — Đã kiểm chứng
+
+- [x] Đọc/phân tích tất cả hàm official simulator, benchmark, replay và quy tắc thời gian.
+- [x] Original benchmark chạy trong bản copy tạm: score4.334,0 EUR/setup913,8 EUR; official CLI scorer cũng xác nhận đơn exporter.
+- [x] Engine độc lập, config cost/lead time/review, pipeline theo tuần nhận tuyệt đối, no backlog.
+- [x] Policy interface chỉ cung cấp dữ liệu as-of và state copy; explicit opt-in official adapter.
+- [x] Full parity47920ô,0mismatch; quantityexact/costabs1e−9, so tổng chưa round; có chi tiết SKU/tuần.
+- [x] Test tính tay nhiều tuần, conservation/leadtime/review/zero/invalid orders/submission roundtrip; toàn bộ70testspass.
+- [x] Source/data gốc bất biến theo hash, không tối ưu policy/model từ test; tài liệu và báo cáo đã cập nhật.
+
+## Phase 3 — Đã kiểm chứng
+
+- [x] Input historical được kiểm tra hash với Data Audit; cutoff≤08/04/2024, không dùng test/benchmark để tính EDA.
+- [x] Đủ descriptive, distribution, weekly/store/product/hierarchy, top/bottom, zero/stockout/missing, trend/seasonality/ACF, intermittency/ADI/CV²/XYZ/volumeABC/outlier.
+- [x]32bảng và16hìnhPNG/SVG có tiêu đề, đơn vị, chú thích, nhận xét và hàm ý tiếng Việt; số liệu tính trực tiếp từ dataset.
+- [x]599cặp được bảo toàn, tổng từng dimension/nhóm nhất quán; không impute hoặc loại outlier.
+- [x] Segmentation modeling fit theo training cutoff; labels full-history descriptive-only, có tests future perturbation/ties/boundaries/missing/zero.
+- [x] Hai notebook chạy15code cells; toàn bộ92tests pass/0fail/0skip; artifacts/provenance/status đã cập nhật.
+
+## Phase 4 — Đã kiểm chứng
+
+- [x] Raw sales bảo toàn, cờ nullable, zero/missing/suspected censoring tách biệt.
+- [x] Bốn handling methods và cấu hình ablation; historical donor chỉ từ tuần trước đã biết, không phục hồi cầu thật được xác minh.
+- [x] Features/scaling theo origin; targetH1–H3 không vượt cutoff; training/inference input cùng builder.
+- [x] Future perturbation đủ4methods và thiếu cờ mới; smoke599cặp; full107testspass.
+- [x] Feature Dictionary, methodology, provenance và status; chưa train/chọn model, dừng trước Phase5.
+
+## Phase 5 — Đã kiểm chứng
+
+- [x] Protocol117/40chốt trước chạy;38balanced rolling origins/H1–H3, không sử dụng official test selection.
+- [x] Naive/MA4/13/26/Seasonal52/Croston/SBA/fixed ETS(A,N,N), forecasts thật không âm.
+- [x]546.288OOF và metrics theohorizon/store/product/pattern/origin, MASE scale/pattern chỉ train.
+- [x] Common simulated warm-up26tuần, fixed policy đánh giá40tuần validation và paths/cost riêng.
+- [x]121tests pass; expected tính tay/all-zero/denominator/leakage và provenance checks; báo cáo/status cập nhật.
+
+## Phase 6 — Đã kiểm chứng
+
+- [x] DirectglobalLightGBM/CatBoost/quantile,H1–H3;categoricalschemafittrainvàearlystoppingchronological.
+- [x] Optuna2trials/family trêninnerrolling117tuần,seed/config/budgetkhóa;raw/mask vàscalingablation.
+- [x]751.146OOFrowsđủ599SKU,metrics/crossing/calibration/residual/importance/nativeSHAP/27figures và165bundles.
+- [x]129tests pass,temporal alignment/source/artifacthashesđạt;modelcards/kếtquảthật/statuscậpnhật.
+- [x] BáocáoLightGBMchưavượtSBA,CatBoostMAEthắngnhẹnhưngH3thua;khôngtuneOfficialTest.
+
+## Phase 7 — Đã kiểm chứng (chính sách cơ bản)
+
+- [x]6families/22candidates; protocol chốt trước chạy, tuning/evaluation lịch sử tách riêng, selection hash khóa trước evaluation.
+- [x] Pipeline-aware position/projection, no backlog, uncertainty target và integer nonnegative orders; benchmark native chỉ past history.
+- [x] Common warm-up/initial/demand cho599SKU, đủcost/service/SKU/patternmetrics và decision explanations/trade-offplots.
+- [x]139fulltests pass,10targeted latest pass;335.440states/301.896explanations và integrity hashes/conservation/alignment verified.
+- [x] Báo trade-off cost−0,654%/fill−6,0868điểm%, không claimglobaloptimum; dừng trước OfficialTest cho policy mới.
+- MonteCarlooptional chưa triển khai, jointscenario/convergence là công việc riêng được ghi rõ trong methodology.
+
+## Phase 8 trở đi — Chưa thực hiện
+
+So sánh hiệu quả stockout ablation trên forecast/inventory thuộc các phase thực nghiệm sau; Phase4chỉ triển khai và kiểm chứng cơ chế.
+
+Phase 5–8: đủ sáu model yêu cầu; rolling validation chung; selection độc lập official test; policy xét pipeline; ablation/sensitivity; manifest đóng băng trước test; báo cáo trung thực mọi kết quả.
+
+Phase 9–12: schema/sơ đồ đúng code; dashboard tiếng Việt đủ chức năng và bộ lọc, giải thích từng đề xuất, export có provenance; smoke test pipeline/app, full test report, hướng dẫn cài đặt và báo cáo luận văn theo mẫu trường khi được cung cấp.

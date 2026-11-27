@@ -1,0 +1,22 @@
+seed: 2026
+point_coverage: 3.0
+safety_factor: 0.0
+quantile: 0.9
+refit_models_during_test: false
+experiments:
+  - {id: EXP01, model: official, policy: official}
+  - {id: EXP02, model: ma_26, policy: order_up_to}
+  - {id: EXP03, model: croston, policy: order_up_to}
+  - {id: EXP03B, model: sba, policy: order_up_to}
+  - {id: EXP04, model: lightgbm_raw_scale0, policy: order_up_to}
+  - {id: EXP04S, model: lightgbm_raw_scale1, policy: order_up_to}
+  - {id: EXP05, model: catboost_raw_scale0, policy: order_up_to}
+  - {id: EXP05S, model: catboost_raw_scale1, policy: order_up_to}
+  - {id: EXP05MS, model: catboost_mask_scale1, policy: order_up_to}
+  - {id: EXP06, model: lightgbm_mask_scale0, policy: order_up_to}
+  - {id: EXP06S, model: lightgbm_mask_scale1, policy: order_up_to}
+  - {id: EXP07, model: lightgbm_mask_scale0, policy: safety_stock}
+  - {id: EXP08, model: lightgbm_mask_scale0, policy: quantile}
+  - {id: EXP08N, model: lightgbm_mask_scale0, policy: quantile, flags: frozen_week0}
+  - {id: EXP10, model: lightgbm_raw_scale0, policy: projected, coverage: 1.5}
+  - {id: EXP11, model: lightgbm_raw_scale0, policy: fixed_wos, coverage: 4.0}

@@ -1,0 +1,66 @@
+# Changelog
+
+## 2026-11-27 — Phase 7
+
+- Triển khai6policyfamilies và22candidategrid, tách20tuần historicaltuning/20evaluation với common26/46week MA13warmup và frozen selections.
+- Dùng forecastOOF artifacts, native historical-onlybenchmark, pipeline-aware projection/no backlog, integer orders và giải thích từngSKU.
+- Xuất335.440states/301.896explanations, cost/service/SKU/patternmetrics và trade-offplots. Projected giảmcost0,654%so benchmark nhưng fill giảm6,0868điểm%, báo cáo trade-off trung thực.
+- Full139tests pass/0fail/0skip; targeted10tests latest pass; integrity/source/forecast/selection hashes verified. Normalize benchmark adapterdtype, giữunknownforecasts trong trace; không sửa source/raw.
+- MonteCarlooptional chưa triển khai, không claimglobaloptimum; dừng trước OfficialTest cho policy mới.
+
+## 2026-11-27 — Phase 6
+
+- Giới hạn ignoreartifacts thành/models/đểsrc/models/khôngbịẩnkhỏisourcecontrol.
+
+- Chốt inner rolling Optuna protocol,2trials/family trong initial117tuần; không dùng OfficialTest.
+- Chạy8pointvariants LightGBM/CatBoost raw/mask×scale,9directquantileestimators;751.146OOFrows/165modelbundles, đủ599SKU.
+- CatBoostmask+scaleMAE2,0189thắngnhẹSBA2,0355;LightGBMbest2,0590chưathắng. Lưu kếtquả nguyênbản, khôngtuneđểépkhớp.
+- Crossing130vectors→0sau rearrange; calibration/pinball/learningcurves/27figures/residuals/importance/nativeSHAPvàmodelmetadatađãxuất.
+- ThêmOptuna5.1.0/requirements-phase6-lock,8testsmới;129pass/0fail/0skip,3warningsAPIđượcghi. Checksumnguồnnguyênvẹn, dừngtrướcPhase7.
+
+## 2026-11-27 — Phase 5
+
+- Chốt protocol117/40trước chạy; expanding38origins chung choH1–H3, giữ Official Test ngoài selection.
+- Chạy8rawbaselines, lưu546.288OOF và metrics theohorizon/store/product/pattern/origin; pattern/MASE fit mỗi origin.
+- Historical policy cố định,26tuần MA13warmup chung/40tuầnvalidation; lưu states/cost, ghi rõ simulated initial state.
+-14tests mới và full121pass/0fail/0skip. Báo cáo thật và provenance tại results/baselines/, docs/BASELINE_REPORT.md. Dừng trước Phase6.
+
+## 2026-11-27 — Phase 4
+
+- Causal preprocessing và raw/mask/weight/historical handling; provenance raw/estimated/weights riêng, không suy true demand hoặc tự điền missing gốc.
+- Feature builder training/inference chung, origin scaling, directH1–H3 với target cutoff, cấu hình ablation và kịch bản thiếu cờ stockout mới.
+- Thêm15tests leakage/alignment/preprocessing; xuất mẫu thật599cặp cho4methods trong reports/features/ và dictionaries tiếng Việt. Sửa dtype bool để giữ unknown flags; raw/reference bất biến.
+- Chưa huấn luyện hoặc chọn phương án tốt nhất; dừng trước Phase5.
+
+## 2026-11-27 — Phase 3
+
+- EDA chỉ dùng historical Parquet đã kiểm chứng checksum: descriptive/distribution, weekly/store/product/hierarchy, top/bottom, zero/stockout/missing, trend/seasonality/ACF, gián đoạn và upper-IQR outlier flags.
+- Triển khai segmentation ADI/CV², XYZ và ABC theo sản lượng; edge cases/ties/boundaries được khai báo. API fit bắt buộc training cutoff, transform không refit; full-history labels chỉ descriptive.
+- Xuất32bảng/16hìnhPNG+SVG, report tiếng Việt có nhận xét/hàm ý theo nhóm, catalog và manifest. Không impute, xóa outlier, hoặc dùng test/benchmark làm đầu vào EDA.
+- Hai notebook chạy15code cells; thêm22tests, toàn bộ92tests pass/0fail/0skip. Bổ sung per-series trend, sửa khai báo logger và table spacing; không sửa dữ liệu.
+- Cập nhật status/plan/acceptance/sources. Dừng trước Phase4; chưa chọn mô hình hoặc tối ưu policy.
+
+## 2026-11-27 — Phase 2
+
+- Phân tích toàn bộ hàm simulator/benchmark/replay; xác minh quy ước tuần, lead time và phạm vi setup/score.
+- Chạy original benchmark và official scorer trên bản copy tạm, giữ source/data bất biến: setup913,8, score4.334,0, total5.247,8 EUR, đúng README.
+- Tạo simulator độc lập với absolute-week pipeline, config cost/lead time/review, no backlog và policy context as-of; thêm official adapter và submission exporter.
+- Full parity 47.920 ô trạng thái, 0 mismatch; weekly max difference1,14e−13 EUR với tolerance1e−9. Lưu hai lần reproduction, log, sáu orders, roundtrip submission và own/official states riêng reports/benchmark/.
+- Thêm bốn file test và ví dụ nhiều tuần tính tay; toàn bộ70tests pass/0fail/0skip. Đổi deprecated dayofweek sang day_of_week ở code riêng, manifest pointer tương đối; chạy lại để nghiệm thu, không đổi benchmark/policy.
+- Cập nhật tài liệu/trạng thái/nghiệm thu. Không tối ưu trên Official Test, không huấn luyện, không chuyển Phase3.
+
+## 2026-11-27 — Phase 1
+
+- Triển khai config/loader/audit và CLI portable, validation nullable, khóa/calendar/domain/schema; tách historical và opt-in official test.
+- Xuất 94.043 quan sát long lịch sử giữ đủ 599 cặp; không impute, sửa raw hay loại outlier. So khớp snapshot và thứ tự template, kiểm tra hierarchy.
+- Tạo dictionary, quality report, kế hoạch Phase 1, notebook có outputs và script thực thi bằng kernelspec tạm.
+- Audit: 11/11 checks đạt. Pytest: 31 pass/0 fail/0 skip; notebook 5 code cells chạy thành công. Hash reference khớp Phase 0 và bất biến qua chạy.
+- Ghi nhận zero sales khác missing/stockout, số stockout lịch sử khác số làm tròn trong winner report, và giới hạn ngữ nghĩa Initial State/cờ mới.
+- Sửa lỗi phát triển st_size() và kỳ vọng nhầm số cột trong test; không thay dữ liệu hoặc lock. Dừng trước Phase 2.
+
+## 2026-11-27 — Phase 0
+
+- Kiểm kê reference, schema/header/khóa CSV và SHA-256; kiểm tra Python, venv, Git, pip check, imports và lock.
+- Đọc README/ba script và mở nguồn SupChains/arXiv; ghi rõ mức kiểm chứng và tài liệu thiếu.
+- Tạo AGENTS.md, PROJECT_STATUS.md, .gitignore, tài liệu kế hoạch/nghiên cứu/nghiệm thu/nguồn/báo cáo, script audit và JSON bằng chứng.
+- Sửa kỳ vọng số tệp audit từ17 thành18 theo kiểm kê thực tế. Không sửa reference, không thay dependencies, không thực thi benchmark/test chính thức.

@@ -1,0 +1,146 @@
+# Trạng thái dự án VN2
+
+Cập nhật: 27/11/2026, Asia/Saigon.
+
+Phase 0–7 hoàn thành trong phạm vi chính sách cơ bản; dừng trước Official Test. Đã tối ưu finite policy grid trên historical validation, chưa chạy policy vừa chọn trên test hoặc xây dashboard. Official Test không dùng chọn preprocessing, feature, mô hình hay policy.
+
+## Kết quả Phase 7
+
+- Chốt PHASE7_PROTOCOL và policy YAML trước chạy:22candidates/6families,20tuần tuning10/07–20/11/2023,20tuần evaluation27/11/2023–08/04/2024. Mỗi đoạn18decisions và2tailweeks nhận hàng; không fill OOF thiếu bằng future actual.
+- Dùng OOF LightGBMraw/no-scale và quantile artifacts Phase6 đã hash. Forecast family cố định, không chọn lại bằng policy cost. Official Benchmark dùng hàm source nguyên bản trên past history/flags; không load/replay OfficialTest. Adapter normalize dtype để tương thích nullable data; source không đổi.
+- Common initial snapshots từMA13 warmup26/46tuần chung, reset state trước evaluation cho tất cảpolicy; cùng599SKU, demand, leadtime2/review1/cost0,2/1/lostsales, không backorder. Policy evaluation là có điều kiện vì các tuần này đã xuất hiện trong EDA/ML, không gọi finaltest độc lập.
+- Grid winners:WOS4;order-up-to3;safetyk0;projectedcoverage1,5/k0;quantileq0,9;benchmarkcoverage4. Selection JSON được lưu/hash trước evaluation, không đổi sau evaluation.
+- Evaluation cost:Projected18.501,2EUR,Official18.623,0,order-up-to/safety18.571,2,quantile20.025,0,WOS21.201,6. Projected giảm0,654%cost nhưng fill78,83%so84,92%, giảm6,0868điểm%; không thắng toàn diện. Không gọi finite-grid winner là global optimum.
+- Tạo src/policies/, optimization.py, order_explanation.py, YAML/scripts/tests; xuất335.440state rows/301.896decision explanations, SKU/patternmetrics, commonstate CSVs, trade-offPNG/SVG, manifests. Docs/INVENTORY_OPTIMIZATION.md giải thích công thức, lost-salesprojection, sourcebenchmark và ví dụ thực.
+- Full139tests pass/0fail/0skip,3warnings legacy Phase6. Targeted10tests sau sửa traceNA cũng pass. Verify source/forecast/protocol hashes, shared demand/initial effects, conservation, trace Orders, receipt alignment và groupedcosts đã đạt. Không sửa dữ liệu gốc hay tham số sau evaluation.
+- MonteCarlo tùy chọn chưa triển khai: cần protocol joint scenarios/residual availability và convergence riêng, không giả 3marginalquantiles xác định jointdistribution. Chưa có kết quả MC/globaloptimum.
+
+### Giới hạn và điểm dừng Phase 7
+
+Historical sales có censoring; cost dựa simulated state và finite horizon, không business truth hoặc official score. Official dùng forecast khác nên cost chênh không phải pure policy effect. Pattern service trade-offs đã ghi, không tune perSKU trên evaluation. Không có policy mới nào được chấm Official Test ở phase này; dừng chờ yêu cầu tiếp theo.
+
+## Kết quả Phase 6
+
+- Đọc protocol/features/baselines; khóa docs/PHASE6_PROTOCOL.md và configs/models/experiment.yaml trước chạy. Inner tuning2origins trong117tuần đầu,2trialsOptuna/family, seed2026/2threads/max80trees/earlystop10. Không tune trên40tuầnouterOOFhoặcOfficialTest.
+- Triển khai forecasting/schema, modelsLightGBM/CatBoost/quantile, temporal model_training, registry và native SHAP. DirectH1–H3global, raw/mask×scalingon/offcho2families; quantile0,1/0,5/0,9raw/no-scale.
+- Cachedvectorizedfeatures được testkhớpPhase4/futureperturbation. Trainorigins sampling4tuần, refit mỗi12OOForigins để giảm compute; đây là giới hạn so với baselineweeklyrefit. Categoricalvocab chỉtrain, numericmissingnative, target≤fitcutoff.
+- Xuất751.146OOFrows, đủ599SKU×38origins×H1–H3/mỗi variant; không bỏSKUkhó.165bundlesgồm33finalmodels và132blockmodels. Finalfit lịch sử157tuần saukhóaparams, chưa predictOfficialTest.
+- CatBoostmask+scaleMAE2,0189soSBA2,0355(cải thiệnpooled0,8127%); LightGBMraw+scale2,0590chưavượtSBA. H3CatBoostvẫnthuaSBA; SeasonalNaiveRMSE6,7989vẫnthấpnhất. Không khẳng định thắngmọimetric hoặc inventorycost.
+- Quantilecrossing130/68.286vectors trước sửa,0sau rearrange. Pinball/coverage raw/corrected theoq/h đã xuất. Coverageq0,1≈36,8–37,9%chịu ảnh hưởng salesdiscrete/zero; chưa calibratedguarantee.
+- Export27figures, importance/SHAPnativeH1trên256rows/variant, learningcurves, residual/worstcases/patternmetrics. SHAPadditivitypass, khôngcausal, khôngtune lại theoexplanations.
+- Full129testspass/0fail/0skip,3deprecationwarnings. Source/rawhashkhớpPhase1, integrityOOF/cutoff/quantile/modelmetadata/artifactshashespass. ThêmOptuna5.1.0vàdependencies, pin requirements-phase6-lock.txt, giữlockgốc; khôngcầnshappackage.
+- Kết quả results/forecasting/, modelmodels/phase6/, docs/MODEL_CARDS.mdvàML_RESULTS.md; scripts train/evaluate/verify; tests forecasting/inference. DừngPhase7chờyêucầu.
+
+### Giới hạn Phase 6
+
+Pilot2trials/family, mộtseed, tốiđa80trees, trainorigins thưa/refit12tuần, masking lọc nhãnNAtrongtrain nhưng evaluationđủSKU. Không chứng minh optimum/significance/costimprovement; khôngkhẳngđịnhimputationphục hồi cầu thật. WarningsAPIđãghi, hiệnpinnedversionschạyđược; nângversioncầnđổicategoricalunknown/eval_setAPI. Mọi kết quảthua baseline được giữnguyên, khôngpost-hoctuneđểépvượt.
+
+## Kết quả Phase 5
+
+- Chốt docs/EXPERIMENT_PROTOCOL.md trước chạy, giữ117tuần initial train và40tuần validation;38balanced origins cho H1–H3, tất cả models cùng origin/target. Initial cutoff03/07/2023, validation10/07/2023–08/04/2024. Không đọc Official Test để chọn tham số.
+- Tạo baselines/backtesting/metrics, YAMLconfig, run_baselines.py và3filetests. Chạy8ứng viên thật: Naive, MA4/13/26, Seasonal Naive52, Croston0,1, SBA0,1, ETS(A,N,N)alpha0,1cố định (SES; không fit seasonal ETS/MLE, không thêm statsmodels).
+- Lưu546.288OOF,68.286/model; metrics overall/horizon/store/product/pattern/origin. Pattern và MASE denominator fit trong từng origin. Không có series-origin all-zero trong38folds thật; synthetic zero-case đã test. Tất cả forecast không âm.
+- SBA MAE tốt nhất2,0355/WAPE61,49%; Seasonal Naive RMSE tốt nhất6,7989; Croston cost thấp nhất34.119,8EUR với policy order-up-to3tuần cố định. Đây là mô tả validation, không phải final-test winner. Thứ hạng accuracy và cost khác nhau.
+- Inventory dùng26tuần MA13warmup chung từzero state, cùng simulated state trước40tuần validation. Không phải lịch sử inventory thật hoặc official score; raw sales là demand mô phỏng. CSV có holding/shortage/fill/terminal pipeline; paths từngSKU/tuần có phasewarmup/validation.
+-14testmới; toàn bộ121pass/0fail/0skip. Kết quả results/baselines/, XML reports/baselines_pytest.xml, diễn giải docs/BASELINE_REPORT.md. Hash protocol/config/input/code lưu trong manifest; dữ liệu nguồn bất biến.
+
+### Giới hạn và bước tiếp theo Phase 5
+
+Không tune alpha/windows/coverage bằng Official Test; không có kiểm định significance trên errors chồng lấn. Forecast target là observed sales có thể censored, chưa so4stockout methods. ETS chỉ fixed-level additive/no-trend/no-season; chưa fit lựa chọn cấu trúc. Historical cost dùng giả định common warm-up và không terminal salvage. Không khẳng định baseline tốt nhất theoMAE là policy tốt nhất. Phase6chỉ bắt đầu khi được yêu cầu.
+
+## Kết quả Phase 4
+
+- Tạo preprocessing, stockout_handler, features, targets, feature_pipeline và configs/features.yaml; giữ raw sales, nullable flags, missing và suspected censoring riêng. Không coi mọi zero là hết hàng hoặc nhu cầu thật bằng0.
+- Bốn phương án raw/mask/weight/historical độc lập cho ablation. Historical chỉ dùng raw ở tuần có True trong13tuần trước, không dùng cùng tuần hay proxy làm donor. Không có donor thì giữ NA, không khẳng định phục hồi true demand.
+- Feature theo từng origin: lags1/2/3/4/8/13/26/52, rolling4/13/26, trend, intermittency/zero/stockout/missing, hierarchy và target calendar. Scale mean trailing53tuần/min1 tại origin, có thể tắt. Training dùng cùng inference builder.
+- Direct H1–H3: origin t là tuần sales mới nhất biết; target_week=t+h. Target training không vượt cutoff; observed/proxy/scaled target và weight chỉ xuất trong training, không có trong inference input. Cờ mới không có được che thành unknown bằng flags_available_through, không suy từ state mô phỏng.
+- Chạy thực tế trên599cặp lịch sử, hai origin11/03 và18/03/2024, cutoff08/04/2024. Mỗi phương án xuất3.594training rows và1.797inference rows,48cột input. Đây là smoke pipeline, không phải thử accuracy/model.
+- Raw/weight giữ effective không thiếu; mask tạo10.517NA; historical ước lượng3.730quan sát,6.787vẫnNA vì thiếu donor đủ điều kiện. Giữ nguyên raw và dữ liệu gốc. Chi tiết reports/features/summary.json, tám Parquet và log.
+- Thêm15tests: expected tính tay, future perturbation cả4methods (preprocess/scaling/prediction inputs/training cutoff), thiếu cờ mới, train/inference equality, lag/scale/horizon/missing/no donor. Full suite107pass/0fail/0skip; XML và VALIDATION.md tại reports/features/. Hash source/input/artifacts đã kiểm chứng sau chạy.
+- Tạo docs/PHASE4_PLAN.md, FEATURE_DICTIONARY.md, STOCKOUT_METHODOLOGY.md; cập nhật AGENTS/changelog. Không dùng nhãn EDA toàn kỳ làm feature, không đọc official test để chạy smoke. Pipeline reference implementation thiên về tính rõ ràng, chưa tối ưu runtime batch.
+
+### Giới hạn Phase 4
+
+Chưa chứng minh imputation/scaling/stockout features cải thiện accuracy hoặc inventory cost. Feature NA vẫn giữ nguyên; model cần lọc target NA và fit numeric imputer/encoder chỉ trên train nếu cần. Hierarchy coi tĩnh theo nguồn cung cấp. Không có reporting-delay theo từng row ngoài availability cutoff chung. Lỗi pandas bool không chứa NA ở lần test đầu đã sửa bằng normalize qua object rồi nullableboolean; không đổi nguồn. Phase5chỉ bắt đầu khi người dùng yêu cầu.
+
+## Kết quả Phase 3
+
+- Input historical_long.parquet khớp hash manifest Data Audit; 94.043 quan sát, 599 cặp thực tế, 157 tuần từ12/04/2021 đến08/04/2024. Không nạp test/benchmark làm dữ liệu EDA. Reference và historical processed đầu vào bất biến qua chạy.
+- Tổng sales276.648đơn vị, mean2,9417/sample std10,4271/median1/P99=43/max494. Top Store61/Product124=15.518đơn vị; bottom Store61/Product230=50. Các bảng có toàn bộ67stores/297products và hierarchy đã được audit, kèm exposure/series counts.
+- Zero40.614(43,1866%), False10.517(11,1832%), zero khi True30.097; missing0. Không impute hoặc tự suy ra lost demand; không dùng contemporaneous flags như feature dự báo.
+- Demand segmentation mô tả: Smooth52, Erratic36, Intermittent318, Lumpy193. ADI=T/Npositive, CV²sample của sales dương, ngưỡng1,32/0,49; không bỏ các tuần0ở đầu/cuối. XYZ dùng CVsample toàn sales: X15/Y85/Z499 với ngưỡng0,5/1,0.
+- ABC theo sản lượng: A203chuỗi/80,0523%, B255/15,0260%, C141/4,9218%; không có giá để gọi là ABC giá trị. Ties giữ cùng nhóm, crossing item giữ trong nhóm đang đi qua threshold.
+- Trend tổng OLS slope4,7044đơn vị/tuần mỗi bước tuần; mean26tuần đầu1201,00/cuối2044,77, không gọi là tăng trưởng đã điều chỉnh mùa. ACF tổng lag1=0,5173/lag52=0,4628; medianseriesACF52≈0,0693. Không suy mùa vụ tổng thành pattern của mọi SKU.
+- Upper Tukey IQR flags4.649ô(4,94%), có4seriesIQR=0; giữ nguyên toàn bộ. Max zero-run93tuần;371chuỗi có leadingzero. Không biết listing/promotion nên không tự cắt zero hoặc gán nguyên nhân outlier.
+- Tạo src/segmentation.py và src/eda.py, scripts/run_eda.py. DemandSegmenter.fit bắt buộc training_end, refit mỗi fold; transform chỉ gắn nhãn đã fit/Unseen. Nhãn toàn kỳ có scope descriptive_only_not_model_features; không phải feature modeling.
+- Xuất reports/eda/:32CSV trong tables/,16PNG+16SVG trong figures/, figure_catalog.csv, summary.json có provenance/code/artifact hashes. docs/EDA_REPORT.md tự sinh từ số liệu thật, có nhận xét/hàm ý mỗi nhóm và mỗi hình.
+- Tạo và chạy notebooks/02_eda.ipynb(10code cells),03_stockout_analysis.ipynb(5code cells); build/verify scripts dùng venv và kernelspec tạm, không thêm dependency.
+- Thêm22tests về segmentation/EDA; toàn bộ suite92pass/0fail/0skip, pytest XML reports/eda/pytest_results.xml. Có test tính tay công thức, boundaries/ties/zero/missing và perturb tương lai không đổi nhãn fit. Chi tiết reports/eda/VALIDATION.md.
+
+### Giới hạn Phase 3 và bước tiếp theo
+
+Chưa có thử nghiệm chứng minh phân nhóm cải thiện dự báo hoặc inventory cost. Tất cả thống kê toàn157tuần chỉ để báo cáo; phase modeling phải refit segmentation, scaling và các ngưỡng trong mỗi training fold. Cờ có thể sai, sales có thể bị censor; chưa biết ngày listing/giá/promotion. Chỉ khoảng3chu kỳ năm, năm biên không đủ tuần. Không có lỗi kiểm thử còn tồn tại; lỗi logger/Markdown khi phát triển đã sửa và chạy lại.
+
+Phase4Stockout Handling & Leakage-safe Feature Engineering chỉ bắt đầu khi người dùng yêu cầu. Không áp nhãn toàn kỳ/IQR fence/seasonal index descriptive trực tiếp vào backtest, không dùng chi tiết benchmark test để chọn tham số.
+
+## Kết quả Phase 2
+
+- Đã phân tích từng hàm README/official simulator/benchmark/replay trong docs/INVENTORY_SIMULATION.md, xác minh timing đầu k→đầu k+2, context cuối k−1, lost sales không backorder, nhận hàng và bảo toàn tồn kho.
+- Chạy original README entry point trong bản copy tạm byte-identical; không sửa benchmark MOVING_AVERAGE=13/COVERAGE=4. Setup Week1–2=913,8 EUR; score Week3–8=4.334,0 EUR; tổng8tuần=5.247,8 EUR. Khớp công bố, không có mismatch cần sửa dữ liệu/benchmark.
+- Run nghiệm thu: reports/benchmark/20261127T181041_a938554a/. Lần trước 20261127T180745_14739843/ giữ nguyên; chạy lại sau cải thiện API pandas/manifest portability, không thay logic hoặc tham số policy. latest_reproduction.json trỏ đến run nghiệm thu bằng đường dẫn tương đối.
+- Simulator riêng: src/inventory_state.py (absolute arrival pipeline), inventory_engine.py (config/step/run/replay), inventory_policy.py (as-of context/Protocol). Cost, lead time, review period, horizon và scoring window có cấu hình; các cấu hình khác default mang nhãn what-if.
+- Adapter riêng opt-in, scoped import và subprocess trên bản copy; không ghi source/reference. Exporter reindex theo đúng khóa/template, từ chối missing/duplicate/âm/noninteger/nonfinite, mặc định không ghi đè; sáu CSV roundtrip qua official validator và scorer CLI thành công.
+- Parity cùng sáu đơn original CLI, cùng initial/demand: 599×8×10=47.920 ô, 0 mismatch, max cell diff=0; weekly max diff≈1,14e−13 EUR, dưới abs tolerance1e−9/rtol0. So raw setup/score trước rounding; quantity so chính xác. Hai bộ đơn định trước zero/fixed7 cũng qua parity, không dùng so chi phí để tối ưu.
+- Toàn bộ pytest Phase1+2: 70 pass/0fail/0skip, không warning ở lần cuối; XML reports/benchmark/pytest_results.xml. Ví dụ tính tay một SKU sáu tuần: total9,4/setup4,2/score5,2; kiểm tra thêm lead time0/1/2/3, review2, no backlog, pipeline, conservation, zero demand/inventory và policy copies/as-of.
+- Bàn giao đầy đủ hai script reproduce/verify, bốn file tests mới, docs/PHASE2_PLAN.md, docs/INVENTORY_SIMULATION.md và reports/benchmark/BENCHMARK_REPORT.md; cập nhật acceptance/changelog/sources. Không thay requirements-lock.txt hoặc dependency.
+- Hash reference khớp Phase1 và bất biến qua mỗi lần chạy; chi tiết Official Test chỉ giữ reports/benchmark/, không đi vào historical processed hoặc selection pipeline.
+
+### Giới hạn và bước tiếp theo tại cuối Phase 2 (lưu trữ)
+
+Không có lỗi test còn tồn tại. Cảnh báo pandas dayofweek ở lần đầu đã sửa trong code riêng sang day_of_week; không chỉnh official source. Cô lập là bản copy tạm/subprocess với cùng venv, không phải container bảo mật/dependency environment mới. Adapter scoped imports không thiết kế cho nhiều thread dùng đồng thời. Chưa xác thực archive upstream hay mô phỏng các ràng buộc ngoài VN2.
+
+Chỉ bắt đầu Phase3EDA/demand segmentation khi người dùng yêu cầu. Không dùng chi tiết Official Test trong reports/benchmark/ để chọn feature, model, coverage hoặc safety factor. Đã quan sát kết quả benchmark cố định; không được mô tả các quyết định dựa trên test sau này như một final test độc lập.
+
+## Kết quả Phase 1
+
+- Đọc lại quy tắc, toàn bộ README/ba script và text 13 trang PDF tham khảo. Nguồn nguyên bản không thay đổi; hash khớp Phase 0 và trước/sau audit.
+- Tạo src/config.py, src/data_loader.py, src/data_audit.py, scripts/run_data_audit.py; cấu hình đường dẫn portable qua DataConfig, CLI và VN2_DATA_DIR. Có pyproject.toml cấu hình pytest.
+- Tạo và chạy notebooks/01_data_audit.ipynb (5 code cells); script verify_phase1_notebook.py dùng Python venv và kernelspec tạm, không cài kernel cố định.
+- Kiểm tra đủ 13 CSV: 599 khóa duy nhất/file, 67 cửa hàng, 297 sản phẩm; cùng thứ tự template, không missing/duplicate/âm/nonfinite/số đơn vị không nguyên/cờ sai. Lịch thứ Hai liên tục, snapshot chồng lấn không khác biệt, hierarchy không xung đột ở 10 quan hệ.
+- Historical 157 tuần (12/04/2021–08/04/2024), 94.043 quan sát. 40.614 sales=0 (43,1866%); 10.517 In Stock=False (11,1832%); 30.097 sales=0 nhưng In Stock=True. Không có missing sales/flags. Không suy luận cầu mất từ những cờ này.
+- Wide→long giữ đủ 599 cặp, không sinh tích Descartes. Join Store/Product/date và Master bằng Store/Product có kiểm tra cardinality/coverage. Xuất data/processed/historical_long.csv và .parquet (94.043×15); không sửa giá trị, impute hay loại outlier.
+- Tách historical/test trong API. Mặc định chặn test; lịch sử không đọc Sales Week 1–8, không trả cờ tương lai hoặc Initial State tại cutoff trước Week 0. Audit test chỉ schema/domain/missing/khóa/lịch và equality, không thống kê nhu cầu test.
+- Báo cáo reports/data_audit/ gồm inventory/schema/checksum, key/snapshot/hierarchy consistency, quality theo series và bảng chéo zero–stockout, summary có provenance, pytest_results.xml.
+- 11/11 audit checks đạt. Pytest thực tế: 31 pass, 0 fail, 0 skip; notebook 5/5 code cells chạy thành công. Không có kết quả benchmark hoặc ML.
+- Chi tiết: docs/PHASE1_PLAN.md, docs/DATA_DICTIONARY.md, docs/DATA_QUALITY_REPORT.md. requirements-lock.txt và dependency venv giữ nguyên; pypdf chỉ cài riêng ở thư mục tạm để đọc PDF.
+
+### Những điểm cần xác minh tiếp
+
+- Winner report ghi stockout khoảng 10,6%; trên 157 tuần lịch sử cục bộ là 11,1832%. Chưa biết phạm vi/mẫu số của số công bố; không dùng test để tìm cách khớp.
+- Winner report mô tả chỉ có sales mới ở các vòng, trong khi runner hiện có cấp cờ quá khứ tương ứng. Theo runner chính thức khi tái lập; nếu thử không có cờ mới phải ghi riêng kịch bản.
+- Initial State có các trường giao dịch bằng 0 và End Inventory dương: giữ nguyên vì đây là khởi tạo, không phải tuần lịch sử đã vận hành. Không dùng snapshot này làm lịch sử tồn kho doanh nghiệp.
+- Chưa có mẫu trường, xác thực archive/commit upstream, kiểm chứng cờ với nhà bán lẻ; Master không có ngày hiệu lực. Git vẫn chưa có commit.
+- Lỗi phát triển đã sửa: st_size là thuộc tính; tổng số mô tả cột đúng 1.657. Không còn lỗi kiểm thử. Cảnh báo thư viện notebook trên Windows không làm lỗi cell.
+
+### Bước tiếp theo tại cuối Phase 1 (lưu trữ)
+
+Chỉ khi người dùng yêu cầu: Phase 2 tái lập benchmark cố định trong quy trình cô lập và simulator parity từng SKU/tuần. Chưa được phép tinh chỉnh policy từ Official Test.
+
+## Lưu trữ hiện trạng Phase 0
+
+- Workspace ban đầu: .git/, .venv/, reference/, AGENTS.md rỗng, requirements-lock.txt. Không có source nghiệp vụ, dashboard, tests hay kết quả thực nghiệm.
+- Git 2.56.1.windows.1; nhánh master chưa có commit; tệp ban đầu đều untracked. Không commit/push trong Phase 0.
+- Python mặc định 3.15.1; .venv Python3.11.9. Dùng đường dẫn tường minh tới venv.
+- pip check thành công; import numpy/pandas/LightGBM/CatBoost/sklearn/Streamlit/pytest/plotly thành công; lock không có sai khác.
+- 18 tệp reference: 13 CSV, README, 3 Python, PDF. university/ rỗng. Cả 13 CSV có599 hàng và599 khóa duy nhất,67 stores,297 products, cùng thứ tự khóa. Week0 sales159 cột; In Stock167; Master8; Initial State12; template3 (`Store,Product,0`).
+- Schema chi tiết, kích thước, encoding UTF-8 tương thích, checksum và phiên bản môi trường: reports/phase0_audit.json.
+
+## Mức sẵn sàng tại cuối Phase 0 (lưu trữ)
+
+Đủ đầu vào và môi trường để bắt đầu Phase 1. Chưa đủ bằng chứng để tuyên bố dữ liệu sạch, simulator tương đương hay mô hình hiệu quả. Nguồn cục bộ khớp mô tả quy tắc nhưng chưa có hash upstream/commit để xác thực nguồn gốc. Cờ In Stock có tuần tương lai, phải cắt theo cutoff. Chưa có mẫu luận văn trường và chưa đọc toàn văn PDF.
+
+## Bàn giao và xác minh Phase 0 (lưu trữ)
+
+Đã tạo quy tắc AGENTS, kế hoạch, research design, acceptance criteria, sources, báo cáo Phase0, script audit, gitignore và changelog. Kiểm tra cấu trúc cuối:7 đạt/0 không đạt; đây là audit checks, không phải unit tests. Unit tests:0 chạy,0 fail,0 skip vì chưa có source nghiệp vụ. Lần đầu check đếm reference kỳ vọng17 thay vì18 bị fail; đã sửa kỳ vọng theo kiểm kê13CSV+3scripts+README+PDF và chạy lại.
+
+Chi tiết12 mục báo cáo: docs/PHASE0_REPORT.md. Bước tiếp theo chỉ khi được yêu cầu: Phase1 loader và data quality, giữ nguyên dữ liệu gốc.

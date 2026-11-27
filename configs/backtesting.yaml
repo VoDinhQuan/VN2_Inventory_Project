@@ -1,0 +1,7 @@
+initial_training: 117
+validation_weeks: 40
+horizons: [1, 2, 3]
+moving_average_windows: [4, 13, 26]
+season_length: 52
+alpha: 0.1
+warmup_weeks: 26

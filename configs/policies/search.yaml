@@ -1,0 +1,10 @@
+point_model: lightgbm_raw_scale0
+coverage_wos: [2.0, 3.0, 4.0]
+coverage_order_up_to: [2.0, 2.5, 3.0]
+safety_factors: [0.0, 0.5, 1.0]
+projected_coverage: [1.0, 1.5, 2.0]
+quantiles: [0.1, 0.5, 0.9]
+tune_indices: [117, 136]
+evaluation_indices: [137, 156]
+warmup_start_index: 91
+seed: 2026

@@ -1,0 +1,10 @@
+# Fixed ablation defaults, not selected using Official Test.
+method: raw  # raw | mask | weight | historical
+imputation_window: 13
+stockout_weight: 0.25
+lags: [1, 2, 3, 4, 8, 13, 26, 52]
+rolling_windows: [4, 13, 26]
+stockout_features: true
+scaling: true
+scale_window: 53
+hierarchy: true

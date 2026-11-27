@@ -1,0 +1,14 @@
+seed: 2026
+threads: 2
+trials_per_family: 2
+study_timeout_seconds: 180
+max_trees: 80
+early_stopping_rounds: 10
+training_origin_step: 4
+first_training_origin_index: 52
+tuning_origin_indices: [100, 108]
+oof_origin_indices: [116, 153]
+refit_every: 12
+methods: [raw, mask]
+scaling: [false, true]
+quantiles: [0.1, 0.5, 0.9]

@@ -1,0 +1,21 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.log
+data/interim/
+data/processed/
+/models/
+results/
+Orders - */
+# Raw/reference are intentionally visible to Git. Review redistribution rights before publishing.

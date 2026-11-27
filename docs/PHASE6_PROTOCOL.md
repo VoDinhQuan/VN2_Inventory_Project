@@ -1,0 +1,11 @@
+# Phase 6 — protocol chốt trước chạy
+
+Giữ split117/40 và38OOForigins chung Phase5, đủ599SKU/H1–H3. Không nạp Official Test. Optuna chọn tham số chỉ trên hai rolling origins index100/108 (zero-based) **trong117tuần đầu**, không trên40tuần OOF;2trials/family, timeout180s/study, seed2026,2threads, tối đa80trees, earlystop10. Ngân sách nhỏ để kiểm chứng pipeline, không tuyên bố search hội tụ. Family LightGBM và CatBoost có study riêng, mỗi objective trung bình MAE đơn vị gốc trên2origins×3horizons, raw/no-scale cố định. Tuning được reuse qua ablations để kiểm soát số fits, không phải optimum riêng từng phương án.
+
+Direct3estimators, global599chuỗi. So2×2raw/mask và no-scale/scale cho mỗi family. Mask chỉ target/input suspected censoring, đánh giá observed sales cho tất cảSKU, kể cả masked targets ở evaluation. Không drop SKU. Training samples dùng origins index52,56,… với target≤cutoff, để giảm compute; tất cảSKU ở mỗi origin. OOF vẫn đủ38origins tuần liên tiếp. Cache vector hóa phải khớp Phase4input trên tuần đầy đủ; per-origin scaling/mask/rolling causal.
+
+Mô hình refit mỗi12OOForigins (116/128/140/152), cập nhật feature hàng tuần. Đây là thay đổi compute schedule so với baseline refit mỗi tuần; report rõ, không gọi hai cadence giống nhau. Mỗi fit dùng temporal inner holdout8target-weeks cuối trong traincutoff để chọn bestiteration, sau đó refit trên toàn train≤cutoff với số cây đó. Earlystop không nhìn outer target. Categorical vocab/imputer không fit từ outer dữ liệu; numericNaN giữ native. Không đưa metadata date/labels/weights vào X.
+
+LightGBM quantile q0,1/0,5/0,9 dùng raw/no-scale, paramsLightGBMđã chọn, directH1–H3 và cùng lịch refit. Lưu raw quantiles; ghi crossing trước sửa; rearrange sort tăng theoq tại mỗi cặp origin/SKU/horizon, clip≥0, report pinball/coverage cả raw và corrected. Coverage mean(y≤qhat) không phải kiểm định calibration; sales discrete có ties nên không kỳ vọng coverage bằngqchính xác.
+
+Lưu blockmodels+finalmodels fit sau khi khóa params trên lịch sử157tuần (không predict test), metadata/config/study trial log, OOF, metrics/residuals/worst cases/pattern, plots và importance/SHAPnative. SHAP trên tối đa256rows của modelblockcuối/H1, cùng samplecho cả ablations; mô tả signed contributions trong scale của model, không causal. Không dùng explainability để chọn lại feature ở phase này.
