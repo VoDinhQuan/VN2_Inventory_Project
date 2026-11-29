@@ -1,0 +1,578 @@
+{
+  "hist.observations": {
+    "value": 94043,
+    "rendered": "94.043",
+    "source": "reports/eda/summary.json",
+    "sha256": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa",
+    "selector": "observations",
+    "percentage": false
+  },
+  "hist.sales": {
+    "value": 276648,
+    "rendered": "276.648",
+    "source": "reports/eda/summary.json",
+    "sha256": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa",
+    "selector": "total_sales",
+    "percentage": false
+  },
+  "hist.zeros": {
+    "value": 40614,
+    "rendered": "40.614",
+    "source": "reports/eda/summary.json",
+    "sha256": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa",
+    "selector": "zero_sales",
+    "percentage": false
+  },
+  "hist.zero_pct": {
+    "value": 0.4318662739385175,
+    "rendered": "43,1866",
+    "source": "reports/eda/summary.json",
+    "sha256": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa",
+    "selector": "zero_ratio",
+    "percentage": true
+  },
+  "hist.false_flags": {
+    "value": 10517,
+    "rendered": "10.517",
+    "source": "reports/eda/summary.json",
+    "sha256": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa",
+    "selector": "false_flags",
+    "percentage": false
+  },
+  "hist.false_pct": {
+    "value": 0.11183182161351722,
+    "rendered": "11,1832",
+    "source": "reports/eda/summary.json",
+    "sha256": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa",
+    "selector": "stockout_ratio",
+    "percentage": true
+  },
+  "hist.zero_true": {
+    "value": 30097,
+    "rendered": "30.097",
+    "source": "reports/eda/summary.json",
+    "sha256": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa",
+    "selector": "zero_true",
+    "percentage": false
+  },
+  "hist.missing": {
+    "value": 0,
+    "rendered": "0",
+    "source": "reports/eda/summary.json",
+    "sha256": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa",
+    "selector": "missing_cells",
+    "percentage": false
+  },
+  "hist.outliers": {
+    "value": 4649,
+    "rendered": "4.649",
+    "source": "reports/eda/summary.json",
+    "sha256": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa",
+    "selector": "upper_outliers",
+    "percentage": false
+  },
+  "hist.stores": {
+    "value": 67,
+    "rendered": "67",
+    "source": "reports/data_audit/file_inventory.csv",
+    "sha256": "90bbb0ef08bc626cf8414579215d0a512f8370715fd2e1530b21347776abce24",
+    "selector": "row0.stores",
+    "percentage": false
+  },
+  "hist.products": {
+    "value": 297,
+    "rendered": "297",
+    "source": "reports/data_audit/file_inventory.csv",
+    "sha256": "90bbb0ef08bc626cf8414579215d0a512f8370715fd2e1530b21347776abce24",
+    "selector": "row0.products",
+    "percentage": false
+  },
+  "hist.pairs": {
+    "value": 599,
+    "rendered": "599",
+    "source": "reports/data_audit/file_inventory.csv",
+    "sha256": "90bbb0ef08bc626cf8414579215d0a512f8370715fd2e1530b21347776abce24",
+    "selector": "row0.unique_pairs",
+    "percentage": false
+  },
+  "hist.weeks": {
+    "value": 157,
+    "rendered": "157",
+    "source": "reports/data_audit/file_inventory.csv",
+    "sha256": "90bbb0ef08bc626cf8414579215d0a512f8370715fd2e1530b21347776abce24",
+    "selector": "Week0Sales.weeks",
+    "percentage": false
+  },
+  "EXP01.score": {
+    "value": 4334.0,
+    "rendered": "4.334,0",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP01.score",
+    "percentage": false
+  },
+  "EXP01.setup": {
+    "value": 913.8000000000001,
+    "rendered": "913,8",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP01.setup",
+    "percentage": false
+  },
+  "EXP01.holding_cost": {
+    "value": 3256.0,
+    "rendered": "3.256,0",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP01.holding_cost",
+    "percentage": false
+  },
+  "EXP01.shortage_cost": {
+    "value": 1078.0,
+    "rendered": "1.078,0",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP01.shortage_cost",
+    "percentage": false
+  },
+  "EXP01.fill_rate": {
+    "value": 0.897489539748954,
+    "rendered": "89,7490",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP01.fill_rate",
+    "percentage": true
+  },
+  "EXP01.cost_reduction": {
+    "value": 0.0,
+    "rendered": "0,0000",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP01.cost_reduction",
+    "percentage": true
+  },
+  "EXP01.MAE": {
+    "value": 1.6540190860052866,
+    "rendered": "1,6540",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP01.MAE",
+    "percentage": false
+  },
+  "EXP01.lost_sales": {
+    "value": 1078.0,
+    "rendered": "1.078,0",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP01.lost_sales",
+    "percentage": false
+  },
+  "EXP03.score": {
+    "value": 4012.4,
+    "rendered": "4.012,4",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP03.score",
+    "percentage": false
+  },
+  "EXP03.setup": {
+    "value": 913.8000000000001,
+    "rendered": "913,8",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP03.setup",
+    "percentage": false
+  },
+  "EXP03.holding_cost": {
+    "value": 1939.4,
+    "rendered": "1.939,4",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP03.holding_cost",
+    "percentage": false
+  },
+  "EXP03.shortage_cost": {
+    "value": 2073.0,
+    "rendered": "2.073,0",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP03.shortage_cost",
+    "percentage": false
+  },
+  "EXP03.fill_rate": {
+    "value": 0.8028718143780905,
+    "rendered": "80,2872",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP03.fill_rate",
+    "percentage": true
+  },
+  "EXP03.cost_reduction": {
+    "value": 0.07420396862021228,
+    "rendered": "7,4204",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP03.cost_reduction",
+    "percentage": true
+  },
+  "EXP03.MAE": {
+    "value": 1.7323861211933713,
+    "rendered": "1,7324",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP03.MAE",
+    "percentage": false
+  },
+  "EXP03.lost_sales": {
+    "value": 2073.0,
+    "rendered": "2.073,0",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP03.lost_sales",
+    "percentage": false
+  },
+  "EXP06S.score": {
+    "value": 4065.0,
+    "rendered": "4.065,0",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP06S.score",
+    "percentage": false
+  },
+  "EXP06S.setup": {
+    "value": 913.8000000000001,
+    "rendered": "913,8",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP06S.setup",
+    "percentage": false
+  },
+  "EXP06S.holding_cost": {
+    "value": 1780.0,
+    "rendered": "1.780,0",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP06S.holding_cost",
+    "percentage": false
+  },
+  "EXP06S.shortage_cost": {
+    "value": 2285.0,
+    "rendered": "2.285,0",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP06S.shortage_cost",
+    "percentage": false
+  },
+  "EXP06S.fill_rate": {
+    "value": 0.7827120578166603,
+    "rendered": "78,2712",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP06S.fill_rate",
+    "percentage": true
+  },
+  "EXP06S.cost_reduction": {
+    "value": 0.062067374250115326,
+    "rendered": "6,2067",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP06S.cost_reduction",
+    "percentage": true
+  },
+  "EXP06S.MAE": {
+    "value": 1.741834727569647,
+    "rendered": "1,7418",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP06S.MAE",
+    "percentage": false
+  },
+  "EXP06S.lost_sales": {
+    "value": 2285.0,
+    "rendered": "2.285,0",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "experiment=EXP06S.lost_sales",
+    "percentage": false
+  },
+  "delta.fill": {
+    "value": 0.09461772537086344,
+    "rendered": "9,4618",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "EXP01.fill_rate-EXP03.fill_rate",
+    "percentage": true
+  },
+  "delta.cost": {
+    "value": 321.5999999999999,
+    "rendered": "321,6",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "selector": "EXP01.score-EXP03.score",
+    "percentage": false
+  },
+  "sba.MAE": {
+    "value": 2.035464109716914,
+    "rendered": "2,0355",
+    "source": "results/forecasting/metrics_overall.csv",
+    "sha256": "954099eb4578d202e3b3e20be0dff6ad16fcfe7ffc414236a6c52652847aa928",
+    "selector": "model=sba.MAE",
+    "percentage": false
+  },
+  "catboost_mask_scale1.MAE": {
+    "value": 2.0189220544776396,
+    "rendered": "2,0189",
+    "source": "results/forecasting/metrics_overall.csv",
+    "sha256": "954099eb4578d202e3b3e20be0dff6ad16fcfe7ffc414236a6c52652847aa928",
+    "selector": "model=catboost_mask_scale1.MAE",
+    "percentage": false
+  },
+  "qa.tests": {
+    "value": 218,
+    "rendered": "218",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/tests.xml",
+    "sha256": "50a44e695cfcd0635161999aab292e7e9677659d4bf4e3bb59ddfd070e2444e1",
+    "selector": "testsuite@tests",
+    "percentage": false
+  },
+  "qa.failures": {
+    "value": 0,
+    "rendered": "0",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/tests.xml",
+    "sha256": "50a44e695cfcd0635161999aab292e7e9677659d4bf4e3bb59ddfd070e2444e1",
+    "selector": "testsuite@failures",
+    "percentage": false
+  },
+  "qa.errors": {
+    "value": 0,
+    "rendered": "0",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/tests.xml",
+    "sha256": "50a44e695cfcd0635161999aab292e7e9677659d4bf4e3bb59ddfd070e2444e1",
+    "selector": "testsuite@errors",
+    "percentage": false
+  },
+  "qa.skipped": {
+    "value": 0,
+    "rendered": "0",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/tests.xml",
+    "sha256": "50a44e695cfcd0635161999aab292e7e9677659d4bf4e3bb59ddfd070e2444e1",
+    "selector": "testsuite@skipped",
+    "percentage": false
+  },
+  "qa.smoke": {
+    "value": 28,
+    "rendered": "28",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/agent_smoke.json",
+    "sha256": "9ca1db38de29e598e79dbb796d7155df2fee41188e20e3670c45e5a5775adead",
+    "selector": "checks_count",
+    "percentage": false
+  },
+  "repro.seconds": {
+    "value": 583.0141576999958,
+    "rendered": "583,01",
+    "source": "reports/qa/isolated_reproduction.json",
+    "sha256": "b38add71e706a7e3080cb904156f35393a1f8aac057cef7c738753ce72c40713",
+    "selector": "seconds",
+    "percentage": false
+  },
+  "repro.baselines.rows": {
+    "value": 546288,
+    "rendered": "546.288",
+    "source": "reports/qa/isolated_reproduction.json",
+    "sha256": "b38add71e706a7e3080cb904156f35393a1f8aac057cef7c738753ce72c40713",
+    "selector": "comparisons.baselines.rows",
+    "percentage": false
+  },
+  "repro.baselines.max_prediction_absolute_difference": {
+    "value": 0.0,
+    "rendered": "0",
+    "source": "reports/qa/isolated_reproduction.json",
+    "sha256": "b38add71e706a7e3080cb904156f35393a1f8aac057cef7c738753ce72c40713",
+    "selector": "comparisons.baselines.max_prediction_absolute_difference",
+    "percentage": false
+  },
+  "repro.forecasting.rows": {
+    "value": 751146,
+    "rendered": "751.146",
+    "source": "reports/qa/isolated_reproduction.json",
+    "sha256": "b38add71e706a7e3080cb904156f35393a1f8aac057cef7c738753ce72c40713",
+    "selector": "comparisons.forecasting.rows",
+    "percentage": false
+  },
+  "repro.forecasting.max_prediction_absolute_difference": {
+    "value": 0.0,
+    "rendered": "0",
+    "source": "reports/qa/isolated_reproduction.json",
+    "sha256": "b38add71e706a7e3080cb904156f35393a1f8aac057cef7c738753ce72c40713",
+    "selector": "comparisons.forecasting.max_prediction_absolute_difference",
+    "percentage": false
+  },
+  "db.Artifacts": {
+    "value": 372,
+    "rendered": "372",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.Artifacts",
+    "percentage": false
+  },
+  "db.ExperimentMetrics": {
+    "value": 818,
+    "rendered": "818",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.ExperimentMetrics",
+    "percentage": false
+  },
+  "db.Forecasts": {
+    "value": 1502292,
+    "rendered": "1.502.292",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.Forecasts",
+    "percentage": false
+  },
+  "db.ImportBatches": {
+    "value": 1,
+    "rendered": "1",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.ImportBatches",
+    "percentage": false
+  },
+  "db.InventoryPipeline": {
+    "value": 153344,
+    "rendered": "153.344",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.InventoryPipeline",
+    "percentage": false
+  },
+  "db.InventoryPolicies": {
+    "value": 7,
+    "rendered": "7",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.InventoryPolicies",
+    "percentage": false
+  },
+  "db.InventoryStates": {
+    "value": 76672,
+    "rendered": "76.672",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.InventoryStates",
+    "percentage": false
+  },
+  "db.ModelArtifacts": {
+    "value": 165,
+    "rendered": "165",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.ModelArtifacts",
+    "percentage": false
+  },
+  "db.Models": {
+    "value": 29,
+    "rendered": "29",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.Models",
+    "percentage": false
+  },
+  "db.Products": {
+    "value": 297,
+    "rendered": "297",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.Products",
+    "percentage": false
+  },
+  "db.PurchaseOrders": {
+    "value": 57504,
+    "rendered": "57.504",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.PurchaseOrders",
+    "percentage": false
+  },
+  "db.RawInitialStates": {
+    "value": 599,
+    "rendered": "599",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.RawInitialStates",
+    "percentage": false
+  },
+  "db.RunArtifacts": {
+    "value": 6580,
+    "rendered": "6.580",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.RunArtifacts",
+    "percentage": false
+  },
+  "db.RunModels": {
+    "value": 36,
+    "rendered": "36",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.RunModels",
+    "percentage": false
+  },
+  "db.SimulationResults": {
+    "value": 76672,
+    "rendered": "76.672",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.SimulationResults",
+    "percentage": false
+  },
+  "db.SimulationRuns": {
+    "value": 35,
+    "rendered": "35",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.SimulationRuns",
+    "percentage": false
+  },
+  "db.StockAvailability": {
+    "value": 98835,
+    "rendered": "98.835",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.StockAvailability",
+    "percentage": false
+  },
+  "db.StoreProducts": {
+    "value": 599,
+    "rendered": "599",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.StoreProducts",
+    "percentage": false
+  },
+  "db.Stores": {
+    "value": 67,
+    "rendered": "67",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.Stores",
+    "percentage": false
+  },
+  "db.WeeklySales": {
+    "value": 98835,
+    "rendered": "98.835",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.WeeklySales",
+    "percentage": false
+  },
+  "db.Weeks": {
+    "value": 167,
+    "rendered": "167",
+    "source": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+    "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+    "selector": "physical_and_provenance.counts.Weeks",
+    "percentage": false
+  }
+}

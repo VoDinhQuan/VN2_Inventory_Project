@@ -1,8 +1,23 @@
 # Trạng thái dự án VN2
 
-Cập nhật: 28/11/2026, Asia/Saigon.
+Cập nhật: 29/11/2026, Asia/Saigon.
 
-Phase 0–11 hoàn thành trong phạm vi đã yêu cầu; dừng trước Phase 12. Phase11 đã review code, kiểm thử và tái lập historical pipeline trong môi trường Python mới. Không đổi mô hình/chính sách đã đóng băng, không phát sinh quyết định Official Test mới. Các hạn chế được giữ công khai, không tuyên bố chứng nhận production hoặc sẵn sàng bảo vệ.
+Phase 0–12 đã thực hiện trong phạm vi yêu cầu. Phase12 hoàn thành bản thảo nội dung nghiên cứu và bộ chuẩn bị bảo vệ; chưa phải bản nộp theo mẫu trường hoặc bản đã được GVHD duyệt. Không đổi mô hình/chính sách đóng băng, không phát sinh quyết định Official Test mới. Các hạn chế được giữ công khai; không tự chấm điểm hoặc tuyên bố sẵn sàng bảo vệ.
+
+## Kết quả Phase 12
+
+- Đọc/static parse source dự án và đối chiếu protocols, EDA, model cards, experiment/QA artifacts; inventory/hash tại `reports/thesis/source_read_inventory.json`. Reference/raw/model/DB/canonical results giữ nguyên SHA trước/sau, canonical manifest vẫn hợp lệ.
+- Tạo `reports/thesis/` với front matter, 7 chương riêng và `THESIS_FULL.md`, từ điển thuật ngữ, 5 RQ có kết luận–bằng chứng–giới hạn, bibliography APA7 tạm thời và BibTeX. Có phụ lục Data Dictionary đầy đủ, schema SQL, evidence và báo cáo hoàn thành. Chưa có template trường hoặc thông tin hành chính; ghi CHƯA CUNG CẤP thay vì điền giả.
+- Dùng 13 nguồn đã xác minh: trang proceedings/author textbook/organizer/official docs/arXiv, metadata DOI qua Crossref; không bịa citation, không nhầm upload date với publication year. Các nguồn publisher403 chỉ ghi mức truy cập thật, không nhận đã đọc paywall full text; winner report là tham khảo, không tái lập nguyên giải pháp hoặc sao chép kết quả.
+- 22 bảng có số/tựa/nguồn trong các chương, gồm 12 bảng định lượng trích trực tiếp artifacts; 20 hình/sơ đồ gồm 10 PNG copy đúng bytes và 10 Mermaid (9 nguồn Phase9 + kiến trúc hiện tại tổng hợp). Có danh mục bảng/hình. Chưa render Mermaid/DOCX/PDF/deck hoặc kiểm tra dàn trang trường.
+- Lập 72 facts/135 bindings với source selector/hash; independent checker đối chiếu ledger values, percent/rounding, table values/support, captions/links/citations/RQ, protocol và planned speech timeline. `scripts/build_thesis_evidence.py` + `scripts/verify_thesis.py` đã chạy; final **12/12 nhóm kiểm tra đạt**. Lần đầu fail pivot-axis metadata/self-report link được giữ ở VALIDATION.initial và sửa verifier, không sửa dữ liệu.
+- Tạo đủ 7 tài liệu defense: 60 câu hỏi–trả lời, giải thích thuật toán, demo, dàn ý12slide, script ngân sách15phút, contributions và checklist. Timeline900giây liền mạch được kiểm tra, **chưa đo thời gian nói thực/rehearsal**. Không dựng PPTX hay giả xác nhận GVHD.
+- Bản thảo báo đúng Croston cost4.012,4EUR/giảm7,4204% nhưng fill giảm9,4618điểm%; ML không thắng mọi baseline/metric; scaling/masking không cải thiện đồng nhất. Công khai prior test exposure/technicalrerun; weighting/imputation cócode/tests nhưng chưa thí nghiệm chính tương đương, MonteCarlo chưa triển khai.
+- Phase12 chỉ biên soạn và document-validation; không chạy lại toànpytest, train hoặc Official Test decisions. Số218tests/cleanretrain trong bản thảo là evidence Phase11 có dẫn nguồn, không giả là lần chạy mới. Các claim ngữ nghĩa/lý thuyết vẫn cần GVHD rà soát, không gọi regex/tablechecks là kiểm toán khoa học hoàn chỉnh.
+
+### Công việc còn lại sau Phase 12
+
+Đọc `reports/thesis/COMPLETION_REPORT.md` và `docs/FINAL_CHECKLIST.md`: cung cấp mẫu/rubric/thông tin cá nhân, chốt tên đề tài/APA hay chuẩn trường; duyệt nội dung và quy định công cụ hỗ trợ; dàn trang bản nộp, dựng slide, rehearsal có đo thời gian, chuẩn bị máy demo/asset bundle/quyền phân phối và xác nhận GVHD. Các giới hạn nghiên cứu/legacy Phase11 không tự biến mất sau viết báo cáo. Dừng sau Phase12, không tự mở thí nghiệm hoặc sửa số liệu để nâng kết quả.
 
 ## Kết quả Phase 11
 

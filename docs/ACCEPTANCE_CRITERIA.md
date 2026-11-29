@@ -109,10 +109,13 @@
 - [x] CleanWindowsvenv chạy data/baseline/train/evaluate thật,diff0/params khớp,giới hạn suppliedassetbundle được công khai. Không tuyên bố fullOfficialTest/crossplatform/notebookkernel/browservisual rerun.
 - [x] README/reproducibility/knownlimitations và3báocáoQA, runner non-destructive/status/changelog hoàn tất. Legacy knobs/missingADIv1/constantCatBoost/prior test exposure vẫn ghi rõ.
 
-## Phase 12 — Chưa thực hiện
+## Phase 12 — Bản thảo đã hoàn thành, nộp trường chưa nghiệm thu
 
-So sánh hiệu quả stockout ablation trên forecast/inventory thuộc các phase thực nghiệm sau; Phase4chỉ triển khai và kiểm chứng cơ chế.
-
-Phase 5–8: đủ sáu model yêu cầu; rolling validation chung; selection độc lập official test; policy xét pipeline; ablation/sensitivity; manifest đóng băng trước test; báo cáo trung thực mọi kết quả.
-
-Phase 9–12: schema/sơ đồ đúng code; dashboard tiếng Việt đủ chức năng và bộ lọc, giải thích từng đề xuất, export có provenance; smoke test pipeline/app, full test report, hướng dẫn cài đặt và báo cáo luận văn theo mẫu trường khi được cung cấp.
+- [x] 7 chương riêng/bản gộp/front matter/glossary, liên kết RQ–evidence–conclusions; phân biệt reference/reproduction/contributions và chưa có kết quả.
+- [x] APA7/BibTeX tạm thời,13nguồn xác minh;4DOI metadata từCrossref,không bịa tácgiả/citation/score. Mẫu trường và thông tin cá nhân ghi CHƯA CUNG CẤP.
+- [x] 22bảng/20hình-sơ đồ được đánh số/nguồn;12bảng định lượng đốisoát value/support,10PNG byte-identical và10Mermaid source chỉnh sửa được.
+- [x] 72facts/135bindings,independent ledger/percent/rounding/caption/link/citation/protocol checks;12/12nhóm verification đạt,hash raw/model/DB/results/frozenrun không đổi.
+- [x] 60câu hỏi–trả lời,algorithmguide,demo,12slideoutline,scriptplanned15phút/contributions/checklist;chưa đo thời gian nói thật.
+- [x] Báo cáo mức hoàn thành/việc thiếu và status/changelog;không chạy lại model/Official decisions hoặc giả218testsPhase11 thànhtestsPhase12.
+- [ ] Có mẫu trường/rubric/thôngtin hành chính/tên đề tài chốt,GVHDduyệt,quyđịnh tríchdẫn/côngcụ hỗtrợ vàquyềnphânphốibộ tài sản.
+- [ ] DàntrangDOCX/LaTeX/PDF,theosốtrang/template trường;dựngdeckthật,rehearsal,kiểm máy demo vàxácnhậnđủđiềukiệnnộp/bảovệ.

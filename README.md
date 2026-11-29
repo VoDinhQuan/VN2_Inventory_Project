@@ -2,7 +2,9 @@
 
 Hệ thống hỗ trợ quyết định tồn kho bán lẻ bằng tiếng Việt: audit dữ liệu, dự báo H1–H3, mô phỏng lost sales, so sánh chính sách và dashboard Streamlit. Đây là hệ thống nghiên cứu chạy local; tồn kho và đơn hàng hiển thị là kết quả mô phỏng, không phải trạng thái doanh nghiệp thời gian thực.
 
-Workspace đã thực hiện Phase 0–11. Xem [PROJECT_STATUS.md](PROJECT_STATUS.md), [báo cáo QA](reports/qa/TEST_REPORT.md) và [giới hạn](docs/KNOWN_LIMITATIONS.md). Kết quả chạy thật và số công bố được phân biệt trong báo cáo thực nghiệm; không cam kết mô hình ML luôn thắng baseline.
+Pipeline và phần mềm đã thực hiện qua Phase 0–11; bản thảo và chuẩn bị bảo vệ thuộc Phase12 bên dưới. Xem [PROJECT_STATUS.md](PROJECT_STATUS.md), [báo cáo QA](reports/qa/TEST_REPORT.md) và [giới hạn](docs/KNOWN_LIMITATIONS.md). Kết quả chạy thật và số công bố được phân biệt trong báo cáo thực nghiệm; không cam kết mô hình ML luôn thắng baseline.
+
+Phase12 đã bổ sung [bản thảo bảy chương và tài liệu bảo vệ](reports/thesis/README.md), [bản gộp](reports/thesis/THESIS_FULL.md), [kiểm chứng số liệu](reports/thesis/VALIDATION.md) và [checklist trước nộp](docs/FINAL_CHECKLIST.md). Chưa có mẫu trường/GVHD duyệt hoặc bản dàn trang nộp; APA7 tạm thời. Đây là bước tài liệu, không phải thí nghiệm/test mới thay thế kết quả QA Phase11.
 
 ## Cài đặt từ môi trường sạch
 

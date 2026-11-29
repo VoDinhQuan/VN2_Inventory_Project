@@ -1,0 +1,184 @@
+{
+  "files": {
+    "title": "3.1. Schema các CSV gốc",
+    "source": "reports/data_audit/file_inventory.csv",
+    "source_sha256": "90bbb0ef08bc626cf8414579215d0a512f8370715fd2e1530b21347776abce24",
+    "rows": 13,
+    "columns": {
+      "file": "Tệp",
+      "rows": "Dòng",
+      "columns": "Cột",
+      "weeks": "Tuần",
+      "encoding": "Encoding"
+    },
+    "artifact": "tables/files.csv"
+  },
+  "segments": {
+    "title": "3.3. Phân nhóm mô tả toàn lịch sử",
+    "source": "reports/eda/tables/counts_demand_segment.csv",
+    "source_sha256": "3d3ac82c0eb9f603f3f5107b84910931f7cc5ced962b6131fedda5f648efaa66",
+    "rows": 4,
+    "columns": {
+      "demand_segment": "Nhóm",
+      "series_count": "Số chuỗi",
+      "total_sales": "Sản lượng (đơn vị)",
+      "series_share": "Tỷ lệ chuỗi (%)",
+      "volume_share": "Tỷ lệ sản lượng (%)"
+    },
+    "artifact": "tables/segments.csv"
+  },
+  "forecast": {
+    "title": "6.1. Sai số historical rolling validation, gộp H1–H3",
+    "source": "results/forecasting/metrics_overall.csv",
+    "source_sha256": "954099eb4578d202e3b3e20be0dff6ad16fcfe7ffc414236a6c52652847aa928",
+    "rows": 16,
+    "columns": {
+      "model": "Mô hình",
+      "MAE": "MAE (đơn vị)",
+      "RMSE": "RMSE (đơn vị)",
+      "WAPE": "WAPE (%)",
+      "Bias": "Bias (đơn vị)",
+      "MASE": "MASE"
+    },
+    "artifact": "tables/forecast.csv"
+  },
+  "historical_horizon": {
+    "title": "6.2. Sai số theo chân trời trên lịch sử",
+    "source": "results/forecasting/metrics_horizon.csv",
+    "source_sha256": "be89b2da3f2aa3028269bd718e6637dd665c7554b203098f3a55df52706260f8",
+    "rows": 9,
+    "columns": {
+      "model": "Mô hình",
+      "horizon": "H",
+      "MAE": "MAE",
+      "RMSE": "RMSE",
+      "WAPE": "WAPE (%)",
+      "Bias": "Bias"
+    },
+    "artifact": "tables/historical_horizon.csv"
+  },
+  "official": {
+    "title": "6.5. Kết quả Official Test, chi phí Week3–8",
+    "source": "results/official_test/20261127T195727_7863611b/comparison.csv",
+    "source_sha256": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "rows": 16,
+    "columns": {
+      "experiment": "EXP",
+      "forecast_model": "Forecast",
+      "policy": "Policy",
+      "score": "Cost (EUR)",
+      "holding_cost": "Holding (EUR)",
+      "shortage_cost": "Shortage (EUR)",
+      "fill_rate": "Fill (%)",
+      "cost_reduction": "Giảm cost (%)",
+      "MAE": "MAE (đơn vị)"
+    },
+    "artifact": "tables/official.csv"
+  },
+  "weekly": {
+    "title": "6.6. Chi phí từng tuần; Week1–2 chỉ là setup",
+    "source": "results/official_test/20261127T195727_7863611b/weekly_costs.csv",
+    "source_sha256": "56d1fa84abece1713ec90d491d19283454dc9144cc9450ca202920a5e7b215fa",
+    "rows": 16,
+    "columns": {
+      "experiment": "EXP",
+      "1": "W1 (EUR)",
+      "2": "W2 (EUR)",
+      "3": "W3 (EUR)",
+      "4": "W4 (EUR)",
+      "5": "W5 (EUR)",
+      "6": "W6 (EUR)",
+      "7": "W7 (EUR)",
+      "8": "W8 (EUR)"
+    },
+    "artifact": "tables/weekly.csv"
+  },
+  "official_horizon": {
+    "title": "6.7. Forecast metric Official Test theo H, không cùng support tuần với score",
+    "source": "results/official_test/20261127T195727_7863611b/forecast_metrics_horizon.csv",
+    "source_sha256": "76565df6c4ea8b57f626d7898c6eee1fba84ee663a08584db896b2c8de78a537",
+    "rows": 9,
+    "columns": {
+      "experiment": "EXP",
+      "horizon": "H",
+      "n": "Số dự báo",
+      "MAE": "MAE",
+      "RMSE": "RMSE",
+      "WAPE": "WAPE (%)",
+      "Bias": "Bias"
+    },
+    "artifact": "tables/official_horizon.csv"
+  },
+  "policies": {
+    "title": "6.4. Policy trên 20 tuần historical evaluation",
+    "source": "results/policy_validation/evaluation_comparison.csv",
+    "source_sha256": "616b8465c5ae01b7e54a83a063f7408ddbdd87205958db40c86d64e53cdbd808",
+    "rows": 6,
+    "columns": {
+      "family": "Policy",
+      "total_cost": "Cost (EUR)",
+      "holding_cost": "Holding (EUR)",
+      "shortage_cost": "Shortage (EUR)",
+      "fill_rate": "Fill (%)",
+      "lost_sales": "Lost units",
+      "average_inventory": "Tồn/SKU-tuần"
+    },
+    "artifact": "tables/policies.csv"
+  },
+  "ablation": {
+    "title": "6.8. Ablation: variant trừ reference",
+    "source": "results/ablation/20261127T195727_7863611b/official_ablation.csv",
+    "source_sha256": "878b5996101781287360232a65229190fd789f2814e7d7bdd401161e168d584d",
+    "rows": 9,
+    "columns": {
+      "reference": "Reference",
+      "variant": "Variant",
+      "contrast": "So sánh",
+      "cost_difference": "Δcost (EUR)",
+      "fill_rate_difference": "Δfill (điểm %)",
+      "MAE_difference": "ΔMAE"
+    },
+    "artifact": "tables/ablation.csv"
+  },
+  "lead": {
+    "title": "6.9. What-if lead time trên lịch sử, không phải Official Test",
+    "source": "results/sensitivity/20261127T195727_7863611b/lead_time_sensitivity.csv",
+    "source_sha256": "9b2b4a276054ae66395b75c2d243e40393b08e12ebba20063fbd5cbfce01a78a",
+    "rows": 3,
+    "columns": {
+      "lead_time": "L (tuần)",
+      "protection_period": "L+R (tuần)",
+      "total_cost": "Cost (EUR)",
+      "terminal_pipeline": "Pipeline cuối (đơn vị)"
+    },
+    "artifact": "tables/lead.csv"
+  },
+  "stability": {
+    "title": "6.10. Độ ổn định mức giảm chi phí qua các block historical",
+    "source": "results/ablation/20261127T195727_7863611b/stability_summary.csv",
+    "source_sha256": "27cb93471be60b7343bf22eab620a5cb907f89dcb8462e2e31dafd16b9bd4ff8",
+    "rows": 15,
+    "columns": {
+      "experiment": "experiment",
+      "mean": "mean",
+      "std": "std",
+      "min": "min",
+      "max": "max"
+    },
+    "artifact": "tables/stability.csv"
+  },
+  "calibration": {
+    "title": "6.3. Historical quantile sau rearrangement",
+    "source": "results/forecasting/quantile_calibration.csv",
+    "source_sha256": "fa821e65f75d9704de901a3f6a6d1b071e750c9218392647bb10bb8f1efca03d",
+    "rows": 9,
+    "columns": {
+      "horizon": "H",
+      "quantile": "q",
+      "n": "Số dự báo",
+      "pinball_loss": "Pinball (đơn vị)",
+      "coverage": "Coverage (%)"
+    },
+    "artifact": "tables/calibration.csv"
+  }
+}

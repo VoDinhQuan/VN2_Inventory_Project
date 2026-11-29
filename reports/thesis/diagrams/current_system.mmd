@@ -1,0 +1,14 @@
+flowchart LR
+  U["Người dùng local / hội đồng"] --> UI["Streamlit: 12 trang, Plotly, filters đồng bộ"]
+  UI --> DS["Dashboard services: cache / read-only / as-of"]
+  DS --> DB[("SQLite: observations + generated facts + provenance")]
+  DS --> FA[("Frozen model và result artifacts")]
+  DS --> WI["What-if historical MA26 / warm-up riêng"]
+  WI --> ENG["Policies + Inventory Engine"]
+  OP["Operator CLI"] --> AUD["Data Audit / causal features / training / validation"]
+  RAW[("Reference bất biến")] --> AUD
+  AUD --> FA
+  FA --> IMP["Validated import + reconciliation"] --> DB
+  OP --> QA["QA: manifest / leakage / parity / tests"]
+  QA --> RAW & FA & DB
+  DS --> EX["Báo cáo / CSV VN2 mô phỏng"]

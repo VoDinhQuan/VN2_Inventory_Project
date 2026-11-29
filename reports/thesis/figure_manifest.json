@@ -1,0 +1,52 @@
+{
+  "3_1_distribution": {
+    "source": "reports/eda/figures/01_distribution.png",
+    "sha256": "c65eb49430586bf04cac7f3957e99311bce7917921319364e6251c9e0d31cdc0",
+    "artifact": "figures/3_1_distribution.png"
+  },
+  "3_2_weekly": {
+    "source": "reports/eda/figures/02_weekly_trend.png",
+    "sha256": "bb809a8bd935ce5c55543146c2c2f0a9231df2527d4ab84fbcd73cc6f6b10a9d",
+    "artifact": "figures/3_2_weekly.png"
+  },
+  "3_3_zero_flags": {
+    "source": "reports/eda/figures/08_zero_stockout_cross.png",
+    "sha256": "7a3595e2cf5bc6c8037b6368de3c59d5349f49baeeb8031f2b66aa857326e2c7",
+    "artifact": "figures/3_3_zero_flags.png"
+  },
+  "3_4_segments": {
+    "source": "reports/eda/figures/11_demand_segments.png",
+    "sha256": "7061f2048b7f29e1f8511c034325fc29bce5b52a91980d22ba3517d6848bc41d",
+    "artifact": "figures/3_4_segments.png"
+  },
+  "6_1_actual": {
+    "source": "reports/final_experiments/20261127T195727_7863611b/actual_forecast.png",
+    "sha256": "8709e0115be4117ba3872582a16f56d6037f265acf7aed40a8246800a2e1a7e5",
+    "artifact": "figures/6_1_actual.png"
+  },
+  "6_2_cost": {
+    "source": "reports/final_experiments/20261127T195727_7863611b/cost_breakdown.png",
+    "sha256": "86c605b3be2eb7508d6e87030b3be7d288b94593c193d8071a800e653cd8c33a",
+    "artifact": "figures/6_2_cost.png"
+  },
+  "6_3_inventory": {
+    "source": "reports/final_experiments/20261127T195727_7863611b/inventory_trajectory.png",
+    "sha256": "76dd283a2038031afe9f1f0a7f78ff23d9352ed931a8794d5f248ae659ab572a",
+    "artifact": "figures/6_3_inventory.png"
+  },
+  "6_4_heatmap": {
+    "source": "results/sensitivity/20261127T195727_7863611b/heatmap_EXP03.png",
+    "sha256": "503378ba2936c3dbd184cc13ab5ed1de63f8deac7e06336edb66e4aec6962364",
+    "artifact": "figures/6_4_heatmap.png"
+  },
+  "6_5_tradeoff": {
+    "source": "results/policy_validation/cost_service_evaluation.png",
+    "sha256": "9b7699bcdc11e66a80521457dfb391cab997703f27acdfa868cb5376d882f83f",
+    "artifact": "figures/6_5_tradeoff.png"
+  },
+  "6_6_shap": {
+    "source": "results/forecasting/figures/shap_catboost_mask_scale1.png",
+    "sha256": "9b305b5f85487c04226d8f5318a25596338339fe0e0cf180bba72e295730b4fc",
+    "artifact": "figures/6_6_shap.png"
+  }
+}

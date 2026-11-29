@@ -1,0 +1,20 @@
+{
+  "checked_on": "2026-11-29",
+  "timezone": "Asia/Saigon",
+  "citation_style": "APA 7 provisional; no university guide provided",
+  "entries": [
+    {"key":"hyndman2021","url":"https://otexts.com/fpp3/","verification":"Official author textbook site; authors/edition checked; recommended edition year2021 found in citation instructions. Online content changes.","use":"Forecast concepts; implementation results remain local"},
+    {"key":"croston1972","url":"https://www.tandfonline.com/doi/abs/10.1057/jors.1972.50","doi":"10.1057/jors.1972.50","verification":"Publisher indexed abstract and Crossref metadata; issue year1972 not upload2017. No claim of paywall full-text access.","use":"Size/interval estimator reference"},
+    {"key":"sba2005","url":"https://www.sciencedirect.com/science/article/pii/S0169207004000792","doi":"10.1016/j.ijforecast.2004.10.001","verification":"Publisher indexed abstract and Crossref metadata; full page returned403.","use":"SBA background; implemented formula verified against local source/tests"},
+    {"key":"sbc2005","url":"https://doi.org/10.1057/palgrave.jors.2601841","doi":"10.1057/palgrave.jors.2601841","verification":"Publisher indexed record plus Crossref authors/title/year/volume/pages; full page403. Do not confuse with Hyndman's 2006 note.","use":"Demand-pattern classification reference; project threshold convention explicit"},
+    {"key":"ke2017","url":"https://proceedings.neurips.cc/paper/2017/hash/6449f44a102fde848669bdd9eb6b76fa-Abstract.html","verification":"Official proceedings authors/title/year/volume/abstract checked.","use":"LightGBM family, not every paper feature assumed enabled"},
+    {"key":"prok2018","url":"https://proceedings.neurips.cc/paper/2018/hash/14491b756b3a51daac41c24863285549-Abstract.html","verification":"Official proceedings authors/title/year/volume/abstract checked.","use":"CatBoost family; no claim code explicitly enabled Ordered variant"},
+    {"key":"koenker1978","url":"https://people.eecs.berkeley.edu/~jordan/sail/readings/koenker-bassett.pdf","doi":"10.2307/1913643","verification":"Original article copy and Crossref record; BLS original research record supports pages33–50. Crossref has only starting page33 and malformed author suffix, not copied blindly.","use":"Quantile regression foundation"},
+    {"key":"mit2014","url":"https://ocw.mit.edu/courses/15-772j-d-lab-supply-chains-fall-2014/resources/mit15_772jf14_newsboy/","verification":"Official OCW page and PDF opened; critical fractile checked; instructor name not assumed personal PDF byline.","use":"One-period newsvendor; not multi-period optimum proof"},
+    {"key":"supchainsnd","url":"https://supchains.com/vn2-inventory-competition/","verification":"Organizer page opened; task/data/rules checked. No publication date asserted for current dynamic page.","use":"Dataset/rule provenance; local score verified separately"},
+    {"key":"szablowski2026","url":"https://arxiv.org/html/2601.18919v1","doi":"10.48550/arXiv.2601.18919","verification":"arXiv metadata and HTML full text opened; Bartosz Szabłowski,v1 submitted2026-01-26. Local PDF checksum preserved; no byte-identical upstream claim.","use":"Related work only; no copying or winner-score attribution to this project"},
+    {"key":"lgbmdocs","url":"https://lightgbm.readthedocs.io/en/stable/Parameters.html","verification":"Official parameters page opened; displayed4.7.0.","use":"Parameter meanings, not local experiment evidence"},
+    {"key":"catdocs","url":"https://catboost.ai/docs/en/concepts/algorithm-main-stages","verification":"Official training documentation opened.","use":"Native training explanation"},
+    {"key":"optunadocs","url":"https://optuna.readthedocs.io/en/stable/reference/samplers/generated/optuna.samplers.TPESampler.html","verification":"Official5.1.0 TPE documentation opened.","use":"Sampler/budget interpretation; no convergence claim"}
+  ]
+}

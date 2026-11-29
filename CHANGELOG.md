@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-11-29 — Phase 12
+
+- Soạn front matter/7chương/bản gộp, glossary,5RQ–evidence–conclusions và phụ lục Data Dictionary/schema/provenance trong reports/thesis; APA7/BibTeX tạm thời,13nguồn xác minh và DOI metadata giữ riêng.
+- Trích12bảng định lượng từ artifacts, tổng22bảng/20hình-sơ đồ cócaption/nguồn;copy10PNG byte-identical,nhúng9Mermaid cũ và1architecture hiện tại. Không tạo metric/result giả.
+- Thêm evidence builder và independent document verifier,72facts/135bindings;12/12nhóm checks pass, giữ initial failure do verifier metadata/link. Không train/tune/replay quyết định OfficialTest, không thay scientific input hashes.
+- Tạo60câu phảnbiện/algorithm explanations/demo/12slideoutline/script15phút/contributions/checklist; chưa trườngtemplate/thôngtin hànhchính/rehearsal/GVHDapproval hoặc bản in nộp. Cậpnhật status/acceptance/README và dừng Phase12.
+
 ## 2026-11-28 — Phase 11
 
 - Review 25 lĩnh vực, lưu severity/evidence/impact và limitations; thêm strict journal/hash/metric/training/data reconciliation, safe import boundary và isolated reproduction runner. Giữ nguyên bytes frozen source/models/results/reference/DB.
