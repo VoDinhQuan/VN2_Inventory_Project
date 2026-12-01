@@ -1,0 +1,10 @@
+{
+  "python": "3.11.9",
+  "executable": "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+  "branch": "v2/phase13-independent-audit",
+  "main": "4083d592b0efb1a8741c2831eaef6be66b7e1a00",
+  "freeze": "4083d592b0efb1a8741c2831eaef6be66b7e1a00",
+  "new_official_decisions": false,
+  "v2_trained": false,
+  "remote_writes": false
+}

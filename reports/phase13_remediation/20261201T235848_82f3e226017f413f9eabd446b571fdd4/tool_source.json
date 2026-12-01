@@ -1,0 +1,22 @@
+{
+  "files": {
+    "audit_tools/phase13_1/collection_plugin.py": "4b3b693895e2be05db8c42e5c80a9333c24c5e02d6344fe5e3cdd18ab08e66d5",
+    "audit_tools/phase13_1/contracts.py": "13c2ca400c801af44e5bfb7404fb3967487ce1b3d1f429f66adff143744e16ba",
+    "audit_tools/phase13_1/integrity.py": "94ec6f18b00282e5e22e6f1aa54febaaa8a2c6164be6a7d9da7bb855d8dbfa28",
+    "audit_tools/phase13_1/inventory.py": "24ee5eaaf28b2b47745cd875058eedd6499c7faee1277fd2b668814ad998858d",
+    "audit_tools/phase13_1/protocol.py": "3ebf563a72e93fe8cb52e36806f5e65fbf1aef76febb80c923fd15c08c806a08",
+    "audit_tools/phase13_1/publication.py": "96bdc3d1b07d0e4456f17965e4d50dfd397bd27e012eb9465635146591dc39b9",
+    "audit_tools/phase13_1/reporting.py": "d149d7c713d8849c719d21640c398913a2abba70947888fcd8fa4162d46212e1",
+    "audit_tools/phase13_1/runner.py": "22ced9aa3a1e2164befe3f4ea9702879615d1abf54e42bf86e1983d3d4e8addd",
+    "audit_tools/phase13_1/validator.py": "d612fdbb3151e5f48d61de2e3e62a1c10c16857d6fa0362d673cf052967e95c9",
+    "audit_tools/phase13_1/__init__.py": "2d70cf962832759056763954c7f7dea52edc642c43aadda511211ccc13c98946",
+    "audit_tools/phase13_1/tests/conftest.py": "8934854917d88dfed11848f7437743c92de28e2416d31ee2406cad4606b604bd",
+    "audit_tools/phase13_1/tests/test_inventory.py": "10d3549967443b4adba260d264d09c885423e1101172a8415303db7259afe668",
+    "audit_tools/phase13_1/tests/test_publication.py": "1413a25aaf6aa6c5c97542489d84512022444799f4098af04f886c00cdfae6db",
+    "audit_tools/phase13_1/tests/test_reporting_protocol.py": "fa0bcde8c9c0ac50e17c70f48b13c0918e0bb1963e7cf690bd36e75547cee2bc",
+    "audit_tools/phase13_1/tests/test_validator.py": "c6ae90ab85ee2f61fd649cc0269cd205fc7e27924f7fecd340102fbf73cfd59a"
+  },
+  "git_head": "e4804784f254c3f9b4965690a136fab8cc843d39",
+  "git_status": "?? audit_tools/\n?? docs/PHASE13_1_PLAN.md\n?? docs/PHASE13_1_REMEDIATION.md\n?? docs/V2_EXPERIMENT_PROTOCOL_AMENDMENT_13_1.md\n?? reports/phase13_remediation/\n",
+  "scope": "audit remediation only; no V2 model/policy changes"
+}

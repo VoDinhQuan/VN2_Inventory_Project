@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "checks": {
+    "38_origins_without_tail_decisions": true,
+    "all_horizons_inside_history": true,
+    "arrival_is_origin_plus_H3": true,
+    "last_order_154_arrives_156": true,
+    "40_demand_weeks": true,
+    "blocks_cover_origins": true,
+    "blocks_cover_demands": true,
+    "cutoff_before_block_decisions": true,
+    "nested_116": true,
+    "nested_124": true,
+    "nested_132": true,
+    "nested_140": true,
+    "nested_148": true
+  },
+  "origin_support": [
+    116,
+    153
+  ],
+  "demand_support": [
+    117,
+    156
+  ],
+  "forecast_rows_per_pair": 114,
+  "horizon_target_support": {
+    "1": [
+      117,
+      154
+    ],
+    "2": [
+      118,
+      155
+    ],
+    "3": [
+      119,
+      156
+    ]
+  },
+  "decision_support": [
+    117,
+    154
+  ],
+  "no_order_tail": [
+    155,
+    156
+  ],
+  "warmup_indices": [
+    91,
+    116
+  ],
+  "initial_zero_state_after_index": 90,
+  "nested": [
+    {
+      "c": 116,
+      "b": 96,
+      "hpo_origins": [
+        72,
+        80,
+        88
+      ],
+      "policy_origins": [
+        96,
+        113
+      ],
+      "fit_cutoffs": [
+        96,
+        104,
+        112
+      ]
+    },
+    {
+      "c": 124,
+      "b": 104,
+      "hpo_origins": [
+        80,
+        88,
+        96
+      ],
+      "policy_origins": [
+        104,
+        121
+      ],
+      "fit_cutoffs": [
+        104,
+        112,
+        120
+      ]
+    },
+    {
+      "c": 132,
+      "b": 112,
+      "hpo_origins": [
+        88,
+        96,
+        104
+      ],
+      "policy_origins": [
+        112,
+        129
+      ],
+      "fit_cutoffs": [
+        112,
+        120,
+        128
+      ]
+    },
+    {
+      "c": 140,
+      "b": 120,
+      "hpo_origins": [
+        96,
+        104,
+        112
+      ],
+      "policy_origins": [
+        120,
+        137
+      ],
+      "fit_cutoffs": [
+        120,
+        128,
+        136
+      ]
+    },
+    {
+      "c": 148,
+      "b": 128,
+      "hpo_origins": [
+        104,
+        112,
+        120
+      ],
+      "policy_origins": [
+        128,
+        145
+      ],
+      "fit_cutoffs": [
+        128,
+        136,
+        144
+      ]
+    }
+  ],
+  "protocol_status": "DESIGN_ONLY; no V2 model trained; retrospective history, not unseen Official Test"
+}

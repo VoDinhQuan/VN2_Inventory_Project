@@ -1,0 +1,21 @@
+{
+  "id": "collection_regression",
+  "kind": "subprocess",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 1.3891868999926373,
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "-p",
+    "audit_tools.phase13_1.collection_plugin",
+    "audit_tools/phase13_1/tests",
+    "--collect-only"
+  ],
+  "log": "execution_logs/collection_regression.log",
+  "record": "execution_logs/collection_regression.json"
+}

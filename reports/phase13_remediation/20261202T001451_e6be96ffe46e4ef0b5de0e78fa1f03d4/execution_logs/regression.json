@@ -1,0 +1,21 @@
+{
+  "id": "regression",
+  "kind": "subprocess",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 45.75132929999381,
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "-p",
+    "audit_tools.phase13_1.collection_plugin",
+    "audit_tools/phase13_1/tests",
+    "--junitxml=C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\phase13_remediation\\.staging\\20261202T001451_e6be96ffe46e4ef0b5de0e78fa1f03d4_caa4e991e0bc4f968b12a72182666eac\\regression_tests.xml"
+  ],
+  "log": "execution_logs/regression.log",
+  "record": "execution_logs/regression.json"
+}

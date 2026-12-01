@@ -1,0 +1,17 @@
+{
+  "results": [
+    {
+      "case": "ledger_exit_mismatch",
+      "expected": "REJECT",
+      "actual": "PASS",
+      "scope": "sandbox copy only; original candidate unchanged"
+    },
+    {
+      "case": "stored_gate_mismatch",
+      "expected": "REJECT",
+      "actual": "PASS",
+      "scope": "sandbox copy only; original candidate unchanged"
+    }
+  ],
+  "candidate": "reports\\phase13_remediation\\20261202T000556_2a0dba25d3c8418aa27078f2083a74ed"
+}

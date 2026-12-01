@@ -1,0 +1,11 @@
+{
+  "id": "protocol",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 0.000966899999184534,
+  "command": [
+    "in-process",
+    "verify_protocol"
+  ],
+  "log": "execution_logs/protocol.log"
+}

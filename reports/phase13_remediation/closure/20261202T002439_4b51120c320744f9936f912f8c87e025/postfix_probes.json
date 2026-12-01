@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "probes": [
+    {
+      "case": "ledger_exit_mismatch",
+      "actual": "REJECT",
+      "message": "Execution record differs from checks metadata"
+    },
+    {
+      "case": "stored_gate_mismatch",
+      "actual": "REJECT",
+      "message": "Stored gate inconsistent with computed verdict"
+    }
+  ]
+}

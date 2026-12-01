@@ -1,0 +1,17 @@
+{
+  "id": "v1_manifest",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 2.7111856999981683,
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\scripts\\run_all_checks.py",
+    "--worker",
+    "provenance",
+    "--output-dir",
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\phase13_remediation\\.staging\\20261201T235848_82f3e226017f413f9eabd446b571fdd4_213aa058931d4da79209cb3b2d057fdf"
+  ],
+  "log": "execution_logs/v1_manifest.log"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "dependencies",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 1.1034712999826297,
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pip",
+    "check"
+  ],
+  "log": "execution_logs/dependencies.log"
+}

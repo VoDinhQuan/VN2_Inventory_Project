@@ -1,0 +1,11 @@
+{
+  "id": "artifact_integrity",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 14.72955859999638,
+  "command": [
+    "in-process",
+    "<lambda>"
+  ],
+  "log": "execution_logs/artifact_integrity.log"
+}

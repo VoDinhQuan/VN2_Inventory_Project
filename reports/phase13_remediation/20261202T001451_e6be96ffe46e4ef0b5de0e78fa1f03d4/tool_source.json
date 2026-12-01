@@ -1,0 +1,23 @@
+{
+  "files": {
+    "audit_tools/__init__.py": "1724e36c1a44dfcf42c429d6a8837f08aeafbd13ab72b3f6f535cf57fcefa4fb",
+    "audit_tools/phase13_1/collection_plugin.py": "e529afe68c2ffd60a0487fdd3304a3a7bf91f8fc5d1deff0d4e0aea400bb8a39",
+    "audit_tools/phase13_1/contracts.py": "8bca3147972acc9115ea4709df76a94b96fe995bb51460354803ce545445e58f",
+    "audit_tools/phase13_1/integrity.py": "94ec6f18b00282e5e22e6f1aa54febaaa8a2c6164be6a7d9da7bb855d8dbfa28",
+    "audit_tools/phase13_1/inventory.py": "24ee5eaaf28b2b47745cd875058eedd6499c7faee1277fd2b668814ad998858d",
+    "audit_tools/phase13_1/protocol.py": "3ebf563a72e93fe8cb52e36806f5e65fbf1aef76febb80c923fd15c08c806a08",
+    "audit_tools/phase13_1/publication.py": "35c1d998fb6d844103baf6e7ad365aa522566da34759d13b4d3f79ca2f744a3d",
+    "audit_tools/phase13_1/reporting.py": "ffecc247cd5ceb51fe6c549f9e9a3a4f427e1bc7091345f8e4bf1e2120f56729",
+    "audit_tools/phase13_1/runner.py": "34e3c88b074507ecbfd2e98e19212ad1dcf3ed478f13b92f14767b3477545885",
+    "audit_tools/phase13_1/validator.py": "772cc9c47d15ca5016f544edd0bcce65ae0d4f7393262a0449c05e621e74e429",
+    "audit_tools/phase13_1/__init__.py": "2d70cf962832759056763954c7f7dea52edc642c43aadda511211ccc13c98946",
+    "audit_tools/phase13_1/tests/conftest.py": "e98bf1f84df993dde50b7c957a33df5227719718769d4985db2d9e51ffb24100",
+    "audit_tools/phase13_1/tests/test_inventory.py": "10d3549967443b4adba260d264d09c885423e1101172a8415303db7259afe668",
+    "audit_tools/phase13_1/tests/test_publication.py": "9399e607265e57696b57439b66052e863b01f4395158ee8adef3c810da525507",
+    "audit_tools/phase13_1/tests/test_reporting_protocol.py": "fa0bcde8c9c0ac50e17c70f48b13c0918e0bb1963e7cf690bd36e75547cee2bc",
+    "audit_tools/phase13_1/tests/test_validator.py": "2d66b727464c160fa7384081f7a44d3685dec5352dc8202aac6dfc5867ce6b30"
+  },
+  "git_head": "e4804784f254c3f9b4965690a136fab8cc843d39",
+  "git_status": "?? audit_tools/\n?? docs/PHASE13_1_PLAN.md\n?? docs/PHASE13_1_REMEDIATION.md\n?? docs/V2_EXPERIMENT_PROTOCOL_AMENDMENT_13_1.md\n?? reports/phase13_remediation/\n",
+  "scope": "audit remediation only; no V2 model/policy changes"
+}

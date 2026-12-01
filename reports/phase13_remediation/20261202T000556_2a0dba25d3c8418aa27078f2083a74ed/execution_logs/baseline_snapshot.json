@@ -1,0 +1,11 @@
+{
+  "id": "baseline_snapshot",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 16.52217740000924,
+  "command": [
+    "in-process",
+    "<lambda>"
+  ],
+  "log": "execution_logs/baseline_snapshot.log"
+}

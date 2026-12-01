@@ -1,0 +1,20 @@
+{
+  "id": "collection_full",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 7.766419899999164,
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "-p",
+    "audit_tools.phase13_1.collection_plugin",
+    "tests",
+    "audit_tools/phase13_1/tests",
+    "--collect-only"
+  ],
+  "log": "execution_logs/collection_full.log"
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": "13.1",
+  "checks": [
+    {
+      "id": "dependencies",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 1.1034712999826297,
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "log": "execution_logs/dependencies.log"
+    },
+    {
+      "id": "collection_regression",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 1.385080600011861,
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "-p",
+        "audit_tools.phase13_1.collection_plugin",
+        "audit_tools/phase13_1/tests",
+        "--collect-only"
+      ],
+      "log": "execution_logs/collection_regression.log"
+    },
+    {
+      "id": "regression",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 33.144957899989095,
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "-p",
+        "audit_tools.phase13_1.collection_plugin",
+        "audit_tools/phase13_1/tests",
+        "--junitxml=C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\phase13_remediation\\.staging\\20261202T000556_2a0dba25d3c8418aa27078f2083a74ed_b72e7b1636334f6e81423f0f7fa08be6\\regression_tests.xml"
+      ],
+      "log": "execution_logs/regression.log"
+    },
+    {
+      "id": "collection_full",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 7.766419899999164,
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "-p",
+        "audit_tools.phase13_1.collection_plugin",
+        "tests",
+        "audit_tools/phase13_1/tests",
+        "--collect-only"
+      ],
+      "log": "execution_logs/collection_full.log"
+    },
+    {
+      "id": "full",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 231.47428719999152,
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "-p",
+        "audit_tools.phase13_1.collection_plugin",
+        "tests",
+        "audit_tools/phase13_1/tests",
+        "--junitxml=C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\phase13_remediation\\.staging\\20261202T000556_2a0dba25d3c8418aa27078f2083a74ed_b72e7b1636334f6e81423f0f7fa08be6\\full_tests.xml"
+      ],
+      "log": "execution_logs/full.log"
+    },
+    {
+      "id": "v1_manifest",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.444921100017382,
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\scripts\\run_all_checks.py",
+        "--worker",
+        "provenance",
+        "--output-dir",
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\phase13_remediation\\.staging\\20261202T000556_2a0dba25d3c8418aa27078f2083a74ed_b72e7b1636334f6e81423f0f7fa08be6"
+      ],
+      "log": "execution_logs/v1_manifest.log"
+    },
+    {
+      "id": "source_integrity",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 16.038716100010788,
+      "command": [
+        "in-process",
+        "<lambda>"
+      ],
+      "log": "execution_logs/source_integrity.log"
+    },
+    {
+      "id": "artifact_integrity",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 17.971556899981806,
+      "command": [
+        "in-process",
+        "<lambda>"
+      ],
+      "log": "execution_logs/artifact_integrity.log"
+    },
+    {
+      "id": "baseline_snapshot",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 16.52217740000924,
+      "command": [
+        "in-process",
+        "<lambda>"
+      ],
+      "log": "execution_logs/baseline_snapshot.log"
+    },
+    {
+      "id": "protocol",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.000966899999184534,
+      "command": [
+        "in-process",
+        "verify_protocol"
+      ],
+      "log": "execution_logs/protocol.log"
+    },
+    {
+      "id": "report_consistency",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 0.002195000008214265,
+      "command": [
+        "in-process",
+        "<lambda>"
+      ],
+      "log": "execution_logs/report_consistency.log"
+    }
+  ],
+  "test_runs": {
+    "regression": {
+      "collection": "regression_collection.json",
+      "execution_collection": "regression_execution_collection.json",
+      "xml": "regression_tests.xml"
+    },
+    "full": {
+      "collection": "full_collection.json",
+      "execution_collection": "full_execution_collection.json",
+      "xml": "full_tests.xml"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-02T00:15:08.031421+07:00",
+  "measurements": {
+    "cpu": {
+      "Name": "Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz",
+      "NumberOfCores": 4,
+      "NumberOfLogicalProcessors": 8
+    },
+    "disks": {
+      "Name": "C",
+      "Used": 199580553216,
+      "Free": 55157350400
+    },
+    "os": {
+      "Caption": "Microsoft Windows 11 Pro",
+      "TotalVisibleMemorySize": 16616664,
+      "FreePhysicalMemory": 6170892
+    }
+  },
+  "recommendation": {
+    "parallel_workers": 1,
+    "training_threads": 2,
+    "causal_feature_cache": true,
+    "full_cartesian": false,
+    "training_only_pilot_before_hpo": true,
+    "hpo_run_in_phase13_1": false
+  }
+}

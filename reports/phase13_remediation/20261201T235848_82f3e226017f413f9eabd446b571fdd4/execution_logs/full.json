@@ -1,0 +1,20 @@
+{
+  "id": "full",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 228.72650320001412,
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "-p",
+    "audit_tools.phase13_1.collection_plugin",
+    "tests",
+    "audit_tools/phase13_1/tests",
+    "--junitxml=C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\phase13_remediation\\.staging\\20261201T235848_82f3e226017f413f9eabd446b571fdd4_213aa058931d4da79209cb3b2d057fdf\\full_tests.xml"
+  ],
+  "log": "execution_logs/full.log"
+}

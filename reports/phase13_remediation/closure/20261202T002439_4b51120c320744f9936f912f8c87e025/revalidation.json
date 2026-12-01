@@ -1,0 +1,49 @@
+{
+  "selected_run": "20261202T001451_e6be96ffe46e4ef0b5de0e78fa1f03d4",
+  "manifest_sha256": "4cabaad7052eecbda056fb66bb14dd4c48ff5d7cc138d8eb6e83a8330b76dfd0",
+  "verdict": {
+    "schema_version": "13.1.1",
+    "status": "PASS",
+    "severity_counts": {
+      "Critical": 0,
+      "High": 6,
+      "Medium": 10,
+      "Low": 3
+    },
+    "finding_total": 19,
+    "coverage_groups": 25,
+    "checks": [
+      "artifact_integrity",
+      "baseline_snapshot",
+      "collection_full",
+      "collection_regression",
+      "dependencies",
+      "full",
+      "protocol",
+      "regression",
+      "report_consistency",
+      "source_integrity",
+      "v1_manifest"
+    ],
+    "test_runs": {
+      "regression": {
+        "collected": 59,
+        "executed": 59,
+        "passed": 59,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      },
+      "full": {
+        "collected": 277,
+        "executed": 277,
+        "passed": 277,
+        "failed": 0,
+        "errors": 0,
+        "skipped": 0
+      }
+    },
+    "v2_trained": false,
+    "new_official_decisions": false
+  }
+}

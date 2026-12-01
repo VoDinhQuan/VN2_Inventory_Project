@@ -1,8 +1,18 @@
 # Trạng thái dự án VN2
 
-Cập nhật: 01/12/2026, Asia/Saigon.
+Cập nhật: 02/12/2026, Asia/Saigon.
 
-V1 qua Phase0–12 được bảo toàn; Phase13 đã hoàn thành kiểm toán và thiết kế V2. Dừng tại Acceptance Gate trước Phase14 để người dùng review. Chưa triển khai/huấn luyện hoặc có kết quả nghiên cứu V2, không thay thuật toán hay kết quả Official Test V1. Bản thảo học thuật vẫn chưa phải bản nộp theo mẫu trường/GVHD duyệt; không tự chấm điểm hoặc tuyên bố sẵn sàng bảo vệ.
+V1 qua Phase0–12 được bảo toàn; Phase13 audit ban đầu có Independent Review PARTIAL PASS. Phase13.1 khắc phục công cụ trong namespace mới, bản chốt schema13.1.1 đạt PASS trong phạm vi remediation. Dừng trước Phase14 để người dùng review. Chưa triển khai/huấn luyện hoặc có kết quả nghiên cứu V2, không thay thuật toán hay kết quả Official Test V1. Bản thảo học thuật vẫn chưa phải bản nộp theo mẫu trường/GVHD duyệt; không tự chấm điểm hoặc tuyên bố sẵn sàng bảo vệ.
+
+## Phase13.1 — Audit Remediation, 02/12/2026
+
+- Bản chốt `reports/phase13_remediation/20261202T001451_e6be96ffe46e4ef0b5de0e78fa1f03d4/`, schema13.1.1: **PASS** cho công cụ audit; không dùng gate cũ làm bằng chứng thay thế.
+- Chạy thật **59 regression tests** và **277 full-suite tests** (218 V1 +59 mới), 0 failure/error/skip; full suite có3 warnings V1. Collection-only/execution collection/XML khớp, execution records/exit codes và stored gate nhất quán.
+- IR13-001..004 được khắc phục cho workflow mới: strict evidence validator, filesystem+Git inventories, run reservations/staging/write-once/direct API guards/failure manifests, dynamic severity reporting. Hai candidate schema13.1 được giữ nguyên; metadata consistency probes bổ sung phát hiện khoảng trống và dẫn đến schema13.1.1, không che kết quả trung gian.
+- SHA checkpoint 1.138 tệp trước sửa `00bb35f4ff53cbeaf8c55318936d767c99a8b6d04c5d9077229fdbaa002a76a7`. Baseline V1/Phase13/initial Independent Review/model/results/DB/reference được kiểm nguyên vẹn; chỉ hai root docs được thay đổi có chủ đích. Run/closure mới chứa logs, XML, manifests và checksums; không sửa acceptance_gate.json hoặc manifests cũ.
+- Giữ nguyên 19 findings gốc, gồm6 High còn owner/containment ở Phase14–20. Không gọi nguyên bản legacy helper đã frozen để ghi lại evidence, không train V2/HPO, không new Official decisions, không merge main/push.
+- Amendment `docs/V2_EXPERIMENT_PROTOCOL_AMENDMENT_13_1.md` làm rõ matched38origins/H1–H3 và40demand weeks, tail155–156, nested selection/state/feasibility; đây là design/arithmetic checks, chưa phải thực nghiệm V2.
+- Chi tiết: `docs/PHASE13_1_REMEDIATION.md`, `docs/PHASE13_1_COMPLETION_REPORT.md`, `reports/phase13_remediation/README.md`. Chờ người dùng review và cho phép Phase14; readiness của toàn dự án và các research High không được đổi thành PASS chỉ vì gate tooling đạt.
 
 ## Independent review Phase13 — 01/12/2026
 

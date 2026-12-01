@@ -1,0 +1,202 @@
+{
+  "schema_version": "13.1.1",
+  "checks": [
+    {
+      "id": "dependencies",
+      "kind": "subprocess",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 1.284061499987729,
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "log": "execution_logs/dependencies.log",
+      "record": "execution_logs/dependencies.json"
+    },
+    {
+      "id": "collection_regression",
+      "kind": "subprocess",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 1.3891868999926373,
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "-p",
+        "audit_tools.phase13_1.collection_plugin",
+        "audit_tools/phase13_1/tests",
+        "--collect-only"
+      ],
+      "log": "execution_logs/collection_regression.log",
+      "record": "execution_logs/collection_regression.json"
+    },
+    {
+      "id": "regression",
+      "kind": "subprocess",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 45.75132929999381,
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "-p",
+        "audit_tools.phase13_1.collection_plugin",
+        "audit_tools/phase13_1/tests",
+        "--junitxml=C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\phase13_remediation\\.staging\\20261202T001451_e6be96ffe46e4ef0b5de0e78fa1f03d4_caa4e991e0bc4f968b12a72182666eac\\regression_tests.xml"
+      ],
+      "log": "execution_logs/regression.log",
+      "record": "execution_logs/regression.json"
+    },
+    {
+      "id": "collection_full",
+      "kind": "subprocess",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 8.002697300020372,
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "-p",
+        "audit_tools.phase13_1.collection_plugin",
+        "tests",
+        "audit_tools/phase13_1/tests",
+        "--collect-only"
+      ],
+      "log": "execution_logs/collection_full.log",
+      "record": "execution_logs/collection_full.json"
+    },
+    {
+      "id": "full",
+      "kind": "subprocess",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 247.26406919999863,
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "-p",
+        "audit_tools.phase13_1.collection_plugin",
+        "tests",
+        "audit_tools/phase13_1/tests",
+        "--junitxml=C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\phase13_remediation\\.staging\\20261202T001451_e6be96ffe46e4ef0b5de0e78fa1f03d4_caa4e991e0bc4f968b12a72182666eac\\full_tests.xml"
+      ],
+      "log": "execution_logs/full.log",
+      "record": "execution_logs/full.json"
+    },
+    {
+      "id": "v1_manifest",
+      "kind": "subprocess",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 2.6047451000194997,
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\scripts\\run_all_checks.py",
+        "--worker",
+        "provenance",
+        "--output-dir",
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\phase13_remediation\\.staging\\20261202T001451_e6be96ffe46e4ef0b5de0e78fa1f03d4_caa4e991e0bc4f968b12a72182666eac"
+      ],
+      "log": "execution_logs/v1_manifest.log",
+      "record": "execution_logs/v1_manifest.json"
+    },
+    {
+      "id": "source_integrity",
+      "kind": "in_process",
+      "status": "passed",
+      "exit_code": null,
+      "seconds": 15.178458999987924,
+      "command": [
+        "in-process",
+        "<lambda>"
+      ],
+      "log": "execution_logs/source_integrity.log",
+      "record": "execution_logs/source_integrity.json"
+    },
+    {
+      "id": "artifact_integrity",
+      "kind": "in_process",
+      "status": "passed",
+      "exit_code": null,
+      "seconds": 15.174978800001554,
+      "command": [
+        "in-process",
+        "<lambda>"
+      ],
+      "log": "execution_logs/artifact_integrity.log",
+      "record": "execution_logs/artifact_integrity.json"
+    },
+    {
+      "id": "baseline_snapshot",
+      "kind": "in_process",
+      "status": "passed",
+      "exit_code": null,
+      "seconds": 14.929327899997588,
+      "command": [
+        "in-process",
+        "<lambda>"
+      ],
+      "log": "execution_logs/baseline_snapshot.log",
+      "record": "execution_logs/baseline_snapshot.json"
+    },
+    {
+      "id": "protocol",
+      "kind": "in_process",
+      "status": "passed",
+      "exit_code": null,
+      "seconds": 0.001054299995303154,
+      "command": [
+        "in-process",
+        "verify_protocol"
+      ],
+      "log": "execution_logs/protocol.log",
+      "record": "execution_logs/protocol.json"
+    },
+    {
+      "id": "report_consistency",
+      "kind": "in_process",
+      "status": "passed",
+      "exit_code": null,
+      "seconds": 0.002930299990111962,
+      "command": [
+        "in-process",
+        "<lambda>"
+      ],
+      "log": "execution_logs/report_consistency.log",
+      "record": "execution_logs/report_consistency.json"
+    }
+  ],
+  "test_runs": {
+    "regression": {
+      "collection": "regression_collection.json",
+      "execution_collection": "regression_execution_collection.json",
+      "xml": "regression_tests.xml"
+    },
+    "full": {
+      "collection": "full_collection.json",
+      "execution_collection": "full_execution_collection.json",
+      "xml": "full_tests.xml"
+    }
+  }
+}

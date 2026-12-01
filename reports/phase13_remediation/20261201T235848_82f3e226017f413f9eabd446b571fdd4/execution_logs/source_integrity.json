@@ -1,0 +1,11 @@
+{
+  "id": "source_integrity",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 14.285043600015342,
+  "command": [
+    "in-process",
+    "<lambda>"
+  ],
+  "log": "execution_logs/source_integrity.log"
+}

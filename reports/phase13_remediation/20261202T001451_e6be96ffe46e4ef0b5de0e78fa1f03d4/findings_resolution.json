@@ -1,0 +1,33 @@
+{
+  "scope": "versioned tooling only; legacy files retained unchanged",
+  "resolutions": [
+    {
+      "id": "IR13-001",
+      "status": "resolved_in_version_13_1",
+      "evidence": "regression_tests.xml",
+      "old_implementation": "frozen; deprecated for new audit runs"
+    },
+    {
+      "id": "IR13-002",
+      "status": "resolved_in_version_13_1",
+      "evidence": "regression_tests.xml",
+      "old_implementation": "frozen; deprecated for new audit runs"
+    },
+    {
+      "id": "IR13-003",
+      "status": "resolved_in_version_13_1",
+      "evidence": "regression_tests.xml",
+      "old_implementation": "frozen; deprecated for new audit runs"
+    },
+    {
+      "id": "IR13-004",
+      "status": "resolved_in_version_13_1",
+      "evidence": "regression_tests.xml",
+      "old_implementation": "frozen; deprecated for new audit runs"
+    }
+  ],
+  "original_19_findings_status": "unchanged; all owners and containment retained",
+  "new_critical_issues_observed": 0,
+  "v2_trained": false,
+  "new_official_decisions": false
+}

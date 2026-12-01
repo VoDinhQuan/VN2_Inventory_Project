@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-02 — Phase13.1 Audit Remediation and Gate Hardening
+
+- Tạo audit_tools/phase13_1 và regression tests, không sửa source nghiên cứu hoặc helpers/evidence đã frozen. Schema13.1.1 xác minh JSON/coverage/findings, actual collection/XML, command exit codes, execution ledger, stored gate, source anchors và SHA manifests.
+- Kết hợp filesystem và Git tracked/untracked/ignored inventories; kiểm adds/deletes/content/rename và source trong cache/outputs theo allowlist rõ. Run ID reservations, staging/atomic publication, direct API/frozen/sealed-directory guards, failure logs/checksum và write-once tests.
+- Counts động cho report JSON/Markdown; protocol amendment làm rõ38origins/H1–H3 so40demand weeks, lead-time/tail/nested selection/feasibility. Không có model V2 hoặc HPO/Official decisions mới.
+- Final run 20261202T001451_e6be96ffe46e4ef0b5de0e78fa1f03d4:59 regression tests và277 full tests pass,0 failure/error/skip,3 warnings V1. Giữ cả candidates49/267 và54/272, probe metadata và source archives local; chỉ schema13.1.1 là nghiệm thu cuối.
+- Gate PASS scoped Phase13.1; baseline/V1 manifest/raw/model/DB/results/Phase13/initial review giữ nguyên. 19 findings gốc không đóng. Thêm docs/remediation reports, cập nhật status, dừng trước Phase14; không merge main hoặc push.
+
 ## 2026-12-01 — Independent review Phase13
 
 - Kiểm tra commit 889878c7/Git diff và toàn bộ 7 helpers mới; chạy lại 218 tests (0 failure/error/skip, 3 warnings), provenance/research/parity workers trong thư mục review riêng.

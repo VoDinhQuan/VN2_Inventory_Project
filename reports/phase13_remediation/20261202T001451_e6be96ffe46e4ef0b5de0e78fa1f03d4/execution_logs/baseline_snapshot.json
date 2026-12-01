@@ -1,0 +1,13 @@
+{
+  "id": "baseline_snapshot",
+  "kind": "in_process",
+  "status": "passed",
+  "exit_code": null,
+  "seconds": 14.929327899997588,
+  "command": [
+    "in-process",
+    "<lambda>"
+  ],
+  "log": "execution_logs/baseline_snapshot.log",
+  "record": "execution_logs/baseline_snapshot.json"
+}

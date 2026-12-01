@@ -1,0 +1,11 @@
+{
+  "id": "report_consistency",
+  "status": "passed",
+  "exit_code": 0,
+  "seconds": 0.002195000008214265,
+  "command": [
+    "in-process",
+    "<lambda>"
+  ],
+  "log": "execution_logs/report_consistency.log"
+}

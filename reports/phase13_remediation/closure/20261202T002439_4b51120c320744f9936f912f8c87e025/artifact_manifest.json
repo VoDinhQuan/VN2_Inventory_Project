@@ -1,0 +1,41 @@
+{
+  "schema_version": "13.1.1",
+  "files": {
+    "documentation_hashes.json": {
+      "sha256": "22800d985c7b4eb4c0d2795ab345570b130b19cb7c639b1201700ade9845c08f",
+      "bytes": 718
+    },
+    "environment.json": {
+      "sha256": "5ef149c52028748ac19c0cf5bb041d6b6dafe23b090a5b5675593506a3180e8d",
+      "bytes": 361
+    },
+    "execution_logs/validator.json": {
+      "sha256": "8687ded9da807ce7c55808139c326783e96288cd3adfe5c0d0c81cb9746cbd64",
+      "bytes": 468
+    },
+    "execution_logs/validator.log": {
+      "sha256": "0fd59d8b01beeac7c63ed09582ffc2aa4805c77f4358f156043754b156c1c710",
+      "bytes": 869
+    },
+    "integrity_verification.json": {
+      "sha256": "bb36d965542e5091b4dfc88fabf4125b85be9e647ae7e9851217dc377f73471a",
+      "bytes": 119657
+    },
+    "postfix_probes.json": {
+      "sha256": "2298cba8f44e5397a6beba0dabbd0c55c63dde58e039f0a57987f3266dbc8dbd",
+      "bytes": 328
+    },
+    "preserved_candidates.json": {
+      "sha256": "3565d18fec92fa30a9e1db98bdbdc6f9ea457cd33f3e50d883a309c5a077e62a",
+      "bytes": 405
+    },
+    "revalidation.json": {
+      "sha256": "8cdc4b707469b7535fa76a2fb0a0c9c052b22fd5190d75d2e67d644bfdf4a084",
+      "bytes": 1088
+    },
+    "run.json": {
+      "sha256": "0c85e15f3edfd6711c2ffa710ef936cff2fbd6e2528d775cba3a119915b94979",
+      "bytes": 149
+    }
+  }
+}

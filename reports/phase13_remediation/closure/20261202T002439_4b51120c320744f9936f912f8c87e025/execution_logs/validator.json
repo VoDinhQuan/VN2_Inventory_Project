@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-m",
+    "audit_tools.phase13_1.validator",
+    "--run-dir",
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\phase13_remediation\\20261202T001451_e6be96ffe46e4ef0b5de0e78fa1f03d4",
+    "--expected-baseline-sha256",
+    "00bb35f4ff53cbeaf8c55318936d767c99a8b6d04c5d9077229fdbaa002a76a7"
+  ],
+  "exit_code": 0,
+  "seconds": 6.878532599977916
+}
