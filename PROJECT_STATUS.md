@@ -4,6 +4,15 @@ Cập nhật: 01/12/2026, Asia/Saigon.
 
 V1 qua Phase0–12 được bảo toàn; Phase13 đã hoàn thành kiểm toán và thiết kế V2. Dừng tại Acceptance Gate trước Phase14 để người dùng review. Chưa triển khai/huấn luyện hoặc có kết quả nghiên cứu V2, không thay thuật toán hay kết quả Official Test V1. Bản thảo học thuật vẫn chưa phải bản nộp theo mẫu trường/GVHD duyệt; không tự chấm điểm hoặc tuyên bố sẵn sàng bảo vệ.
 
+## Independent review Phase13 — 01/12/2026
+
+Kết luận mới: **PARTIAL PASS** trên commit `889878c7`. Các số liệu/tests/artifacts hiện tại được xác minh lại, nhưng gate/helper audit chưa đủ chắc để nghiệm thu vô điều kiện. Gate PASS 12/12 bên dưới là kết quả lịch sử của công cụ cũ, không thay thế kết luận independent review.
+
+- Chạy lại 218 tests: 0 failure/error/skip, 3 warnings; provenance/research/same-order parity workers exit 0. Đối chiếu 58 tệp audit, 8 tài liệu và SHA từng member của ZIP 1.051 tệp đều khớp. Không có tệp đã tồn tại thay đổi trong lúc checks chạy.
+- Findings mới của review: **0 Critical, 0 High, 3 Medium, 1 Low**. Gate chấp nhận metadata rỗng/XML hỏng; bỏ sót untracked source additions; helpers có thể ghi đè evidence; header severity counts ghi cứng. Tái hiện hoàn toàn trong sandbox, không sửa evidence Phase13 hoặc research artifacts.
+- Không đóng 19 findings gốc; 6 High đã công bố vẫn open/contained. Không có bằng chứng mới yêu cầu sửa model hoặc chạy lại Official Test. Cần validator/helper phiên bản mới và negative-control regression tests trước khi dựa vào gate tự động để nghiệm thu tiếp.
+- Báo cáo: `reports/independent_review/phase13/independent_review.md`; bằng chứng/method/commands: `evidence.json`, `helper_probes.json`, `findings.json`, `tests.xml` và logs cùng thư mục. Review này không fresh clean-retrain, browser visual, realserver API smoke hoặc CVE audit; giữ dừng trước Phase14.
+
 ## Kết quả Phase13 — Independent Project Audit
 
 - Baseline hiện tại là commit người dùng `4083d592b0efb1a8741c2831eaef6be66b7e1a00` trên main, mới hơn Phase12. Commit này track reference/notebooks/reports và chỉnh .gitignore, không đổi core nghiên cứu. Đã tạo tag local `v1-freeze-20261201` và nhánh `v2/phase13-independent-audit`; không push/force/changevisibility. GitHub connector xác nhận repo Private, chưa fetch remotecommit hoặc chứng nhận đủ asset ở remote.

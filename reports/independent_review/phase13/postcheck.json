@@ -1,0 +1,9 @@
+{
+  "new_core_files_vs_baseline": [],
+  "phase13_manifest_mismatches_after_review": [],
+  "review_python_parse_count": 3,
+  "allowed_root_documentation_updates": [
+    "PROJECT_STATUS.md",
+    "CHANGELOG.md"
+  ]
+}

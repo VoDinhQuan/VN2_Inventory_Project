@@ -1,0 +1,14 @@
+{
+  "sandbox_input_counts": {
+    "Critical": 0,
+    "High": 5,
+    "Medium": 11,
+    "Low": 3
+  },
+  "generated_header": "Audit có **19findings:0Critical được xác minh,6High,10Medium,3Low**. Các con số được phân loại theo mức rủi ro/scope, không coi researchgap là sai số tính toán V1. Fullsuite hiện có **218tests, 0failures, 0errors, 0skips**, 3warnings; freshQA tổng 368.92giây.",
+  "existing_report_overwritten_without_refusal": true,
+  "untracked_git_control": {
+    "gate_diff_output": "",
+    "actual_status": "?? src/untracked_algorithm.py"
+  }
+}

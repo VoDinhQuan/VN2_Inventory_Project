@@ -1,0 +1,209 @@
+{
+  "reviewed_commit": "889878c7a6388e8a37270b21e03cd684ba9e6540",
+  "started_at": "2026-12-01T22:39:07.590543+07:00",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "manifest_file_mismatches": [],
+  "manifest_document_mismatches": [],
+  "manifest_counts": {
+    "files": 58,
+    "documents": 8
+  },
+  "baseline_changed": [
+    "PROJECT_STATUS.md",
+    "CHANGELOG.md"
+  ],
+  "zip_sha_matches": true,
+  "zip_members": {
+    "count": 1051,
+    "missing": [],
+    "extra": [],
+    "hash_mismatches": []
+  },
+  "original_xml": {
+    "cases": 218,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "unique_cases": 218
+  },
+  "finding_counts": {
+    "High": 6,
+    "Medium": 10,
+    "Low": 3
+  },
+  "source_anchor_mismatches": [],
+  "diff": [
+    "CHANGELOG.md",
+    "PROJECT_STATUS.md",
+    "docs/PHASE13_AUDIT.md",
+    "docs/PHASE13_COMPLETION_REPORT.md",
+    "docs/PHASE13_PLAN.md",
+    "docs/V2_ACCEPTANCE_CRITERIA.md",
+    "docs/V2_EXPERIMENT_PROTOCOL.md",
+    "docs/V2_IMPLEMENTATION_ROADMAP.md",
+    "docs/V2_KNOWN_ISSUES.md",
+    "docs/V2_RESEARCH_PLAN.md",
+    "reports/phase13/.gitignore",
+    "reports/phase13/README.md",
+    "reports/phase13/acceptance_gate.json",
+    "reports/phase13/artifact_manifest.json",
+    "reports/phase13/audit_findings.json",
+    "reports/phase13/baseline_config_addendum.json",
+    "reports/phase13/baseline_snapshot.json",
+    "reports/phase13/build_audit_report.py",
+    "reports/phase13/build_findings.py",
+    "reports/phase13/capture_baseline.py",
+    "reports/phase13/checks/agent_export_snapshot.json",
+    "reports/phase13/checks/agent_openapi.json",
+    "reports/phase13/checks/agent_smoke.json",
+    "reports/phase13/checks/dashboard_client.log",
+    "reports/phase13/checks/database.json",
+    "reports/phase13/checks/database.log",
+    "reports/phase13/checks/database/forecast_metrics.csv",
+    "reports/phase13/checks/database/physical_schema.json",
+    "reports/phase13/checks/database/physical_schema.md",
+    "reports/phase13/checks/database/run_costs.csv",
+    "reports/phase13/checks/database/verification.json",
+    "reports/phase13/checks/database/weekly_costs.csv",
+    "reports/phase13/checks/dependencies.log",
+    "reports/phase13/checks/parity.json",
+    "reports/phase13/checks/parity.log",
+    "reports/phase13/checks/provenance.json",
+    "reports/phase13/checks/provenance.log",
+    "reports/phase13/checks/pytest.log",
+    "reports/phase13/checks/research.json",
+    "reports/phase13/checks/research.log",
+    "reports/phase13/checks/security.json",
+    "reports/phase13/checks/security.log",
+    "reports/phase13/checks/server_stderr.log",
+    "reports/phase13/checks/server_stdout.log",
+    "reports/phase13/checks/summary.json",
+    "reports/phase13/checks/tests.xml",
+    "reports/phase13/checks/types.log",
+    "reports/phase13/contract_probes.json",
+    "reports/phase13/coverage_matrix.json",
+    "reports/phase13/data_audit/column_schema.csv",
+    "reports/phase13/data_audit/file_inventory.csv",
+    "reports/phase13/data_audit/hierarchy_consistency.csv",
+    "reports/phase13/data_audit/historical_series_quality.csv",
+    "reports/phase13/data_audit/historical_zero_stockout.csv",
+    "reports/phase13/data_audit/key_consistency.csv",
+    "reports/phase13/data_audit/snapshot_consistency.csv",
+    "reports/phase13/data_audit/summary.json",
+    "reports/phase13/finalize_gate.py",
+    "reports/phase13/format_documents.py",
+    "reports/phase13/github_readonly.json",
+    "reports/phase13/inspect_v1.py",
+    "reports/phase13/run_checks.py",
+    "reports/phase13/secret_path_presence.json",
+    "reports/phase13/source_inventory.json",
+    "reports/phase13/v1_streamlit_config.toml",
+    "reports/phase13/v1_verified_scores.csv",
+    "reports/phase13/verification_summary.json"
+  ],
+  "new_python_parse": [
+    "reports/phase13/build_audit_report.py",
+    "reports/phase13/build_findings.py",
+    "reports/phase13/capture_baseline.py",
+    "reports/phase13/finalize_gate.py",
+    "reports/phase13/format_documents.py",
+    "reports/phase13/inspect_v1.py",
+    "reports/phase13/run_checks.py"
+  ],
+  "gate_negative_controls": [
+    {
+      "case": "unaltered_control",
+      "actual": "PASS",
+      "expected": "PASS"
+    },
+    {
+      "case": "zero_tests_no_subchecks",
+      "actual": "PASS",
+      "expected": "REJECT"
+    },
+    {
+      "case": "empty_findings_and_coverage",
+      "actual": "PASS",
+      "expected": "REJECT"
+    },
+    {
+      "case": "corrupt_test_xml",
+      "actual": "PASS",
+      "expected": "REJECT"
+    }
+  ],
+  "history": {
+    "rows": 94043,
+    "pairs": 599,
+    "weeks": 157,
+    "zeros": 40614,
+    "missing_sales": 0,
+    "false_flags": 10517,
+    "zero_true": 30097
+  },
+  "scores_source_max_difference": 0.0,
+  "score_cost_sum_max_difference": 4.547473508864641e-13,
+  "fresh_commands": [
+    {
+      "name": "pytest",
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "--junitxml=C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\independent_review\\phase13\\tests.xml"
+      ],
+      "exit_code": 0,
+      "seconds": 173.49136059999
+    },
+    {
+      "name": "provenance",
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\scripts\\run_all_checks.py",
+        "--worker",
+        "provenance",
+        "--output-dir",
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\independent_review\\phase13"
+      ],
+      "exit_code": 0,
+      "seconds": 2.11294380002073
+    },
+    {
+      "name": "research",
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\scripts\\run_all_checks.py",
+        "--worker",
+        "research",
+        "--output-dir",
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\independent_review\\phase13"
+      ],
+      "exit_code": 0,
+      "seconds": 7.5542018999985885
+    },
+    {
+      "name": "parity",
+      "command": [
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+        "-X",
+        "utf8",
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\scripts\\run_all_checks.py",
+        "--worker",
+        "parity",
+        "--output-dir",
+        "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\independent_review\\phase13"
+      ],
+      "exit_code": 0,
+      "seconds": 7.063759100012248
+    }
+  ],
+  "changed_after_checks": [],
+  "seconds": 218.85851560000447
+}

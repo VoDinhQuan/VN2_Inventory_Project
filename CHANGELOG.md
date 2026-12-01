@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-01 — Independent review Phase13
+
+- Kiểm tra commit 889878c7/Git diff và toàn bộ 7 helpers mới; chạy lại 218 tests (0 failure/error/skip, 3 warnings), provenance/research/parity workers trong thư mục review riêng.
+- Xác minh SHA 58 tệp audit, 8 tài liệu và từng member ZIP 1.051 tệp; không thay đổi tệp đã tồn tại trong lúc checks chạy.
+- Tái hiện 4 findings mới (3 Medium, 1 Low) bằng negative controls/sandbox: gate nhận evidence rỗng/XML hỏng, bỏ sót untracked additions, helpers overwrite và severity header hardcode. Giữ nguyên 19 findings gốc và accepted artifacts.
+- Tạo reports/independent_review/phase13/independent_review.md cùng JSON/logs/mã tái lập. Kết luận PARTIAL PASS; cập nhật trạng thái, không sửa thuật toán/mô hình hoặc chạy Official Test mới, không chuyển Phase14.
+
 ## 2026-12-01 — Phase13 Independent Project Audit
 
 - Bảo toàn V1 tại4083d592,taglocalv1-freeze-20261201,nhánhv2/phase13-independent-audit; snapshot1.051tệp/localZIP114,18MiB/CRC/SHA vàUIconfigaddendum. Không remote write hoặc đổi Private.

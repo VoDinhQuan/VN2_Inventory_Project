@@ -1,0 +1,64 @@
+{
+  "verdict": "PARTIAL PASS",
+  "new_review_findings": [
+    {
+      "id": "IR13-001",
+      "severity": "Medium",
+      "title": "Gate có thể PASS khi bằng chứng rỗng hoặc XML hỏng",
+      "file": "reports/phase13/finalize_gate.py",
+      "line": 28,
+      "method": "evidence.json: gate_negative_controls; 0 tests/không subchecks; findings rỗng và 25 coverage rỗng; XML không hợp lệ đều được thử với main() thật, OUT chuyển sang temp.",
+      "impact": "Gate tin status tổng hợp, all([]) đúng và chỉ đếm coverage. Gate không tự xác thực XML hay artifact_manifest. Các file metadata gốc hiện có bằng chứng thật, nên không suy ra 218 tests là bịa.",
+      "proposed_fix": "Validator phiên bản mới phải đối chiếu XML với tập test thu thập thực tế, yêu cầu subchecks đầy đủ, schema/IDs coverage, severity counts tính lại và hashes manifest; fixture âm phải bị reject. Không hardcode số test 218 làm chuẩn chất lượng.",
+      "containment": "Trong lần review này đọc XML độc lập, chạy lại suite/workers và xác minh toàn bộ manifest. Không dùng gate cũ một mình để cấp phép phase sau.",
+      "status": "open_contained",
+      "affects_verified_v1_scores": false
+    },
+    {
+      "id": "IR13-002",
+      "severity": "Medium",
+      "title": "Invariance gate không phát hiện source mới chưa được theo dõi",
+      "file": "reports/phase13/finalize_gate.py",
+      "line": 40,
+      "method": "helper_probes.json: untracked_git_control. Git repo tạm có src/untracked_algorithm.py, status thấy ?? nhưng lệnh diff cùng dạng của gate trả chuỗi rỗng.",
+      "impact": "Baseline chỉ lặp tệp đã biết; git diff không báo untracked/ignored additions. Chưa phát hiện source nghiên cứu mới trong workspace thật; đây là lỗi độ bao phủ của guard.",
+      "proposed_fix": "Quét cả actual file inventory và git ls-files --others, xét ignored executable/source additions theo allowlist; so added/removed/changed files với baseline và phân biệt cache. Test thêm file tracked/untracked/ignored phải bắt được.",
+      "containment": "Lần review đối chiếu diff 67 tệp và inventory thực của các thư mục core; các tệp review nằm riêng, không phải thuật toán V2.",
+      "status": "open_contained",
+      "affects_verified_v1_scores": false
+    },
+    {
+      "id": "IR13-003",
+      "severity": "Medium",
+      "title": "Helpers report/inspect có thể ghi đè evidence Phase 13 đã chốt",
+      "file": "reports/phase13/build_audit_report.py",
+      "line": 61,
+      "method": "helper_probes.json: existing_report_overwritten_without_refusal=true khi main() được chạy hai lần trong sandbox. Các write_text trong inspect_v1.py, build_findings.py và finalize_gate.py cũng không có guard tồn tại.",
+      "impact": "Capture/check runner có guard nhưng các helper còn lại không write-once. Chạy lại lệnh trong completion report có thể làm manifest cũ mất hiệu lực. Không có evidence gốc nào bị ghi đè trong review này.",
+      "proposed_fix": "Đầu ra phiên bản mới nhận --output-dir/run_id, từ chối mọi destination tồn tại trước khi ghi; atomic publish manifest sau khi thành công; regeneration không sửa accepted run. Test sentinel bất biến qua lần chạy thứ hai.",
+      "containment": "Không chạy lại helpers vào reports/phase13; mọi thử nghiệm trong temp hoặc reports/independent_review/phase13.",
+      "status": "open_contained",
+      "affects_verified_v1_scores": false
+    },
+    {
+      "id": "IR13-004",
+      "severity": "Low",
+      "title": "Số lượng severity trong phần mở đầu báo cáo được ghi cứng",
+      "file": "reports/phase13/build_audit_report.py",
+      "line": 65,
+      "method": "helper_probes.json: input sửa thành High=5/Medium=11 trong sandbox, nhưng header vẫn 6High/10Medium; summary JSON dùng counts mới.",
+      "impact": "Bản Phase13 hiện tại khớp 6High/10Medium. Lỗi chỉ tái hiện khi refresh finding register; có thể gây mâu thuẫn báo cáo sau này.",
+      "proposed_fix": "Tính counts trực tiếp từ finding records cho cả header, summary và conclusion; kiểm tra counts do input cung cấp; test đổi severity phải cập nhật mọi chỗ và giữ bản accepted cũ.",
+      "containment": "Đối chiếu hiện tại bằng Counter độc lập; không sửa register hoặc báo cáo đã chốt.",
+      "status": "open_contained",
+      "affects_verified_v1_scores": false
+    }
+  ],
+  "counts": {
+    "Critical": 0,
+    "High": 0,
+    "Medium": 3,
+    "Low": 1
+  },
+  "v1_phase13_register_unchanged": true
+}

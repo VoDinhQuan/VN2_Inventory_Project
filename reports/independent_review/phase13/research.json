@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "oof_rows": {
+    "baselines": 546288,
+    "forecasting": 751146
+  },
+  "all_599_pairs_each_origin_horizon": true,
+  "metrics_recomputed": 192,
+  "max_metric_difference": 0.0,
+  "training_bundles_checked": 165,
+  "mase_origin_denominators_valid": true,
+  "completed_trials": {
+    "lightgbm": 2,
+    "catboost": 2
+  },
+  "scope": "Historical only; no proposed-policy Official Test decisions executed"
+}
