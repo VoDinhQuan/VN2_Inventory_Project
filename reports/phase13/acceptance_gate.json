@@ -1,0 +1,35 @@
+{
+  "checked_at": "2026-12-01T22:26:49.874034+07:00",
+  "phase13_audit_gate": "PASS",
+  "conditions": {
+    "required_deliverables_exist": true,
+    "finding_schema_and_source_anchors": true,
+    "coverage_25_groups": true,
+    "fresh_tests_and_checks_pass": true,
+    "no_uncontained_critical": true,
+    "high_have_owner_containment_acceptance": true,
+    "v1_no_unexpected_byte_changes": true,
+    "v1_ui_config_unchanged": true,
+    "backup_sha256_matches": true,
+    "v1_tag_preserved": true,
+    "v2_branch_separate": true,
+    "v1_research_algorithms_unmodified": true
+  },
+  "changed_v1_documentation": [
+    "PROJECT_STATUS.md",
+    "CHANGELOG.md"
+  ],
+  "unexpected_changes": [],
+  "v1_core_diff": [],
+  "v2_implementation_gate": "NOT_STARTED; user review required before Phase14",
+  "severity_counts": {
+    "Critical": 0,
+    "High": 6,
+    "Medium": 10,
+    "Low": 3
+  },
+  "phase14_started": false,
+  "v2_models_trained": false,
+  "new_official_decisions": false,
+  "remote_writes_performed": false
+}

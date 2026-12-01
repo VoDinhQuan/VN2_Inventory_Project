@@ -1,0 +1,6 @@
+{
+  "note": "UI config is also recoverable from V1 Git tag; explicit checksum supplements main business-file inventory.",
+  "path": ".streamlit/config.toml",
+  "sha256": "09b644e16d52797695ffcbc078c962f7ae759dee02f481c40257fbaf9f764a0c",
+  "git_blob": "8b5cdd0a98ba542c94fe76665731ed72394fe1c2"
+}

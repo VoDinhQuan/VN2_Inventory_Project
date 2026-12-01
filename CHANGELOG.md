@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-01 — Phase13 Independent Project Audit
+
+- Bảo toàn V1 tại4083d592,taglocalv1-freeze-20261201,nhánhv2/phase13-independent-audit; snapshot1.051tệp/localZIP114,18MiB/CRC/SHA vàUIconfigaddendum. Không remote write hoặc đổi Private.
+- Chạy fresh DataAudit13CSV/11checks; full218tests pass/0fail/skip/3warnings,mypy28sources,realserver28interactions/6downloads; OOF/165bundles/192metrics,16saved-order paritysets vàDB/raw/fact/provenance checks đạt. Không newV2train/Officialdecisions/cleanretrain.
+- Tái hiện contracts vàreview25nhóm,ghi19findings(0Critical xácminh/6High/10Medium/3Low) cósourceposition/evidence/reproduce/fix/acceptance/containment. Không sửa thuật toánV1 hoặc che knownissues.
+- Tạo5docs bắtbuộc + findings/baseline JSON,Phase13plan/completion,V2knownissues vàhelpers/evidence. V2protocol/budget/service/Pareto/grid/retrospective rules làdesign PENDING,không kếtquả.
+- Finalgate PASS choaudit13 cóđiều kiệnscope;V2NOTSTARTED,dừng trước14đểuserreview. Chỉstatus/changelogV1được cậpnhật cósnapshot; khôngghiđècode/data/config/models/results/DB/evidenceV1.
+
 ## 2026-11-29 — Phase 12
 
 - Soạn front matter/7chương/bản gộp, glossary,5RQ–evidence–conclusions và phụ lục Data Dictionary/schema/provenance trong reports/thesis; APA7/BibTeX tạm thời,13nguồn xác minh và DOI metadata giữ riêng.

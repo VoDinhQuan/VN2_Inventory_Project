@@ -1,0 +1,71 @@
+{
+  "checked_at": "2026-12-01T21:54:47.078062+07:00",
+  "status": "passed",
+  "checks": [
+    {
+      "name": "dependencies",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 3.952162400004454
+    },
+    {
+      "name": "provenance",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 1.9286854999954812
+    },
+    {
+      "name": "research",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 14.495410000003176
+    },
+    {
+      "name": "parity",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 6.653156599990325
+    },
+    {
+      "name": "database",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 104.8063549999788
+    },
+    {
+      "name": "security",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 1.6850323999824468
+    },
+    {
+      "name": "types",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 40.69173479999881
+    },
+    {
+      "name": "pytest",
+      "status": "passed",
+      "exit_code": 0,
+      "seconds": 157.3392263999849
+    },
+    {
+      "name": "dashboard",
+      "status": "passed",
+      "interactions": 28,
+      "seconds": 34.135435900010634
+    },
+    {
+      "name": "v1_byte_integrity",
+      "status": "passed",
+      "changed": [],
+      "unexpected": []
+    }
+  ],
+  "seconds": 368.923506799998,
+  "official_test_scope": "V1 saved orders for simulator parity only; no proposed orders or selection",
+  "new_training_or_hpo_experiment": false,
+  "v1_pointer_or_report_outputs_rewritten": false,
+  "clean_environment_rebuilt_in_phase13": false
+}

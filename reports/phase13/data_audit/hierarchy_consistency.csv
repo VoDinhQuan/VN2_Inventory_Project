@@ -1,0 +1,11 @@
+determinant,dependent,conflicting_codes
+Product,ProductGroup,0
+Product,Division,0
+Product,Department,0
+Product,DepartmentGroup,0
+Store,StoreFormat,0
+Store,Format,0
+ProductGroup,Division,0
+Division,Department,0
+Department,DepartmentGroup,0
+StoreFormat,Format,0

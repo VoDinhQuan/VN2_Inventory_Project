@@ -1,0 +1,4 @@
+experiment,forecast_model,score,fill_rate,holding_cost,shortage_cost
+EXP01,official,4334.0,0.897489539748954,3256.0,1078.0
+EXP03,croston,4012.4,0.8028718143780905,1939.4,2073.0
+EXP06S,lightgbm_mask_scale1,4065.0,0.7827120578166603,1780.0,2285.0

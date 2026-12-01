@@ -1,0 +1,4500 @@
+{
+  "domain_file_counts": {
+    "src": 40,
+    "scripts": 28,
+    "configs": 5,
+    "tests": 25,
+    "dashboard": 26,
+    "database": 4,
+    "docs": 54,
+    "notebooks": 3,
+    "reference": 18,
+    "results": 304,
+    "models": 165,
+    "data": 2,
+    "reports": 366,
+    "root": 11
+  },
+  "read_parse_inventory": [
+    {
+      "path": "src/backtesting.py",
+      "sha256": "06b71abe12fdc2358b48c32bbc09f4ff1db9828e8f7e9a887dfaf5a3f3857339",
+      "lines": 57,
+      "definitions": [
+        {
+          "name": "rolling_predictions",
+          "line": 11,
+          "end_line": 32,
+          "return_annotation": true
+        },
+        {
+          "name": "inventory_validation",
+          "line": 35,
+          "end_line": 57,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/baselines.py",
+      "sha256": "a602360697d9c493f385e8fa979d5496df5d03359fe37ac28d2705cfd2860a4f",
+      "lines": 38,
+      "definitions": [
+        {
+          "name": "forecast",
+          "line": 5,
+          "end_line": 38,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/config.py",
+      "sha256": "6abfbf63ab2649c7bc8d068f9507755da34f253c045e5cd93d65bda0a08a5a7f",
+      "lines": 28,
+      "definitions": [
+        {
+          "name": "from_env",
+          "line": 26,
+          "end_line": 28,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/database.py",
+      "sha256": "9b5c419ba9cc88b448a26d6a5805ef6e97d8fabd26dc9047fff9201587a2b336",
+      "lines": 83,
+      "definitions": [
+        {
+          "name": "database_path",
+          "line": 15,
+          "end_line": 18,
+          "return_annotation": true
+        },
+        {
+          "name": "connect",
+          "line": 22,
+          "end_line": 40,
+          "return_annotation": true
+        },
+        {
+          "name": "initialize",
+          "line": 43,
+          "end_line": 69,
+          "return_annotation": true
+        },
+        {
+          "name": "transaction",
+          "line": 73,
+          "end_line": 83,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/data_audit.py",
+      "sha256": "127fcc17c4a284e6a9dfa5bcd36364624799f0da2ad67fc85c04522ae93397c1",
+      "lines": 205,
+      "definitions": [
+        {
+          "name": "sha256",
+          "line": 20,
+          "end_line": 22,
+          "return_annotation": true
+        },
+        {
+          "name": "reference_hashes",
+          "line": 25,
+          "end_line": 28,
+          "return_annotation": true
+        },
+        {
+          "name": "numeric_quality",
+          "line": 31,
+          "end_line": 40,
+          "return_annotation": true
+        },
+        {
+          "name": "_kind",
+          "line": 43,
+          "end_line": 49,
+          "return_annotation": true
+        },
+        {
+          "name": "run_audit",
+          "line": 52,
+          "end_line": 205,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/data_loader.py",
+      "sha256": "a60ca6a16e4a9fdc0ae9597af0bebe82c4c678c29d50e4404dabf53588f21151",
+      "lines": 214,
+      "definitions": [
+        {
+          "name": "week_date",
+          "line": 21,
+          "end_line": 25,
+          "return_annotation": true
+        },
+        {
+          "name": "expected_dates",
+          "line": 28,
+          "end_line": 30,
+          "return_annotation": true
+        },
+        {
+          "name": "read_raw",
+          "line": 33,
+          "end_line": 49,
+          "return_annotation": true
+        },
+        {
+          "name": "validate_keys",
+          "line": 52,
+          "end_line": 64,
+          "return_annotation": true
+        },
+        {
+          "name": "validate_calendar",
+          "line": 67,
+          "end_line": 78,
+          "return_annotation": true
+        },
+        {
+          "name": "convert_table",
+          "line": 81,
+          "end_line": 116,
+          "return_annotation": true
+        },
+        {
+          "name": "to_long",
+          "line": 119,
+          "end_line": 125,
+          "return_annotation": true
+        },
+        {
+          "name": "join_history",
+          "line": 128,
+          "end_line": 140,
+          "return_annotation": true
+        },
+        {
+          "name": "__init__",
+          "line": 157,
+          "end_line": 158,
+          "return_annotation": true
+        },
+        {
+          "name": "sales_path",
+          "line": 160,
+          "end_line": 162,
+          "return_annotation": true
+        },
+        {
+          "name": "read",
+          "line": 164,
+          "end_line": 166,
+          "return_annotation": true
+        },
+        {
+          "name": "load_history",
+          "line": 168,
+          "end_line": 199,
+          "return_annotation": true
+        },
+        {
+          "name": "load_official_test",
+          "line": 201,
+          "end_line": 214,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/eda.py",
+      "sha256": "55d5761c835be36ba766785676ac17135809119f4c1082bec0e1d92659d07cf2",
+      "lines": 374,
+      "definitions": [
+        {
+          "name": "load_verified_history",
+          "line": 25,
+          "end_line": 38,
+          "return_annotation": true
+        },
+        {
+          "name": "sample_acf",
+          "line": 41,
+          "end_line": 56,
+          "return_annotation": true
+        },
+        {
+          "name": "outlier_flags",
+          "line": 59,
+          "end_line": 76,
+          "return_annotation": true
+        },
+        {
+          "name": "analysis_tables",
+          "line": 79,
+          "end_line": 186,
+          "return_annotation": true
+        },
+        {
+          "name": "make_figures",
+          "line": 216,
+          "end_line": 374,
+          "return_annotation": true
+        },
+        {
+          "name": "__init__",
+          "line": 192,
+          "end_line": 198,
+          "return_annotation": true
+        },
+        {
+          "name": "save",
+          "line": 200,
+          "end_line": 213,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/experiment_tracking.py",
+      "sha256": "6a0b6babbb304beed3bcbb34a812cc0ce3fd7791360677517bc0beb07229e69d",
+      "lines": 56,
+      "definitions": [
+        {
+          "name": "freeze_experiment",
+          "line": 11,
+          "end_line": 36,
+          "return_annotation": true
+        },
+        {
+          "name": "verify_frozen",
+          "line": 39,
+          "end_line": 46,
+          "return_annotation": true
+        },
+        {
+          "name": "append_event",
+          "line": 49,
+          "end_line": 56,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/explainability.py",
+      "sha256": "7ea9933e311c96620ca791abf6d1dac6dd49b77532307eb850b3df3ae02cac9f",
+      "lines": 18,
+      "definitions": [
+        {
+          "name": "explain",
+          "line": 7,
+          "end_line": 18,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/features.py",
+      "sha256": "61f882e0433cf598e07202eded5f313ba2fcd029a73a2a3ec2205cbc0a8b45d5",
+      "lines": 46,
+      "definitions": [
+        {
+          "name": "build_features",
+          "line": 7,
+          "end_line": 46,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/feature_panel_v2.py",
+      "sha256": "23d434dbf51f5861ca2b31d83fe2e3e4c1598b3e61eb390f98857ce163d08826",
+      "lines": 19,
+      "definitions": [
+        {
+          "name": "feature_panel",
+          "line": 7,
+          "end_line": 19,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/feature_pipeline.py",
+      "sha256": "1c2e891a6424b89df8b79e2324f6cc1c51608fe72734e8b107086897a4275419",
+      "lines": 43,
+      "definitions": [
+        {
+          "name": "__init__",
+          "line": 13,
+          "end_line": 16,
+          "return_annotation": false
+        },
+        {
+          "name": "processed",
+          "line": 18,
+          "end_line": 22,
+          "return_annotation": false
+        },
+        {
+          "name": "inference",
+          "line": 24,
+          "end_line": 27,
+          "return_annotation": false
+        },
+        {
+          "name": "training",
+          "line": 29,
+          "end_line": 43,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "src/forecasting.py",
+      "sha256": "6f4cb12f440921ad06cf4860fbb798989e997e43762e8b20957c81b71e2bf0b0",
+      "lines": 64,
+      "definitions": [
+        {
+          "name": "feature_panel",
+          "line": 12,
+          "end_line": 47,
+          "return_annotation": true
+        },
+        {
+          "name": "fit",
+          "line": 52,
+          "end_line": 55,
+          "return_annotation": false
+        },
+        {
+          "name": "transform",
+          "line": 57,
+          "end_line": 64,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/inventory_engine.py",
+      "sha256": "5d88fb5c5a52ddb52b9e144293df66224c1e02b3944a686cf62aac297970198a",
+      "lines": 176,
+      "definitions": [
+        {
+          "name": "__post_init__",
+          "line": 30,
+          "end_line": 43,
+          "return_annotation": true
+        },
+        {
+          "name": "decision_allowed",
+          "line": 45,
+          "end_line": 47,
+          "return_annotation": true
+        },
+        {
+          "name": "scenario",
+          "line": 50,
+          "end_line": 52,
+          "return_annotation": true
+        },
+        {
+          "name": "weekly",
+          "line": 63,
+          "end_line": 69,
+          "return_annotation": true
+        },
+        {
+          "name": "setup_cost",
+          "line": 72,
+          "end_line": 75,
+          "return_annotation": true
+        },
+        {
+          "name": "score",
+          "line": 78,
+          "end_line": 81,
+          "return_annotation": true
+        },
+        {
+          "name": "__init__",
+          "line": 87,
+          "end_line": 88,
+          "return_annotation": true
+        },
+        {
+          "name": "step",
+          "line": 90,
+          "end_line": 126,
+          "return_annotation": true
+        },
+        {
+          "name": "run",
+          "line": 128,
+          "end_line": 141,
+          "return_annotation": true
+        },
+        {
+          "name": "_validate_run",
+          "line": 143,
+          "end_line": 148,
+          "return_annotation": true
+        },
+        {
+          "name": "replay",
+          "line": 150,
+          "end_line": 176,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/inventory_policy.py",
+      "sha256": "ae446591b114ef59cc51c8ea7fa0c26f254a1b8cd46950dea7c2571a0e879fc9",
+      "lines": 44,
+      "definitions": [
+        {
+          "name": "__post_init__",
+          "line": 24,
+          "end_line": 36,
+          "return_annotation": true
+        },
+        {
+          "name": "__call__",
+          "line": 42,
+          "end_line": 44,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/inventory_state.py",
+      "sha256": "e54d313b129fac62e3aaf1de8f270a9599c9a95a001b276bbc427c8ad71a1311",
+      "lines": 98,
+      "definitions": [
+        {
+          "name": "validate_index",
+          "line": 10,
+          "end_line": 20,
+          "return_annotation": true
+        },
+        {
+          "name": "quantity",
+          "line": 23,
+          "end_line": 34,
+          "return_annotation": true
+        },
+        {
+          "name": "cost_vector",
+          "line": 37,
+          "end_line": 44,
+          "return_annotation": true
+        },
+        {
+          "name": "__post_init__",
+          "line": 60,
+          "end_line": 70,
+          "return_annotation": true
+        },
+        {
+          "name": "index",
+          "line": 73,
+          "end_line": 75,
+          "return_annotation": true
+        },
+        {
+          "name": "zeros",
+          "line": 77,
+          "end_line": 79,
+          "return_annotation": true
+        },
+        {
+          "name": "copy",
+          "line": 81,
+          "end_line": 84,
+          "return_annotation": true
+        },
+        {
+          "name": "inventory_position",
+          "line": 86,
+          "end_line": 91,
+          "return_annotation": true
+        },
+        {
+          "name": "from_official",
+          "line": 94,
+          "end_line": 98,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/metrics.py",
+      "sha256": "3234f084d55a0c2fa29a660bb5cd5005a8c49b5cc2de333a413e646c531f4764",
+      "lines": 25,
+      "definitions": [
+        {
+          "name": "metrics",
+          "line": 6,
+          "end_line": 16,
+          "return_annotation": true
+        },
+        {
+          "name": "grouped_metrics",
+          "line": 19,
+          "end_line": 25,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/model_registry.py",
+      "sha256": "060617fe65b3e73042ba24a9f9abeb53786ef1a0118b914b0a8a6834273c4974",
+      "lines": 14,
+      "definitions": [
+        {
+          "name": "save_bundle",
+          "line": 6,
+          "end_line": 9,
+          "return_annotation": true
+        },
+        {
+          "name": "load_bundle",
+          "line": 12,
+          "end_line": 14,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/model_training.py",
+      "sha256": "9092c29e3b4f4ad237d51731690c7e66f00eb6f5a4784a5e7111d88e1aace6a5",
+      "lines": 40,
+      "definitions": [
+        {
+          "name": "fit_model",
+          "line": 10,
+          "end_line": 35,
+          "return_annotation": true
+        },
+        {
+          "name": "predict",
+          "line": 38,
+          "end_line": 40,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/official_adapter.py",
+      "sha256": "0083ebe22f522355f7660190cdd54ec5fc62ce2c73cb0d6dac1704fed383dfad",
+      "lines": 150,
+      "definitions": [
+        {
+          "name": "__init__",
+          "line": 31,
+          "end_line": 33,
+          "return_annotation": true
+        },
+        {
+          "name": "__enter__",
+          "line": 35,
+          "end_line": 65,
+          "return_annotation": true
+        },
+        {
+          "name": "__exit__",
+          "line": 67,
+          "end_line": 78,
+          "return_annotation": true
+        },
+        {
+          "name": "cli",
+          "line": 80,
+          "end_line": 92,
+          "return_annotation": true
+        },
+        {
+          "name": "benchmark_orders",
+          "line": 94,
+          "end_line": 97,
+          "return_annotation": true
+        },
+        {
+          "name": "own_run",
+          "line": 99,
+          "end_line": 106,
+          "return_annotation": true
+        },
+        {
+          "name": "compare",
+          "line": 108,
+          "end_line": 150,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/optimization.py",
+      "sha256": "ec7bc927b15945c270831f1d74679e00b5d1f68017a43b4d76bae494b097b920",
+      "lines": 99,
+      "definitions": [
+        {
+          "name": "candidate_grid",
+          "line": 14,
+          "end_line": 20,
+          "return_annotation": true
+        },
+        {
+          "name": "select_candidates",
+          "line": 23,
+          "end_line": 26,
+          "return_annotation": true
+        },
+        {
+          "name": "__init__",
+          "line": 31,
+          "end_line": 45,
+          "return_annotation": false
+        },
+        {
+          "name": "engine",
+          "line": 47,
+          "end_line": 50,
+          "return_annotation": true
+        },
+        {
+          "name": "_warmup",
+          "line": 52,
+          "end_line": 58,
+          "return_annotation": true
+        },
+        {
+          "name": "run",
+          "line": 60,
+          "end_line": 99,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/order_explanation.py",
+      "sha256": "ff8c4506d7c543b6e7f88daff219e667807f99d3e55e2fbcb68a7886b1ee0792",
+      "lines": 15,
+      "definitions": [
+        {
+          "name": "explain_orders",
+          "line": 6,
+          "end_line": 15,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/preprocessing.py",
+      "sha256": "43a947546ebf3d0299031791dc5876ccf3bba412874ed26c5f16b18d9b8ce4fe",
+      "lines": 40,
+      "definitions": [
+        {
+          "name": "preprocess",
+          "line": 7,
+          "end_line": 40,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/qa.py",
+      "sha256": "a17a472671ca68eae4aca3aaeaee11d2ddb3126ead1cff0435d214f911afbc4d",
+      "lines": 229,
+      "definitions": [
+        {
+          "name": "require",
+          "line": 24,
+          "end_line": 25,
+          "return_annotation": true
+        },
+        {
+          "name": "completed_run",
+          "line": 28,
+          "end_line": 36,
+          "return_annotation": true
+        },
+        {
+          "name": "strict_journal",
+          "line": 39,
+          "end_line": 78,
+          "return_annotation": true
+        },
+        {
+          "name": "verify_completed",
+          "line": 81,
+          "end_line": 95,
+          "return_annotation": true
+        },
+        {
+          "name": "validate_frozen_training_config",
+          "line": 98,
+          "end_line": 102,
+          "return_annotation": true
+        },
+        {
+          "name": "compare_observations",
+          "line": 105,
+          "end_line": 115,
+          "return_annotation": true
+        },
+        {
+          "name": "research_audit",
+          "line": 118,
+          "end_line": 175,
+          "return_annotation": true
+        },
+        {
+          "name": "fixed_order_parity",
+          "line": 178,
+          "end_line": 190,
+          "return_annotation": true
+        },
+        {
+          "name": "security_scan",
+          "line": 193,
+          "end_line": 205,
+          "return_annotation": true
+        },
+        {
+          "name": "database_metrics",
+          "line": 208,
+          "end_line": 229,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/segmentation.py",
+      "sha256": "95fe0bcd7359be361460363801587deb345dacbc8120dcb87f92cc18e189fd86",
+      "lines": 169,
+      "definitions": [
+        {
+          "name": "classify_demand",
+          "line": 33,
+          "end_line": 40,
+          "return_annotation": true
+        },
+        {
+          "name": "validate_history",
+          "line": 43,
+          "end_line": 61,
+          "return_annotation": true
+        },
+        {
+          "name": "series_statistics",
+          "line": 64,
+          "end_line": 125,
+          "return_annotation": true
+        },
+        {
+          "name": "descriptive_segmentation",
+          "line": 164,
+          "end_line": 169,
+          "return_annotation": true
+        },
+        {
+          "name": "__post_init__",
+          "line": 24,
+          "end_line": 30,
+          "return_annotation": true
+        },
+        {
+          "name": "__init__",
+          "line": 131,
+          "end_line": 132,
+          "return_annotation": true
+        },
+        {
+          "name": "fit",
+          "line": 134,
+          "end_line": 148,
+          "return_annotation": true
+        },
+        {
+          "name": "transform",
+          "line": 150,
+          "end_line": 161,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/stockout_handler.py",
+      "sha256": "ce56c4e5f70b173ce0fdf3d7c5eb475b0131a214503db4abe14e8af6f996f264",
+      "lines": 32,
+      "definitions": [
+        {
+          "name": "handle_stockouts",
+          "line": 7,
+          "end_line": 32,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/submission.py",
+      "sha256": "eb3e1e62b1c84dfbeb4bd3d3511b686737c3b76b1b6d1069b03b263795ab08aa",
+      "lines": 70,
+      "definitions": [
+        {
+          "name": "template_index",
+          "line": 12,
+          "end_line": 18,
+          "return_annotation": true
+        },
+        {
+          "name": "normalize_order",
+          "line": 21,
+          "end_line": 45,
+          "return_annotation": true
+        },
+        {
+          "name": "export_order",
+          "line": 48,
+          "end_line": 57,
+          "return_annotation": true
+        },
+        {
+          "name": "export_six_orders",
+          "line": 60,
+          "end_line": 70,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/targets.py",
+      "sha256": "47593ec752cae64ac2dd6c9c28e92bc8191072a6df4d9bf449a9f7de474d3edd",
+      "lines": 37,
+      "definitions": [
+        {
+          "name": "attach_targets",
+          "line": 6,
+          "end_line": 20,
+          "return_annotation": true
+        },
+        {
+          "name": "prediction_inputs",
+          "line": 23,
+          "end_line": 37,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/__init__.py",
+      "sha256": "f3ad5d7d42cdabd0dd1cd0e42f1678ec40fc770553726ca7eb0314da2f94c6dd",
+      "lines": 1,
+      "definitions": []
+    },
+    {
+      "path": "src/models/catboost_model.py",
+      "sha256": "45a1e4da73523b16921fa9e7faed24205b2023697e80b7569dcbfe6d8626a88d",
+      "lines": 8,
+      "definitions": [
+        {
+          "name": "create_model",
+          "line": 5,
+          "end_line": 8,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "src/models/lightgbm_model.py",
+      "sha256": "0b3e2f29d58720ff00fc5c0df32677b8a339ce119db46eea5ca8e96d1d70e7d7",
+      "lines": 9,
+      "definitions": [
+        {
+          "name": "create_model",
+          "line": 5,
+          "end_line": 9,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "src/models/quantile_model.py",
+      "sha256": "f60f473a9dcb3b12746827a7c11f277c432d458eac1292d86090f2d6fdb311a7",
+      "lines": 9,
+      "definitions": [
+        {
+          "name": "rearrange",
+          "line": 5,
+          "end_line": 9,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/models/__init__.py",
+      "sha256": "2b5ca7042a6d0fc17a1f91ea03e973f63e6f8145b52bcdef68eeb25df05830c0",
+      "lines": 1,
+      "definitions": []
+    },
+    {
+      "path": "src/policies/official_benchmark.py",
+      "sha256": "642569da7c6b674f45b2ee6fd0f2396fd2fd6028b10dcbe0566ee615c9bce449",
+      "lines": 44,
+      "definitions": [
+        {
+          "name": "__init__",
+          "line": 12,
+          "end_line": 16,
+          "return_annotation": false
+        },
+        {
+          "name": "__call__",
+          "line": 18,
+          "end_line": 44,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/policies/__init__.py",
+      "sha256": "f2b3680fab11172df5210a025b5316a0dcc181590672b0cb4324040e97f97bfb",
+      "lines": 66,
+      "definitions": [
+        {
+          "name": "project_inventory",
+          "line": 23,
+          "end_line": 32,
+          "return_annotation": true
+        },
+        {
+          "name": "decide",
+          "line": 35,
+          "end_line": 66,
+          "return_annotation": true
+        },
+        {
+          "name": "__post_init__",
+          "line": 16,
+          "end_line": 20,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/repositories/experiments.py",
+      "sha256": "a68972367a9e1e913014bb4a4737b1febb6d80bacfe6474bc8a430eb2e5e86ea",
+      "lines": 32,
+      "definitions": [
+        {
+          "name": "__init__",
+          "line": 8,
+          "end_line": 9,
+          "return_annotation": true
+        },
+        {
+          "name": "costs",
+          "line": 11,
+          "end_line": 15,
+          "return_annotation": true
+        },
+        {
+          "name": "forecasts",
+          "line": 17,
+          "end_line": 20,
+          "return_annotation": true
+        },
+        {
+          "name": "orders",
+          "line": 22,
+          "end_line": 27,
+          "return_annotation": true
+        },
+        {
+          "name": "inventory_position",
+          "line": 29,
+          "end_line": 32,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/repositories/importer.py",
+      "sha256": "350ff01763bc597efd10b1364157ed0659ef08da39f703fd639194e1920b5568",
+      "lines": 459,
+      "definitions": [
+        {
+          "name": "insert_frame",
+          "line": 31,
+          "end_line": 45,
+          "return_annotation": true
+        },
+        {
+          "name": "_json",
+          "line": 48,
+          "end_line": 49,
+          "return_annotation": true
+        },
+        {
+          "name": "_date",
+          "line": 52,
+          "end_line": 53,
+          "return_annotation": true
+        },
+        {
+          "name": "_frame",
+          "line": 56,
+          "end_line": 57,
+          "return_annotation": true
+        },
+        {
+          "name": "_journal",
+          "line": 60,
+          "end_line": 83,
+          "return_annotation": true
+        },
+        {
+          "name": "_json_chain",
+          "line": 86,
+          "end_line": 88,
+          "return_annotation": true
+        },
+        {
+          "name": "import_project",
+          "line": 91,
+          "end_line": 324,
+          "return_annotation": true
+        },
+        {
+          "name": "_import_metrics",
+          "line": 327,
+          "end_line": 366,
+          "return_annotation": true
+        },
+        {
+          "name": "_verify_counts",
+          "line": 369,
+          "end_line": 374,
+          "return_annotation": true
+        },
+        {
+          "name": "_reconcile",
+          "line": 377,
+          "end_line": 459,
+          "return_annotation": true
+        },
+        {
+          "name": "metric",
+          "line": 330,
+          "end_line": 333,
+          "return_annotation": false
+        },
+        {
+          "name": "asset",
+          "line": 166,
+          "end_line": 167,
+          "return_annotation": true
+        },
+        {
+          "name": "model",
+          "line": 198,
+          "end_line": 215,
+          "return_annotation": true
+        },
+        {
+          "name": "with_context",
+          "line": 234,
+          "end_line": 237,
+          "return_annotation": true
+        },
+        {
+          "name": "predictions",
+          "line": 238,
+          "end_line": 250,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/repositories/observations.py",
+      "sha256": "34ba587c995d64269f29c64394ac7362991eebe0924f53a87ed3085bf2a743a9",
+      "lines": 35,
+      "definitions": [
+        {
+          "name": "__init__",
+          "line": 11,
+          "end_line": 12,
+          "return_annotation": true
+        },
+        {
+          "name": "history",
+          "line": 14,
+          "end_line": 29,
+          "return_annotation": true
+        },
+        {
+          "name": "initial_state",
+          "line": 31,
+          "end_line": 35,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/repositories/validated_import.py",
+      "sha256": "b89d741b9cc025d2d56f9e3e49a654231859f902222f6daba99357e07107258e",
+      "lines": 31,
+      "definitions": [
+        {
+          "name": "import_project",
+          "line": 10,
+          "end_line": 31,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "src/repositories/__init__.py",
+      "sha256": "d4fff13270269ec238314a4f756324a1f58595741597a19ba81d304c3806c4c0",
+      "lines": 5,
+      "definitions": []
+    },
+    {
+      "path": "scripts/audit_phase0.py",
+      "sha256": "b13325f0f9ec7ebf97bb9a2219de0b69340a7b1513cba99a4c5e95004904a107",
+      "lines": 78,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 14,
+          "end_line": 74,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/build_eda_notebooks.py",
+      "sha256": "34fe714dd3c6eb52ad26e414f168c6827d6ec6b815ea3de8ee0dddf9ba2c3ecf",
+      "lines": 82,
+      "definitions": [
+        {
+          "name": "create",
+          "line": 36,
+          "end_line": 57,
+          "return_annotation": true
+        },
+        {
+          "name": "main",
+          "line": 60,
+          "end_line": 78,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/build_feature_samples.py",
+      "sha256": "8ce1e67a80de93be5edccbb189d383fa210bd58a7b9bafcfc4b3501b763dd622",
+      "lines": 37,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 12,
+          "end_line": 33,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "scripts/build_thesis_evidence.py",
+      "sha256": "cbf6107b55d4063d5f848c29d311b412e96cd08318a88b40dfe86788ab85ac05",
+      "lines": 171,
+      "definitions": [
+        {
+          "name": "vn",
+          "line": 21,
+          "end_line": 24,
+          "return_annotation": true
+        },
+        {
+          "name": "main",
+          "line": 27,
+          "end_line": 168,
+          "return_annotation": true
+        },
+        {
+          "name": "source",
+          "line": 30,
+          "end_line": 31,
+          "return_annotation": false
+        },
+        {
+          "name": "csv",
+          "line": 32,
+          "end_line": 32,
+          "return_annotation": false
+        },
+        {
+          "name": "js",
+          "line": 33,
+          "end_line": 33,
+          "return_annotation": false
+        },
+        {
+          "name": "fact",
+          "line": 34,
+          "end_line": 36,
+          "return_annotation": false
+        },
+        {
+          "name": "table",
+          "line": 37,
+          "end_line": 53,
+          "return_annotation": false
+        },
+        {
+          "name": "replace",
+          "line": 153,
+          "end_line": 157,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "scripts/check_dashboard_browser.py",
+      "sha256": "42846d67d00e3d169f361305adbcfb29e976ecbfc4dc28da58edaffec86e02aa",
+      "lines": 104,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 15,
+          "end_line": 101,
+          "return_annotation": true
+        },
+        {
+          "name": "call",
+          "line": 35,
+          "end_line": 44,
+          "return_annotation": false
+        },
+        {
+          "name": "evaluate",
+          "line": 45,
+          "end_line": 46,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "scripts/evaluate_forecasts.py",
+      "sha256": "380d05bbe8c89247957f3658d0b6811d69db3a4ab12366baf0b6743cbaa43f6d",
+      "lines": 65,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 14,
+          "end_line": 62,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/import_results.py",
+      "sha256": "b7b5394aa8030995cc463225c35c5555b1231265fe7b48f1e4cf9b8dbe99b96e",
+      "lines": 30,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 13,
+          "end_line": 26,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/init_database.py",
+      "sha256": "9ee87e129e6076520da6f449e14e216b8a6c1c5815aa4b82b9a6867f69635972",
+      "lines": 17,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 9,
+          "end_line": 13,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/optimize_policies.py",
+      "sha256": "75febb842f3acf9bf2078fed600060aeb77e0f2a0f6b70d83416844d2af14eeb",
+      "lines": 82,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 21,
+          "end_line": 79,
+          "return_annotation": true
+        },
+        {
+          "name": "run",
+          "line": 34,
+          "end_line": 40,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "scripts/reproduce_benchmark.py",
+      "sha256": "d6d3c3fe8324968211665ff303eba720730d4e4980ce2c3808964b842bd6b58f",
+      "lines": 93,
+      "definitions": [
+        {
+          "name": "reproduce",
+          "line": 22,
+          "end_line": 79,
+          "return_annotation": true
+        },
+        {
+          "name": "main",
+          "line": 82,
+          "end_line": 89,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/reproduce_isolated.py",
+      "sha256": "35610f4712ee8d8600a2228d48949a86bfdcbf883cbe4da6df29ac33f18ceac0",
+      "lines": 98,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 27,
+          "end_line": 95,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/run_ablation.py",
+      "sha256": "ec92745fbabb59539c4942dee66b42d5cad7ac03b957c46d3a71a47432ffb1d8",
+      "lines": 77,
+      "definitions": [
+        {
+          "name": "run_ablation",
+          "line": 17,
+          "end_line": 74,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/run_all_checks.py",
+      "sha256": "0ef1a3d23e2e2c381dc27b325fc1ec69225d7dff9ba8107614b1b94bd6db35d6",
+      "lines": 145,
+      "definitions": [
+        {
+          "name": "snapshot",
+          "line": 20,
+          "end_line": 25,
+          "return_annotation": true
+        },
+        {
+          "name": "worker",
+          "line": 28,
+          "end_line": 54,
+          "return_annotation": true
+        },
+        {
+          "name": "dashboard_smoke",
+          "line": 57,
+          "end_line": 87,
+          "return_annotation": true
+        },
+        {
+          "name": "main",
+          "line": 90,
+          "end_line": 142,
+          "return_annotation": true
+        },
+        {
+          "name": "command",
+          "line": 113,
+          "end_line": 117,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/run_baselines.py",
+      "sha256": "2fc8253ba31140b5af8fa610f679edc608a651a33eaa68dd0984848d9220e26e",
+      "lines": 43,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 15,
+          "end_line": 40,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/run_data_audit.py",
+      "sha256": "197ff009135a4aad9e34aa58bc8421f167ea1b2f8f1ac912e03e577b72d3e7eb",
+      "lines": 29,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 13,
+          "end_line": 25,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/run_eda.py",
+      "sha256": "fa69c3fa598bfdc5852fe8690e70ee66e00dc65e69feed1c03b018961b72b1fd",
+      "lines": 196,
+      "definitions": [
+        {
+          "name": "report_text",
+          "line": 23,
+          "end_line": 139,
+          "return_annotation": true
+        },
+        {
+          "name": "run_eda",
+          "line": 142,
+          "end_line": 180,
+          "return_annotation": true
+        },
+        {
+          "name": "main",
+          "line": 183,
+          "end_line": 192,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/run_experiments.py",
+      "sha256": "329e3a4885dae2ad71eb3d82bce77a8f9199c431828cad882d873ccccb86e363",
+      "lines": 135,
+      "definitions": [
+        {
+          "name": "summarize",
+          "line": 20,
+          "end_line": 85,
+          "return_annotation": true
+        },
+        {
+          "name": "preflight",
+          "line": 88,
+          "end_line": 113,
+          "return_annotation": true
+        },
+        {
+          "name": "main",
+          "line": 116,
+          "end_line": 132,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/run_official_test.py",
+      "sha256": "1c57545406e4961c6890b28ed7b0b8a2d64cd27aecfc115dfb7d169c6c4c519e",
+      "lines": 146,
+      "definitions": [
+        {
+          "name": "run_official",
+          "line": 64,
+          "end_line": 142,
+          "return_annotation": true
+        },
+        {
+          "name": "__init__",
+          "line": 25,
+          "end_line": 26,
+          "return_annotation": false
+        },
+        {
+          "name": "ml",
+          "line": 28,
+          "end_line": 43,
+          "return_annotation": true
+        },
+        {
+          "name": "quantiles",
+          "line": 45,
+          "end_line": 61,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/run_sensitivity.py",
+      "sha256": "0d8b0d742cd9be23be870cffd4180160c226f11a9e7eb0eadfc0f99b908fc666",
+      "lines": 59,
+      "definitions": [
+        {
+          "name": "run_sensitivity",
+          "line": 18,
+          "end_line": 56,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/smoke_dashboard.py",
+      "sha256": "1ebeca7ce7cc3196e30bd1684c5791ef34a8d0ae97b159e2840a6dc78b7cead4",
+      "lines": 121,
+      "definitions": [
+        {
+          "name": "nodes",
+          "line": 19,
+          "end_line": 21,
+          "return_annotation": false
+        },
+        {
+          "name": "main",
+          "line": 24,
+          "end_line": 118,
+          "return_annotation": true
+        },
+        {
+          "name": "download",
+          "line": 38,
+          "end_line": 45,
+          "return_annotation": true
+        },
+        {
+          "name": "interact",
+          "line": 46,
+          "end_line": 76,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "scripts/train_models.py",
+      "sha256": "ebbdf563a16c8c7783532904435bb7ceef100a4aa00d78f21e2edbff77f8ffc3",
+      "lines": 105,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 21,
+          "end_line": 102,
+          "return_annotation": true
+        },
+        {
+          "name": "objective",
+          "line": 37,
+          "end_line": 48,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "scripts/verify_database.py",
+      "sha256": "5413b755d197bc2069b4c72509db18a728c579214641e7dd3bea4378c7d0dc04",
+      "lines": 122,
+      "definitions": [
+        {
+          "name": "verify",
+          "line": 18,
+          "end_line": 114,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/verify_eda_notebooks.py",
+      "sha256": "78275615fb8a5a526a77c355388a590fbd30d61e4d37ec0951a868281325834a",
+      "lines": 44,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 15,
+          "end_line": 40,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/verify_forecasting.py",
+      "sha256": "8743054fcc8bb6939f1455e85ff1221ec63049514e31bb8051b3a3b344dfd771",
+      "lines": 46,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 12,
+          "end_line": 43,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/verify_phase1_notebook.py",
+      "sha256": "1c74c6b5f43fe5479f02702c0badfac35cc3a74597750517baae5cec813b5aa5",
+      "lines": 40,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 14,
+          "end_line": 36,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/verify_policy_results.py",
+      "sha256": "7ec448b4036b73f1b00fc4d22ee9673923e555ae5f706c859793ed62a47e02c9",
+      "lines": 52,
+      "definitions": [
+        {
+          "name": "main",
+          "line": 11,
+          "end_line": 49,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/verify_simulator.py",
+      "sha256": "82727c894046c337889c4360d6e06f88850e34086a1e4d2a2b5d9b4b5fb62d9b",
+      "lines": 68,
+      "definitions": [
+        {
+          "name": "verify",
+          "line": 16,
+          "end_line": 49,
+          "return_annotation": true
+        },
+        {
+          "name": "main",
+          "line": 52,
+          "end_line": 64,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "scripts/verify_thesis.py",
+      "sha256": "a9d65b1cd313782e403ed30692b53e8d7ec2055c2386ae6aa86bd7f551ef324a",
+      "lines": 192,
+      "definitions": [
+        {
+          "name": "verify_table",
+          "line": 19,
+          "end_line": 33,
+          "return_annotation": true
+        },
+        {
+          "name": "main",
+          "line": 36,
+          "end_line": 189,
+          "return_annotation": true
+        },
+        {
+          "name": "check",
+          "line": 39,
+          "end_line": 42,
+          "return_annotation": false
+        },
+        {
+          "name": "hashes",
+          "line": 43,
+          "end_line": 46,
+          "return_annotation": false
+        },
+        {
+          "name": "tables",
+          "line": 48,
+          "end_line": 51,
+          "return_annotation": false
+        },
+        {
+          "name": "figures",
+          "line": 53,
+          "end_line": 56,
+          "return_annotation": false
+        },
+        {
+          "name": "bindings",
+          "line": 58,
+          "end_line": 61,
+          "return_annotation": false
+        },
+        {
+          "name": "numeric_ledger",
+          "line": 63,
+          "end_line": 90,
+          "return_annotation": false
+        },
+        {
+          "name": "structure",
+          "line": 93,
+          "end_line": 112,
+          "return_annotation": false
+        },
+        {
+          "name": "citations",
+          "line": 114,
+          "end_line": 126,
+          "return_annotation": false
+        },
+        {
+          "name": "links",
+          "line": 128,
+          "end_line": 139,
+          "return_annotation": false
+        },
+        {
+          "name": "protocol",
+          "line": 141,
+          "end_line": 156,
+          "return_annotation": false
+        },
+        {
+          "name": "timing",
+          "line": 158,
+          "end_line": 167,
+          "return_annotation": false
+        },
+        {
+          "name": "immutable",
+          "line": 169,
+          "end_line": 172,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "configs/backtesting.yaml",
+      "sha256": "855667f624d46732d8692f0eac79e58e0d619d0297b0b21c3b6c852990867aa1",
+      "lines": 7
+    },
+    {
+      "path": "configs/features.yaml",
+      "sha256": "548f6099093b747d87dca482805e47af9814e75f218edb360c778e0d9bcb0a1c",
+      "lines": 10
+    },
+    {
+      "path": "configs/experiments/final.yaml",
+      "sha256": "714879048e7836bd171cad16efad24e258a56deb8cebb92578dd7bae8a55ba15",
+      "lines": 22
+    },
+    {
+      "path": "configs/models/experiment.yaml",
+      "sha256": "9d546baa5ef9e9a18c7d092731a2b91692fb62d578e08b14bad44006646007bb",
+      "lines": 14
+    },
+    {
+      "path": "configs/policies/search.yaml",
+      "sha256": "b02fdf99988f44b0de99ab8c346573f9d5e0412b8c5bdddedb417c77f62d3d1c",
+      "lines": 10
+    },
+    {
+      "path": "tests/conftest.py",
+      "sha256": "7b53b936a1fb946c4f0b5145dbd81fa9e7a7d1f28810d223881c36c261d27c29",
+      "lines": 9,
+      "definitions": [
+        {
+          "name": "history",
+          "line": 7,
+          "end_line": 9,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_backtesting.py",
+      "sha256": "e433da4b5992b08e60467f46c3647b148e07f1056736306e07a367c492dd22d1",
+      "lines": 30,
+      "definitions": [
+        {
+          "name": "example",
+          "line": 6,
+          "end_line": 8,
+          "return_annotation": false
+        },
+        {
+          "name": "test_same_alignment_and_future_perturbation",
+          "line": 11,
+          "end_line": 21,
+          "return_annotation": false
+        },
+        {
+          "name": "test_inventory_common_warmup",
+          "line": 24,
+          "end_line": 30,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_baselines.py",
+      "sha256": "f1b9c8bac8b09ba0fe9489214ba005111f01aa990959a4e6d4dfa2ff0813d4d9",
+      "lines": 25,
+      "definitions": [
+        {
+          "name": "test_zero_and_nonnegative",
+          "line": 7,
+          "end_line": 10,
+          "return_annotation": false
+        },
+        {
+          "name": "test_hand_values",
+          "line": 13,
+          "end_line": 21,
+          "return_annotation": false
+        },
+        {
+          "name": "test_missing_rejected",
+          "line": 24,
+          "end_line": 25,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_dashboard_data.py",
+      "sha256": "b85e419cfa8c5b8afed9d05bad966e78785c361c58d0ba48601b6ecb1d9e7984",
+      "lines": 120,
+      "definitions": [
+        {
+          "name": "stamp",
+          "line": 17,
+          "end_line": 17,
+          "return_annotation": false
+        },
+        {
+          "name": "scope",
+          "line": 21,
+          "end_line": 22,
+          "return_annotation": false
+        },
+        {
+          "name": "test_real_kpis_match_database_artifacts",
+          "line": 25,
+          "end_line": 33,
+          "return_annotation": false
+        },
+        {
+          "name": "test_filters_and_demand_weighted_service",
+          "line": 36,
+          "end_line": 43,
+          "return_annotation": false
+        },
+        {
+          "name": "test_forecast_metrics_independent_values_and_zero_denominator",
+          "line": 46,
+          "end_line": 51,
+          "return_annotation": false
+        },
+        {
+          "name": "test_order_trace_parity_and_full_export",
+          "line": 56,
+          "end_line": 67,
+          "return_annotation": false
+        },
+        {
+          "name": "test_export_provenance_is_real_and_scope_labelled",
+          "line": 70,
+          "end_line": 74,
+          "return_annotation": false
+        },
+        {
+          "name": "test_candidate_order_independent_arithmetic",
+          "line": 77,
+          "end_line": 85,
+          "return_annotation": false
+        },
+        {
+          "name": "test_real_scenario_cost_changes_and_future_perturbation",
+          "line": 88,
+          "end_line": 100,
+          "return_annotation": false
+        },
+        {
+          "name": "test_compatible_warmup_and_no_backorders",
+          "line": 104,
+          "end_line": 112,
+          "return_annotation": false
+        },
+        {
+          "name": "test_no_silent_missing_or_fractional_demand",
+          "line": 115,
+          "end_line": 120,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_database.py",
+      "sha256": "d67fd0a361722f09542a526648dd5692f7448f5a7a33596ef0ef2054912e4b3b",
+      "lines": 158,
+      "definitions": [
+        {
+          "name": "tiny_db",
+          "line": 16,
+          "end_line": 30,
+          "return_annotation": false
+        },
+        {
+          "name": "forecast_row",
+          "line": 33,
+          "end_line": 38,
+          "return_annotation": false
+        },
+        {
+          "name": "test_schema_idempotent_and_foreign_keys",
+          "line": 41,
+          "end_line": 46,
+          "return_annotation": false
+        },
+        {
+          "name": "test_missing_zero_and_false_remain_distinct",
+          "line": 49,
+          "end_line": 61,
+          "return_annotation": false
+        },
+        {
+          "name": "test_forecast_constraints",
+          "line": 69,
+          "end_line": 72,
+          "return_annotation": false
+        },
+        {
+          "name": "test_duplicate_and_bad_calendar_rejected",
+          "line": 75,
+          "end_line": 80,
+          "return_annotation": false
+        },
+        {
+          "name": "test_transaction_rolls_back_and_no_cartesian_pairs",
+          "line": 83,
+          "end_line": 90,
+          "return_annotation": false
+        },
+        {
+          "name": "test_inventory_position_and_source_initial_exception",
+          "line": 93,
+          "end_line": 102,
+          "return_annotation": false
+        },
+        {
+          "name": "test_integer_orders_and_no_write_readonly",
+          "line": 105,
+          "end_line": 111,
+          "return_annotation": false
+        },
+        {
+          "name": "test_version_guard_and_paths",
+          "line": 114,
+          "end_line": 119,
+          "return_annotation": false
+        },
+        {
+          "name": "real_db",
+          "line": 123,
+          "end_line": 126,
+          "return_annotation": false
+        },
+        {
+          "name": "test_real_import_values_costs_and_idempotence",
+          "line": 129,
+          "end_line": 145,
+          "return_annotation": false
+        },
+        {
+          "name": "test_failed_import_rolls_back",
+          "line": 148,
+          "end_line": 158,
+          "return_annotation": false
+        },
+        {
+          "name": "fail",
+          "line": 150,
+          "end_line": 151,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_data_integrity.py",
+      "sha256": "c5cc3944e183d8a61c1540463583a9988839dba3e49ec55d6f7b75279748491f",
+      "lines": 78,
+      "definitions": [
+        {
+          "name": "test_bad_primary_keys_rejected",
+          "line": 20,
+          "end_line": 22,
+          "return_annotation": false
+        },
+        {
+          "name": "test_real_history_counts_and_cutoff",
+          "line": 25,
+          "end_line": 37,
+          "return_annotation": false
+        },
+        {
+          "name": "test_zero_sales_is_not_equivalent_to_stockout",
+          "line": 40,
+          "end_line": 44,
+          "return_annotation": false
+        },
+        {
+          "name": "test_numeric_quality_distinguishes_missing_invalid_and_negative",
+          "line": 47,
+          "end_line": 52,
+          "return_annotation": false
+        },
+        {
+          "name": "test_reference_checksums_match_phase0",
+          "line": 55,
+          "end_line": 60,
+          "return_annotation": false
+        },
+        {
+          "name": "test_pipeline_audit_exports_only_history",
+          "line": 63,
+          "end_line": 78,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_data_loader.py",
+      "sha256": "d047f0b438ca34dcb1f9e8d48126abb18fb1a996c6fc97bb334eb9e46708101f",
+      "lines": 128,
+      "definitions": [
+        {
+          "name": "test_missing_and_zero_stay_distinct",
+          "line": 13,
+          "end_line": 22,
+          "return_annotation": false
+        },
+        {
+          "name": "test_malformed_csv_rejected",
+          "line": 30,
+          "end_line": 34,
+          "return_annotation": false
+        },
+        {
+          "name": "test_bad_sales_rejected",
+          "line": 38,
+          "end_line": 41,
+          "return_annotation": false
+        },
+        {
+          "name": "test_flags_false_and_missing_are_not_true",
+          "line": 44,
+          "end_line": 53,
+          "return_annotation": false
+        },
+        {
+          "name": "test_calendar_rejects_nonweekly",
+          "line": 58,
+          "end_line": 60,
+          "return_annotation": false
+        },
+        {
+          "name": "test_join_uses_keys_not_row_positions",
+          "line": 63,
+          "end_line": 72,
+          "return_annotation": false
+        },
+        {
+          "name": "test_join_rejects_orphans_and_duplicates",
+          "line": 75,
+          "end_line": 84,
+          "return_annotation": false
+        },
+        {
+          "name": "test_test_access_denied_by_default",
+          "line": 87,
+          "end_line": 91,
+          "return_annotation": false
+        },
+        {
+          "name": "test_portable_configuration",
+          "line": 94,
+          "end_line": 99,
+          "return_annotation": false
+        },
+        {
+          "name": "test_history_does_not_need_test_files_and_ignores_future_flag_values",
+          "line": 102,
+          "end_line": 114,
+          "return_annotation": false
+        },
+        {
+          "name": "test_earlier_cutoff_does_not_expose_week0_state",
+          "line": 117,
+          "end_line": 121,
+          "return_annotation": false
+        },
+        {
+          "name": "test_wide_long_roundtrip",
+          "line": 124,
+          "end_line": 128,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_eda.py",
+      "sha256": "9cdaa3c2423e76ba78c5ff2f437a13ebf6258459e9a88365d7d4c3bda9674b03",
+      "lines": 60,
+      "definitions": [
+        {
+          "name": "test_acf_uses_full_sample_center_and_denominator",
+          "line": 13,
+          "end_line": 18,
+          "return_annotation": false
+        },
+        {
+          "name": "test_verified_history_and_manifest_tampering",
+          "line": 21,
+          "end_line": 29,
+          "return_annotation": false
+        },
+        {
+          "name": "test_eda_does_not_open_official_test_or_benchmark",
+          "line": 32,
+          "end_line": 48,
+          "return_annotation": false
+        },
+        {
+          "name": "test_exported_figures_have_vietnamese_findings_and_tables",
+          "line": 51,
+          "end_line": 60,
+          "return_annotation": false
+        },
+        {
+          "name": "guarded",
+          "line": 35,
+          "end_line": 38,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_features_leakage.py",
+      "sha256": "e9b48b324ea474ce5874e18aff9a1272eea601d898d031ac48958f2529e03c26",
+      "lines": 46,
+      "definitions": [
+        {
+          "name": "data",
+          "line": 6,
+          "end_line": 8,
+          "return_annotation": false
+        },
+        {
+          "name": "test_future_perturbation_all_prediction_inputs",
+          "line": 12,
+          "end_line": 21,
+          "return_annotation": false
+        },
+        {
+          "name": "test_no_new_official_flags_scenario_without_reading_test",
+          "line": 24,
+          "end_line": 30,
+          "return_annotation": false
+        },
+        {
+          "name": "test_known_lags_scaling_and_training_inference_agree",
+          "line": 33,
+          "end_line": 40,
+          "return_annotation": false
+        },
+        {
+          "name": "test_ablation_disables_groups",
+          "line": 43,
+          "end_line": 46,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_final_experiments.py",
+      "sha256": "e3e22a8482813db4936b494eb2d240b5cdb88619a80e670d1894ba1ba350b40e",
+      "lines": 79,
+      "definitions": [
+        {
+          "name": "test_journal_hash_chain",
+          "line": 9,
+          "end_line": 17,
+          "return_annotation": false
+        },
+        {
+          "name": "test_reveal_only_after_decisions_committed",
+          "line": 20,
+          "end_line": 59,
+          "return_annotation": false
+        },
+        {
+          "name": "test_no_updated_flags_quantile_branch_and_cache",
+          "line": 62,
+          "end_line": 79,
+          "return_annotation": false
+        },
+        {
+          "name": "reveal",
+          "line": 41,
+          "end_line": 47,
+          "return_annotation": false
+        },
+        {
+          "name": "ml",
+          "line": 68,
+          "end_line": 72,
+          "return_annotation": false
+        },
+        {
+          "name": "read",
+          "line": 31,
+          "end_line": 32,
+          "return_annotation": false
+        },
+        {
+          "name": "sales_path",
+          "line": 33,
+          "end_line": 33,
+          "return_annotation": false
+        },
+        {
+          "name": "__init__",
+          "line": 35,
+          "end_line": 35,
+          "return_annotation": false
+        },
+        {
+          "name": "quantiles",
+          "line": 36,
+          "end_line": 39,
+          "return_annotation": false
+        },
+        {
+          "name": "__init__",
+          "line": 49,
+          "end_line": 50,
+          "return_annotation": false
+        },
+        {
+          "name": "__enter__",
+          "line": 51,
+          "end_line": 51,
+          "return_annotation": false
+        },
+        {
+          "name": "__exit__",
+          "line": 52,
+          "end_line": 52,
+          "return_annotation": false
+        },
+        {
+          "name": "compare",
+          "line": 53,
+          "end_line": 53,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_forecasting.py",
+      "sha256": "50dc5b47110fce6d5309526f6c1793f07259b093bd08af0af4a5368b62fe0a50",
+      "lines": 42,
+      "definitions": [
+        {
+          "name": "fixture",
+          "line": 9,
+          "end_line": 12,
+          "return_annotation": false
+        },
+        {
+          "name": "test_vectorized_matches_phase4_and_future_perturbation",
+          "line": 17,
+          "end_line": 27,
+          "return_annotation": false
+        },
+        {
+          "name": "test_schema_training_vocab_and_excludes_labels",
+          "line": 30,
+          "end_line": 36,
+          "return_annotation": false
+        },
+        {
+          "name": "test_quantile_crossing",
+          "line": 39,
+          "end_line": 42,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_inventory_engine.py",
+      "sha256": "e0150869b23205ac5beeee1e4aeea9762d5db966d08e083c50d634f951eaadd8",
+      "lines": 125,
+      "definitions": [
+        {
+          "name": "series",
+          "line": 10,
+          "end_line": 12,
+          "return_annotation": true
+        },
+        {
+          "name": "test_six_week_hand_calculation",
+          "line": 15,
+          "end_line": 44,
+          "return_annotation": false
+        },
+        {
+          "name": "test_lost_sales_are_not_backorders",
+          "line": 47,
+          "end_line": 53,
+          "return_annotation": false
+        },
+        {
+          "name": "test_zero_demand_zero_inventory_and_transit_cost",
+          "line": 56,
+          "end_line": 62,
+          "return_annotation": false
+        },
+        {
+          "name": "test_custom_costs_and_cumulative_initial_values",
+          "line": 65,
+          "end_line": 74,
+          "return_annotation": false
+        },
+        {
+          "name": "test_invalid_demand_and_orders_rejected",
+          "line": 78,
+          "end_line": 84,
+          "return_annotation": false
+        },
+        {
+          "name": "test_invalid_configuration_rejected",
+          "line": 90,
+          "end_line": 92,
+          "return_annotation": false
+        },
+        {
+          "name": "test_invalid_state_and_week_alignment",
+          "line": 95,
+          "end_line": 101,
+          "return_annotation": false
+        },
+        {
+          "name": "test_policy_replay_sees_only_available_history_and_state_copies",
+          "line": 104,
+          "end_line": 125,
+          "return_annotation": false
+        },
+        {
+          "name": "policy",
+          "line": 112,
+          "end_line": 118,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_inventory_policies.py",
+      "sha256": "710b8bb375ac4e0af5434adb908a6b37dbbbe4c41fdcd0a1e09b5738fc9e6087",
+      "lines": 38,
+      "definitions": [
+        {
+          "name": "state",
+          "line": 9,
+          "end_line": 12,
+          "return_annotation": false
+        },
+        {
+          "name": "test_hand_projection_and_no_backlog",
+          "line": 15,
+          "end_line": 22,
+          "return_annotation": false
+        },
+        {
+          "name": "test_nonnegative_integer_orders_and_zero",
+          "line": 26,
+          "end_line": 29,
+          "return_annotation": false
+        },
+        {
+          "name": "test_coverage_and_safety_arithmetic",
+          "line": 32,
+          "end_line": 38,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_lead_time.py",
+      "sha256": "dd947fa13be2c70bbe00645054b47d75411a5fb65ee03ff4f66fb9b8f1328db5",
+      "lines": 54,
+      "definitions": [
+        {
+          "name": "one",
+          "line": 9,
+          "end_line": 10,
+          "return_annotation": false
+        },
+        {
+          "name": "test_order_arrives_start_of_placement_plus_leadtime",
+          "line": 15,
+          "end_line": 21,
+          "return_annotation": false
+        },
+        {
+          "name": "test_review_every_two_weeks_and_tail_no_orders",
+          "line": 24,
+          "end_line": 34,
+          "return_annotation": false
+        },
+        {
+          "name": "test_pipeline_merges_existing_receipt_and_new_order",
+          "line": 37,
+          "end_line": 43,
+          "return_annotation": false
+        },
+        {
+          "name": "test_week1_week2_independent_of_new_orders",
+          "line": 46,
+          "end_line": 54,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_metrics.py",
+      "sha256": "b579d0c74af3a2475040c1667a17508dcd54a711193c7ddf09bc637f592cd7ba",
+      "lines": 14,
+      "definitions": [
+        {
+          "name": "test_hand_metrics",
+          "line": 7,
+          "end_line": 9,
+          "return_annotation": false
+        },
+        {
+          "name": "test_undefined_denominators",
+          "line": 12,
+          "end_line": 14,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_model_inference.py",
+      "sha256": "5375980050676ca07ccb0aaa1671b1f13e80d2124cb1e469ce8fd021c9be67ff",
+      "lines": 29,
+      "definitions": [
+        {
+          "name": "test_fit_cutoff_roundtrip_shap_and_prediction_invariance",
+          "line": 11,
+          "end_line": 29,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_official_parity.py",
+      "sha256": "04be4f37fe18b17eb8224c4082893a56323f390fc4d059a226840236827538c8",
+      "lines": 55,
+      "definitions": [
+        {
+          "name": "test_adapter_requires_explicit_official_access",
+          "line": 12,
+          "end_line": 15,
+          "return_annotation": false
+        },
+        {
+          "name": "test_frozen_cli_benchmark_parity_and_published_cost",
+          "line": 18,
+          "end_line": 33,
+          "return_annotation": false
+        },
+        {
+          "name": "test_zero_and_fixed_orders_also_have_full_parity",
+          "line": 36,
+          "end_line": 44,
+          "return_annotation": false
+        },
+        {
+          "name": "test_adapter_restores_import_state_on_error",
+          "line": 47,
+          "end_line": 55,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_optimization.py",
+      "sha256": "fe65c6e07f746f49806f696ca23cce4c8e6c45415e5092fc91aca4fc8de35b52",
+      "lines": 38,
+      "definitions": [
+        {
+          "name": "test_finite_grid_and_selection_uses_only_tuning",
+          "line": 8,
+          "end_line": 13,
+          "return_annotation": false
+        },
+        {
+          "name": "test_official_module_does_not_load_test",
+          "line": 16,
+          "end_line": 24,
+          "return_annotation": false
+        },
+        {
+          "name": "test_official_accepts_audited_nullable_schema",
+          "line": 27,
+          "end_line": 38,
+          "return_annotation": false
+        },
+        {
+          "name": "guard",
+          "line": 20,
+          "end_line": 22,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_preprocessing.py",
+      "sha256": "9949b7b88599505cd08567e7bdc688da016333a5f19ea239397c2761e18354cb",
+      "lines": 47,
+      "definitions": [
+        {
+          "name": "example",
+          "line": 8,
+          "end_line": 10,
+          "return_annotation": false
+        },
+        {
+          "name": "test_raw_preserved_and_missing_not_zero",
+          "line": 14,
+          "end_line": 27,
+          "return_annotation": false
+        },
+        {
+          "name": "test_unavailable_flags_are_unknown_not_false",
+          "line": 30,
+          "end_line": 34,
+          "return_annotation": false
+        },
+        {
+          "name": "test_no_donor_no_fabricated_estimate",
+          "line": 37,
+          "end_line": 40,
+          "return_annotation": false
+        },
+        {
+          "name": "test_bad_flags_and_gaps_rejected",
+          "line": 43,
+          "end_line": 47,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_qa_dashboard.py",
+      "sha256": "cc963f05c343d46a11e38136518367b394cecbca3119f336c7a9a8889bcf757c",
+      "lines": 38,
+      "definitions": [
+        {
+          "name": "test_demand_no_historical_data_with_store_filter",
+          "line": 10,
+          "end_line": 15,
+          "return_annotation": false
+        },
+        {
+          "name": "test_experiments_not_created_yet",
+          "line": 18,
+          "end_line": 21,
+          "return_annotation": false
+        },
+        {
+          "name": "test_missing_model_artifact_is_actionable",
+          "line": 24,
+          "end_line": 32,
+          "return_annotation": false
+        },
+        {
+          "name": "test_shap_provenance_is_rolling_not_final",
+          "line": 35,
+          "end_line": 38,
+          "return_annotation": false
+        },
+        {
+          "name": "missing",
+          "line": 26,
+          "end_line": 26,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_qa_regressions.py",
+      "sha256": "cbd650d2b64e6a328cc4b80a7b3637b59ae856a0a7878e8a6fab12a9fb6d96ad",
+      "lines": 129,
+      "definitions": [
+        {
+          "name": "test_empty_scoped_frame_does_not_crash",
+          "line": 23,
+          "end_line": 25,
+          "return_annotation": false
+        },
+        {
+          "name": "journal",
+          "line": 29,
+          "end_line": 42,
+          "return_annotation": false
+        },
+        {
+          "name": "_rewrite_chain",
+          "line": 45,
+          "end_line": 48,
+          "return_annotation": false
+        },
+        {
+          "name": "test_strict_journal_rejects_missing_orders_even_valid_hash_chain",
+          "line": 51,
+          "end_line": 56,
+          "return_annotation": false
+        },
+        {
+          "name": "test_strict_journal_rejects_extra_tail_order_and_wrong_date",
+          "line": 59,
+          "end_line": 66,
+          "return_annotation": false
+        },
+        {
+          "name": "test_missing_adi_v2_matches_reference_and_is_future_safe",
+          "line": 71,
+          "end_line": 84,
+          "return_annotation": false
+        },
+        {
+          "name": "test_training_config_guard_prevents_recording_ignored_seed",
+          "line": 87,
+          "end_line": 92,
+          "return_annotation": false
+        },
+        {
+          "name": "test_zero_history_short_series_and_zero_wape",
+          "line": 95,
+          "end_line": 102,
+          "return_annotation": false
+        },
+        {
+          "name": "test_independent_lead_time_off_by_one_sentinel_and_no_backorders",
+          "line": 105,
+          "end_line": 115,
+          "return_annotation": false
+        },
+        {
+          "name": "test_count_preserving_database_edit_is_rejected",
+          "line": 118,
+          "end_line": 129,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_segmentation.py",
+      "sha256": "6146faa0e6235aadbed96cfbf9e04837ba453779066c47f01898819e73302d1d",
+      "lines": 132,
+      "definitions": [
+        {
+          "name": "frame",
+          "line": 10,
+          "end_line": 14,
+          "return_annotation": false
+        },
+        {
+          "name": "test_demand_quadrants_and_boundary_convention",
+          "line": 22,
+          "end_line": 23,
+          "return_annotation": false
+        },
+        {
+          "name": "test_adi_and_cv2_are_independently_calculated",
+          "line": 26,
+          "end_line": 38,
+          "return_annotation": false
+        },
+        {
+          "name": "test_zero_constant_and_single_event_series",
+          "line": 41,
+          "end_line": 51,
+          "return_annotation": false
+        },
+        {
+          "name": "test_missing_values_and_absent_weeks_do_not_become_zero",
+          "line": 54,
+          "end_line": 62,
+          "return_annotation": false
+        },
+        {
+          "name": "test_abc_crossing_item_and_volume_ties_are_kept_together",
+          "line": 65,
+          "end_line": 71,
+          "return_annotation": false
+        },
+        {
+          "name": "test_xyz_thresholds_are_configurable_and_not_cv2",
+          "line": 74,
+          "end_line": 78,
+          "return_annotation": false
+        },
+        {
+          "name": "test_training_fold_cutoff_and_future_perturbation",
+          "line": 81,
+          "end_line": 95,
+          "return_annotation": false
+        },
+        {
+          "name": "test_transform_never_refits_or_uses_supplied_future_sales",
+          "line": 98,
+          "end_line": 108,
+          "return_annotation": false
+        },
+        {
+          "name": "test_test_rows_duplicate_dates_negative_sales_rejected",
+          "line": 111,
+          "end_line": 121,
+          "return_annotation": false
+        },
+        {
+          "name": "test_all_real_pairs_are_preserved_for_reporting",
+          "line": 124,
+          "end_line": 132,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_streamlit_app.py",
+      "sha256": "5ecbe7c4267cd5630e1eb34292791ffe828edb7f81c5af0ec3246f2ae83a6bde",
+      "lines": 79,
+      "definitions": [
+        {
+          "name": "app",
+          "line": 10,
+          "end_line": 11,
+          "return_annotation": false
+        },
+        {
+          "name": "test_all_pages_render_without_errors",
+          "line": 15,
+          "end_line": 18,
+          "return_annotation": false
+        },
+        {
+          "name": "test_shared_store_product_filters_and_run_switch",
+          "line": 21,
+          "end_line": 37,
+          "return_annotation": false
+        },
+        {
+          "name": "test_empty_state_and_date_scope",
+          "line": 40,
+          "end_line": 44,
+          "return_annotation": false
+        },
+        {
+          "name": "test_whatif_submit_recomputes_and_marks_stale",
+          "line": 47,
+          "end_line": 61,
+          "return_annotation": false
+        },
+        {
+          "name": "test_grid_and_checksum_buttons_work",
+          "line": 64,
+          "end_line": 73,
+          "return_annotation": false
+        },
+        {
+          "name": "test_missing_database_shows_actionable_error",
+          "line": 76,
+          "end_line": 79,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_submission.py",
+      "sha256": "c68715d1d730e5fec1e1d36291297a271f6d9f2ccc39612cc762c465b7b54a46",
+      "lines": 58,
+      "definitions": [
+        {
+          "name": "template",
+          "line": 9,
+          "end_line": 10,
+          "return_annotation": false
+        },
+        {
+          "name": "test_export_reindexes_keys_without_losing_quantities",
+          "line": 13,
+          "end_line": 19,
+          "return_annotation": false
+        },
+        {
+          "name": "test_invalid_submission_values",
+          "line": 23,
+          "end_line": 25,
+          "return_annotation": false
+        },
+        {
+          "name": "test_missing_duplicate_extra_and_wrong_order_keys",
+          "line": 28,
+          "end_line": 37,
+          "return_annotation": false
+        },
+        {
+          "name": "test_six_order_roundtrip_official_schema",
+          "line": 40,
+          "end_line": 53,
+          "return_annotation": false
+        },
+        {
+          "name": "test_six_orders_required",
+          "line": 56,
+          "end_line": 58,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "tests/test_target_alignment.py",
+      "sha256": "2f1acab9a6c932766553079058606d454fb8af535bf4f159d265fda1c6f4a58b",
+      "lines": 17,
+      "definitions": [
+        {
+          "name": "test_direct_horizons_and_training_cutoff",
+          "line": 6,
+          "end_line": 17,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "dashboard/app.py",
+      "sha256": "462c11d6bcabe1b344868ba255130096e644ccb365b647c8b574e8deda13164c",
+      "lines": 39,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/README.md",
+      "sha256": "2cf83248f5e8189e30209b0ef18e2da711f170bbdd2eaec8eae1c704cb8aa3ae",
+      "lines": 19
+    },
+    {
+      "path": "dashboard/__init__.py",
+      "sha256": "3bf3805c588442f30d5558c39a73d36de7492046f5532bc47788f91225ac14a7",
+      "lines": 1,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/components/common.py",
+      "sha256": "e8feb66fe763feaed51d078a60c960fc8f1e7567366c8a265a0b1b0ba03a2fb1",
+      "lines": 115,
+      "definitions": [
+        {
+          "name": "number",
+          "line": 35,
+          "end_line": 37,
+          "return_annotation": true
+        },
+        {
+          "name": "metric",
+          "line": 40,
+          "end_line": 41,
+          "return_annotation": true
+        },
+        {
+          "name": "table",
+          "line": 44,
+          "end_line": 51,
+          "return_annotation": true
+        },
+        {
+          "name": "chart",
+          "line": 54,
+          "end_line": 59,
+          "return_annotation": true
+        },
+        {
+          "name": "line",
+          "line": 62,
+          "end_line": 69,
+          "return_annotation": true
+        },
+        {
+          "name": "bar",
+          "line": 72,
+          "end_line": 73,
+          "return_annotation": true
+        },
+        {
+          "name": "filters",
+          "line": 76,
+          "end_line": 94,
+          "return_annotation": true
+        },
+        {
+          "name": "context",
+          "line": 97,
+          "end_line": 98,
+          "return_annotation": true
+        },
+        {
+          "name": "score_caption",
+          "line": 101,
+          "end_line": 103,
+          "return_annotation": true
+        },
+        {
+          "name": "origin_picker",
+          "line": 106,
+          "end_line": 115,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "dashboard/components/__init__.py",
+      "sha256": "b911b438f101e8fe0f81f8e2c9d9e366551162c702fd5c09e1c86ce6261f8a52",
+      "lines": 1,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/pages/views/compare.py",
+      "sha256": "962b7ee4d8be36b1fcd740e2e918a4de3cf8ef092c6520087062ffccc53904dc",
+      "lines": 24,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/pages/views/demand.py",
+      "sha256": "bb8a43230cd1d6fd7fa2a9ff5485aae9131a9b221fdfd040756364fea6721a4e",
+      "lines": 26,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/pages/views/explain.py",
+      "sha256": "60877d0d77767867a9e670806b551612980277f834e028b6a58a1b8c11956d9f",
+      "lines": 27,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/pages/views/explore.py",
+      "sha256": "e69e0c05b2c848b4b29e0d93665e5ea8de128298a4a49cdc1468dc9e1ecb2768",
+      "lines": 20,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/pages/views/export.py",
+      "sha256": "91514378c80c633be122c0f87c23a82a8392f52748feae2a5ea82077cac9ee64",
+      "lines": 37,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/pages/views/forecast.py",
+      "sha256": "154cb11a79b22b80406fb8ebe4e6b495a9953887a8e9774bdeaa943771e539f6",
+      "lines": 43,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/pages/views/inventory.py",
+      "sha256": "9bdbf3fb3356db755e2bfc2b12d985a5383f16d50a8f3ecd5b608f3a6874876d",
+      "lines": 22,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/pages/views/orders.py",
+      "sha256": "1dd6467d1101b00c95439ecc5568cd653f2609aa4874617665d66e574d3a0734",
+      "lines": 28,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/pages/views/overview.py",
+      "sha256": "67d2f8f3332cc663cce369ea3fe2cf98fa66cde8c12b028e84470218014397d1",
+      "lines": 26,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/pages/views/policies.py",
+      "sha256": "0a935e8dcfc7108dea50f45afebcca6945f297e9dd4823897072eb7fe2ea6845",
+      "lines": 27,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/pages/views/quality.py",
+      "sha256": "2e762a2b142aa5b6a888eb2d24a0a9c5ea3f6be631116ae3903f73634ca177ef",
+      "lines": 29,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/pages/views/whatif.py",
+      "sha256": "ce1f33ea626f2d2868aec17176eee4b37c4dd62ac9dad8c5027a0b69a1881f4b",
+      "lines": 48,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/services/data.py",
+      "sha256": "271d35d1a9fa5617cf9c714353db833a32ffdb4b8ffb7b87601b00541fafda57",
+      "lines": 186,
+      "definitions": [
+        {
+          "name": "revision",
+          "line": 19,
+          "end_line": 25,
+          "return_annotation": true
+        },
+        {
+          "name": "query",
+          "line": 29,
+          "end_line": 32,
+          "return_annotation": true
+        },
+        {
+          "name": "ready",
+          "line": 35,
+          "end_line": 42,
+          "return_annotation": true
+        },
+        {
+          "name": "catalog",
+          "line": 45,
+          "end_line": 49,
+          "return_annotation": true
+        },
+        {
+          "name": "pairs",
+          "line": 52,
+          "end_line": 55,
+          "return_annotation": true
+        },
+        {
+          "name": "observations",
+          "line": 58,
+          "end_line": 63,
+          "return_annotation": true
+        },
+        {
+          "name": "results",
+          "line": 66,
+          "end_line": 72,
+          "return_annotation": true
+        },
+        {
+          "name": "forecasts",
+          "line": 75,
+          "end_line": 81,
+          "return_annotation": true
+        },
+        {
+          "name": "select",
+          "line": 84,
+          "end_line": 91,
+          "return_annotation": true
+        },
+        {
+          "name": "run",
+          "line": 94,
+          "end_line": 98,
+          "return_annotation": true
+        },
+        {
+          "name": "score_rows",
+          "line": 101,
+          "end_line": 104,
+          "return_annotation": true
+        },
+        {
+          "name": "summarize",
+          "line": 107,
+          "end_line": 113,
+          "return_annotation": true
+        },
+        {
+          "name": "comparison",
+          "line": 116,
+          "end_line": 126,
+          "return_annotation": true
+        },
+        {
+          "name": "forecast_metrics",
+          "line": 129,
+          "end_line": 136,
+          "return_annotation": true
+        },
+        {
+          "name": "segments",
+          "line": 140,
+          "end_line": 145,
+          "return_annotation": true
+        },
+        {
+          "name": "artifact_csv",
+          "line": 149,
+          "end_line": 153,
+          "return_annotation": true
+        },
+        {
+          "name": "csv",
+          "line": 156,
+          "end_line": 158,
+          "return_annotation": true
+        },
+        {
+          "name": "source_checks",
+          "line": 161,
+          "end_line": 168,
+          "return_annotation": true
+        },
+        {
+          "name": "model_info",
+          "line": 171,
+          "end_line": 175,
+          "return_annotation": true
+        },
+        {
+          "name": "explanation_provenance",
+          "line": 178,
+          "end_line": 186,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "dashboard/services/decisions.py",
+      "sha256": "d3766ddf96ded0a7835f000fbe6ea577d12d8dcab3a8450115bd1d999fe6fec3",
+      "lines": 104,
+      "definitions": [
+        {
+          "name": "_index",
+          "line": 17,
+          "end_line": 18,
+          "return_annotation": true
+        },
+        {
+          "name": "asof_history",
+          "line": 21,
+          "end_line": 31,
+          "return_annotation": true
+        },
+        {
+          "name": "_predictor",
+          "line": 35,
+          "end_line": 40,
+          "return_annotation": false
+        },
+        {
+          "name": "state_at",
+          "line": 43,
+          "end_line": 54,
+          "return_annotation": true
+        },
+        {
+          "name": "trace",
+          "line": 58,
+          "end_line": 104,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "dashboard/services/scenarios.py",
+      "sha256": "52ae88e2221ef12cece58d43b53041edc9eb0a0dc899c4042ccdbcaad88c570a",
+      "lines": 82,
+      "definitions": [
+        {
+          "name": "_order",
+          "line": 29,
+          "end_line": 42,
+          "return_annotation": true
+        },
+        {
+          "name": "simulate",
+          "line": 45,
+          "end_line": 82,
+          "return_annotation": true
+        },
+        {
+          "name": "validate",
+          "line": 21,
+          "end_line": 26,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "dashboard/services/whatif.py",
+      "sha256": "0e00d93c3398457e9842b0339cdcde87289cba2d56a4e174d760f8a83a49b9f5",
+      "lines": 27,
+      "definitions": [
+        {
+          "name": "compare",
+          "line": 10,
+          "end_line": 16,
+          "return_annotation": true
+        },
+        {
+          "name": "grid",
+          "line": 20,
+          "end_line": 27,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "dashboard/services/__init__.py",
+      "sha256": "09f39b1597027983efbbf714a73696b7675ad13f03144e1d3067ab9842e40500",
+      "lines": 1,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/styles/tokens.py",
+      "sha256": "29ed6b10b3baa6a1af29967bc53fcdfb774832c393b200ab93edd3da94c2ee17",
+      "lines": 5,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/styles/__init__.py",
+      "sha256": "426487d6710c32c34c9eee3b611429307872f76c3335daeb080c44cc7ef0ae8c",
+      "lines": 1,
+      "definitions": []
+    },
+    {
+      "path": "dashboard/utils/exports.py",
+      "sha256": "cbccc63cdc50ae70515e118767c53d0641a8ed3f4bb88fc79df38a4ba8fd677c",
+      "lines": 25,
+      "definitions": [
+        {
+          "name": "vn2_csv",
+          "line": 9,
+          "end_line": 15,
+          "return_annotation": true
+        },
+        {
+          "name": "report_zip",
+          "line": 18,
+          "end_line": 25,
+          "return_annotation": true
+        }
+      ]
+    },
+    {
+      "path": "dashboard/utils/__init__.py",
+      "sha256": "c7b7e4caf43249ed11c7fb0a1ff8c2b31fa6161a3e62902fdf36e9fd15d58447",
+      "lines": 1,
+      "definitions": []
+    },
+    {
+      "path": "database/schema.sql",
+      "sha256": "ae844390c16640884a74e10074fb634b80c2e7368a23f0841815524b13e1fda3",
+      "lines": 279
+    },
+    {
+      "path": "docs/ACCEPTANCE_CRITERIA.md",
+      "sha256": "098e44f1ed9a9fd97af66fc48c4b7312720c04ed1fc75e8e5dfee63a6e5d76d3",
+      "lines": 121
+    },
+    {
+      "path": "docs/ALGORITHM_EXPLANATIONS.md",
+      "sha256": "c61c04f0c9bd672dc9d2af0a249b33c860c67c9d593097f145041cdec9af6c8a",
+      "lines": 63
+    },
+    {
+      "path": "docs/BASELINE_REPORT.md",
+      "sha256": "e7b087c573461568b58861c4e42973afa028a58f2cdb71cba5080f13ca918901",
+      "lines": 49
+    },
+    {
+      "path": "docs/CONTRIBUTIONS.md",
+      "sha256": "6b460646cf86fea60c467f8c90acf24aa0467058667a73feabf958eb09cfbaac",
+      "lines": 31
+    },
+    {
+      "path": "docs/DATABASE_DESIGN.md",
+      "sha256": "cebb98728d6ce24c6bb7888e05aa918d2babb12cb35caa93ea61f937a6fa215c",
+      "lines": 98
+    },
+    {
+      "path": "docs/DATA_DICTIONARY.md",
+      "sha256": "edb1690d707445b2f89cef2218afb30b668d8e58afd2888e25653bdd07a0a229",
+      "lines": 99
+    },
+    {
+      "path": "docs/DATA_QUALITY_REPORT.md",
+      "sha256": "477ad4e7a45d134805093baf2439a23256dd69b0a7591f4831cf7a7d18a3882d",
+      "lines": 92
+    },
+    {
+      "path": "docs/DEFENSE_QUESTIONS.md",
+      "sha256": "84c1c674d7b01f5d84d864f0047596eafd465829c69ad61373a0c8881f9366fa",
+      "lines": 243
+    },
+    {
+      "path": "docs/DEFENSE_SCRIPT.md",
+      "sha256": "8917c9630a40dcec17fcf77c4e8eddd8210ff9686425bfc52954772b32b5d53f",
+      "lines": 83
+    },
+    {
+      "path": "docs/DEMO_SCRIPT.md",
+      "sha256": "a0172019eccb61be6ef85d1df10eefcd366683a14efed956751be387df09dc31",
+      "lines": 36
+    },
+    {
+      "path": "docs/EDA_REPORT.md",
+      "sha256": "5977f254b74342f2322b907b8a46c99b00e9b325ebb28f7270f8955b32f46c99",
+      "lines": 275
+    },
+    {
+      "path": "docs/EXPERIMENT_PROTOCOL.md",
+      "sha256": "34dcde2f9d789ce78bae0018a9f907f481a8cbf09b95ee842f1acc51bff088a9",
+      "lines": 13
+    },
+    {
+      "path": "docs/EXPERIMENT_RESULTS.md",
+      "sha256": "03a7c5a194c539be01f04ccbb7c2145811daa4a3397c4c5bf50c8e5cdd893d56",
+      "lines": 262
+    },
+    {
+      "path": "docs/FEATURE_DICTIONARY.md",
+      "sha256": "39e202fb0ed6c2a51612280e5020894a36b10859a381b8ac6631eee589f2368f",
+      "lines": 32
+    },
+    {
+      "path": "docs/FINAL_CHECKLIST.md",
+      "sha256": "7487b8e5e6f1cd12e88aa4971b47bd1cc79bd1ae1c10b0182c5c47eaef4c007c",
+      "lines": 46
+    },
+    {
+      "path": "docs/INVENTORY_OPTIMIZATION.md",
+      "sha256": "0ef6303761bc333f46603f38249fc285d0c8f5c339413042f44bf6e4778f80ff",
+      "lines": 111
+    },
+    {
+      "path": "docs/INVENTORY_SIMULATION.md",
+      "sha256": "1e1bde84e9f59824876855d0050404b73695e40aa7228e87ec4bad7403c54b59",
+      "lines": 150
+    },
+    {
+      "path": "docs/KNOWN_LIMITATIONS.md",
+      "sha256": "e2f5381c1d1fb7fc89f801d7f9d12996a27cd27404015b0cd8cba53535aafe35",
+      "lines": 26
+    },
+    {
+      "path": "docs/ML_RESULTS.md",
+      "sha256": "65b17771040f29c5d835cbe876f1152b3e099a9daacf865f885254fd08552cda",
+      "lines": 76
+    },
+    {
+      "path": "docs/MODEL_CARDS.md",
+      "sha256": "1ec0d746a8a5eeb30744e92c3a55ea1325b2bff424d8394ad948c66c1ecb2d11",
+      "lines": 47
+    },
+    {
+      "path": "docs/PHASE0_REPORT.md",
+      "sha256": "fed2bc25c1bea94301e74c8b8b7cbb65ea6cfeb6d88ac51b8e631a4ed521a561",
+      "lines": 30
+    },
+    {
+      "path": "docs/PHASE10_PLAN.md",
+      "sha256": "527cbceb41cd69351cdf371637f80e37b1dbedd2df76eae92862f2fb9d816b80",
+      "lines": 10
+    },
+    {
+      "path": "docs/PHASE10_REPORT.md",
+      "sha256": "80df26be4eea7137c9f86e8944cbb4968ebf40423664ecae01ba4415a5caeed0",
+      "lines": 68
+    },
+    {
+      "path": "docs/PHASE11_PLAN.md",
+      "sha256": "ea3dae19fc93f5e37baa624d19d89d35b40187f79b47206f6d95e2fee0b9fa53",
+      "lines": 12
+    },
+    {
+      "path": "docs/PHASE12_PLAN.md",
+      "sha256": "c53376e0675bef45ca879575d2cb39e776e0b9f4facf4ae67998847cc5a70ffd",
+      "lines": 12
+    },
+    {
+      "path": "docs/PHASE1_PLAN.md",
+      "sha256": "e530b59d6eda3172d4bfc0780c04346d9d3e788bdac77bd0920d439d07be2f66",
+      "lines": 11
+    },
+    {
+      "path": "docs/PHASE2_PLAN.md",
+      "sha256": "cf7f79f07c3db209bc348ed3a470ab8caf9185574c9256de3e7407767c080dc9",
+      "lines": 14
+    },
+    {
+      "path": "docs/PHASE3_PLAN.md",
+      "sha256": "ec32fd3025108cd6359d2bc300143c8865ac91db22f5c778d2cd5141b1c8518c",
+      "lines": 9
+    },
+    {
+      "path": "docs/PHASE4_PLAN.md",
+      "sha256": "ce6d96fd35dd71538d300b2bdd59e64dcdc39a86a79a66b2309f8d8dce77491b",
+      "lines": 7
+    },
+    {
+      "path": "docs/PHASE6_PROTOCOL.md",
+      "sha256": "695231ae2cde29fdd716f78e19a7314a8cea22e7d9387799e9eac308acdb1f17",
+      "lines": 11
+    },
+    {
+      "path": "docs/PHASE7_PROTOCOL.md",
+      "sha256": "184ca5093413a5ad3c3ba707d76b0b6e85f66314ebc66cdd9a166998425d0e10",
+      "lines": 13
+    },
+    {
+      "path": "docs/PHASE8_PROTOCOL.md",
+      "sha256": "c79ccb3537033a6bdc778ee8124e692b3be62267733575e1836d6f21b967a7b6",
+      "lines": 21
+    },
+    {
+      "path": "docs/PHASE9_PLAN.md",
+      "sha256": "2f2e52057cf6fbc61cf0e6b4d7e716a6655931901c64de0df7e758685e49f605",
+      "lines": 11
+    },
+    {
+      "path": "docs/PHASE9_REPORT.md",
+      "sha256": "b30aa3c78fa6b5828752afcc34b6003bf2e3bd781dc1c5752ee52d4ef1bfd07b",
+      "lines": 105
+    },
+    {
+      "path": "docs/PRESENTATION_OUTLINE.md",
+      "sha256": "c449897ba9f9e7fb64dcc847d4588c6fd9e5eb21a38609983f3c761f8b2a8dc0",
+      "lines": 24
+    },
+    {
+      "path": "docs/PROJECT_PLAN.md",
+      "sha256": "a0bf51193e1f897511c9aa5304ec77f63f1fd757c1a74cbe712224f5956546f3",
+      "lines": 35
+    },
+    {
+      "path": "docs/REPRODUCIBILITY_GUIDE.md",
+      "sha256": "6f2530f3fdd1c5f8bec998008237abc76c5a9b94430228a78bb381696d0b5ee6",
+      "lines": 64
+    },
+    {
+      "path": "docs/RESEARCH_DESIGN.md",
+      "sha256": "6553e58539907bd2286b5aea3ec7e5e96f57b0bbb38ebd70adae9e843efc6dfe",
+      "lines": 37
+    },
+    {
+      "path": "docs/SOURCES.md",
+      "sha256": "dabab7906d77698ca6e9320518007b8301da85cc34a0728c910eb545fb39840a",
+      "lines": 57
+    },
+    {
+      "path": "docs/SRS.md",
+      "sha256": "d55cda1111043aa82f3599905edf87316568d0029a56b6850e893c32a720d91b",
+      "lines": 89
+    },
+    {
+      "path": "docs/STOCKOUT_METHODOLOGY.md",
+      "sha256": "5a280a9e94d4c4c75e02724a2f0acc85c928eedd64db39eaf28d7151f3dece9a",
+      "lines": 50
+    },
+    {
+      "path": "docs/SYSTEM_ARCHITECTURE.md",
+      "sha256": "107db32727c36e02056e231b80faf2fd369d49cbdc5a0faa5d716b6ecb1c42da",
+      "lines": 55
+    },
+    {
+      "path": "docs/USER_MANUAL.md",
+      "sha256": "ebe12556647a2d5829347234050ddf649085e6c8cfb57e751edd82455d5e155e",
+      "lines": 100
+    },
+    {
+      "path": "docs/USE_CASE_SPECIFICATION.md",
+      "sha256": "f0f7415099d74d972555bc75bd7a6c3ec1a655400e628c2a1441cc236b4e3890",
+      "lines": 59
+    },
+    {
+      "path": "docs/diagrams/activity_decision.mmd",
+      "sha256": "ee2fb54901584a32dae43339d0089f46e5113c88920ffd3e567953837f2ea87b",
+      "lines": 20
+    },
+    {
+      "path": "docs/diagrams/activity_import.mmd",
+      "sha256": "2b205e1e70b416cdd03353d51694670541d6204765b6104b000c6ad4ee4c4220",
+      "lines": 22
+    },
+    {
+      "path": "docs/diagrams/architecture.mmd",
+      "sha256": "a4101671a9dea627ba9088a53f2136e1286df29ff3a6b65ce0e6236c61de798c",
+      "lines": 19
+    },
+    {
+      "path": "docs/diagrams/dfd_context.mmd",
+      "sha256": "430d1fbe89e87231f8ce8cbf046be386977aeddbc3c9d3df44c714cedac9a9df",
+      "lines": 10
+    },
+    {
+      "path": "docs/diagrams/dfd_level1.mmd",
+      "sha256": "aff36c4944e7c02ab15a3326dc5906cfe76cab09d4700d863978e93ca8e8b9af",
+      "lines": 24
+    },
+    {
+      "path": "docs/diagrams/erd.mmd",
+      "sha256": "3421fc877c7efbc0f30ce9c4c7ef23d7b27626641cd04a80691932e10e009cae",
+      "lines": 63
+    },
+    {
+      "path": "docs/diagrams/README.md",
+      "sha256": "94d5d8f60d0c74feb53c9766b8cb744a496e0235b748ac347ad4f92aeb99a11b",
+      "lines": 303
+    },
+    {
+      "path": "docs/diagrams/sequence_decision.mmd",
+      "sha256": "74f25804f59fe6bd6dc89ae7635222f1433179b97c352331fd25aef5631e5007",
+      "lines": 27
+    },
+    {
+      "path": "docs/diagrams/sequence_import.mmd",
+      "sha256": "9952a793aceaaefa3b446c8652b54e6eda6b029e590415eef84f5f3199748f2a",
+      "lines": 30
+    },
+    {
+      "path": "docs/diagrams/use_cases.mmd",
+      "sha256": "6b875e6ecb9800e34099ee3b9275296524902a51bd4872b0c00776e7d5152593",
+      "lines": 22
+    },
+    {
+      "path": "notebooks/01_data_audit.ipynb",
+      "sha256": "1b5249d4fa64d76369b1880de727a216b8812317e9e46b027b37014b6a457ff8",
+      "lines": 772,
+      "notebook_code_cells": 5,
+      "kernel_executed_in_phase13": false
+    },
+    {
+      "path": "notebooks/02_eda.ipynb",
+      "sha256": "4a4994d65cf787c25320f304bac5cd27f3bc7f07617b3dda691bef842d019eab",
+      "lines": 3456,
+      "notebook_code_cells": 10,
+      "kernel_executed_in_phase13": false
+    },
+    {
+      "path": "notebooks/03_stockout_analysis.ipynb",
+      "sha256": "06b3da4f13ad9422c542e73bf83a82c4952b9fa1f0c2835f712bd74ea0d531d8",
+      "lines": 1155,
+      "notebook_code_cells": 5,
+      "kernel_executed_in_phase13": false
+    },
+    {
+      "path": "reference/vn2_original/vn2-inventory-competition/README.md",
+      "sha256": "7ad7c3f7c5bcf3635bdffa58f841b6de6be97a5ab74b19e074bb0e2fcd900bfc",
+      "lines": 178
+    },
+    {
+      "path": "reference/vn2_original/vn2-inventory-competition/vn2_benchmark.py",
+      "sha256": "0a1d98748b4f948bceb232edf0b620306f77e88a85be4e5b59c83d0da175658c",
+      "lines": 60,
+      "definitions": [
+        {
+          "name": "policy",
+          "line": 27,
+          "end_line": 54,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "reference/vn2_original/vn2-inventory-competition/vn2_play.py",
+      "sha256": "949c976cca141516f9f0909e54f1066285596d7352670ec5eecb49bb9692152c",
+      "lines": 144,
+      "definitions": [
+        {
+          "name": "load_policy",
+          "line": 56,
+          "end_line": 67,
+          "return_annotation": false
+        },
+        {
+          "name": "play",
+          "line": 70,
+          "end_line": 85,
+          "return_annotation": false
+        },
+        {
+          "name": "ordinal",
+          "line": 88,
+          "end_line": 89,
+          "return_annotation": false
+        },
+        {
+          "name": "print_ranking",
+          "line": 92,
+          "end_line": 109,
+          "return_annotation": false
+        },
+        {
+          "name": "main",
+          "line": 112,
+          "end_line": 140,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "reference/vn2_original/vn2-inventory-competition/vn2_simulate.py",
+      "sha256": "a3af155dec2e95ed4e75050302307789c684d2664a5e9ca885d88f01e1d45ed8",
+      "lines": 229,
+      "definitions": [
+        {
+          "name": "week_date",
+          "line": 50,
+          "end_line": 52,
+          "return_annotation": false
+        },
+        {
+          "name": "read_table",
+          "line": 55,
+          "end_line": 60,
+          "return_annotation": false
+        },
+        {
+          "name": "sales_file",
+          "line": 63,
+          "end_line": 65,
+          "return_annotation": false
+        },
+        {
+          "name": "load",
+          "line": 68,
+          "end_line": 78,
+          "return_annotation": false
+        },
+        {
+          "name": "check_order",
+          "line": 81,
+          "end_line": 112,
+          "return_annotation": false
+        },
+        {
+          "name": "play_week",
+          "line": 115,
+          "end_line": 129,
+          "return_annotation": false
+        },
+        {
+          "name": "run",
+          "line": 132,
+          "end_line": 146,
+          "return_annotation": false
+        },
+        {
+          "name": "summarize",
+          "line": 149,
+          "end_line": 167,
+          "return_annotation": false
+        },
+        {
+          "name": "setup",
+          "line": 170,
+          "end_line": 172,
+          "return_annotation": false
+        },
+        {
+          "name": "score",
+          "line": 175,
+          "end_line": 177,
+          "return_annotation": false
+        },
+        {
+          "name": "simulate",
+          "line": 180,
+          "end_line": 184,
+          "return_annotation": false
+        },
+        {
+          "name": "print_costs",
+          "line": 187,
+          "end_line": 195,
+          "return_annotation": false
+        },
+        {
+          "name": "read_orders",
+          "line": 198,
+          "end_line": 210,
+          "return_annotation": false
+        },
+        {
+          "name": "main",
+          "line": 213,
+          "end_line": 225,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "results/baselines/summary.json",
+      "sha256": "29315ba51b22ee71149b951b6b46c5a2ae5dc096e2eab9d76f9733526b83f6aa",
+      "lines": 40
+    },
+    {
+      "path": "results/baselines/validation.json",
+      "sha256": "7fb606fa3177ee3b458e9d6061701bf89483aa30bd62879b7cffa19e6c3e94bf",
+      "lines": 18
+    },
+    {
+      "path": "results/forecasting/learning_curves.json",
+      "sha256": "073fe572d54b5f2550abbd999e443f6a4ca0db2d69c0a62e4d142d1d9402b063",
+      "lines": 1
+    },
+    {
+      "path": "results/forecasting/selected_params.json",
+      "sha256": "7a78aa90828d311bd8196da9e401ef9d529eaa3ce8b167df632696e9eaf4cb69",
+      "lines": 10
+    },
+    {
+      "path": "results/forecasting/summary.json",
+      "sha256": "5561274d41ba7fe30c3eeeca1c28deb799480de44c89cd3706293d1417b9877d",
+      "lines": 60
+    },
+    {
+      "path": "results/forecasting/validation.json",
+      "sha256": "4f3b524a032e2366432f1f77247cc84ae1d9d43ae72fa95ea5b73c2a7353d2db",
+      "lines": 21103
+    },
+    {
+      "path": "results/official_test/latest.json",
+      "sha256": "3f9353c218a1266bc11a5fd6e9bed526b3582e3ba780c77b792f3d1966371e46",
+      "lines": 4
+    },
+    {
+      "path": "results/official_test/20261127T195213_368dcc4b/manifest.json",
+      "sha256": "b55f467f32266711e70cd4f4713606125e52e25098d264d1dd483bc8391abf2c",
+      "lines": 339
+    },
+    {
+      "path": "results/official_test/20261127T195727_7863611b/error_cost_correlation.json",
+      "sha256": "9605c6687f4f78733519ae5c7f59113c4c6add3bb74b846ceddd91126c3c5d88",
+      "lines": 6
+    },
+    {
+      "path": "results/official_test/20261127T195727_7863611b/manifest.json",
+      "sha256": "4cc0ccb72f540795f6dd13794a21f0126c00a9ee7b53b264c7cc312fe2c03f9b",
+      "lines": 341
+    },
+    {
+      "path": "results/official_test/20261127T195727_7863611b/stage_runtime.json",
+      "sha256": "7e83479ce213762f940e69ba9171092353014de96e06a1981a458984ae0bbeb0",
+      "lines": 6
+    },
+    {
+      "path": "results/official_test/20261127T195727_7863611b/technical_correction_audit.json",
+      "sha256": "aa7268d0a085c1c8153592be7b672c0a644e4c4572ffd0361ada77e61893faba",
+      "lines": 67
+    },
+    {
+      "path": "results/policy_validation/selected_before_evaluation.json",
+      "sha256": "80784bd9c011d73bdd027ab5c66ef9739987b4abf3e493c806a7b9031290d234",
+      "lines": 56
+    },
+    {
+      "path": "results/policy_validation/summary.json",
+      "sha256": "1c29f57b9719985aca7545d68527722a7c17163e986c14642dc8d3b24f53ee04",
+      "lines": 60
+    },
+    {
+      "path": "results/policy_validation/validation.json",
+      "sha256": "522da96b0011ac88e594ffc56cdd5396f4d989fd35261aa7a5339baf3af45b8c",
+      "lines": 28
+    },
+    {
+      "path": "reports/phase0_audit.json",
+      "sha256": "1a3c0f9cb9059ec9138e2a1461ff7d589a702fc772851ee35b46f7b071049bcc",
+      "lines": 1906
+    },
+    {
+      "path": "reports/benchmark/BENCHMARK_REPORT.md",
+      "sha256": "0a5936907c71a26cf8648befda50509fb6112628e5e1c95dcecb51fa02e5fdac",
+      "lines": 53
+    },
+    {
+      "path": "reports/benchmark/latest_reproduction.json",
+      "sha256": "2f7d2c2c42652592db425752bba2f30e1be94bfec8d0c2ab58b7f13a52672b4b",
+      "lines": 4
+    },
+    {
+      "path": "reports/benchmark/20261127T180745_14739843/parity_summary.json",
+      "sha256": "12b94bac471fd95a39e8ef6024425e3ab48a2c108c96af2be9d81727b4df27d7",
+      "lines": 31
+    },
+    {
+      "path": "reports/benchmark/20261127T180745_14739843/reproduction.json",
+      "sha256": "c888ca96ccde8493ee102b81991e2cceed6dd2903a50f2feaeb22ef7a750d80a",
+      "lines": 107
+    },
+    {
+      "path": "reports/benchmark/20261127T181041_a938554a/parity_summary.json",
+      "sha256": "a952e994be9f4fb75f794bdeb8cec545415126a731a1bf68dd6c83dcd750d9c5",
+      "lines": 31
+    },
+    {
+      "path": "reports/benchmark/20261127T181041_a938554a/reproduction.json",
+      "sha256": "dd9b0aba1f7bf872f8422c1cc8ff2a12bf24e846c03cd4145fa22a70f1c1a896",
+      "lines": 108
+    },
+    {
+      "path": "reports/dashboard/agent_export_snapshot.json",
+      "sha256": "70c1957f7d6914002a3c6bd0bc715cf4947f0b66a345153ae2272014fade156d",
+      "lines": 700
+    },
+    {
+      "path": "reports/dashboard/agent_initial.json",
+      "sha256": "48ffcb3a157d07f8056e30095d626fdbda7caf577840aa56a13e535048a83ace",
+      "lines": 1098
+    },
+    {
+      "path": "reports/dashboard/agent_openapi.json",
+      "sha256": "f8bcb74e2c57c6fc10cac4bb8ea50df02d12c6356c60022c3cb8a97b69412011",
+      "lines": 620
+    },
+    {
+      "path": "reports/dashboard/agent_smoke.json",
+      "sha256": "fd52cf91785f24b197197aa2eea6701dba8f7209396995f01aaa47be34216452",
+      "lines": 462
+    },
+    {
+      "path": "reports/dashboard/finalize_phase10.py",
+      "sha256": "8935114e1aa3c4d4fdf0595aac81a09b44d93507b76d24738c966da8a4a054e4",
+      "lines": 88,
+      "definitions": []
+    },
+    {
+      "path": "reports/dashboard/handover_manifest.json",
+      "sha256": "6cc48e2fc77b562a29ba4f6c71b908ccaa630c9114df0ee8e780d897ff7b45cf",
+      "lines": 74
+    },
+    {
+      "path": "reports/dashboard/input_integrity.json",
+      "sha256": "0c2b1982292b29752414fcbae977e8f16726ecfbe4ca81ed2d37a39733524601",
+      "lines": 7
+    },
+    {
+      "path": "reports/dashboard/server_log_review.json",
+      "sha256": "de32dc58adc8179c252d2eb828af4177253584d8032116e784b9e40e7a056594",
+      "lines": 7
+    },
+    {
+      "path": "reports/dashboard/test_services_stopped.json",
+      "sha256": "2b3c8fa9131246355fa5c90abd246471cf727a34f72c068e66065de5cb7118d5",
+      "lines": 7
+    },
+    {
+      "path": "reports/dashboard/visual_review.json",
+      "sha256": "6c0e2cc0ce965bdeb3b61a7690b53aa3ec7f59a5ae1cd9d71e044902bfe9980a",
+      "lines": 20
+    },
+    {
+      "path": "reports/dashboard/browser/checks.json",
+      "sha256": "ce78aa366a424471451e18c388670532fffb7f01546b89b5584f173a32ec487f",
+      "lines": 129
+    },
+    {
+      "path": "reports/database/finalize_phase9.py",
+      "sha256": "d980cd60d45b9c1894b7b8a806aa1244a8af52c263e09e0cf40f0f4f11c98df6",
+      "lines": 91,
+      "definitions": [
+        {
+          "name": "table",
+          "line": 18,
+          "end_line": 20,
+          "return_annotation": false
+        },
+        {
+          "name": "fmt",
+          "line": 19,
+          "end_line": 19,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "reports/database/handover_manifest.json",
+      "sha256": "c33da1d944cf68453771da3c3ee3711abb9b876d7189dc5ac3e08fba1cc67ef2",
+      "lines": 49
+    },
+    {
+      "path": "reports/database/idempotence.json",
+      "sha256": "09f9e0d3c442e3896d28103fa49c7f4137c86bf1455171afaa1b4313a50417bd",
+      "lines": 42
+    },
+    {
+      "path": "reports/database/import_validation.json",
+      "sha256": "035ff4ca84e30cb894b31023b702c83368bbef810f84142168d354f8bc791b67",
+      "lines": 42
+    },
+    {
+      "path": "reports/database/physical_schema.json",
+      "sha256": "3d1c5f5c9b79ecb4b798531f86c967ae7e7a3f894964c4861fea6728abe90348",
+      "lines": 2509
+    },
+    {
+      "path": "reports/database/physical_schema.md",
+      "sha256": "3776428fad353f0a8ce72bf35f1f8d127d6a1bce69568daf7b91dbeaa48457ce",
+      "lines": 321
+    },
+    {
+      "path": "reports/database/verification.json",
+      "sha256": "2c57c2482cf3a3b26005395e1ad5ae5765f7d8252cbb527ee96f4d6f4a91e637",
+      "lines": 40
+    },
+    {
+      "path": "reports/data_audit/summary.json",
+      "sha256": "c7e0df48d2244fbeb5242ac76b7152f54e6b47f9ae5af0776c5d32a128027c08",
+      "lines": 495
+    },
+    {
+      "path": "reports/eda/summary.json",
+      "sha256": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa",
+      "lines": 107
+    },
+    {
+      "path": "reports/eda/validation.json",
+      "sha256": "70d30639888b873a1cd8e1b9feca4aeb6a7457da0db5858b8d321a36cf8a8d0c",
+      "lines": 27
+    },
+    {
+      "path": "reports/eda/VALIDATION.md",
+      "sha256": "b5e8f5154e33e930d140e37f2da63963494cb89fa5506a4bed391b80d5922bdf",
+      "lines": 35
+    },
+    {
+      "path": "reports/features/summary.json",
+      "sha256": "1629ebd4c8fdeb2121c08132c82271e0d4d38c193a2bb4441aec868bf03ae188",
+      "lines": 255
+    },
+    {
+      "path": "reports/features/VALIDATION.md",
+      "sha256": "53bc0f57ed789762fb54eaebf95a91a3c8491c8c6ecc1ed0bffb53bafca1f7be",
+      "lines": 7
+    },
+    {
+      "path": "reports/final_experiments/finalize_phase8.py",
+      "sha256": "f48694cc7943d18625afb094c1ff0c06dbb36121247ee2f855fbabd33e1ea2a8",
+      "lines": 305,
+      "definitions": [
+        {
+          "name": "table",
+          "line": 114,
+          "end_line": 120,
+          "return_annotation": false
+        },
+        {
+          "name": "fmt",
+          "line": 117,
+          "end_line": 119,
+          "return_annotation": false
+        }
+      ]
+    },
+    {
+      "path": "reports/final_experiments/preflight.json",
+      "sha256": "836b4bb2e6eab85e55abe53a2d0a6342854502f0314c74922d21e5462b63babc",
+      "lines": 85
+    },
+    {
+      "path": "reports/final_experiments/20261127T195727_7863611b/artifact_checksums.json",
+      "sha256": "3793a2084f41ba4859f6032d6bdf9a67f1abf535d363d69c4a38f0249d4666d5",
+      "lines": 170
+    },
+    {
+      "path": "reports/final_experiments/20261127T195727_7863611b/manifest.json",
+      "sha256": "4cc0ccb72f540795f6dd13794a21f0126c00a9ee7b53b264c7cc312fe2c03f9b",
+      "lines": 341
+    },
+    {
+      "path": "reports/final_experiments/20261127T195727_7863611b/technical_correction_audit.json",
+      "sha256": "aa7268d0a085c1c8153592be7b672c0a644e4c4572ffd0361ada77e61893faba",
+      "lines": 67
+    },
+    {
+      "path": "reports/final_experiments/20261127T195727_7863611b/VALIDATION.json",
+      "sha256": "a93561cf21d4650624dd02765a3110f1989180bb240c267bec945ca98ed20229",
+      "lines": 23
+    },
+    {
+      "path": "reports/qa/baseline_inputs.json",
+      "sha256": "4878d11cac4190b5f18e1c7046851560e170db5d7b6a08e75ab918b4699f559f",
+      "lines": 473
+    },
+    {
+      "path": "reports/qa/check_supplemental.py",
+      "sha256": "0aa969add362a1481f9da1cd87464a568ee7204d66e032bfb2f70e69785c17d2",
+      "lines": 54,
+      "definitions": []
+    },
+    {
+      "path": "reports/qa/clean_environment.json",
+      "sha256": "1a1dea643f269dd20ac63f7b91c150efbc3ee3e1176d86b312ca1de65ed9fe64",
+      "lines": 86
+    },
+    {
+      "path": "reports/qa/CODE_REVIEW.md",
+      "sha256": "abb0dcd8cea948d789573687867df083a70fdd16e0d8716eb4750fe584a51283",
+      "lines": 56
+    },
+    {
+      "path": "reports/qa/constant_target_probe.json",
+      "sha256": "b99c4b738e5263f20898ab4e713a60fd61946fe58b8461ed2fca38b63a27af78",
+      "lines": 6
+    },
+    {
+      "path": "reports/qa/DATA_LEAKAGE_AUDIT.md",
+      "sha256": "574316e04373f8f352fec3aef9126c798d10a3751573ed85bd61af0c7eb35a34",
+      "lines": 40
+    },
+    {
+      "path": "reports/qa/final_handover.json",
+      "sha256": "42953a75a6635b9632d847e56d92a246eaefdbd455fc4d43d449a1d4fe33eb99",
+      "lines": 23
+    },
+    {
+      "path": "reports/qa/git_byte_variance.json",
+      "sha256": "809bc6f7be9e395fac8a73692426a06741727e67c88629ea7b6a4526f69bbf01",
+      "lines": 4
+    },
+    {
+      "path": "reports/qa/initial_defect_probes.json",
+      "sha256": "ea08dd01c259a4843ee9cfc7b713332b3768f1364e9ba77d6f02ce8a653329fb",
+      "lines": 11
+    },
+    {
+      "path": "reports/qa/isolated_reproduction.json",
+      "sha256": "b38add71e706a7e3080cb904156f35393a1f8aac057cef7c738753ce72c40713",
+      "lines": 48
+    },
+    {
+      "path": "reports/qa/latest_checks.json",
+      "sha256": "d8ff677fdb8e5f3cf58ee0ec5de2e03a7dca5ca2b00d0b777a136331c343b662",
+      "lines": 3
+    },
+    {
+      "path": "reports/qa/research_audit.json",
+      "sha256": "ed9a656db4f88401b90e50d6ddd336222cf8dcf2242a736f26da8be00e8ed02c",
+      "lines": 17
+    },
+    {
+      "path": "reports/qa/safe_import_reuse.json",
+      "sha256": "9ccccaa5ece2a4396bfc5b6e5234e6754598dc6e77689f04918990b1270aea8c",
+      "lines": 42
+    },
+    {
+      "path": "reports/qa/strict_provenance.json",
+      "sha256": "db7f50e6865db153715b856011ff92619275e571764ee1678e963083052914a4",
+      "lines": 9
+    },
+    {
+      "path": "reports/qa/supplemental.json",
+      "sha256": "d5d42a8280d5325d23e2ac9ed8ed88f27912a244aa8002f56d397874f4b34380",
+      "lines": 54
+    },
+    {
+      "path": "reports/qa/TEST_REPORT.md",
+      "sha256": "58d0d28ac890008d50cb2d103e352c52f0f1eb143976a401062e4b0a238274aa",
+      "lines": 70
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/agent_export_snapshot.json",
+      "sha256": "d4ff0fa1d7f5bcd84279bde3b07b46bb64615c7f073a5b4d18f04b90ae573a0b",
+      "lines": 700
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/agent_openapi.json",
+      "sha256": "f8bcb74e2c57c6fc10cac4bb8ea50df02d12c6356c60022c3cb8a97b69412011",
+      "lines": 620
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/agent_smoke.json",
+      "sha256": "f16baaf36d1b451a2bd1e5ef90462e46bc04d0cf49efa5f9248a70452c2cfdd7",
+      "lines": 462
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/database.json",
+      "sha256": "b586c3ba57e45cb7e0316b6fcb9679b074cbfe41318eafb0ec8cff4ae4c0d34d",
+      "lines": 81
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/input_snapshot.json",
+      "sha256": "3cb7037325b81f1ef3cc1fe276d92e6b4ac11bfcbbc4dbfdf94562f34e27dc05",
+      "lines": 472
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/parity.json",
+      "sha256": "2ef53eee566b4c0350210937637a5399722603b2c2d6f8fd806c1442d8d2cf25",
+      "lines": 374
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/provenance.json",
+      "sha256": "db7f50e6865db153715b856011ff92619275e571764ee1678e963083052914a4",
+      "lines": 9
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/research.json",
+      "sha256": "ed9a656db4f88401b90e50d6ddd336222cf8dcf2242a736f26da8be00e8ed02c",
+      "lines": 17
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/security.json",
+      "sha256": "3fcbcb85e51a213e50e6566f06d2cc42b9ac5ba393f673efa795a2924cddf14c",
+      "lines": 6
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/summary.json",
+      "sha256": "c2079d3a9aac2bae6a2c21e9c1f17824080d10be53d58b08f3cc018dc28fb224",
+      "lines": 69
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/database/physical_schema.json",
+      "sha256": "3d1c5f5c9b79ecb4b798531f86c967ae7e7a3f894964c4861fea6728abe90348",
+      "lines": 2509
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/database/physical_schema.md",
+      "sha256": "3776428fad353f0a8ce72bf35f1f8d127d6a1bce69568daf7b91dbeaa48457ce",
+      "lines": 321
+    },
+    {
+      "path": "reports/qa/runs/20261127T201035_6ebb16fe/database/verification.json",
+      "sha256": "ed63eff9eebe7369b47803bb5f709ffca0e7920f6213ecd8114590d0bd40836d",
+      "lines": 40
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/agent_export_snapshot.json",
+      "sha256": "44317916f8bff5c859cf5da1e94f7db7b23e40d06c921db1eda3d84babcfcdb2",
+      "lines": 700
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/agent_openapi.json",
+      "sha256": "f8bcb74e2c57c6fc10cac4bb8ea50df02d12c6356c60022c3cb8a97b69412011",
+      "lines": 620
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/agent_smoke.json",
+      "sha256": "9ca1db38de29e598e79dbb796d7155df2fee41188e20e3670c45e5a5775adead",
+      "lines": 462
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/database.json",
+      "sha256": "8892775105f5d88f521be2d8bb334e5214a32f7be568162e9d7b0b36378abe9b",
+      "lines": 81
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/input_snapshot.json",
+      "sha256": "3cb7037325b81f1ef3cc1fe276d92e6b4ac11bfcbbc4dbfdf94562f34e27dc05",
+      "lines": 472
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/parity.json",
+      "sha256": "2ef53eee566b4c0350210937637a5399722603b2c2d6f8fd806c1442d8d2cf25",
+      "lines": 374
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/provenance.json",
+      "sha256": "db7f50e6865db153715b856011ff92619275e571764ee1678e963083052914a4",
+      "lines": 9
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/research.json",
+      "sha256": "ed9a656db4f88401b90e50d6ddd336222cf8dcf2242a736f26da8be00e8ed02c",
+      "lines": 17
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/security.json",
+      "sha256": "088be164549c5ecb6581c30e88897eda3a85c612d77fab97e11e3cd2f050c061",
+      "lines": 6
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/summary.json",
+      "sha256": "812626928c82f2d286876b01d2636209efba1ff6656c890ad98ee2db2011d03f",
+      "lines": 69
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/database/physical_schema.json",
+      "sha256": "3d1c5f5c9b79ecb4b798531f86c967ae7e7a3f894964c4861fea6728abe90348",
+      "lines": 2509
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/database/physical_schema.md",
+      "sha256": "3776428fad353f0a8ce72bf35f1f8d127d6a1bce69568daf7b91dbeaa48457ce",
+      "lines": 321
+    },
+    {
+      "path": "reports/qa/runs/20261127T201826_f517e27d/database/verification.json",
+      "sha256": "e6a56087edc006fd4e33bb88bbc442ed2a323d27c62079323eb2e8804a081912",
+      "lines": 40
+    },
+    {
+      "path": "reports/thesis/00_FRONT_MATTER.md",
+      "sha256": "04ae2b98be7c127bf9925f1df5da9c7aeb3b95d3b3109dad971f8a4cf4b9274f",
+      "lines": 58
+    },
+    {
+      "path": "reports/thesis/01_TONG_QUAN.md",
+      "sha256": "a7ed626bb64ba5878947d495db7d04240183b8d1133f1af3ebf4c961a60921aa",
+      "lines": 45
+    },
+    {
+      "path": "reports/thesis/02_CO_SO_LY_THUYET.md",
+      "sha256": "ad5dcafd05612fd96709dfedc857e284b44e8e323484d77dfe65c424fdfe35ba",
+      "lines": 83
+    },
+    {
+      "path": "reports/thesis/03_DU_LIEU_NGHIEP_VU.md",
+      "sha256": "ee60fbe53a847028aeb4d85407445ae3b232b47a898b11d8c830a333d4772629",
+      "lines": 110
+    },
+    {
+      "path": "reports/thesis/04_PHUONG_PHAP.md",
+      "sha256": "63ce6e0f7bec49e9c4ebebf69ff3fa78ead2b9fadb693ecc9ea24e4a6b97b64f",
+      "lines": 117
+    },
+    {
+      "path": "reports/thesis/05_HE_THONG.md",
+      "sha256": "8f96b5f112d40332617ec05da1f09d5807a27369fc8f67dba1c9ab86e72c6279",
+      "lines": 428
+    },
+    {
+      "path": "reports/thesis/06_THUC_NGHIEM.md",
+      "sha256": "7fa6bab2011dc4c10d2ca1d904c96fb31ef7938d01ffb735a38c105e6f05bdf4",
+      "lines": 284
+    },
+    {
+      "path": "reports/thesis/07_KET_LUAN.md",
+      "sha256": "1019fcf2c0d59a6f9ad92388ddca46daabc445bf3f552fe4dd4538d6637c8a35",
+      "lines": 41
+    },
+    {
+      "path": "reports/thesis/APPENDIX_DATA_DICTIONARY.md",
+      "sha256": "a7db4c4c36acca3efdca7d3bdc34da7affdccafeeadbb63881d44fdfbece7976",
+      "lines": 123
+    },
+    {
+      "path": "reports/thesis/APPENDIX_EVIDENCE.md",
+      "sha256": "3f3e5f02ef3174ef81cda2b00e7661d10002f35bd6a9ca370845c61d84447b0c",
+      "lines": 35
+    },
+    {
+      "path": "reports/thesis/artifact_hashes.json",
+      "sha256": "129de11edc83abf0682bd224d49472d3e97015d7ed014d7e65dd86c2f92ad10b",
+      "lines": 43
+    },
+    {
+      "path": "reports/thesis/BIBLIOGRAPHY.md",
+      "sha256": "1a2adb79aab29f39cc3443a15c042cca3603dcc6d34e45970b485ee555d24c91",
+      "lines": 48
+    },
+    {
+      "path": "reports/thesis/COMPLETION_REPORT.md",
+      "sha256": "b6687869b3ddd466e76ad53171186cfbcdb56a87e613344ac95cc0ba3d08b698",
+      "lines": 44
+    },
+    {
+      "path": "reports/thesis/database_schema.sql",
+      "sha256": "ae844390c16640884a74e10074fb634b80c2e7368a23f0841815524b13e1fda3",
+      "lines": 279
+    },
+    {
+      "path": "reports/thesis/evidence_ledger.json",
+      "sha256": "025a1032cf57afa25cf5b4487e8cd23352d7177a05eea617068d8dd74808f49d",
+      "lines": 578
+    },
+    {
+      "path": "reports/thesis/figure_manifest.json",
+      "sha256": "1bed9a18b84bef21111bae41fe2b0503f6e041266f07c3d6b0d31237c96b4475",
+      "lines": 52
+    },
+    {
+      "path": "reports/thesis/input_snapshot_before.json",
+      "sha256": "3cb7037325b81f1ef3cc1fe276d92e6b4ac11bfcbbc4dbfdf94562f34e27dc05",
+      "lines": 472
+    },
+    {
+      "path": "reports/thesis/README.md",
+      "sha256": "02975b0a22c73c67ed35f9134509762997716795540a913ac00738251a34cfbc",
+      "lines": 22
+    },
+    {
+      "path": "reports/thesis/render_bindings.json",
+      "sha256": "7344fb206e3eb4e82c1ab7333faaac8020b5855a699d1304c40699e4d10d85ce",
+      "lines": 677
+    },
+    {
+      "path": "reports/thesis/source_read_inventory.json",
+      "sha256": "8f2685577999dd4674b9160d04524b6fd9f4a3752fb9593dbcfa27b47177c161",
+      "lines": 1517
+    },
+    {
+      "path": "reports/thesis/TABLE_FIGURE_INDEX.md",
+      "sha256": "9bfb014eed60f4a5753b87fb882f73aeb128798c2426fbf950351498bb1c24c4",
+      "lines": 48
+    },
+    {
+      "path": "reports/thesis/table_manifest.json",
+      "sha256": "ed48d1bc3a73b34d61ba7c209556a6edf99cf5759b0b9b85385d8bcf4fbc7498",
+      "lines": 184
+    },
+    {
+      "path": "reports/thesis/THESIS_FULL.md",
+      "sha256": "b3afa409045718b3652f9b025d50039ceba0d9ff97c8e23bc35d724302dd0f37",
+      "lines": 1246
+    },
+    {
+      "path": "reports/thesis/VALIDATION.initial.json",
+      "sha256": "0bb944a31f88b0f648be1a1013808c8dc8f239ba05c38dc739b59a59b295c35c",
+      "lines": 133
+    },
+    {
+      "path": "reports/thesis/VALIDATION.initial.md",
+      "sha256": "0dcaa8bb8b8d0c06cab132ec643e4c548c6b60a120be737e60133d8d5c8d5fa0",
+      "lines": 20
+    },
+    {
+      "path": "reports/thesis/VALIDATION.json",
+      "sha256": "ae5081c800c16bcd5613c9d4ee67c0ca21daf88193fe1609e8ac477148c7567e",
+      "lines": 155
+    },
+    {
+      "path": "reports/thesis/VALIDATION.md",
+      "sha256": "de98173cbf846f21b99b4ee08e98ebdf01910acaac67b1bba767f88b9194b0bd",
+      "lines": 24
+    },
+    {
+      "path": "reports/thesis/diagrams/current_system.mmd",
+      "sha256": "606a2cb2f9eed9cd4bb43ca5bc5143f04bcba32e636c2f0596cbc05618ba8c41",
+      "lines": 14
+    },
+    {
+      "path": "reports/thesis/source_verification/crossref_metadata.json",
+      "sha256": "7f7b71b97aac9effa760251ef40a45765e3820e94fbc1a80addbd16b1ca7410c",
+      "lines": 1035
+    },
+    {
+      "path": "reports/thesis/source_verification/VERIFIED_SOURCES.json",
+      "sha256": "27c3ac60d3455cf8b670bb67cf3e5f2ee518cb255ddf1498d6591b555bd8c8a0",
+      "lines": 20
+    },
+    {
+      "path": "reports/thesis/templates/00_FRONT_MATTER.md",
+      "sha256": "8910ed64e2a108ac5916a709ca520a502be6ad8015d84bda09d81844f35ded49",
+      "lines": 58
+    },
+    {
+      "path": "reports/thesis/templates/01_TONG_QUAN.md",
+      "sha256": "d339a17fd93734342d9fe4926249364332eceb492fcdf0973dee0c88c9473ba2",
+      "lines": 45
+    },
+    {
+      "path": "reports/thesis/templates/02_CO_SO_LY_THUYET.md",
+      "sha256": "ad5dcafd05612fd96709dfedc857e284b44e8e323484d77dfe65c424fdfe35ba",
+      "lines": 83
+    },
+    {
+      "path": "reports/thesis/templates/03_DU_LIEU_NGHIEP_VU.md",
+      "sha256": "c908323ee8d163db3a88cd56df799ec3cdae5638aae5775c5dec7107053a8178",
+      "lines": 81
+    },
+    {
+      "path": "reports/thesis/templates/04_PHUONG_PHAP.md",
+      "sha256": "615a283e0e2ebfaa90d71b64e6110b0273aae1109c33b94eeb2bd29feed4021c",
+      "lines": 108
+    },
+    {
+      "path": "reports/thesis/templates/05_HE_THONG.md",
+      "sha256": "0cc8a4c60b698fb107cbf2986d79aee889435ddf5b58c3d18f2be22837bf691f",
+      "lines": 117
+    },
+    {
+      "path": "reports/thesis/templates/06_THUC_NGHIEM.md",
+      "sha256": "6985339066d9ee23ba657cfb034258eeddda4c16c02a28680a423beae61a320e",
+      "lines": 116
+    },
+    {
+      "path": "reports/thesis/templates/07_KET_LUAN.md",
+      "sha256": "a0b21052aa6d3fbfa1014a9030f876cab121ef28c6d36dd0a5debf240153cd9e",
+      "lines": 41
+    },
+    {
+      "path": "reports/thesis/templates/doc_ALGORITHM_EXPLANATIONS.md",
+      "sha256": "986148c5bb28055d8f947fba5f6944c10d6ed5e2caaa9b818987ebfbcf7d66e8",
+      "lines": 63
+    },
+    {
+      "path": "reports/thesis/templates/doc_CONTRIBUTIONS.md",
+      "sha256": "183f6d4486e6c8cc1c890a8488e2a12507cf2fe31d2db13f7ef38e80f37fc1d5",
+      "lines": 31
+    },
+    {
+      "path": "reports/thesis/templates/doc_DEFENSE_QUESTIONS.md",
+      "sha256": "9019e112784296aa98416c89396c24c2cfd5435f1a335fb90d2912d4347389b4",
+      "lines": 243
+    },
+    {
+      "path": "reports/thesis/templates/doc_DEFENSE_SCRIPT.md",
+      "sha256": "e2e969453a44442a27274f829878a121c9868728768ed8d0557d956bd2101d1f",
+      "lines": 83
+    },
+    {
+      "path": "reports/thesis/templates/doc_DEMO_SCRIPT.md",
+      "sha256": "546d4b779c7640bb1258675494447a07d3ae4793150d68204b7299639abc456c",
+      "lines": 36
+    },
+    {
+      "path": "reports/thesis/templates/doc_FINAL_CHECKLIST.md",
+      "sha256": "7487b8e5e6f1cd12e88aa4971b47bd1cc79bd1ae1c10b0182c5c47eaef4c007c",
+      "lines": 46
+    },
+    {
+      "path": "reports/thesis/templates/doc_PRESENTATION_OUTLINE.md",
+      "sha256": "55abb68b7fec698a0a79d176153f38938f4cdd8fdb2c49ff471a5a923d065889",
+      "lines": 24
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "1bb8a06096b6114ab85328358831a2806d46a526502eef093f17ab765bbd75a6",
+      "lines": 17
+    },
+    {
+      "path": "README.md",
+      "sha256": "106fb9899ce44c05e0d617983580e307fb0f9a4431ae0249db07067e4dc0039c",
+      "lines": 100
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "sha256": "88014c97c4b56db43a5672c8ace8d9b60392c66bd301cd385b2dd220699b5f7c",
+      "lines": 221
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "f86d0a8c352a76d39a4b000d5be45f5ea03083855fbb6c3e097ac882c7ff3a39",
+      "lines": 106
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "2507b90dcebe6681681b360c2c158ad9670199060364b4c50267e48d26c3fbd5",
+      "lines": 4
+    }
+  ]
+}

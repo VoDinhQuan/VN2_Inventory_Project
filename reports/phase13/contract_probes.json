@@ -1,0 +1,28 @@
+{
+  "scope": "Synthetic API/unit-contract fixtures only; never VN2 replacement data or V2 forecast evaluation",
+  "constant_target_catboost": {
+    "rejected": true,
+    "exception": "CatBoostError",
+    "message": "catboost/libs/metrics/metric.cpp:7011: All train targets are equal"
+  },
+  "missing_adi": {
+    "v1_value": 1.8,
+    "reference_is_missing": true
+  },
+  "noncanonical_seed_guard": {
+    "modified_seed": 123,
+    "guard_rejected": true,
+    "factory_seed_static_in_source": 2026
+  },
+  "empty_order_journal": {
+    "legacy_accepts_missing_all_orders": true,
+    "strict_guard_rejects": true
+  },
+  "thesis": {
+    "tables_verified": 12,
+    "bindings_verified": 135,
+    "chapters": 7,
+    "defense_question_count": 60
+  },
+  "seconds": 4.842700699984562
+}

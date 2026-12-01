@@ -1,0 +1,89 @@
+{
+  "v1_commit": "4083d592b0efb1a8741c2831eaef6be66b7e1a00",
+  "checks_status": "passed",
+  "pytest": {
+    "tests": 218,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "warnings": 3
+  },
+  "checks_runtime_seconds": 368.923506799998,
+  "data": {
+    "observations": 94043,
+    "pairs": 599,
+    "stores": 67,
+    "products": 297,
+    "weeks": 157,
+    "start": "2021-04-12",
+    "end": "2024-04-08",
+    "missing_sales": 0,
+    "zero_sales": 40614,
+    "positive_sales": 53429,
+    "zero_sales_ratio": 0.4318662739385175,
+    "missing_flags": 0,
+    "false_flags": 10517,
+    "false_flags_ratio": 0.11183182161351722,
+    "zero_and_false": 10517,
+    "zero_and_true": 30097,
+    "positive_and_false": 0,
+    "all_zero_series": 0
+  },
+  "data_checks_passed": 11,
+  "research": {
+    "status": "passed",
+    "oof_rows": {
+      "baselines": 546288,
+      "forecasting": 751146
+    },
+    "all_599_pairs_each_origin_horizon": true,
+    "metrics_recomputed": 192,
+    "max_metric_difference": 0.0,
+    "training_bundles_checked": 165,
+    "mase_origin_denominators_valid": true,
+    "completed_trials": {
+      "lightgbm": 2,
+      "catboost": 2
+    },
+    "scope": "Historical only; no proposed-policy Official Test decisions executed"
+  },
+  "finding_counts": {
+    "Critical": 0,
+    "High": 6,
+    "Medium": 10,
+    "Low": 3
+  },
+  "coverage_groups": 25,
+  "dashboard_interactions": 28,
+  "v1_verified_scores": [
+    {
+      "experiment": "EXP01",
+      "forecast_model": "official",
+      "score": 4334.0,
+      "fill_rate": 0.897489539748954,
+      "holding_cost": 3256.0,
+      "shortage_cost": 1078.0
+    },
+    {
+      "experiment": "EXP03",
+      "forecast_model": "croston",
+      "score": 4012.4,
+      "fill_rate": 0.8028718143780905,
+      "holding_cost": 1939.4,
+      "shortage_cost": 2073.0
+    },
+    {
+      "experiment": "EXP06S",
+      "forecast_model": "lightgbm_mask_scale1",
+      "score": 4065.0,
+      "fill_rate": 0.7827120578166603,
+      "holding_cost": 1780.0,
+      "shortage_cost": 2285.0
+    }
+  ],
+  "snapshot_file_count": 1051,
+  "snapshot_archive_bytes": 119725800,
+  "snapshot_seconds": 25.576398999983212,
+  "database_sha256": "3d2c374a32bc3bdbdc9f774a4e68f63b20607a8f97d0356e8f8a60d3c3e5d4c7",
+  "no_v2_experiment_results": true
+}

@@ -1,8 +1,26 @@
 # Trạng thái dự án VN2
 
-Cập nhật: 29/11/2026, Asia/Saigon.
+Cập nhật: 01/12/2026, Asia/Saigon.
 
-Phase 0–12 đã thực hiện trong phạm vi yêu cầu. Phase12 hoàn thành bản thảo nội dung nghiên cứu và bộ chuẩn bị bảo vệ; chưa phải bản nộp theo mẫu trường hoặc bản đã được GVHD duyệt. Không đổi mô hình/chính sách đóng băng, không phát sinh quyết định Official Test mới. Các hạn chế được giữ công khai; không tự chấm điểm hoặc tuyên bố sẵn sàng bảo vệ.
+V1 qua Phase0–12 được bảo toàn; Phase13 đã hoàn thành kiểm toán và thiết kế V2. Dừng tại Acceptance Gate trước Phase14 để người dùng review. Chưa triển khai/huấn luyện hoặc có kết quả nghiên cứu V2, không thay thuật toán hay kết quả Official Test V1. Bản thảo học thuật vẫn chưa phải bản nộp theo mẫu trường/GVHD duyệt; không tự chấm điểm hoặc tuyên bố sẵn sàng bảo vệ.
+
+## Kết quả Phase13 — Independent Project Audit
+
+- Baseline hiện tại là commit người dùng `4083d592b0efb1a8741c2831eaef6be66b7e1a00` trên main, mới hơn Phase12. Commit này track reference/notebooks/reports và chỉnh .gitignore, không đổi core nghiên cứu. Đã tạo tag local `v1-freeze-20261201` và nhánh `v2/phase13-independent-audit`; không push/force/changevisibility. GitHub connector xác nhận repo Private, chưa fetch remotecommit hoặc chứng nhận đủ asset ở remote.
+- Snapshot SHA/size/trackedness của1.051tệp V1 và local ZIP114,18MiB/CRCpass; SHA archive `eb84a7676197c9f62e6a52067b7c5f2318294e8b64668bcf34e077350ed3b195`. Có UIconfig checksum/copy addendum và Git tag để recover. Loại venv/cache/oldQA sandbox; chưa fullrestore/cleanretrain từZIP trongPhase13.
+- Fresh Data Audit13CSV đạt11checks:67stores/297products/599pairs/157weeks/94.043observations. Missing0,zero40.614,False10.517,zero+True30.097; parquet mới trong audit folder byte-identical bản gốc. Không ghi đè data/processed.
+- Fresh fullpytest **218pass/0failure/0error/0skip**,3warnings cũ; mypy28sources đạt, realserver28interactions/6downloads,12pages AppTest. FullQA368,92s. Không browservisual/responsive rerun; không tạo cleanenv/train thực nghiệm mới ởPhase13.
+- Fresh OOF/cutoff/metric audit:546.288baseline+751.146ML/quantile rows,165bundles,192metricchecks maxdiff0. Same-order parity16sets/0cellmismatch,96V1orders/journal/manifest hợp lệ; DBintegrityok/FK0/372artifacthashes/818metricprovenance vàfactvalues khớp. OfficialscoreV1 vẫn benchmark4.334,0/Croston4.012,4/LGBMmaskscale4.065,0EUR; chỉ diagnostic/scorer trên đơn cũ, không new Official decisions hoặc V2selection.
+- Đọc/staticparse330tệp V1,Notebook3/20codecells schema/syntax đạt; thesis12tables/135bindings/7chapters/60questions khớp. Probe nhỏ isolated tái hiện CatBoostconstant reject,ADIv1missing1,8 vsreferenceNaN vàlegacyjournalmissingorders accepted/strictguardreject. Các fixture là contracttest, không data thay thế hay V2experiment.
+- Finding register **19mục:0Critical được xác minh/6High/10Medium/3Low**; có file/line/sourcehash/evidence/reproduce/impact/fix/acceptance/owner/containment. High còn mở: partialconfig,legacyimport,writeoverwrite,servicegap,prior test exposure vàasset handover. Không đánh đồng chúng với V1score sai; không claim không có mọi lỗi vì tests pass.
+- Đủ docs PHASE13_AUDIT,V2_RESEARCH_PLAN,V2_EXPERIMENT_PROTOCOL,V2_ACCEPTANCE_CRITERIA,V2_IMPLEMENTATION_ROADMAP và reports/phase13/audit_findings.json/baseline_snapshot.json. Bổ sungcompletion/knownissues/evidence/checks/finalgate. V2protocol đề xuất nestedstage trướcpolicy-inner window,freeze outerblocks,cost/service/empiricalPareto vàresourcepilot; toàn bộ V2metrics PENDING,không gọi kế hoạch là implementation.
+- Máy4cores/8threads,RAM~15,85GiB visible/free~7GiB,diskfree~51,6GiB tại capture; HPOpilot chưa đo. Đề xuất workers1/threads2 vàbudget khóa sau training-onlypilot trướcouter,không fullCartesian hoặc giảmSKU để tiếtkiệm.
+
+### Acceptance Gate sau Phase13
+
+**PASS cho phạm vi audit Phase13** khi finalgate đủ12điều kiện; **V2 chưa bắt đầu**, các High vẫn open/contained với ownerphase/gate. Source/config/tests/dashboard/reference/data/models/results/DB và reportsV1 không đổi; chỉ PROJECT_STATUS/CHANGELOG cập nhật có snapshot trước và diff rõ. Xem `docs/PHASE13_COMPLETION_REPORT.md`, `docs/V2_KNOWN_ISSUES.md` và `reports/phase13/acceptance_gate.json`.
+
+Dừng trướcPhase14. Chờ người dùng kiểm tra Acceptance Gate; không tự chạy Phase14–20, không tune bằngOfficialTest cũ, không tự dựng metrics/servicefeasibility hoặc công khai repo.
 
 ## Kết quả Phase 12
 

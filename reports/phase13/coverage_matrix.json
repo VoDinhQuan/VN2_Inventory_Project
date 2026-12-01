@@ -1,0 +1,232 @@
+[
+  {
+    "group": 1,
+    "name": "Data Integrity",
+    "status": "PASS",
+    "evidence": "Fresh13CSV audit,11checks,94043history/599pairs,hashes",
+    "findings": []
+  },
+  {
+    "group": 2,
+    "name": "Data Leakage",
+    "status": "PASS trong checks",
+    "evidence": "Future perturbation/as-of tests,OOF support/cutoff",
+    "findings": [
+      "P13-007"
+    ]
+  },
+  {
+    "group": 3,
+    "name": "Temporal Validation",
+    "status": "PASS canonical/PARTIAL V2",
+    "evidence": "Historical expanding origins,targetcutoff vàknownprior exposure",
+    "findings": [
+      "P13-007",
+      "P13-013"
+    ]
+  },
+  {
+    "group": 4,
+    "name": "Target Alignment",
+    "status": "PASS",
+    "evidence": "Origin+7h,599keys/origin/H,rawlabel join",
+    "findings": []
+  },
+  {
+    "group": 5,
+    "name": "Missing Values",
+    "status": "PARTIAL contract",
+    "evidence": "Source khôngmissing,syntheticADI discrepancy tái hiện",
+    "findings": [
+      "P13-003"
+    ]
+  },
+  {
+    "group": 6,
+    "name": "Stockout Censoring",
+    "status": "PARTIAL research",
+    "evidence": "Raw≠latent,4methods code/2methods model comparisons",
+    "findings": [
+      "P13-010"
+    ]
+  },
+  {
+    "group": 7,
+    "name": "Feature Engineering",
+    "status": "PARTIAL extensibility",
+    "evidence": "Causal core/segments tests,staticMaster/dimensions limits",
+    "findings": [
+      "P13-003",
+      "P13-011"
+    ]
+  },
+  {
+    "group": 8,
+    "name": "Model Training",
+    "status": "PARTIAL generic inputs",
+    "evidence": "165bundles eligibility,constantCatBoost reject,canonical guard",
+    "findings": [
+      "P13-001",
+      "P13-002"
+    ]
+  },
+  {
+    "group": 9,
+    "name": "Hyperparameter Optimization",
+    "status": "PARTIAL pilot",
+    "evidence": "2COMPLETE/family,seed roles vàbudget limited",
+    "findings": [
+      "P13-001",
+      "P13-008",
+      "P13-009"
+    ]
+  },
+  {
+    "group": 10,
+    "name": "Forecast Evaluation",
+    "status": "PASS scoped",
+    "evidence": "192metricrecomputations,MASEprefix,WAPE0 tests",
+    "findings": [
+      "P13-012",
+      "P13-013"
+    ]
+  },
+  {
+    "group": 11,
+    "name": "Inventory Simulator",
+    "status": "PASS canonical",
+    "evidence": "16same-order paritysets,conservation/cost/formula",
+    "findings": []
+  },
+  {
+    "group": 12,
+    "name": "Lead Time",
+    "status": "PASS testedcases",
+    "evidence": "L0/1/2/3,review2,pipeline merge/oracles",
+    "findings": []
+  },
+  {
+    "group": 13,
+    "name": "Inventory Policies",
+    "status": "PARTIAL V2 objective",
+    "evidence": "Finitecostgrid correct,no serviceconstraint yet",
+    "findings": [
+      "P13-006",
+      "P13-012"
+    ]
+  },
+  {
+    "group": 14,
+    "name": "Official Benchmark",
+    "status": "PASS saved-order score",
+    "evidence": "Freshparity benchmark4334;originalCLIreproduction evidencePhase2",
+    "findings": []
+  },
+  {
+    "group": 15,
+    "name": "Official Test",
+    "status": "LIMITED independence",
+    "evidence": "96orders/journal complete,V1past exposure retained",
+    "findings": [
+      "P13-007"
+    ]
+  },
+  {
+    "group": 16,
+    "name": "Experiment Tracking",
+    "status": "PARTIAL boundaries",
+    "evidence": "Manifestvalid,legacywrites/overwrite risks",
+    "findings": [
+      "P13-004",
+      "P13-005",
+      "P13-019"
+    ]
+  },
+  {
+    "group": 17,
+    "name": "Reproducibility",
+    "status": "PARTIAL release",
+    "evidence": "Freshchecks+V1backup;cleanretrain isPhase11 evidence,notrerunPhase13",
+    "findings": [
+      "P13-014"
+    ]
+  },
+  {
+    "group": 18,
+    "name": "Database Integrity",
+    "status": "PASS currentDB",
+    "evidence": "372artifacthashes,raw/factvalues/FK0/integrityok/818metrics",
+    "findings": [
+      "P13-004"
+    ]
+  },
+  {
+    "group": 19,
+    "name": "Dashboard",
+    "status": "PASS runtime scope",
+    "evidence": "12pages,AppTest/28interactions/6downloads,no browservisual rerun",
+    "findings": [
+      "P13-017"
+    ]
+  },
+  {
+    "group": 20,
+    "name": "Security",
+    "status": "PARTIAL scope",
+    "evidence": "Privateconfirmed,patternscan/pipcheckpass,noCVE/pentest certification",
+    "findings": [
+      "P13-015",
+      "P13-016"
+    ]
+  },
+  {
+    "group": 21,
+    "name": "Software Architecture",
+    "status": "PARTIAL debt",
+    "evidence": "Layers present,UI-to-CLI coupling andlegacyAPI",
+    "findings": [
+      "P13-004",
+      "P13-017"
+    ]
+  },
+  {
+    "group": 22,
+    "name": "Code Maintainability",
+    "status": "PARTIAL",
+    "evidence": "Typedscope28sources,compactresearchcode/config/dimensions debt",
+    "findings": [
+      "P13-001",
+      "P13-011",
+      "P13-017"
+    ]
+  },
+  {
+    "group": 23,
+    "name": "Unit and Integration Testing",
+    "status": "PASS current suite",
+    "evidence": "FreshpytestXML218,0failure/error/skip;3warnings",
+    "findings": []
+  },
+  {
+    "group": 24,
+    "name": "Research Methodology",
+    "status": "PARTIAL generalization",
+    "evidence": "Samekeys/demand,retrospective/pilot/no statisticalsuperiority claim",
+    "findings": [
+      "P13-006",
+      "P13-007",
+      "P13-008",
+      "P13-009",
+      "P13-013"
+    ]
+  },
+  {
+    "group": 25,
+    "name": "Thesis and Defense",
+    "status": "PARTIAL submission",
+    "evidence": "7chapters/60questions/12tables/135bindings verified,school/deck/rehearsalpending",
+    "findings": [
+      "P13-018"
+    ]
+  }
+]

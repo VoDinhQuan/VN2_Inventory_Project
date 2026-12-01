@@ -1,0 +1,4 @@
+# Local V1 backup and disposable audit caches; checksums/reports remain versioned.
+*.zip
+checks/mypy_cache/
+processed/

@@ -1,0 +1,12 @@
+{
+  "checked_on": "2026-12-01",
+  "source": "GitHub connector search_repositories, exact repo query",
+  "repository": "VoDinhQuan/VN2_Inventory_Project",
+  "url": "https://github.com/VoDinhQuan/VN2_Inventory_Project",
+  "visibility": "private",
+  "default_branch": "main",
+  "archived": false,
+  "remote_commits_fetched": false,
+  "remote_writes_performed": false,
+  "note": "Visibility confirmed; does not certify remote contains all local assets or that redistribution rights are resolved."
+}
