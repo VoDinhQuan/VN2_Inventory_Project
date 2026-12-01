@@ -1,0 +1,5 @@
+sales_status,in_stock,observations
+zero,True,30097
+zero,False,10517
+positive,False,0
+positive,True,53429

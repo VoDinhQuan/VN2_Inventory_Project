@@ -1,0 +1,81 @@
+Week,field,sku_count,max_abs_diff,mismatches,atol
+1,Start Inventory,599,0.0,0,0.0
+1,Sales,599,0.0,0,0.0
+1,Missed Sales,599,0.0,0,0.0
+1,End Inventory,599,0.0,0,0.0
+1,In Transit W+1,599,0.0,0,0.0
+1,In Transit W+2,599,0.0,0,0.0
+1,Holding Cost,599,0.0,0,1e-09
+1,Shortage Cost,599,0.0,0,1e-09
+1,Cumulative Holding Cost,599,0.0,0,1e-09
+1,Cumulative Shortage Cost,599,0.0,0,1e-09
+2,Start Inventory,599,0.0,0,0.0
+2,Sales,599,0.0,0,0.0
+2,Missed Sales,599,0.0,0,0.0
+2,End Inventory,599,0.0,0,0.0
+2,In Transit W+1,599,0.0,0,0.0
+2,In Transit W+2,599,0.0,0,0.0
+2,Holding Cost,599,0.0,0,1e-09
+2,Shortage Cost,599,0.0,0,1e-09
+2,Cumulative Holding Cost,599,0.0,0,1e-09
+2,Cumulative Shortage Cost,599,0.0,0,1e-09
+3,Start Inventory,599,0.0,0,0.0
+3,Sales,599,0.0,0,0.0
+3,Missed Sales,599,0.0,0,0.0
+3,End Inventory,599,0.0,0,0.0
+3,In Transit W+1,599,0.0,0,0.0
+3,In Transit W+2,599,0.0,0,0.0
+3,Holding Cost,599,0.0,0,1e-09
+3,Shortage Cost,599,0.0,0,1e-09
+3,Cumulative Holding Cost,599,0.0,0,1e-09
+3,Cumulative Shortage Cost,599,0.0,0,1e-09
+4,Start Inventory,599,0.0,0,0.0
+4,Sales,599,0.0,0,0.0
+4,Missed Sales,599,0.0,0,0.0
+4,End Inventory,599,0.0,0,0.0
+4,In Transit W+1,599,0.0,0,0.0
+4,In Transit W+2,599,0.0,0,0.0
+4,Holding Cost,599,0.0,0,1e-09
+4,Shortage Cost,599,0.0,0,1e-09
+4,Cumulative Holding Cost,599,0.0,0,1e-09
+4,Cumulative Shortage Cost,599,0.0,0,1e-09
+5,Start Inventory,599,0.0,0,0.0
+5,Sales,599,0.0,0,0.0
+5,Missed Sales,599,0.0,0,0.0
+5,End Inventory,599,0.0,0,0.0
+5,In Transit W+1,599,0.0,0,0.0
+5,In Transit W+2,599,0.0,0,0.0
+5,Holding Cost,599,0.0,0,1e-09
+5,Shortage Cost,599,0.0,0,1e-09
+5,Cumulative Holding Cost,599,0.0,0,1e-09
+5,Cumulative Shortage Cost,599,0.0,0,1e-09
+6,Start Inventory,599,0.0,0,0.0
+6,Sales,599,0.0,0,0.0
+6,Missed Sales,599,0.0,0,0.0
+6,End Inventory,599,0.0,0,0.0
+6,In Transit W+1,599,0.0,0,0.0
+6,In Transit W+2,599,0.0,0,0.0
+6,Holding Cost,599,0.0,0,1e-09
+6,Shortage Cost,599,0.0,0,1e-09
+6,Cumulative Holding Cost,599,0.0,0,1e-09
+6,Cumulative Shortage Cost,599,0.0,0,1e-09
+7,Start Inventory,599,0.0,0,0.0
+7,Sales,599,0.0,0,0.0
+7,Missed Sales,599,0.0,0,0.0
+7,End Inventory,599,0.0,0,0.0
+7,In Transit W+1,599,0.0,0,0.0
+7,In Transit W+2,599,0.0,0,0.0
+7,Holding Cost,599,0.0,0,1e-09
+7,Shortage Cost,599,0.0,0,1e-09
+7,Cumulative Holding Cost,599,0.0,0,1e-09
+7,Cumulative Shortage Cost,599,0.0,0,1e-09
+8,Start Inventory,599,0.0,0,0.0
+8,Sales,599,0.0,0,0.0
+8,Missed Sales,599,0.0,0,0.0
+8,End Inventory,599,0.0,0,0.0
+8,In Transit W+1,599,0.0,0,0.0
+8,In Transit W+2,599,0.0,0,0.0
+8,Holding Cost,599,0.0,0,1e-09
+8,Shortage Cost,599,0.0,0,1e-09
+8,Cumulative Holding Cost,599,0.0,0,1e-09
+8,Cumulative Shortage Cost,599,0.0,0,1e-09

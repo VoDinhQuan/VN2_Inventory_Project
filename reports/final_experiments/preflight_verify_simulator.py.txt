@@ -1,0 +1,31 @@
+{
+  "scenario": "official_vn2",
+  "purpose": "benchmark_reproduction_and_parity_only",
+  "rtol": 0.0,
+  "cost_atol": 1e-09,
+  "quantity_atol": 0.0,
+  "sku_weeks": 4792,
+  "fields_per_week": 10,
+  "compared_cells": 47920,
+  "mismatched_cells": 0,
+  "max_abs_diff": 0.0,
+  "weekly_max_abs_diff": 1.1368683772161603e-13,
+  "weekly_match": true,
+  "official_setup_raw": 913.8000000000001,
+  "official_score_raw": 4334.0,
+  "own_setup_raw": 913.8000000000001,
+  "own_score_raw": 4334.0,
+  "official_setup": 913.8,
+  "official_score": 4334.0,
+  "total_8_weeks": 5247.8,
+  "passed": true,
+  "verified_at": "2026-11-27T19:55:53.580629+07:00",
+  "code_hashes": {
+    "src\\inventory_engine.py": "5d88fb5c5a52ddb52b9e144293df66224c1e02b3944a686cf62aac297970198a",
+    "src\\inventory_state.py": "e54d313b129fac62e3aaf1de8f270a9599c9a95a001b276bbc427c8ad71a1311",
+    "src\\inventory_policy.py": "ae446591b114ef59cc51c8ea7fa0c26f254a1b8cd46950dea7c2571a0e879fc9",
+    "src\\official_adapter.py": "0083ebe22f522355f7660190cdd54ec5fc62ce2c73cb0d6dac1704fed383dfad",
+    "scripts\\verify_simulator.py": "82727c894046c337889c4360d6e06f88850e34086a1e4d2a2b5d9b4b5fb62d9b"
+  },
+  "reference_unchanged": true
+}

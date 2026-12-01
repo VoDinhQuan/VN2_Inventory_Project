@@ -1,0 +1,10 @@
+sales_status,in_stock,observations
+zero,True,30097
+zero,False,10517
+zero,missing,0
+positive,True,53429
+positive,False,0
+positive,missing,0
+missing,True,0
+missing,False,0
+missing,missing,0

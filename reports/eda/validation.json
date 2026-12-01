@@ -1,0 +1,27 @@
+{
+  "pytest": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "92",
+      "time": "26.755",
+      "timestamp": "2026-11-27T18:32:12.021916+07:00",
+      "hostname": "EBG5BI1"
+    }
+  ],
+  "notebooks": {
+    "02_eda.ipynb": {
+      "executed_code_cells": 10,
+      "sha256": "4a4994d65cf787c25320f304bac5cd27f3bc7f07617b3dda691bef842d019eab"
+    },
+    "03_stockout_analysis.ipynb": {
+      "executed_code_cells": 5,
+      "sha256": "06b3da4f13ad9422c542e73bf83a82c4952b9fa1f0c2835f712bd74ea0d531d8"
+    }
+  },
+  "artifact_hashes_verified": 65,
+  "source_hashes_verified": true,
+  "reference_unchanged": true
+}

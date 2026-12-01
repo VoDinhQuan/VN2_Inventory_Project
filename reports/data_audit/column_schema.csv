@@ -1,0 +1,1658 @@
+file,column,position,raw_inferred_dtype,normalized_dtype,missing_cells
+Week 0 - 2024-04-08 - Initial State.csv,Store,0,int64,Int64,0
+Week 0 - 2024-04-08 - Initial State.csv,Product,1,int64,Int64,0
+Week 0 - 2024-04-08 - Initial State.csv,Start Inventory,2,int64,Int64,0
+Week 0 - 2024-04-08 - Initial State.csv,Sales,3,int64,Int64,0
+Week 0 - 2024-04-08 - Initial State.csv,Missed Sales,4,int64,Int64,0
+Week 0 - 2024-04-08 - Initial State.csv,End Inventory,5,int64,Int64,0
+Week 0 - 2024-04-08 - Initial State.csv,In Transit W+1,6,int64,Int64,0
+Week 0 - 2024-04-08 - Initial State.csv,In Transit W+2,7,int64,Int64,0
+Week 0 - 2024-04-08 - Initial State.csv,Holding Cost,8,int64,Float64,0
+Week 0 - 2024-04-08 - Initial State.csv,Shortage Cost,9,int64,Float64,0
+Week 0 - 2024-04-08 - Initial State.csv,Cumulative Holding Cost,10,int64,Float64,0
+Week 0 - 2024-04-08 - Initial State.csv,Cumulative Shortage Cost,11,int64,Float64,0
+Week 0 - 2024-04-08 - Sales.csv,Store,0,int64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,Product,1,int64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-04-12,2,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-04-19,3,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-04-26,4,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-05-03,5,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-05-10,6,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-05-17,7,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-05-24,8,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-05-31,9,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-06-07,10,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-06-14,11,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-06-21,12,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-06-28,13,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-07-05,14,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-07-12,15,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-07-19,16,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-07-26,17,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-08-02,18,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-08-09,19,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-08-16,20,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-08-23,21,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-08-30,22,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-09-06,23,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-09-13,24,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-09-20,25,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-09-27,26,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-10-04,27,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-10-11,28,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-10-18,29,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-10-25,30,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-11-01,31,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-11-08,32,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-11-15,33,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-11-22,34,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-11-29,35,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-12-06,36,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-12-13,37,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-12-20,38,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2021-12-27,39,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-01-03,40,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-01-10,41,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-01-17,42,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-01-24,43,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-01-31,44,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-02-07,45,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-02-14,46,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-02-21,47,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-02-28,48,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-03-07,49,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-03-14,50,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-03-21,51,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-03-28,52,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-04-04,53,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-04-11,54,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-04-18,55,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-04-25,56,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-05-02,57,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-05-09,58,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-05-16,59,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-05-23,60,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-05-30,61,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-06-06,62,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-06-13,63,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-06-20,64,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-06-27,65,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-07-04,66,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-07-11,67,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-07-18,68,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-07-25,69,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-08-01,70,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-08-08,71,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-08-15,72,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-08-22,73,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-08-29,74,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-09-05,75,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-09-12,76,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-09-19,77,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-09-26,78,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-10-03,79,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-10-10,80,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-10-17,81,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-10-24,82,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-10-31,83,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-11-07,84,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-11-14,85,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-11-21,86,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-11-28,87,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-12-05,88,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-12-12,89,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-12-19,90,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2022-12-26,91,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-01-02,92,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-01-09,93,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-01-16,94,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-01-23,95,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-01-30,96,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-02-06,97,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-02-13,98,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-02-20,99,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-02-27,100,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-03-06,101,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-03-13,102,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-03-20,103,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-03-27,104,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-04-03,105,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-04-10,106,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-04-17,107,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-04-24,108,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-05-01,109,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-05-08,110,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-05-15,111,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-05-22,112,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-05-29,113,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-06-05,114,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-06-12,115,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-06-19,116,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-06-26,117,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-07-03,118,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-07-10,119,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-07-17,120,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-07-24,121,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-07-31,122,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-08-07,123,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-08-14,124,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-08-21,125,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-08-28,126,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-09-04,127,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-09-11,128,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-09-18,129,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-09-25,130,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-10-02,131,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-10-09,132,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-10-16,133,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-10-23,134,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-10-30,135,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-11-06,136,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-11-13,137,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-11-20,138,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-11-27,139,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-12-04,140,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-12-11,141,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-12-18,142,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2023-12-25,143,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-01-01,144,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-01-08,145,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-01-15,146,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-01-22,147,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-01-29,148,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-02-05,149,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-02-12,150,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-02-19,151,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-02-26,152,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-03-04,153,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-03-11,154,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-03-18,155,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-03-25,156,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-04-01,157,float64,Int64,0
+Week 0 - 2024-04-08 - Sales.csv,2024-04-08,158,float64,Int64,0
+Week 0 - In Stock.csv,Store,0,int64,Int64,0
+Week 0 - In Stock.csv,Product,1,int64,Int64,0
+Week 0 - In Stock.csv,2021-04-12,2,bool,boolean,0
+Week 0 - In Stock.csv,2021-04-19,3,bool,boolean,0
+Week 0 - In Stock.csv,2021-04-26,4,bool,boolean,0
+Week 0 - In Stock.csv,2021-05-03,5,bool,boolean,0
+Week 0 - In Stock.csv,2021-05-10,6,bool,boolean,0
+Week 0 - In Stock.csv,2021-05-17,7,bool,boolean,0
+Week 0 - In Stock.csv,2021-05-24,8,bool,boolean,0
+Week 0 - In Stock.csv,2021-05-31,9,bool,boolean,0
+Week 0 - In Stock.csv,2021-06-07,10,bool,boolean,0
+Week 0 - In Stock.csv,2021-06-14,11,bool,boolean,0
+Week 0 - In Stock.csv,2021-06-21,12,bool,boolean,0
+Week 0 - In Stock.csv,2021-06-28,13,bool,boolean,0
+Week 0 - In Stock.csv,2021-07-05,14,bool,boolean,0
+Week 0 - In Stock.csv,2021-07-12,15,bool,boolean,0
+Week 0 - In Stock.csv,2021-07-19,16,bool,boolean,0
+Week 0 - In Stock.csv,2021-07-26,17,bool,boolean,0
+Week 0 - In Stock.csv,2021-08-02,18,bool,boolean,0
+Week 0 - In Stock.csv,2021-08-09,19,bool,boolean,0
+Week 0 - In Stock.csv,2021-08-16,20,bool,boolean,0
+Week 0 - In Stock.csv,2021-08-23,21,bool,boolean,0
+Week 0 - In Stock.csv,2021-08-30,22,bool,boolean,0
+Week 0 - In Stock.csv,2021-09-06,23,bool,boolean,0
+Week 0 - In Stock.csv,2021-09-13,24,bool,boolean,0
+Week 0 - In Stock.csv,2021-09-20,25,bool,boolean,0
+Week 0 - In Stock.csv,2021-09-27,26,bool,boolean,0
+Week 0 - In Stock.csv,2021-10-04,27,bool,boolean,0
+Week 0 - In Stock.csv,2021-10-11,28,bool,boolean,0
+Week 0 - In Stock.csv,2021-10-18,29,bool,boolean,0
+Week 0 - In Stock.csv,2021-10-25,30,bool,boolean,0
+Week 0 - In Stock.csv,2021-11-01,31,bool,boolean,0
+Week 0 - In Stock.csv,2021-11-08,32,bool,boolean,0
+Week 0 - In Stock.csv,2021-11-15,33,bool,boolean,0
+Week 0 - In Stock.csv,2021-11-22,34,bool,boolean,0
+Week 0 - In Stock.csv,2021-11-29,35,bool,boolean,0
+Week 0 - In Stock.csv,2021-12-06,36,bool,boolean,0
+Week 0 - In Stock.csv,2021-12-13,37,bool,boolean,0
+Week 0 - In Stock.csv,2021-12-20,38,bool,boolean,0
+Week 0 - In Stock.csv,2021-12-27,39,bool,boolean,0
+Week 0 - In Stock.csv,2022-01-03,40,bool,boolean,0
+Week 0 - In Stock.csv,2022-01-10,41,bool,boolean,0
+Week 0 - In Stock.csv,2022-01-17,42,bool,boolean,0
+Week 0 - In Stock.csv,2022-01-24,43,bool,boolean,0
+Week 0 - In Stock.csv,2022-01-31,44,bool,boolean,0
+Week 0 - In Stock.csv,2022-02-07,45,bool,boolean,0
+Week 0 - In Stock.csv,2022-02-14,46,bool,boolean,0
+Week 0 - In Stock.csv,2022-02-21,47,bool,boolean,0
+Week 0 - In Stock.csv,2022-02-28,48,bool,boolean,0
+Week 0 - In Stock.csv,2022-03-07,49,bool,boolean,0
+Week 0 - In Stock.csv,2022-03-14,50,bool,boolean,0
+Week 0 - In Stock.csv,2022-03-21,51,bool,boolean,0
+Week 0 - In Stock.csv,2022-03-28,52,bool,boolean,0
+Week 0 - In Stock.csv,2022-04-04,53,bool,boolean,0
+Week 0 - In Stock.csv,2022-04-11,54,bool,boolean,0
+Week 0 - In Stock.csv,2022-04-18,55,bool,boolean,0
+Week 0 - In Stock.csv,2022-04-25,56,bool,boolean,0
+Week 0 - In Stock.csv,2022-05-02,57,bool,boolean,0
+Week 0 - In Stock.csv,2022-05-09,58,bool,boolean,0
+Week 0 - In Stock.csv,2022-05-16,59,bool,boolean,0
+Week 0 - In Stock.csv,2022-05-23,60,bool,boolean,0
+Week 0 - In Stock.csv,2022-05-30,61,bool,boolean,0
+Week 0 - In Stock.csv,2022-06-06,62,bool,boolean,0
+Week 0 - In Stock.csv,2022-06-13,63,bool,boolean,0
+Week 0 - In Stock.csv,2022-06-20,64,bool,boolean,0
+Week 0 - In Stock.csv,2022-06-27,65,bool,boolean,0
+Week 0 - In Stock.csv,2022-07-04,66,bool,boolean,0
+Week 0 - In Stock.csv,2022-07-11,67,bool,boolean,0
+Week 0 - In Stock.csv,2022-07-18,68,bool,boolean,0
+Week 0 - In Stock.csv,2022-07-25,69,bool,boolean,0
+Week 0 - In Stock.csv,2022-08-01,70,bool,boolean,0
+Week 0 - In Stock.csv,2022-08-08,71,bool,boolean,0
+Week 0 - In Stock.csv,2022-08-15,72,bool,boolean,0
+Week 0 - In Stock.csv,2022-08-22,73,bool,boolean,0
+Week 0 - In Stock.csv,2022-08-29,74,bool,boolean,0
+Week 0 - In Stock.csv,2022-09-05,75,bool,boolean,0
+Week 0 - In Stock.csv,2022-09-12,76,bool,boolean,0
+Week 0 - In Stock.csv,2022-09-19,77,bool,boolean,0
+Week 0 - In Stock.csv,2022-09-26,78,bool,boolean,0
+Week 0 - In Stock.csv,2022-10-03,79,bool,boolean,0
+Week 0 - In Stock.csv,2022-10-10,80,bool,boolean,0
+Week 0 - In Stock.csv,2022-10-17,81,bool,boolean,0
+Week 0 - In Stock.csv,2022-10-24,82,bool,boolean,0
+Week 0 - In Stock.csv,2022-10-31,83,bool,boolean,0
+Week 0 - In Stock.csv,2022-11-07,84,bool,boolean,0
+Week 0 - In Stock.csv,2022-11-14,85,bool,boolean,0
+Week 0 - In Stock.csv,2022-11-21,86,bool,boolean,0
+Week 0 - In Stock.csv,2022-11-28,87,bool,boolean,0
+Week 0 - In Stock.csv,2022-12-05,88,bool,boolean,0
+Week 0 - In Stock.csv,2022-12-12,89,bool,boolean,0
+Week 0 - In Stock.csv,2022-12-19,90,bool,boolean,0
+Week 0 - In Stock.csv,2022-12-26,91,bool,boolean,0
+Week 0 - In Stock.csv,2023-01-02,92,bool,boolean,0
+Week 0 - In Stock.csv,2023-01-09,93,bool,boolean,0
+Week 0 - In Stock.csv,2023-01-16,94,bool,boolean,0
+Week 0 - In Stock.csv,2023-01-23,95,bool,boolean,0
+Week 0 - In Stock.csv,2023-01-30,96,bool,boolean,0
+Week 0 - In Stock.csv,2023-02-06,97,bool,boolean,0
+Week 0 - In Stock.csv,2023-02-13,98,bool,boolean,0
+Week 0 - In Stock.csv,2023-02-20,99,bool,boolean,0
+Week 0 - In Stock.csv,2023-02-27,100,bool,boolean,0
+Week 0 - In Stock.csv,2023-03-06,101,bool,boolean,0
+Week 0 - In Stock.csv,2023-03-13,102,bool,boolean,0
+Week 0 - In Stock.csv,2023-03-20,103,bool,boolean,0
+Week 0 - In Stock.csv,2023-03-27,104,bool,boolean,0
+Week 0 - In Stock.csv,2023-04-03,105,bool,boolean,0
+Week 0 - In Stock.csv,2023-04-10,106,bool,boolean,0
+Week 0 - In Stock.csv,2023-04-17,107,bool,boolean,0
+Week 0 - In Stock.csv,2023-04-24,108,bool,boolean,0
+Week 0 - In Stock.csv,2023-05-01,109,bool,boolean,0
+Week 0 - In Stock.csv,2023-05-08,110,bool,boolean,0
+Week 0 - In Stock.csv,2023-05-15,111,bool,boolean,0
+Week 0 - In Stock.csv,2023-05-22,112,bool,boolean,0
+Week 0 - In Stock.csv,2023-05-29,113,bool,boolean,0
+Week 0 - In Stock.csv,2023-06-05,114,bool,boolean,0
+Week 0 - In Stock.csv,2023-06-12,115,bool,boolean,0
+Week 0 - In Stock.csv,2023-06-19,116,bool,boolean,0
+Week 0 - In Stock.csv,2023-06-26,117,bool,boolean,0
+Week 0 - In Stock.csv,2023-07-03,118,bool,boolean,0
+Week 0 - In Stock.csv,2023-07-10,119,bool,boolean,0
+Week 0 - In Stock.csv,2023-07-17,120,bool,boolean,0
+Week 0 - In Stock.csv,2023-07-24,121,bool,boolean,0
+Week 0 - In Stock.csv,2023-07-31,122,bool,boolean,0
+Week 0 - In Stock.csv,2023-08-07,123,bool,boolean,0
+Week 0 - In Stock.csv,2023-08-14,124,bool,boolean,0
+Week 0 - In Stock.csv,2023-08-21,125,bool,boolean,0
+Week 0 - In Stock.csv,2023-08-28,126,bool,boolean,0
+Week 0 - In Stock.csv,2023-09-04,127,bool,boolean,0
+Week 0 - In Stock.csv,2023-09-11,128,bool,boolean,0
+Week 0 - In Stock.csv,2023-09-18,129,bool,boolean,0
+Week 0 - In Stock.csv,2023-09-25,130,bool,boolean,0
+Week 0 - In Stock.csv,2023-10-02,131,bool,boolean,0
+Week 0 - In Stock.csv,2023-10-09,132,bool,boolean,0
+Week 0 - In Stock.csv,2023-10-16,133,bool,boolean,0
+Week 0 - In Stock.csv,2023-10-23,134,bool,boolean,0
+Week 0 - In Stock.csv,2023-10-30,135,bool,boolean,0
+Week 0 - In Stock.csv,2023-11-06,136,bool,boolean,0
+Week 0 - In Stock.csv,2023-11-13,137,bool,boolean,0
+Week 0 - In Stock.csv,2023-11-20,138,bool,boolean,0
+Week 0 - In Stock.csv,2023-11-27,139,bool,boolean,0
+Week 0 - In Stock.csv,2023-12-04,140,bool,boolean,0
+Week 0 - In Stock.csv,2023-12-11,141,bool,boolean,0
+Week 0 - In Stock.csv,2023-12-18,142,bool,boolean,0
+Week 0 - In Stock.csv,2023-12-25,143,bool,boolean,0
+Week 0 - In Stock.csv,2024-01-01,144,bool,boolean,0
+Week 0 - In Stock.csv,2024-01-08,145,bool,boolean,0
+Week 0 - In Stock.csv,2024-01-15,146,bool,boolean,0
+Week 0 - In Stock.csv,2024-01-22,147,bool,boolean,0
+Week 0 - In Stock.csv,2024-01-29,148,bool,boolean,0
+Week 0 - In Stock.csv,2024-02-05,149,bool,boolean,0
+Week 0 - In Stock.csv,2024-02-12,150,bool,boolean,0
+Week 0 - In Stock.csv,2024-02-19,151,bool,boolean,0
+Week 0 - In Stock.csv,2024-02-26,152,bool,boolean,0
+Week 0 - In Stock.csv,2024-03-04,153,bool,boolean,0
+Week 0 - In Stock.csv,2024-03-11,154,bool,boolean,0
+Week 0 - In Stock.csv,2024-03-18,155,bool,boolean,0
+Week 0 - In Stock.csv,2024-03-25,156,bool,boolean,0
+Week 0 - In Stock.csv,2024-04-01,157,bool,boolean,0
+Week 0 - In Stock.csv,2024-04-08,158,bool,boolean,0
+Week 0 - In Stock.csv,2024-04-15,159,bool,boolean,0
+Week 0 - In Stock.csv,2024-04-22,160,bool,boolean,0
+Week 0 - In Stock.csv,2024-04-29,161,bool,boolean,0
+Week 0 - In Stock.csv,2024-05-06,162,bool,boolean,0
+Week 0 - In Stock.csv,2024-05-13,163,bool,boolean,0
+Week 0 - In Stock.csv,2024-05-20,164,bool,boolean,0
+Week 0 - In Stock.csv,2024-05-27,165,bool,boolean,0
+Week 0 - In Stock.csv,2024-06-03,166,bool,boolean,0
+Week 0 - Master.csv,Store,0,int64,Int64,0
+Week 0 - Master.csv,Product,1,int64,Int64,0
+Week 0 - Master.csv,ProductGroup,2,int64,Int64,0
+Week 0 - Master.csv,Division,3,int64,Int64,0
+Week 0 - Master.csv,Department,4,int64,Int64,0
+Week 0 - Master.csv,DepartmentGroup,5,int64,Int64,0
+Week 0 - Master.csv,StoreFormat,6,int64,Int64,0
+Week 0 - Master.csv,Format,7,int64,Int64,0
+Week 0 - Submission Template.csv,Store,0,int64,Int64,0
+Week 0 - Submission Template.csv,Product,1,int64,Int64,0
+Week 0 - Submission Template.csv,0,2,int64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,Store,0,int64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,Product,1,int64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-04-12,2,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-04-19,3,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-04-26,4,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-05-03,5,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-05-10,6,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-05-17,7,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-05-24,8,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-05-31,9,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-06-07,10,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-06-14,11,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-06-21,12,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-06-28,13,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-07-05,14,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-07-12,15,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-07-19,16,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-07-26,17,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-08-02,18,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-08-09,19,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-08-16,20,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-08-23,21,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-08-30,22,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-09-06,23,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-09-13,24,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-09-20,25,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-09-27,26,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-10-04,27,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-10-11,28,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-10-18,29,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-10-25,30,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-11-01,31,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-11-08,32,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-11-15,33,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-11-22,34,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-11-29,35,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-12-06,36,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-12-13,37,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-12-20,38,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2021-12-27,39,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-01-03,40,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-01-10,41,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-01-17,42,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-01-24,43,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-01-31,44,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-02-07,45,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-02-14,46,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-02-21,47,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-02-28,48,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-03-07,49,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-03-14,50,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-03-21,51,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-03-28,52,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-04-04,53,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-04-11,54,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-04-18,55,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-04-25,56,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-05-02,57,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-05-09,58,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-05-16,59,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-05-23,60,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-05-30,61,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-06-06,62,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-06-13,63,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-06-20,64,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-06-27,65,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-07-04,66,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-07-11,67,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-07-18,68,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-07-25,69,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-08-01,70,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-08-08,71,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-08-15,72,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-08-22,73,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-08-29,74,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-09-05,75,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-09-12,76,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-09-19,77,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-09-26,78,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-10-03,79,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-10-10,80,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-10-17,81,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-10-24,82,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-10-31,83,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-11-07,84,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-11-14,85,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-11-21,86,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-11-28,87,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-12-05,88,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-12-12,89,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-12-19,90,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2022-12-26,91,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-01-02,92,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-01-09,93,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-01-16,94,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-01-23,95,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-01-30,96,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-02-06,97,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-02-13,98,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-02-20,99,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-02-27,100,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-03-06,101,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-03-13,102,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-03-20,103,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-03-27,104,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-04-03,105,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-04-10,106,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-04-17,107,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-04-24,108,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-05-01,109,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-05-08,110,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-05-15,111,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-05-22,112,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-05-29,113,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-06-05,114,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-06-12,115,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-06-19,116,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-06-26,117,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-07-03,118,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-07-10,119,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-07-17,120,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-07-24,121,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-07-31,122,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-08-07,123,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-08-14,124,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-08-21,125,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-08-28,126,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-09-04,127,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-09-11,128,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-09-18,129,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-09-25,130,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-10-02,131,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-10-09,132,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-10-16,133,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-10-23,134,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-10-30,135,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-11-06,136,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-11-13,137,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-11-20,138,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-11-27,139,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-12-04,140,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-12-11,141,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-12-18,142,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2023-12-25,143,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-01-01,144,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-01-08,145,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-01-15,146,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-01-22,147,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-01-29,148,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-02-05,149,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-02-12,150,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-02-19,151,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-02-26,152,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-03-04,153,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-03-11,154,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-03-18,155,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-03-25,156,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-04-01,157,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-04-08,158,float64,Int64,0
+Week 1 - 2024-04-15 - Sales.csv,2024-04-15,159,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,Store,0,int64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,Product,1,int64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-04-12,2,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-04-19,3,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-04-26,4,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-05-03,5,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-05-10,6,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-05-17,7,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-05-24,8,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-05-31,9,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-06-07,10,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-06-14,11,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-06-21,12,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-06-28,13,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-07-05,14,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-07-12,15,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-07-19,16,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-07-26,17,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-08-02,18,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-08-09,19,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-08-16,20,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-08-23,21,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-08-30,22,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-09-06,23,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-09-13,24,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-09-20,25,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-09-27,26,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-10-04,27,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-10-11,28,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-10-18,29,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-10-25,30,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-11-01,31,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-11-08,32,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-11-15,33,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-11-22,34,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-11-29,35,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-12-06,36,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-12-13,37,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-12-20,38,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2021-12-27,39,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-01-03,40,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-01-10,41,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-01-17,42,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-01-24,43,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-01-31,44,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-02-07,45,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-02-14,46,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-02-21,47,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-02-28,48,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-03-07,49,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-03-14,50,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-03-21,51,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-03-28,52,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-04-04,53,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-04-11,54,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-04-18,55,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-04-25,56,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-05-02,57,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-05-09,58,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-05-16,59,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-05-23,60,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-05-30,61,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-06-06,62,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-06-13,63,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-06-20,64,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-06-27,65,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-07-04,66,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-07-11,67,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-07-18,68,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-07-25,69,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-08-01,70,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-08-08,71,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-08-15,72,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-08-22,73,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-08-29,74,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-09-05,75,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-09-12,76,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-09-19,77,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-09-26,78,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-10-03,79,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-10-10,80,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-10-17,81,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-10-24,82,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-10-31,83,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-11-07,84,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-11-14,85,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-11-21,86,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-11-28,87,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-12-05,88,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-12-12,89,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-12-19,90,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2022-12-26,91,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-01-02,92,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-01-09,93,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-01-16,94,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-01-23,95,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-01-30,96,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-02-06,97,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-02-13,98,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-02-20,99,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-02-27,100,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-03-06,101,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-03-13,102,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-03-20,103,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-03-27,104,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-04-03,105,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-04-10,106,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-04-17,107,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-04-24,108,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-05-01,109,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-05-08,110,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-05-15,111,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-05-22,112,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-05-29,113,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-06-05,114,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-06-12,115,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-06-19,116,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-06-26,117,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-07-03,118,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-07-10,119,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-07-17,120,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-07-24,121,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-07-31,122,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-08-07,123,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-08-14,124,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-08-21,125,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-08-28,126,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-09-04,127,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-09-11,128,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-09-18,129,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-09-25,130,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-10-02,131,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-10-09,132,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-10-16,133,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-10-23,134,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-10-30,135,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-11-06,136,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-11-13,137,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-11-20,138,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-11-27,139,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-12-04,140,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-12-11,141,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-12-18,142,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2023-12-25,143,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-01-01,144,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-01-08,145,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-01-15,146,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-01-22,147,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-01-29,148,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-02-05,149,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-02-12,150,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-02-19,151,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-02-26,152,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-03-04,153,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-03-11,154,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-03-18,155,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-03-25,156,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-04-01,157,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-04-08,158,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-04-15,159,float64,Int64,0
+Week 2 - 2024-04-22 - Sales.csv,2024-04-22,160,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,Store,0,int64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,Product,1,int64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-04-12,2,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-04-19,3,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-04-26,4,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-05-03,5,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-05-10,6,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-05-17,7,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-05-24,8,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-05-31,9,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-06-07,10,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-06-14,11,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-06-21,12,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-06-28,13,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-07-05,14,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-07-12,15,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-07-19,16,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-07-26,17,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-08-02,18,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-08-09,19,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-08-16,20,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-08-23,21,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-08-30,22,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-09-06,23,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-09-13,24,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-09-20,25,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-09-27,26,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-10-04,27,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-10-11,28,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-10-18,29,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-10-25,30,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-11-01,31,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-11-08,32,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-11-15,33,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-11-22,34,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-11-29,35,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-12-06,36,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-12-13,37,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-12-20,38,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2021-12-27,39,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-01-03,40,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-01-10,41,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-01-17,42,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-01-24,43,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-01-31,44,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-02-07,45,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-02-14,46,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-02-21,47,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-02-28,48,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-03-07,49,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-03-14,50,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-03-21,51,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-03-28,52,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-04-04,53,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-04-11,54,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-04-18,55,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-04-25,56,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-05-02,57,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-05-09,58,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-05-16,59,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-05-23,60,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-05-30,61,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-06-06,62,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-06-13,63,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-06-20,64,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-06-27,65,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-07-04,66,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-07-11,67,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-07-18,68,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-07-25,69,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-08-01,70,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-08-08,71,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-08-15,72,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-08-22,73,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-08-29,74,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-09-05,75,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-09-12,76,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-09-19,77,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-09-26,78,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-10-03,79,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-10-10,80,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-10-17,81,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-10-24,82,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-10-31,83,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-11-07,84,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-11-14,85,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-11-21,86,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-11-28,87,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-12-05,88,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-12-12,89,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-12-19,90,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2022-12-26,91,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-01-02,92,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-01-09,93,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-01-16,94,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-01-23,95,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-01-30,96,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-02-06,97,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-02-13,98,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-02-20,99,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-02-27,100,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-03-06,101,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-03-13,102,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-03-20,103,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-03-27,104,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-04-03,105,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-04-10,106,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-04-17,107,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-04-24,108,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-05-01,109,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-05-08,110,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-05-15,111,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-05-22,112,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-05-29,113,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-06-05,114,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-06-12,115,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-06-19,116,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-06-26,117,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-07-03,118,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-07-10,119,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-07-17,120,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-07-24,121,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-07-31,122,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-08-07,123,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-08-14,124,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-08-21,125,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-08-28,126,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-09-04,127,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-09-11,128,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-09-18,129,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-09-25,130,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-10-02,131,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-10-09,132,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-10-16,133,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-10-23,134,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-10-30,135,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-11-06,136,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-11-13,137,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-11-20,138,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-11-27,139,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-12-04,140,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-12-11,141,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-12-18,142,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2023-12-25,143,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-01-01,144,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-01-08,145,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-01-15,146,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-01-22,147,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-01-29,148,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-02-05,149,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-02-12,150,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-02-19,151,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-02-26,152,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-03-04,153,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-03-11,154,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-03-18,155,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-03-25,156,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-04-01,157,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-04-08,158,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-04-15,159,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-04-22,160,float64,Int64,0
+Week 3 - 2024-04-29 - Sales.csv,2024-04-29,161,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,Store,0,int64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,Product,1,int64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-04-12,2,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-04-19,3,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-04-26,4,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-05-03,5,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-05-10,6,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-05-17,7,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-05-24,8,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-05-31,9,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-06-07,10,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-06-14,11,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-06-21,12,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-06-28,13,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-07-05,14,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-07-12,15,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-07-19,16,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-07-26,17,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-08-02,18,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-08-09,19,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-08-16,20,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-08-23,21,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-08-30,22,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-09-06,23,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-09-13,24,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-09-20,25,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-09-27,26,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-10-04,27,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-10-11,28,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-10-18,29,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-10-25,30,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-11-01,31,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-11-08,32,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-11-15,33,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-11-22,34,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-11-29,35,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-12-06,36,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-12-13,37,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-12-20,38,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2021-12-27,39,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-01-03,40,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-01-10,41,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-01-17,42,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-01-24,43,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-01-31,44,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-02-07,45,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-02-14,46,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-02-21,47,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-02-28,48,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-03-07,49,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-03-14,50,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-03-21,51,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-03-28,52,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-04-04,53,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-04-11,54,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-04-18,55,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-04-25,56,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-05-02,57,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-05-09,58,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-05-16,59,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-05-23,60,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-05-30,61,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-06-06,62,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-06-13,63,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-06-20,64,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-06-27,65,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-07-04,66,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-07-11,67,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-07-18,68,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-07-25,69,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-08-01,70,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-08-08,71,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-08-15,72,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-08-22,73,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-08-29,74,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-09-05,75,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-09-12,76,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-09-19,77,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-09-26,78,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-10-03,79,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-10-10,80,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-10-17,81,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-10-24,82,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-10-31,83,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-11-07,84,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-11-14,85,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-11-21,86,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-11-28,87,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-12-05,88,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-12-12,89,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-12-19,90,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2022-12-26,91,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-01-02,92,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-01-09,93,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-01-16,94,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-01-23,95,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-01-30,96,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-02-06,97,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-02-13,98,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-02-20,99,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-02-27,100,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-03-06,101,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-03-13,102,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-03-20,103,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-03-27,104,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-04-03,105,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-04-10,106,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-04-17,107,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-04-24,108,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-05-01,109,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-05-08,110,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-05-15,111,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-05-22,112,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-05-29,113,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-06-05,114,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-06-12,115,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-06-19,116,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-06-26,117,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-07-03,118,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-07-10,119,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-07-17,120,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-07-24,121,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-07-31,122,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-08-07,123,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-08-14,124,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-08-21,125,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-08-28,126,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-09-04,127,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-09-11,128,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-09-18,129,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-09-25,130,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-10-02,131,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-10-09,132,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-10-16,133,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-10-23,134,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-10-30,135,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-11-06,136,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-11-13,137,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-11-20,138,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-11-27,139,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-12-04,140,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-12-11,141,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-12-18,142,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2023-12-25,143,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-01-01,144,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-01-08,145,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-01-15,146,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-01-22,147,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-01-29,148,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-02-05,149,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-02-12,150,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-02-19,151,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-02-26,152,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-03-04,153,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-03-11,154,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-03-18,155,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-03-25,156,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-04-01,157,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-04-08,158,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-04-15,159,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-04-22,160,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-04-29,161,float64,Int64,0
+Week 4 - 2024-05-06 - Sales.csv,2024-05-06,162,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,Store,0,int64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,Product,1,int64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-04-12,2,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-04-19,3,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-04-26,4,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-05-03,5,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-05-10,6,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-05-17,7,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-05-24,8,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-05-31,9,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-06-07,10,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-06-14,11,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-06-21,12,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-06-28,13,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-07-05,14,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-07-12,15,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-07-19,16,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-07-26,17,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-08-02,18,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-08-09,19,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-08-16,20,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-08-23,21,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-08-30,22,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-09-06,23,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-09-13,24,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-09-20,25,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-09-27,26,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-10-04,27,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-10-11,28,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-10-18,29,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-10-25,30,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-11-01,31,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-11-08,32,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-11-15,33,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-11-22,34,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-11-29,35,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-12-06,36,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-12-13,37,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-12-20,38,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2021-12-27,39,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-01-03,40,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-01-10,41,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-01-17,42,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-01-24,43,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-01-31,44,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-02-07,45,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-02-14,46,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-02-21,47,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-02-28,48,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-03-07,49,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-03-14,50,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-03-21,51,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-03-28,52,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-04-04,53,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-04-11,54,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-04-18,55,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-04-25,56,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-05-02,57,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-05-09,58,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-05-16,59,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-05-23,60,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-05-30,61,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-06-06,62,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-06-13,63,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-06-20,64,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-06-27,65,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-07-04,66,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-07-11,67,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-07-18,68,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-07-25,69,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-08-01,70,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-08-08,71,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-08-15,72,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-08-22,73,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-08-29,74,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-09-05,75,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-09-12,76,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-09-19,77,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-09-26,78,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-10-03,79,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-10-10,80,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-10-17,81,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-10-24,82,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-10-31,83,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-11-07,84,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-11-14,85,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-11-21,86,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-11-28,87,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-12-05,88,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-12-12,89,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-12-19,90,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2022-12-26,91,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-01-02,92,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-01-09,93,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-01-16,94,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-01-23,95,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-01-30,96,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-02-06,97,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-02-13,98,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-02-20,99,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-02-27,100,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-03-06,101,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-03-13,102,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-03-20,103,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-03-27,104,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-04-03,105,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-04-10,106,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-04-17,107,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-04-24,108,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-05-01,109,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-05-08,110,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-05-15,111,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-05-22,112,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-05-29,113,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-06-05,114,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-06-12,115,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-06-19,116,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-06-26,117,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-07-03,118,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-07-10,119,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-07-17,120,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-07-24,121,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-07-31,122,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-08-07,123,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-08-14,124,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-08-21,125,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-08-28,126,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-09-04,127,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-09-11,128,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-09-18,129,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-09-25,130,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-10-02,131,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-10-09,132,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-10-16,133,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-10-23,134,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-10-30,135,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-11-06,136,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-11-13,137,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-11-20,138,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-11-27,139,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-12-04,140,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-12-11,141,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-12-18,142,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2023-12-25,143,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-01-01,144,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-01-08,145,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-01-15,146,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-01-22,147,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-01-29,148,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-02-05,149,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-02-12,150,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-02-19,151,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-02-26,152,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-03-04,153,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-03-11,154,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-03-18,155,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-03-25,156,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-04-01,157,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-04-08,158,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-04-15,159,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-04-22,160,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-04-29,161,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-05-06,162,float64,Int64,0
+Week 5 - 2024-05-13 - Sales.csv,2024-05-13,163,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,Store,0,int64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,Product,1,int64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-04-12,2,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-04-19,3,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-04-26,4,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-05-03,5,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-05-10,6,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-05-17,7,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-05-24,8,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-05-31,9,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-06-07,10,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-06-14,11,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-06-21,12,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-06-28,13,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-07-05,14,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-07-12,15,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-07-19,16,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-07-26,17,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-08-02,18,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-08-09,19,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-08-16,20,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-08-23,21,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-08-30,22,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-09-06,23,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-09-13,24,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-09-20,25,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-09-27,26,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-10-04,27,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-10-11,28,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-10-18,29,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-10-25,30,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-11-01,31,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-11-08,32,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-11-15,33,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-11-22,34,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-11-29,35,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-12-06,36,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-12-13,37,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-12-20,38,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2021-12-27,39,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-01-03,40,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-01-10,41,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-01-17,42,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-01-24,43,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-01-31,44,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-02-07,45,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-02-14,46,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-02-21,47,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-02-28,48,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-03-07,49,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-03-14,50,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-03-21,51,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-03-28,52,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-04-04,53,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-04-11,54,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-04-18,55,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-04-25,56,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-05-02,57,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-05-09,58,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-05-16,59,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-05-23,60,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-05-30,61,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-06-06,62,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-06-13,63,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-06-20,64,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-06-27,65,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-07-04,66,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-07-11,67,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-07-18,68,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-07-25,69,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-08-01,70,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-08-08,71,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-08-15,72,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-08-22,73,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-08-29,74,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-09-05,75,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-09-12,76,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-09-19,77,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-09-26,78,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-10-03,79,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-10-10,80,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-10-17,81,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-10-24,82,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-10-31,83,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-11-07,84,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-11-14,85,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-11-21,86,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-11-28,87,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-12-05,88,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-12-12,89,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-12-19,90,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2022-12-26,91,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-01-02,92,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-01-09,93,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-01-16,94,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-01-23,95,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-01-30,96,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-02-06,97,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-02-13,98,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-02-20,99,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-02-27,100,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-03-06,101,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-03-13,102,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-03-20,103,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-03-27,104,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-04-03,105,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-04-10,106,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-04-17,107,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-04-24,108,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-05-01,109,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-05-08,110,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-05-15,111,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-05-22,112,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-05-29,113,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-06-05,114,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-06-12,115,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-06-19,116,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-06-26,117,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-07-03,118,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-07-10,119,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-07-17,120,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-07-24,121,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-07-31,122,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-08-07,123,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-08-14,124,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-08-21,125,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-08-28,126,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-09-04,127,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-09-11,128,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-09-18,129,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-09-25,130,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-10-02,131,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-10-09,132,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-10-16,133,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-10-23,134,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-10-30,135,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-11-06,136,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-11-13,137,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-11-20,138,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-11-27,139,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-12-04,140,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-12-11,141,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-12-18,142,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2023-12-25,143,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-01-01,144,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-01-08,145,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-01-15,146,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-01-22,147,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-01-29,148,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-02-05,149,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-02-12,150,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-02-19,151,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-02-26,152,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-03-04,153,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-03-11,154,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-03-18,155,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-03-25,156,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-04-01,157,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-04-08,158,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-04-15,159,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-04-22,160,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-04-29,161,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-05-06,162,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-05-13,163,float64,Int64,0
+Week 6 - 2024-05-20 - Sales.csv,2024-05-20,164,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,Store,0,int64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,Product,1,int64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-04-12,2,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-04-19,3,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-04-26,4,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-05-03,5,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-05-10,6,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-05-17,7,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-05-24,8,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-05-31,9,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-06-07,10,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-06-14,11,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-06-21,12,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-06-28,13,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-07-05,14,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-07-12,15,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-07-19,16,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-07-26,17,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-08-02,18,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-08-09,19,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-08-16,20,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-08-23,21,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-08-30,22,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-09-06,23,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-09-13,24,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-09-20,25,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-09-27,26,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-10-04,27,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-10-11,28,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-10-18,29,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-10-25,30,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-11-01,31,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-11-08,32,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-11-15,33,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-11-22,34,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-11-29,35,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-12-06,36,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-12-13,37,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-12-20,38,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2021-12-27,39,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-01-03,40,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-01-10,41,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-01-17,42,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-01-24,43,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-01-31,44,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-02-07,45,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-02-14,46,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-02-21,47,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-02-28,48,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-03-07,49,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-03-14,50,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-03-21,51,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-03-28,52,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-04-04,53,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-04-11,54,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-04-18,55,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-04-25,56,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-05-02,57,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-05-09,58,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-05-16,59,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-05-23,60,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-05-30,61,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-06-06,62,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-06-13,63,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-06-20,64,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-06-27,65,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-07-04,66,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-07-11,67,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-07-18,68,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-07-25,69,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-08-01,70,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-08-08,71,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-08-15,72,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-08-22,73,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-08-29,74,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-09-05,75,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-09-12,76,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-09-19,77,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-09-26,78,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-10-03,79,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-10-10,80,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-10-17,81,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-10-24,82,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-10-31,83,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-11-07,84,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-11-14,85,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-11-21,86,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-11-28,87,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-12-05,88,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-12-12,89,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-12-19,90,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2022-12-26,91,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-01-02,92,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-01-09,93,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-01-16,94,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-01-23,95,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-01-30,96,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-02-06,97,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-02-13,98,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-02-20,99,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-02-27,100,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-03-06,101,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-03-13,102,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-03-20,103,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-03-27,104,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-04-03,105,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-04-10,106,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-04-17,107,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-04-24,108,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-05-01,109,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-05-08,110,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-05-15,111,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-05-22,112,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-05-29,113,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-06-05,114,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-06-12,115,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-06-19,116,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-06-26,117,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-07-03,118,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-07-10,119,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-07-17,120,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-07-24,121,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-07-31,122,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-08-07,123,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-08-14,124,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-08-21,125,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-08-28,126,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-09-04,127,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-09-11,128,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-09-18,129,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-09-25,130,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-10-02,131,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-10-09,132,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-10-16,133,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-10-23,134,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-10-30,135,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-11-06,136,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-11-13,137,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-11-20,138,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-11-27,139,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-12-04,140,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-12-11,141,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-12-18,142,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2023-12-25,143,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-01-01,144,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-01-08,145,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-01-15,146,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-01-22,147,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-01-29,148,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-02-05,149,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-02-12,150,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-02-19,151,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-02-26,152,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-03-04,153,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-03-11,154,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-03-18,155,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-03-25,156,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-04-01,157,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-04-08,158,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-04-15,159,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-04-22,160,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-04-29,161,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-05-06,162,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-05-13,163,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-05-20,164,float64,Int64,0
+Week 7 - 2024-05-27 - Sales.csv,2024-05-27,165,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,Store,0,int64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,Product,1,int64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-04-12,2,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-04-19,3,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-04-26,4,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-05-03,5,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-05-10,6,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-05-17,7,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-05-24,8,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-05-31,9,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-06-07,10,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-06-14,11,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-06-21,12,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-06-28,13,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-07-05,14,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-07-12,15,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-07-19,16,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-07-26,17,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-08-02,18,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-08-09,19,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-08-16,20,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-08-23,21,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-08-30,22,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-09-06,23,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-09-13,24,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-09-20,25,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-09-27,26,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-10-04,27,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-10-11,28,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-10-18,29,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-10-25,30,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-11-01,31,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-11-08,32,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-11-15,33,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-11-22,34,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-11-29,35,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-12-06,36,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-12-13,37,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-12-20,38,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2021-12-27,39,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-01-03,40,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-01-10,41,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-01-17,42,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-01-24,43,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-01-31,44,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-02-07,45,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-02-14,46,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-02-21,47,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-02-28,48,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-03-07,49,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-03-14,50,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-03-21,51,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-03-28,52,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-04-04,53,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-04-11,54,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-04-18,55,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-04-25,56,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-05-02,57,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-05-09,58,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-05-16,59,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-05-23,60,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-05-30,61,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-06-06,62,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-06-13,63,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-06-20,64,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-06-27,65,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-07-04,66,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-07-11,67,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-07-18,68,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-07-25,69,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-08-01,70,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-08-08,71,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-08-15,72,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-08-22,73,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-08-29,74,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-09-05,75,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-09-12,76,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-09-19,77,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-09-26,78,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-10-03,79,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-10-10,80,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-10-17,81,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-10-24,82,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-10-31,83,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-11-07,84,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-11-14,85,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-11-21,86,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-11-28,87,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-12-05,88,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-12-12,89,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-12-19,90,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2022-12-26,91,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-01-02,92,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-01-09,93,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-01-16,94,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-01-23,95,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-01-30,96,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-02-06,97,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-02-13,98,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-02-20,99,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-02-27,100,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-03-06,101,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-03-13,102,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-03-20,103,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-03-27,104,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-04-03,105,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-04-10,106,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-04-17,107,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-04-24,108,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-05-01,109,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-05-08,110,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-05-15,111,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-05-22,112,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-05-29,113,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-06-05,114,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-06-12,115,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-06-19,116,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-06-26,117,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-07-03,118,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-07-10,119,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-07-17,120,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-07-24,121,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-07-31,122,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-08-07,123,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-08-14,124,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-08-21,125,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-08-28,126,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-09-04,127,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-09-11,128,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-09-18,129,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-09-25,130,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-10-02,131,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-10-09,132,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-10-16,133,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-10-23,134,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-10-30,135,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-11-06,136,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-11-13,137,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-11-20,138,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-11-27,139,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-12-04,140,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-12-11,141,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-12-18,142,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2023-12-25,143,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-01-01,144,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-01-08,145,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-01-15,146,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-01-22,147,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-01-29,148,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-02-05,149,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-02-12,150,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-02-19,151,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-02-26,152,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-03-04,153,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-03-11,154,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-03-18,155,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-03-25,156,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-04-01,157,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-04-08,158,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-04-15,159,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-04-22,160,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-04-29,161,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-05-06,162,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-05-13,163,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-05-20,164,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-05-27,165,float64,Int64,0
+Week 8 - 2024-06-03 - Sales.csv,2024-06-03,166,float64,Int64,0

@@ -1,0 +1,16 @@
+column,missing_cells,missing_ratio
+Store,0,0.0
+Product,0,0.0
+date,0,0.0
+sales,0,0.0
+in_stock,0,0.0
+ProductGroup,0,0.0
+Division,0,0.0
+Department,0,0.0
+DepartmentGroup,0,0.0
+StoreFormat,0,0.0
+Format,0,0.0
+sales_missing,0,0.0
+in_stock_missing,0,0.0
+suspected_censored,0,0.0
+split,0,0.0

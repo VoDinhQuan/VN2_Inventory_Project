@@ -1,0 +1,3 @@
+in_stock,observations,observed_sales,mean_sales,zero_sales
+False,10517,10517,0.0,10517
+True,83526,83526,3.312118382300122,30097

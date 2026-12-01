@@ -1,0 +1,7 @@
+policy,experiments,min_cost,max_cost
+fixed_wos,1,4940.8,4940.8
+official,1,4334.0,4334.0
+order_up_to,10,4012.4,4853.6
+projected,1,4393.4,4393.4
+quantile,2,4749.400000000001,4750.6
+safety_stock,1,4853.6,4853.6

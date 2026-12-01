@@ -1,0 +1,31 @@
+Policy: vn2_benchmark.py
+  Order 1, before week 1:  3,987 units  -> Orders - vn2_benchmark/Week 1 - 2024-04-15 - Order.csv
+  Order 2, before week 2:  1,657 units  -> Orders - vn2_benchmark/Week 2 - 2024-04-22 - Order.csv
+  Order 3, before week 3:  1,043 units  -> Orders - vn2_benchmark/Week 3 - 2024-04-29 - Order.csv
+  Order 4, before week 4:  1,359 units  -> Orders - vn2_benchmark/Week 4 - 2024-05-06 - Order.csv
+  Order 5, before week 5:  1,401 units  -> Orders - vn2_benchmark/Week 5 - 2024-05-13 - Order.csv
+  Order 6, before week 6:  1,932 units  -> Orders - vn2_benchmark/Week 6 - 2024-05-20 - Order.csv
+
+Week  Date         Holding  Shortage      Cost
+   1  2024-04-15    158.6     222.0     380.6   setup
+   2  2024-04-22    204.2     329.0     533.2   setup
+   3  2024-04-29    637.8     147.0     784.8
+   4  2024-05-06    573.4     342.0     915.4
+   5  2024-05-13    478.2     255.0     733.2
+   6  2024-05-20    487.2     116.0     603.2
+   7  2024-05-27    487.0     117.0     604.0
+   8  2024-06-03    592.4     101.0     693.4
+
+Setup, weeks 1 and 2 (the same for every player):     913.8 EUR
+Score, the cost of weeks 3 to 8:                     4,334.0 EUR
+
+    3,763.2  1st: Bartosz Szabłowski
+    3,764.6  2nd: Matias Alvo
+    3,791.6  3rd: Philip Stubbs and Jakub Figura
+    3,794.4  4th: Carlo Cavalieri
+    3,824.4  5th: Ruben van de Geer, Diederik Perdok and Simon Grest
+    4,334.0  Benchmark (vn2_benchmark.py)
+    4,334.0     <- your policy
+
+Your score would rank behind the top 5.
+It equals the benchmark.

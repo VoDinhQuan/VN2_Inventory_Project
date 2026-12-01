@@ -1,5 +1,9 @@
+# Python environment
 .venv/
 venv/
+env/
+
+# Python cache
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -8,20 +12,44 @@ __pycache__/
 .coverage
 htmlcov/
 .ipynb_checkpoints/
+
+# Security
 .env
 .env.*
 !.env.example
 .streamlit/secrets.toml
+
+# Temporary files
 *.log
+*.tmp
+
+# Generated data
 data/interim/
 data/processed/
+
+# Trained models
 /models/
+
+# Experiment results
 results/
+
+# Database
 database/*.sqlite3
 database/*.sqlite3-wal
 database/*.sqlite3-shm
+
+# Generated orders
 Orders - */
+
+# QA environment
 reports/qa/work/
 reports/qa/clean_env/
 reports/qa/wheelhouse/
-# Raw/reference are intentionally visible to Git. Review redistribution rights before publishing.
+
+# Compressed files
+*.zip
+*.rar
+*.7z
+
+# Raw/reference are intentionally visible to Git.
+# Review redistribution rights before publishing.
