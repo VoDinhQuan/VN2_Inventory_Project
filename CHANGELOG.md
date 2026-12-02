@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03 — Professional Graduation Edition
+
+- Nhánh `ui/professional-graduation-edition`, base `a170dd4e`. Nâng cấp 6 trang với logo, khung ứng dụng, bộ lọc/reset, thẻ KPI, biểu đồ, nhận xét, trạng thái và giải thích dòng đặt hàng. Launcher mở Graduation; giữ Enterprise và tài sản nghiên cứu đã khóa.
+- 307 test đạt, 3 cảnh báo cũ; HTTP đạt 16 kiểm tra/CSV 200. Chrome kiểm 30 tổ hợp trang/kích thước, không lỗi JavaScript hoặc tràn ngang; chọn dòng thực hiển thị đúng SKU 182. 538 checksum giữ nguyên; CSV 599 cặp đúng số lượng; metric 16 cấu hình được đối soát SQL/NumPy.
+- Lưu số đo trước/sau ở `performance.json`, chỉ mô tả một lượt mỗi bản, không khẳng định tăng tốc do code. Thêm design system, manual, báo cáo triển khai/QA và ảnh chụp; cập nhật README/trạng thái. Không Phase 14–18, huấn luyện, chỉnh Official Test, merge hoặc push.
+
 ## 2026-12-02 — VN2 Intelligence Graduation Edition
 
 - Nhánh riêng ui/graduation-edition từ36a8658d; thêm dashboard/graduation_app.py và6trang, giữ entry/12views/tests Enterprise. Tái sử dụng backend/SQLite/components, chỉ thêm query/presentation wrappers; không train/research Phase14–18.

@@ -1,0 +1,35 @@
+{
+  "filter": "<div direction=\"column\" overflow=\"visible\" height=\"auto\" class=\"stVerticalBlock st-key-pro_filter st-emotion-cache-1ndq807 e399r293\" data-testid=\"stVerticalBlock\" data-test-wrap=\"false\" data-test-scroll-behavior=\"normal\"><div data-testid=\"stLayoutWrapper\" class=\"st-emotion-cache-1vfi2s9 e399r295\" width=\"100%\" height=\"auto\" overflow=\"visible\"><div direction=\"row\" overflow=\"visible\" height=\"auto\" cl",
+  "height": 85.5,
+  "text": "Cửa hàng\n\nSản phẩm\n\nThời gian\n\n12\n/\n04\n/\n2021\n–\n03\n/\n06\n/\n2024\nrestart_alt\n\nĐặt lại",
+  "keys": [
+    {
+      "cls": "stElementContainer element-container st-key-ge_store st-emotion-cache-188psdo e399r291",
+      "h": 59.5
+    },
+    {
+      "cls": "stElementContainer element-container st-key-ge_product st-emotion-cache-188psdo e399r291",
+      "h": 59.5
+    },
+    {
+      "cls": "stElementContainer element-container st-key-ge_dates st-emotion-cache-188psdo e399r291",
+      "h": 59.5
+    },
+    {
+      "cls": "stElementContainer element-container st-key-ge_compare_cost stPrintGraphic st-emotion-cache-ggbra5 e399r291",
+      "h": 320
+    },
+    {
+      "cls": "stElementContainer element-container st-key-ge_compare_service stPrintGraphic st-emotion-cache-ggbra5 e399r291",
+      "h": 320
+    },
+    {
+      "cls": "stElementContainer element-container st-key-ge_comparison_csv st-emotion-cache-59chdm e399r291",
+      "h": 35
+    },
+    {
+      "cls": "st-key-ge_explain st-emotion-cache-1vfi2s9 e399r295",
+      "h": 35
+    }
+  ]
+}

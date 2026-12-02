@@ -100,6 +100,7 @@ def data_table(
     on_select: str = "ignore",
     selection_mode: str = "single-row",
     caption: str | None = None,
+    status_styles: dict[str, str] | None = None,
 ) -> Any:
     """Render an enterprise DataFrame with column formatting, optional search, and CSV export."""
     if frame.empty:
@@ -130,12 +131,14 @@ def data_table(
     col_cfg = _default_column_config(display, labels, column_config)
 
     data_input: Any = display
-    if highlight_risk or highlight_reduction:
+    if highlight_risk or highlight_reduction or (status_styles is not None and 'status' in display.columns):
         styler = display.style
         if highlight_risk and "risk_level" in display.columns:
             styler = styler.map(_risk_cell_style, subset=["risk_level"])
         if highlight_reduction and "cost_reduction" in display.columns:
             styler = styler.map(_delta_cell_style, subset=["cost_reduction"])
+        if status_styles is not None and 'status' in display.columns:
+            styler = styler.map(lambda value:status_styles.get(str(value),''),subset=['status'])
         data_input = styler
 
     kwargs: dict[str, Any] = {

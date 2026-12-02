@@ -1,8 +1,17 @@
 # Trạng thái dự án VN2
 
-Cập nhật: 02/12/2026, Asia/Saigon.
+Cập nhật: 03/12/2026, Asia/Saigon.
 
 V1 qua Phase0–12 được bảo toàn; Phase13 audit ban đầu có Independent Review PARTIAL PASS. Phase13.1 khắc phục công cụ trong namespace mới, bản chốt schema13.1.1 đạt PASS trong phạm vi remediation. Trên nhánh riêng `ui/enterprise-dashboard-redesign`, **UI Redesign V2 (VN2 Intelligence — Enterprise Inventory Intelligence Dashboard)** đã hoàn tất nâng cấp giao diện cho toàn bộ 12 trang Streamlit từ kết quả V1 đã khóa, không thay đổi dữ liệu gốc, mô hình, simulator hay Official Test; nghiên cứu V2 (Phase 14–20) vẫn giữ nguyên trạng thái chưa triển khai.
+
+## Professional Graduation Edition — 03/12/2026
+
+- Nhánh riêng `ui/professional-graduation-edition` từ `a170dd4e`, workspace sạch trước sửa. Giữ 6 trang Graduation và 12 trang Enterprise; `run_dashboard.bat` nay mở đúng `dashboard/graduation_app.py`. Không merge/push hoặc triển khai Phase 14–18.
+- Hoàn thiện logo, sidebar, header, bộ lọc/reset, thẻ KPI, định dạng tiếng Việt, Plotly, nhận xét và bảng trạng thái. Dự báo có H1–H3/lookback; so sánh có tab 5/16 cấu hình; tồn kho có forecast tại snapshot; đặt hàng có chọn dòng và giải thích. Các mục nâng cao tải khi mở; không tạo KPI giả hoặc huấn luyện mới.
+- Full suite cuối **307 pass, 0 failure/error/skip**, 3 cảnh báo V1; pytest 338,61 giây. HTTP đạt 16 kiểm tra/CSV 200; Chrome kiểm 30 tổ hợp trang/kích thước ở 5 độ phân giải, không lỗi JavaScript hoặc tràn ngang toàn trang. Click dòng thứ hai hiển thị đúng SKU 182. Đã xem các ảnh desktop và ảnh chọn dòng; tablet/mobile kiểm DOM và lưu ảnh.
+- **538 file đã khóa giữ nguyên SHA-256**; database, models, dữ liệu gốc, results, src và configs không đổi. CSV đủ 599 cặp, đúng số lượng và thứ tự template. Đối soát 16 cấu hình bằng SQL/NumPy: sai khác metric tối đa 8,88e-16, chi phí/fill rate bằng 0. Giữ nguyên 19 findings nghiên cứu gốc.
+- Đo tổng chờ 30 trang trước/sau: 167,60/108,98 giây trong cùng harness, server/profile mới. Chỉ một lượt mỗi bản, cache OS/nhiệt độ chưa kiểm soát; không quy toàn bộ chênh lệch cho code hoặc khẳng định tăng tốc tổng quát. Lượt chịu tải đồng thời lưu riêng, không dùng so sánh.
+- Tài liệu: `docs/UI_DESIGN_SYSTEM.md`, `docs/USER_MANUAL_GRADUATION.md`, cập nhật `GRADUATION_EDITION.md`; báo cáo triển khai/QA và ảnh trước/sau ở `reports/graduation_ui/`. Chưa kiểm chứng cài sạch, bảo mật triển khai công khai, accessibility toàn diện hoặc diễn tập bảo vệ với sinh viên. Dừng tại phạm vi UI được yêu cầu.
 
 ## Graduation Edition (`ui/graduation-edition`), 02/12/2026
 

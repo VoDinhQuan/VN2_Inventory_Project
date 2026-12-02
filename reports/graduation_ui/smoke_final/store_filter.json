@@ -1,0 +1,861 @@
+{
+  "schema_version": 1,
+  "session_id": "s_04e3bb5e37579c3ee8a7c58bdfb5fcf4",
+  "status": "ready",
+  "observed_at": "2026-12-02T18:48:28Z",
+  "page": {
+    "url_path": "orders",
+    "title": "Đề xuất đặt hàng",
+    "icon": ":material/shopping_cart:"
+  },
+  "pages": [
+    {
+      "url_path": "",
+      "title": "Tổng quan",
+      "icon": ":material/dashboard:"
+    },
+    {
+      "url_path": "analysis",
+      "title": "Phân tích dữ liệu",
+      "icon": ":material/analytics:"
+    },
+    {
+      "url_path": "forecast",
+      "title": "Dự báo nhu cầu",
+      "icon": ":material/timeline:"
+    },
+    {
+      "url_path": "compare",
+      "title": "So sánh mô hình",
+      "icon": ":material/compare_arrows:"
+    },
+    {
+      "url_path": "inventory",
+      "title": "Quản lý tồn kho",
+      "icon": ":material/inventory_2:"
+    },
+    {
+      "url_path": "orders",
+      "title": "Đề xuất đặt hàng",
+      "icon": ":material/shopping_cart:"
+    }
+  ],
+  "query_params": {},
+  "tree": {
+    "type": "root",
+    "children": [
+      {
+        "type": "main",
+        "children": [
+          {
+            "type": "title",
+            "props": {
+              "body": "Đề xuất đặt hàng"
+            }
+          },
+          {
+            "type": "container",
+            "key": "pro_subtitle",
+            "children": [
+              {
+                "type": "caption",
+                "props": {
+                  "body": "Xem đề xuất đã lưu, giải thích từng quyết định và xuất danh sách đúng mẫu VN2."
+                }
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "pro_filter",
+            "children": [
+              {
+                "type": "columns",
+                "children": [
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "ge_store",
+                        "props": {
+                          "label": "Cửa hàng",
+                          "options": [
+                            "Tất cả",
+                            "0",
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5",
+                            "6",
+                            "7",
+                            "8",
+                            "9",
+                            "10",
+                            "11",
+                            "12",
+                            "13",
+                            "14",
+                            "15",
+                            "16",
+                            "17",
+                            "18",
+                            "19",
+                            "20",
+                            "21",
+                            "22",
+                            "23",
+                            "24",
+                            "25",
+                            "26",
+                            "27",
+                            "28",
+                            "29",
+                            "30",
+                            "31",
+                            "32",
+                            "33",
+                            "34",
+                            "35",
+                            "36",
+                            "37",
+                            "38",
+                            "39",
+                            "40",
+                            "41",
+                            "42",
+                            "43",
+                            "44",
+                            "45",
+                            "46",
+                            "47",
+                            "48",
+                            "49",
+                            "50",
+                            "51",
+                            "52",
+                            "53",
+                            "54",
+                            "55",
+                            "56",
+                            "57",
+                            "58",
+                            "59",
+                            "60",
+                            "61",
+                            "62",
+                            "63",
+                            "64",
+                            "65",
+                            "66"
+                          ],
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "value": "0"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "ge_product",
+                        "props": {
+                          "label": "Sản phẩm",
+                          "options": [
+                            "Tất cả",
+                            "126",
+                            "182"
+                          ],
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "clearable": true,
+                        "value": null
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "date_input",
+                        "key": "ge_dates",
+                        "props": {
+                          "label": "Thời gian",
+                          "min_value": "2021-04-12",
+                          "max_value": "2024-06-03",
+                          "format": "DD/MM/YYYY",
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "maxItems": 2
+                        },
+                        "value": [
+                          "2021-04-12",
+                          "2024-06-03"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "button",
+                        "key": "pro_reset",
+                        "props": {
+                          "label": "Đặt lại",
+                          "icon": ":material/restart_alt:",
+                          "type": "secondary",
+                          "disabled": false
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "selectbox",
+            "key": "ge_orders_model",
+            "props": {
+              "label": "Mô hình / chính sách đã lưu",
+              "options": [
+                "Official Benchmark · Đối chứng VN2",
+                "Moving Average · Bù lên mức mục tiêu",
+                "Croston · Bù lên mức mục tiêu",
+                "CatBoost Raw + Scaling · Bù lên mức mục tiêu",
+                "LightGBM Mask + Scaling · Bù lên mức mục tiêu"
+              ],
+              "disabled": false,
+              "required": false,
+              "label_visibility": "visible",
+              "accept_new_options": false,
+              "filter_mode": "fuzzy",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": "Moving Average · Bù lên mức mục tiêu"
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "Xem lại đề xuất và quyết định đã lưu; mặc định Moving Average + Order-up-to. Bộ lọc thời gian chọn tuần đặt. Không gửi đơn cho nhà cung cấp."
+            }
+          },
+          {
+            "type": "selectbox",
+            "key": "ge_order_week",
+            "props": {
+              "label": "Tuần đặt hàng",
+              "options": [
+                "15/04/2024",
+                "22/04/2024",
+                "29/04/2024",
+                "06/05/2024",
+                "13/05/2024",
+                "20/05/2024"
+              ],
+              "disabled": false,
+              "required": false,
+              "label_visibility": "visible",
+              "accept_new_options": false,
+              "filter_mode": "fuzzy",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": "15/04/2024"
+          },
+          {
+            "type": "text_input",
+            "key": "ge_search",
+            "props": {
+              "label": "Tìm cửa hàng hoặc sản phẩm",
+              "type": "default",
+              "placeholder": "Nhập mã cửa hàng hoặc sản phẩm",
+              "disabled": false,
+              "required": false,
+              "autocomplete": "",
+              "label_visibility": "visible",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": ""
+          },
+          {
+            "type": "columns",
+            "children": [
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_metric_ge_shopping_cart",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Tổng đề xuất đặt",
+                          "value": "1 đv",
+                          "help": "Tính trên các cặp phù hợp bộ lọc và tìm kiếm đang xem. Không gửi đơn thực tế.",
+                          "icon": ":material/shopping_cart:",
+                          "label_visibility": "visible"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_metric_ge_inventory_2",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Cặp cần đặt hàng",
+                          "value": "1",
+                          "help": "Tính trên các cặp phù hợp bộ lọc và tìm kiếm đang xem. Không gửi đơn thực tế.",
+                          "icon": ":material/inventory_2:",
+                          "label_visibility": "visible"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_metric_ge_calendar_month",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Tuần đặt hàng",
+                          "value": "15/04/2024",
+                          "help": "Tính trên các cặp phù hợp bộ lọc và tìm kiếm đang xem. Không gửi đơn thực tế.",
+                          "icon": ":material/calendar_month:",
+                          "label_visibility": "visible"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_metric_ge_local_shipping",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Thời gian giao",
+                          "value": "2 tuần",
+                          "help": "Tính trên các cặp phù hợp bộ lọc và tìm kiếm đang xem. Không gửi đơn thực tế.",
+                          "icon": ":material/local_shipping:",
+                          "label_visibility": "visible"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "dataframe",
+            "key": "ge_order_table",
+            "props": {
+              "column_config": {
+                "store_id": {
+                  "label": "Cửa hàng",
+                  "type_config": {
+                    "type": "number",
+                    "format": "%d"
+                  }
+                },
+                "product_id": {
+                  "label": "Sản phẩm",
+                  "type_config": {
+                    "type": "number",
+                    "format": "%d"
+                  }
+                },
+                "on_hand": {
+                  "label": "Tồn tại origin (đv)",
+                  "type_config": {
+                    "type": "number",
+                    "format": "%d"
+                  }
+                },
+                "pipeline": {
+                  "label": "Đang vận chuyển (đv)",
+                  "type_config": {
+                    "type": "number",
+                    "format": "%d"
+                  }
+                },
+                "forecast_h1": {
+                  "label": "Dự báo H1",
+                  "type_config": {
+                    "type": "number",
+                    "format": "%.2f"
+                  }
+                },
+                "forecast_h2": {
+                  "label": "Dự báo H2",
+                  "type_config": {
+                    "type": "number",
+                    "format": "%.2f"
+                  }
+                },
+                "forecast_h3": {
+                  "label": "Dự báo H3",
+                  "type_config": {
+                    "type": "number",
+                    "format": "%.2f"
+                  }
+                },
+                "Orders": {
+                  "label": "Đề xuất đặt (đv)",
+                  "type_config": {
+                    "type": "number",
+                    "format": "%d"
+                  }
+                },
+                "status": {
+                  "label": "Trạng thái theo dự báo",
+                  "type_config": {
+                    "type": "text"
+                  }
+                }
+              },
+              "hide_index": true,
+              "selection_mode": [
+                "single-row"
+              ],
+              "on_select": "rerun",
+              "alt": "Danh sách đề xuất — chọn một dòng để giải thích"
+            },
+            "support": "action_unsupported",
+            "data": {
+              "columns": [
+                {
+                  "name": "store_id",
+                  "type": "int64"
+                },
+                {
+                  "name": "product_id",
+                  "type": "int64"
+                },
+                {
+                  "name": "on_hand",
+                  "type": "int64"
+                },
+                {
+                  "name": "pipeline",
+                  "type": "int64"
+                },
+                {
+                  "name": "forecast_h1",
+                  "type": "double"
+                },
+                {
+                  "name": "forecast_h2",
+                  "type": "double"
+                },
+                {
+                  "name": "forecast_h3",
+                  "type": "double"
+                },
+                {
+                  "name": "Orders",
+                  "type": "int64"
+                },
+                {
+                  "name": "status",
+                  "type": "large_string"
+                }
+              ],
+              "row_count": 2,
+              "column_count": 9,
+              "complete": true,
+              "preview": {
+                "rows": [
+                  [
+                    0,
+                    126,
+                    3,
+                    3,
+                    1.8461538461538463,
+                    1.8461538461538463,
+                    1.8461538461538463,
+                    0,
+                    "Chưa cần đặt thêm"
+                  ],
+                  [
+                    0,
+                    182,
+                    1,
+                    1,
+                    0.8076923076923077,
+                    0.8076923076923077,
+                    0.8076923076923077,
+                    1,
+                    "Cần bổ sung"
+                  ]
+                ]
+              },
+              "url": "../../media/10bd6bc0e19b276d54ea5e5d3307c696"
+            }
+          },
+          {
+            "type": "columns",
+            "children": [
+              {
+                "type": "column",
+                "children": []
+              },
+              {
+                "type": "column",
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "Chưa chọn dòng: đang hiển thị dòng đầu tiên trong danh sách hiện tại."
+            }
+          },
+          {
+            "type": "container",
+            "key": "pro_decision_ge",
+            "children": [
+              {
+                "type": "subheader",
+                "props": {
+                  "body": "Giải thích • Cửa hàng 0 / Sản phẩm 126"
+                }
+              },
+              {
+                "type": "caption",
+                "props": {
+                  "body": "Phương pháp: ma_26 • Chính sách: order_up_to • Mọi số liệu tại origin 2024-04-08."
+                }
+              },
+              {
+                "type": "columns",
+                "children": [
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Tồn hiện tại",
+                          "value": "3 đv",
+                          "label_visibility": "visible"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Hàng đang về",
+                          "value": "3 đv",
+                          "label_visibility": "visible"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Mức tồn mục tiêu",
+                          "value": "5,54 đv",
+                          "label_visibility": "visible"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "markdown",
+                "props": {
+                  "body": "Cơ sở tồn kho của chính sách: **6,00 đv**. Để đạt mức mục tiêu **5,54 đv**, sau quy tắc làm tròn của chính sách, lượng đặt đã lưu là **0 đv**."
+                }
+              },
+              {
+                "type": "caption",
+                "props": {
+                  "body": "Tồn dự kiến trước hàng mới: 2,31 đv. Order-up-to dùng tồn hiện tại + toàn bộ hàng đang về làm cơ sở; không dùng tồn dự kiến thay thế."
+                }
+              },
+              {
+                "type": "expander",
+                "props": {
+                  "label": "Công thức và đối chiếu chi tiết",
+                  "expanded": false,
+                  "type": "default"
+                },
+                "children": [
+                  {
+                    "type": "info",
+                    "props": {
+                      "body": "Công thức chính sách: Target = Σ w_h·F_h (coverage 3 tuần trên H1–H3); Base = Inventory Position; Order = ceil(max(Target − Base, 0))"
+                    }
+                  },
+                  {
+                    "type": "markdown",
+                    "props": {
+                      "body": "Cơ sở 6.00; mục tiêu 5.54; ceil(max(mục tiêu − cơ sở, 0)) → 0 đơn vị."
+                    }
+                  },
+                  {
+                    "type": "caption",
+                    "props": {
+                      "body": "Benchmark làm tròn theo quy tắc gốc; các policy còn lại dùng làm tròn lên. Cảnh báo thiếu chỉ là ước tính, không phải xác nhận nhu cầu mất."
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "CSV VN2 giữ toàn bộ cặp cửa hàng–sản phẩm theo đúng template; bộ lọc chỉ thu gọn bảng xem."
+            }
+          },
+          {
+            "type": "download_button",
+            "key": "ge_orders_csv",
+            "props": {
+              "label": "Tải đơn hàng CSV chuẩn VN2",
+              "type": "secondary",
+              "disabled": false,
+              "url": "../../media/ae75848695a20c2de4bb3e8317b15a12.csv",
+              "file_name": "vn2_orders.csv",
+              "mime": "text/csv",
+              "on_click": "rerun"
+            }
+          },
+          {
+            "type": "expander",
+            "key": "ge_policies",
+            "props": {
+              "label": "Các chính sách khác đã thực nghiệm",
+              "type": "default",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "boolean"
+            },
+            "value": false,
+            "children": []
+          },
+          {
+            "type": "expander",
+            "key": "ge_whatif",
+            "props": {
+              "label": "Mô phỏng What-if trên lịch sử",
+              "type": "default",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "boolean"
+            },
+            "value": false,
+            "children": []
+          },
+          {
+            "type": "container",
+            "key": "graduation_complete",
+            "children": [
+              {
+                "type": "caption",
+                "props": {
+                  "body": "VN2 • Hệ thống hỗ trợ quyết định cho đồ án. Tồn kho và đơn hàng là kết quả mô phỏng."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "sidebar",
+        "children": [
+          {
+            "type": "caption",
+            "props": {
+              "body": "Professional Graduation • 1.0"
+            }
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "Đồ án tốt nghiệp • Hệ thống thông tin"
+            }
+          },
+          {
+            "type": "popover",
+            "props": {
+              "label": "Hướng dẫn sử dụng",
+              "type": "secondary",
+              "icon": ":material/help:",
+              "disabled": false,
+              "open": false
+            },
+            "children": [
+              {
+                "type": "markdown",
+                "props": {
+                  "body": "Chọn cửa hàng, sản phẩm và thời gian. Dự báo và đơn hàng được xem từ kết quả đã lưu. Tồn kho là mô phỏng, không phải kho doanh nghiệp trực tuyến."
+                }
+              },
+              {
+                "type": "download_button",
+                "key": "professional_manual",
+                "props": {
+                  "label": "Tải hướng dẫn",
+                  "type": "secondary",
+                  "disabled": false,
+                  "url": "../../media/2e0c4d4deb39bf49320445048f8303f3.bin",
+                  "file_name": "USER_MANUAL_GRADUATION.md",
+                  "on_click": "rerun"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "event",
+        "children": []
+      },
+      {
+        "type": "bottom",
+        "children": []
+      }
+    ]
+  },
+  "actions": [
+    {
+      "key": "ge_store",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Cửa hàng"
+    },
+    {
+      "key": "ge_product",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Sản phẩm"
+    },
+    {
+      "key": "ge_dates",
+      "kind": "value",
+      "type": "date_input",
+      "label": "Thời gian"
+    },
+    {
+      "key": "pro_reset",
+      "kind": "trigger",
+      "type": "button",
+      "label": "Đặt lại"
+    },
+    {
+      "key": "ge_orders_model",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Mô hình / chính sách đã lưu"
+    },
+    {
+      "key": "ge_order_week",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Tuần đặt hàng"
+    },
+    {
+      "key": "ge_search",
+      "kind": "value",
+      "type": "text_input",
+      "label": "Tìm cửa hàng hoặc sản phẩm"
+    },
+    {
+      "key": "ge_orders_csv",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải đơn hàng CSV chuẩn VN2"
+    },
+    {
+      "key": "ge_policies",
+      "kind": "value",
+      "type": "expander",
+      "label": "Các chính sách khác đã thực nghiệm"
+    },
+    {
+      "key": "ge_whatif",
+      "kind": "value",
+      "type": "expander",
+      "label": "Mô phỏng What-if trên lịch sử"
+    },
+    {
+      "key": "professional_manual",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải hướng dẫn"
+    }
+  ]
+}

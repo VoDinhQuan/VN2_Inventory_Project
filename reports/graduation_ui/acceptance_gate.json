@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "scope": "Professional Graduation presentation and tested local workflows only",
+  "user_date": "2026-12-03",
+  "verified_at_utc": "2026-12-02T19:12:32.804154+00:00",
+  "branch": "ui/professional-graduation-edition",
+  "base_commit": "a170dd4e63187660981d32632bfe518c788cde9e",
+  "pytest": {
+    "tests": 307,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "pytest_exit_code": 0,
+  "http_checks": 16,
+  "browser_records": 30,
+  "real_row_selection": {
+    "status": "passed",
+    "expected_product": 182,
+    "detail_title": "Giải thích • Cửa hàng 0 / Sản phẩm 182",
+    "gesture": "real Chrome canvas second-row click"
+  },
+  "frozen_file_count": 538,
+  "frozen_inventory_and_hashes_equal": true,
+  "artifact_manifest_sha256": "5774b15d8420689fb3263af1f2eb867afb241c2b5ba29ccc579ec80529bf99d5",
+  "manifest_files": 160,
+  "limitations": [
+    "Existing three V1 dependency warnings",
+    "One timing run per version, no causal/general speed claim",
+    "Not a clean-install, public-deployment, comprehensive accessibility or student-defense rehearsal certification",
+    "Original research findings unchanged"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "before_sum_seconds": 167.60444739978993,
+  "after_sum_seconds": 108.98098220006796,
+  "viewports": {
+    "1920": {
+      "before_seconds": 55.514972999983,
+      "after_seconds": 29.200353399908636
+    },
+    "1440": {
+      "before_seconds": 32.48867239995161,
+      "after_seconds": 19.403275300050154
+    },
+    "1366": {
+      "before_seconds": 25.748727099911775,
+      "after_seconds": 19.759274800075218
+    },
+    "768": {
+      "before_seconds": 26.32199460006086,
+      "after_seconds": 20.384045400074683
+    },
+    "390": {
+      "before_seconds": 27.530080299882684,
+      "after_seconds": 20.234033299959265
+    }
+  },
+  "conditions": "fresh local server, fresh isolated Chrome profile, same routes/order/viewports",
+  "scope": "single descriptive runs;30same routes/viewports; after final tests, no concurrent QA. OS caches/thermal/external workloads not controlled; no general speedup attribution. More charts after redesign."
+}

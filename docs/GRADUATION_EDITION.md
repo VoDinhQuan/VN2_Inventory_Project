@@ -1,5 +1,11 @@
 # VN2 Intelligence — Graduation Edition
 
+## Professional Graduation Edition — 03/12/2026
+
+Phiên bản mới trên `ui/professional-graduation-edition`, base `a170dd4e`: giữ6trang nhưng nâng cấp shell/logo/cards/visualizations/businessinsights và giải thích order theo dòng được chọn. Launcher `run_dashboard.bat` nay mở `dashboard/graduation_app.py`; Enterprise12trang vẫn dùng `dashboard/app.py` để đối chiếu. Không đổi nghiên cứu/models/simulator/policies/database. Nội dung ngày02/12 bên dưới được giữ làm lịch sử baseline; tài liệu hiện hành: [User Manual](USER_MANUAL_GRADUATION.md), [Design System](UI_DESIGN_SYSTEM.md), [Implementation](../reports/graduation_ui/IMPLEMENTATION_REPORT.md) và [QA](../reports/graduation_ui/QA_REPORT.md).
+
+Các phần bổ sung: overview4cards có icon/help +cost–service/nhận xét; analysis7summarymetrics/3charts; forecast3cardsH1–H3/lookback/vùng dự báo/bảng sai số; comparison4mục tiêu độc lập/4charts/tab16configs; inventory3charts/forecast tại snapshot có thểN/A/trạng thái tuần theo quy tắc; order4KPI/selectiontable/giải thích mộtSKU/tải CSVfulltemplate. Full-data table cósearch/export và status highlighting có ý nghĩa; advancedSHAP/checksum/What-if vẫnlazy. Insights chỉ mô tả, không suy nguyên nhân hay lựa chọn mới trên test.
+
 ## Mục tiêu và phạm vi
 
 Ứng dụng hỗ trợ quyết định tồn kho ở mức đồ án đại học: đọc dữ liệu, xem dự báo Machine Learning đã lưu, so sánh kết quả mô phỏng và giải thích đơn đặt hàng. Giao diện mới gồm 6 trang, tái sử dụng backend V1 và UI Enterprise `36a8658d`. Không triển khai nghiên cứu Phase14–18, ERP, xác thực tài khoản, đơn thương mại hoặc huấn luyện mới. Dữ liệu mô phỏng không là tồn kho doanh nghiệp thời gian thực.

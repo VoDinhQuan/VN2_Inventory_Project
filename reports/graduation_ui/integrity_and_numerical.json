@@ -1,0 +1,115 @@
+{
+  "status": "passed",
+  "frozen": {
+    "files": 538,
+    "changed": [],
+    "database_sha256": "3d2c374a32bc3bdbdc9f774a4e68f63b20607a8f97d0356e8f8a60d3c3e5d4c7"
+  },
+  "numerical": [
+    {
+      "experiment": "EXP01",
+      "metric_max_difference": 0.0,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP02",
+      "metric_max_difference": 0.0,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP03",
+      "metric_max_difference": 8.881784197001252e-16,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP03B",
+      "metric_max_difference": 0.0,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP04",
+      "metric_max_difference": 4.440892098500626e-16,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP04S",
+      "metric_max_difference": 2.220446049250313e-16,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP05",
+      "metric_max_difference": 0.0,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP05MS",
+      "metric_max_difference": 0.0,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP05S",
+      "metric_max_difference": 8.881784197001252e-16,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP06",
+      "metric_max_difference": 0.0,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP06S",
+      "metric_max_difference": 2.220446049250313e-16,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP07",
+      "metric_max_difference": 0.0,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP08",
+      "metric_max_difference": 0.0,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP08N",
+      "metric_max_difference": 0.0,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP10",
+      "metric_max_difference": 4.440892098500626e-16,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    },
+    {
+      "experiment": "EXP11",
+      "metric_max_difference": 4.440892098500626e-16,
+      "cost_difference": 0.0,
+      "fill_difference": 0.0
+    }
+  ],
+  "csv": {
+    "rows": 599,
+    "quantity_mismatches": 0,
+    "template_order": true
+  },
+  "source_commit_before": "a170dd4e",
+  "branch": "ui/professional-graduation-edition",
+  "models_retrained": false,
+  "official_decisions_created": false
+}

@@ -1,14 +1,16 @@
 # Retail Inventory Intelligence — VN2
 
-## Graduation Edition — giao diện 6 trang
+## Professional Graduation Edition — giao diện 6 trang
 
-Phiên bản dành cho đồ án tốt nghiệp, phát triển trên nhánh `ui/graduation-edition`, tái sử dụng backend và các kết quả V1. Chạy từ thư mục dự án:
+Phiên bản chuyên nghiệp dành cho đồ án tốt nghiệp trên nhánh `ui/professional-graduation-edition`, kế thừa `ui/graduation-edition` và tái sử dụng backend/kết quả V1. Trên Windows có thể mở `run_dashboard.bat` (đã trỏ tới entry6trang), hoặc chạy từ thư mục dự án:
 
 ```powershell
 .venv/Scripts/python.exe -m streamlit run dashboard/graduation_app.py --server.address=127.0.0.1
 ```
 
 [Hướng dẫn Graduation Edition và demo 3–5 phút](docs/GRADUATION_EDITION.md). Entry Enterprise 12 trang `dashboard/app.py` cùng toàn bộ chức năng/tests/tài liệu cũ được giữ để đối chiếu và rollback. Không cần huấn luyện lại mô hình. Cần bộ database và artifacts đã bàn giao; không tạo dữ liệu thay thế khi thiếu assets.
+
+[Hướng dẫn sử dụng Professional](docs/USER_MANUAL_GRADUATION.md) · [Design System](docs/UI_DESIGN_SYSTEM.md) · [Báo cáo triển khai](reports/graduation_ui/IMPLEMENTATION_REPORT.md) · [QA](reports/graduation_ui/QA_REPORT.md).
 
 Hệ thống hỗ trợ quyết định tồn kho bán lẻ bằng tiếng Việt: audit dữ liệu, dự báo H1–H3, mô phỏng lost sales, so sánh chính sách và dashboard Streamlit. Đây là hệ thống nghiên cứu chạy local; tồn kho và đơn hàng hiển thị là kết quả mô phỏng, không phải trạng thái doanh nghiệp thời gian thực.
 
