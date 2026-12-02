@@ -1,0 +1,80 @@
+{
+  "run_id": "20261202T094009_ui_v2",
+  "measured_at_utc": "2026-12-02T10:25:34.243192+00:00",
+  "before_total_seconds": 77.463,
+  "after_total_seconds": 66.972,
+  "pages": [
+    {
+      "page": "overview",
+      "before_seconds": 7.864,
+      "after_seconds": 7.161,
+      "delta_seconds": -0.703
+    },
+    {
+      "page": "explore",
+      "before_seconds": 4.574,
+      "after_seconds": 6.406,
+      "delta_seconds": 1.832
+    },
+    {
+      "page": "quality",
+      "before_seconds": 3.186,
+      "after_seconds": 5.672,
+      "delta_seconds": 2.486
+    },
+    {
+      "page": "demand",
+      "before_seconds": 5.297,
+      "after_seconds": 5.418,
+      "delta_seconds": 0.121
+    },
+    {
+      "page": "forecast",
+      "before_seconds": 4.774,
+      "after_seconds": 5.879,
+      "delta_seconds": 1.105
+    },
+    {
+      "page": "inventory",
+      "before_seconds": 3.359,
+      "after_seconds": 5.108,
+      "delta_seconds": 1.749
+    },
+    {
+      "page": "orders",
+      "before_seconds": 10.643,
+      "after_seconds": 5.617,
+      "delta_seconds": -5.026
+    },
+    {
+      "page": "policies",
+      "before_seconds": 6.724,
+      "after_seconds": 5.152,
+      "delta_seconds": -1.572
+    },
+    {
+      "page": "compare",
+      "before_seconds": 11.82,
+      "after_seconds": 5.58,
+      "delta_seconds": -6.24
+    },
+    {
+      "page": "whatif",
+      "before_seconds": 5.089,
+      "after_seconds": 4.926,
+      "delta_seconds": -0.163
+    },
+    {
+      "page": "explain",
+      "before_seconds": 4.906,
+      "after_seconds": 4.438,
+      "delta_seconds": -0.468
+    },
+    {
+      "page": "export",
+      "before_seconds": 9.227,
+      "after_seconds": 5.615,
+      "delta_seconds": -3.612
+    }
+  ]
+}

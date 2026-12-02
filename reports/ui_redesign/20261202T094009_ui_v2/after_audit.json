@@ -1,0 +1,188 @@
+{
+  "run_id": "20261202T094009_ui_v2",
+  "captured_at_utc": "2026-12-02T10:25:34.243192+00:00",
+  "smoke_returncode": 0,
+  "desktop_1440": [
+    {
+      "page": "overview",
+      "load_seconds": 7.161,
+      "title": "Tổng quan hệ thống",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "plotly": 4,
+      "errors": 0
+    },
+    {
+      "page": "explore",
+      "load_seconds": 6.406,
+      "title": "Khám phá dữ liệu",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "plotly": 5,
+      "errors": 0
+    },
+    {
+      "page": "quality",
+      "load_seconds": 5.672,
+      "title": "Chất lượng dữ liệu",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "plotly": 2,
+      "errors": 0
+    },
+    {
+      "page": "demand",
+      "load_seconds": 5.418,
+      "title": "Phân tích nhu cầu",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "plotly": 5,
+      "errors": 0
+    },
+    {
+      "page": "forecast",
+      "load_seconds": 5.879,
+      "title": "Dự báo nhu cầu",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "plotly": 3,
+      "errors": 0
+    },
+    {
+      "page": "inventory",
+      "load_seconds": 5.108,
+      "title": "Quản lý tồn kho",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "plotly": 4,
+      "errors": 0
+    },
+    {
+      "page": "orders",
+      "load_seconds": 5.617,
+      "title": "Đề xuất đặt hàng",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "plotly": 3,
+      "errors": 0
+    },
+    {
+      "page": "policies",
+      "load_seconds": 5.152,
+      "title": "Mô phỏng và tối ưu chính sách",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "plotly": 2,
+      "errors": 0
+    },
+    {
+      "page": "compare",
+      "load_seconds": 5.58,
+      "title": "So sánh mô hình",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "plotly": 4,
+      "errors": 0
+    },
+    {
+      "page": "whatif",
+      "load_seconds": 4.926,
+      "title": "Phân tích What-if",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "plotly": 2,
+      "errors": 0
+    },
+    {
+      "page": "explain",
+      "load_seconds": 4.438,
+      "title": "Giải thích mô hình",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "plotly": 0,
+      "errors": 0
+    },
+    {
+      "page": "export",
+      "load_seconds": 5.615,
+      "title": "Xuất báo cáo và giới thiệu",
+      "viewport": 1440,
+      "scrollWidth": 1440,
+      "plotly": 0,
+      "errors": 0
+    }
+  ],
+  "responsive": [
+    {
+      "page": "overview",
+      "width": 1920,
+      "height": 1080,
+      "scrollWidth": 1920,
+      "overflow": false
+    },
+    {
+      "page": "orders",
+      "width": 1920,
+      "height": 1080,
+      "scrollWidth": 1920,
+      "overflow": false
+    },
+    {
+      "page": "overview",
+      "width": 1366,
+      "height": 768,
+      "scrollWidth": 1366,
+      "overflow": false
+    },
+    {
+      "page": "orders",
+      "width": 1366,
+      "height": 768,
+      "scrollWidth": 1366,
+      "overflow": false
+    },
+    {
+      "page": "overview",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false
+    },
+    {
+      "page": "orders",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "overflow": false
+    },
+    {
+      "page": "overview",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false
+    },
+    {
+      "page": "orders",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false
+    },
+    {
+      "page": "forecast",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false
+    },
+    {
+      "page": "policies",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "overflow": false
+    }
+  ],
+  "js_exceptions": []
+}

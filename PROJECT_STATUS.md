@@ -2,7 +2,16 @@
 
 Cập nhật: 02/12/2026, Asia/Saigon.
 
-V1 qua Phase0–12 được bảo toàn; Phase13 audit ban đầu có Independent Review PARTIAL PASS. Phase13.1 khắc phục công cụ trong namespace mới, bản chốt schema13.1.1 đạt PASS trong phạm vi remediation. Dừng trước Phase14 để người dùng review. Chưa triển khai/huấn luyện hoặc có kết quả nghiên cứu V2, không thay thuật toán hay kết quả Official Test V1. Bản thảo học thuật vẫn chưa phải bản nộp theo mẫu trường/GVHD duyệt; không tự chấm điểm hoặc tuyên bố sẵn sàng bảo vệ.
+V1 qua Phase0–12 được bảo toàn; Phase13 audit ban đầu có Independent Review PARTIAL PASS. Phase13.1 khắc phục công cụ trong namespace mới, bản chốt schema13.1.1 đạt PASS trong phạm vi remediation. Trên nhánh riêng `ui/enterprise-dashboard-redesign`, **UI Redesign V2 (VN2 Intelligence — Enterprise Inventory Intelligence Dashboard)** đã hoàn tất nâng cấp giao diện cho toàn bộ 12 trang Streamlit từ kết quả V1 đã khóa, không thay đổi dữ liệu gốc, mô hình, simulator hay Official Test; nghiên cứu V2 (Phase 14–20) vẫn giữ nguyên trạng thái chưa triển khai.
+
+## UI Redesign V2 — Enterprise Dashboard (`ui/enterprise-dashboard-redesign`), 02/12/2026
+
+- Nhánh cô lập `ui/enterprise-dashboard-redesign` (tách từ `v2/phase13-independent-audit` tại `8617f0d8`, không merge vào `main` và không push). Run bằng chứng: `reports/ui_redesign/20261202T094009_ui_v2/`.
+- **Design System & App Shell**: Cấu hình `.streamlit/config.toml` (Deep Navy `#0F172A` sidebar, Primary `#2563EB`, Canvas `#F1F5F9`, Card `#FFFFFF`), bộ tokens/theme/Plotly tại `dashboard/styles/`, logo vector SVG tại `dashboard/assets/`, 10 module component tái sử dụng tại `dashboard/components/` và `Global Filter Bar` cố định đầu workspace có Popover `Phân khúc` (ProductGroup, ABC–XYZ, SBC) + Reset Filters giữ session state xuyên 12 trang.
+- **Business Insights Engine & Tối ưu SQL**: Tạo `dashboard/services/insights.py` (rule-based insights hoàn toàn từ dữ liệu thực, công khai đánh đổi Cost–Service), mở rộng `dashboard/services/decisions.py` (`RISK_LEVEL_RULES` heuristic & decision trace theo công thức từng policy) và đẩy các truy vấn tổng hợp/lọc trong `dashboard/services/data.py` xuống SQLite sẵn có.
+- **Nâng cấp 12 trang (`dashboard/pages/views/`)**: Toàn bộ 12 trang (`overview`..`export`) được nâng cấp phân cấp KPI, biểu đồ Plotly chuẩn hóa (tăng từ 13 lên 34 biểu đồ trên `1440×900`), `DataTable` chuẩn `st.column_config`, tải CSV và ghi rõ `V2 Pending` cho các tính năng V2 chưa triển khai.
+- **Kiểm chứng sau chỉnh sửa cuối**: `mypy dashboard` đạt 0 lỗi / 37 tệp; full `pytest` đạt **225 passed, 0 failed, 0 skipped** (`204,28s`, gồm 7 test mới trong `tests/test_ui_redesign.py`); `scripts/smoke_dashboard.py` đạt **28/28 checks / 12 trang / 6 lượt tải HTTP 200**; Chrome headless đa màn hình (`1440×900`, `1920×1080`, `1366×768`, `768×1024`, `390×844`) đạt **0 lỗi JS, 0 tràn khung ngang**, giảm tổng thời gian tải 12 trang từ `77,463s` xuống `66,972s` (`-13,5%`); xác thực SHA-256 `reference/`, `database/vn2.sqlite3` và `models/phase6/*.joblib` trùng khớp 100% `baseline_hashes.json`.
+- **Tài liệu mới**: `docs/DESIGN_SYSTEM.md`, `docs/UI_UX_DESIGN_SPECIFICATION.md`, `docs/USER_MANUAL_UI_V2.md`, `docs/DASHBOARD_REDESIGN_REPORT.md` và `reports/ui_redesign/20261202T094009_ui_v2/{visual_review.md,test_results.xml,performance_report.json,after_audit.json,artifact_manifest.json}`.
 
 ## Phase13.1 — Audit Remediation, 02/12/2026
 

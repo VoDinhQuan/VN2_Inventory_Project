@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-12-02 — UI Redesign V2: VN2 Intelligence Enterprise Dashboard
+
+- Tạo nhánh cô lập `ui/enterprise-dashboard-redesign` từ `v2/phase13-independent-audit`; bảo toàn tuyệt đối `reference/`, `database/vn2.sqlite3`, `models/phase6/*.joblib`, `src/`, `results/` và toàn bộ artifacts Phase 0–13.1 (kiểm tra SHA-256 khớp 100%).
+- Xây dựng Design System tập trung (`.streamlit/config.toml`, `dashboard/styles/{tokens,theme,charts}.py`, `dashboard/assets/vn2_{logo,icon}.svg`) với Deep Navy sidebar `#0F172A`, Primary `#2563EB`, Background `#F1F5F9`, semantic colors và Typography tiếng Việt.
+- Tái cấu trúc App Shell (`dashboard/app.py`): 5 nhóm điều hướng (`WORKSPACE`, `DATA INTELLIGENCE`, `FORECASTING`, `INVENTORY PLANNING`, `REPORTING`), thẻ trạng thái `V1 Frozen`/`V2 Pending`, `page_header` gọn và `Global Filter Bar` cố định trên đầu workspace kèm Popover `Phân khúc` và `Đặt lại`.
+- Bổ sung thư viện component tại `dashboard/components/` (`layout`, `filters`, `metrics`, `alerts`, `insights`, `charts`, `tables`, `decisions_ui`, `states`), Business Insights Engine (`dashboard/services/insights.py`), `RISK_LEVEL_RULES` / decision trace (`dashboard/services/decisions.py`) và tối ưu truy vấn SQLite đẩy điều kiện (`dashboard/services/data.py`).
+- Nâng cấp toàn bộ 12 trang trong `dashboard/pages/views/`, bổ sung `tests/test_ui_redesign.py`, chụp đối chứng Before/After và kiểm thử đa màn hình (`1440×900`, `1920×1080`, `1366×768`, `768×1024`, `390×844`) với 0 lỗi JS / 0 tràn khung, 225 pytest pass, 37 tệp `mypy` pass, 28/28 smoke checks pass, giảm tổng tải 12 trang 77,463s → 66,972s.
+- Bổ sung bộ tài liệu: `docs/DESIGN_SYSTEM.md`, `docs/UI_UX_DESIGN_SPECIFICATION.md`, `docs/USER_MANUAL_UI_V2.md`, `docs/DASHBOARD_REDESIGN_REPORT.md` và cập nhật `dashboard/README.md`, `PROJECT_STATUS.md`.
+
 ## 2026-12-02 — Phase13.1 Audit Remediation and Gate Hardening
 
 - Tạo audit_tools/phase13_1 và regression tests, không sửa source nghiên cứu hoặc helpers/evidence đã frozen. Schema13.1.1 xác minh JSON/coverage/findings, actual collection/XML, command exit codes, execution ledger, stored gate, source anchors và SHA manifests.

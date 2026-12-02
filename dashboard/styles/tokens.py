@@ -1,5 +1,69 @@
-"""Accessible enterprise palette; no private Streamlit CSS selectors."""
-NAVY = '#142D4E'
-GREEN = '#16835D'
-SLATE = '#718096'
-PALETTE = [NAVY, GREEN, '#4382A8', '#9B6D37', '#8467A5', SLATE]
+"""Enterprise design system tokens for VN2 Intelligence (no private Streamlit CSS selectors)."""
+
+# Core surfaces & brand tokens
+SIDEBAR_BG = "#0F172A"
+SIDEBAR_SURFACE = "#1E293B"
+SIDEBAR_BORDER = "#334155"
+SIDEBAR_TEXT = "#F8FAFC"
+SIDEBAR_MUTED = "#94A3B8"
+
+PRIMARY = "#2563EB"
+PRIMARY_HOVER = "#1D4ED8"
+PRIMARY_SOFT = "#EFF6FF"
+PRIMARY_BORDER = "#BFDBFE"
+
+BACKGROUND = "#F1F5F9"
+CARD_SURFACE = "#FFFFFF"
+CARD_MUTED_SURFACE = "#F8FAFC"
+BORDER = "#E2E8F0"
+BORDER_STRONG = "#CBD5E1"
+
+TEXT_PRIMARY = "#0F172A"
+TEXT_SECONDARY = "#64748B"
+TEXT_MUTED = "#94A3B8"
+
+# Semantic status colors
+SUCCESS = "#059669"
+SUCCESS_SOFT = "#ECFDF5"
+SUCCESS_BORDER = "#A7F3D0"
+
+WARNING = "#D97706"
+WARNING_SOFT = "#FFFBEB"
+WARNING_BORDER = "#FDE68A"
+
+DANGER = "#DC2626"
+DANGER_SOFT = "#FEF2F2"
+DANGER_BORDER = "#FECACA"
+
+INFO = "#0284C7"
+INFO_SOFT = "#F0F9FF"
+INFO_BORDER = "#BAE6FD"
+
+# Semantic chart colors
+ACTUAL_NAVY = "#0F172A"
+FORECAST_BLUE = "#2563EB"
+QUANTILE_FILL = "rgba(37, 99, 235, 0.14)"
+QUANTILE_LINE = "#93C5FD"
+BENCHMARK_NEUTRAL = "#64748B"
+RISK_RED = "#DC2626"
+RISK_AMBER = "#D97706"
+IMPROVEMENT_GREEN = "#059669"
+
+# Typography scale (Vietnamese-compatible stack)
+FONT_FAMILY = "'Inter', 'Be Vietnam Pro', 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif"
+MONO_FAMILY = "'JetBrains Mono', 'Cascadia Code', Consolas, monospace"
+
+# Backward-compatible aliases kept for existing modules/tests
+NAVY = TEXT_PRIMARY
+GREEN = SUCCESS
+SLATE = TEXT_SECONDARY
+PALETTE = [FORECAST_BLUE, ACTUAL_NAVY, IMPROVEMENT_GREEN, WARNING, INFO, BENCHMARK_NEUTRAL, DANGER]
+
+STATUS_STYLES: dict[str, tuple[str, str, str]] = {
+    "success": (SUCCESS, SUCCESS_SOFT, SUCCESS_BORDER),
+    "warning": (WARNING, WARNING_SOFT, WARNING_BORDER),
+    "danger": (DANGER, DANGER_SOFT, DANGER_BORDER),
+    "info": (INFO, INFO_SOFT, INFO_BORDER),
+    "neutral": (TEXT_SECONDARY, CARD_MUTED_SURFACE, BORDER),
+    "primary": (PRIMARY, PRIMARY_SOFT, PRIMARY_BORDER),
+}

@@ -1,0 +1,530 @@
+{
+  "run_id": "20261202T094009_ui_v2",
+  "generated_at_utc": "2026-12-02T10:40:21.702529+00:00",
+  "git_branch": "ui/enterprise-dashboard-redesign",
+  "base_commit_head": "8617f0d8ae5b62fa3cf5c48446f1fc3dd9189227",
+  "immutable_verification": {
+    "database_sha256": "3d2c374a32bc3bdbdc9f774a4e68f63b20607a8f97d0356e8f8a60d3c3e5d4c7",
+    "reference_files_count": 18,
+    "model_artifacts_count": 165,
+    "matches_baseline_hashes": true
+  },
+  "git_status_porcelain": [
+    " M .streamlit/config.toml",
+    " M CHANGELOG.md",
+    " M PROJECT_STATUS.md",
+    " M dashboard/README.md",
+    " M dashboard/app.py",
+    " M dashboard/components/__init__.py",
+    " M dashboard/components/common.py",
+    " M dashboard/pages/views/compare.py",
+    " M dashboard/pages/views/demand.py",
+    " M dashboard/pages/views/explain.py",
+    " M dashboard/pages/views/explore.py",
+    " M dashboard/pages/views/export.py",
+    " M dashboard/pages/views/forecast.py",
+    " M dashboard/pages/views/inventory.py",
+    " M dashboard/pages/views/orders.py",
+    " M dashboard/pages/views/overview.py",
+    " M dashboard/pages/views/policies.py",
+    " M dashboard/pages/views/quality.py",
+    " M dashboard/pages/views/whatif.py",
+    " M dashboard/services/__init__.py",
+    " M dashboard/services/data.py",
+    " M dashboard/services/decisions.py",
+    " M dashboard/styles/__init__.py",
+    " M dashboard/styles/tokens.py",
+    "?? dashboard/assets/",
+    "?? dashboard/components/alerts.py",
+    "?? dashboard/components/charts.py",
+    "?? dashboard/components/decisions_ui.py",
+    "?? dashboard/components/filters.py",
+    "?? dashboard/components/insights.py",
+    "?? dashboard/components/layout.py",
+    "?? dashboard/components/metrics.py",
+    "?? dashboard/components/states.py",
+    "?? dashboard/components/tables.py",
+    "?? dashboard/services/insights.py",
+    "?? dashboard/styles/charts.py",
+    "?? dashboard/styles/theme.py",
+    "?? docs/DASHBOARD_REDESIGN_REPORT.md",
+    "?? docs/DESIGN_SYSTEM.md",
+    "?? docs/UI_UX_DESIGN_SPECIFICATION.md",
+    "?? docs/USER_MANUAL_UI_V2.md",
+    "?? reports/ui_redesign/",
+    "?? tests/test_ui_redesign.py"
+  ],
+  "artifacts_count": 94,
+  "artifacts": [
+    {
+      "path": ".streamlit/config.toml",
+      "bytes": 1690,
+      "sha256": "857ba9df3dfabb5e2a7517edd0b2e3280d02f659619235ffe0abb9862ff57345"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 17303,
+      "sha256": "f02b14a8f0de787c7fd79e712dacf949f8e97f7c6b13de78adc6a9a1b4916f37"
+    },
+    {
+      "path": "dashboard/app.py",
+      "bytes": 8731,
+      "sha256": "75a521c7ac9423023657c184032308fd8ac4e4338eb8591169bf6f8dccf1450a"
+    },
+    {
+      "path": "dashboard/assets/vn2_icon.svg",
+      "bytes": 545,
+      "sha256": "32299fa7d1ee861bb8b10a03f2792ea408a0d92628552895081758d349ec0cfe"
+    },
+    {
+      "path": "dashboard/assets/vn2_logo.svg",
+      "bytes": 867,
+      "sha256": "55a2001fd22a961ed7cc83926fde3368af77217394bfa27792de105ef1f1ac6b"
+    },
+    {
+      "path": "dashboard/components/__init__.py",
+      "bytes": 1294,
+      "sha256": "255e114c1286349e69068e0502e4c59f825279a05f9a292546ed3c9115173dfa"
+    },
+    {
+      "path": "dashboard/components/alerts.py",
+      "bytes": 1166,
+      "sha256": "20c53f587bcdb502a7ae462834f8497ce37ddf7ec4c59012a818c500ee8c5fe3"
+    },
+    {
+      "path": "dashboard/components/charts.py",
+      "bytes": 2934,
+      "sha256": "dbc0c2c52b2a4c025135a25dc649374de54fd8d298d7df31890bd99668a7216e"
+    },
+    {
+      "path": "dashboard/components/common.py",
+      "bytes": 6631,
+      "sha256": "c69960fca3f972f09ae154b217f4c97e46a50a5e845f29abdcbf9a4392a6c055"
+    },
+    {
+      "path": "dashboard/components/decisions_ui.py",
+      "bytes": 10183,
+      "sha256": "43744eb3c3d5538171f77f0534677d22bea8f5f2230c21d48839e47d184e3445"
+    },
+    {
+      "path": "dashboard/components/filters.py",
+      "bytes": 8321,
+      "sha256": "626eb24ef656702ba37d67f0c8c26db30d4a67202c1ef6f1b35a8c5e98febc37"
+    },
+    {
+      "path": "dashboard/components/insights.py",
+      "bytes": 1923,
+      "sha256": "1176ca9f2e1bea18e6c3bf36f5e7cd1b904cf5de2709341185b0107cda4ba830"
+    },
+    {
+      "path": "dashboard/components/layout.py",
+      "bytes": 3572,
+      "sha256": "4e363c1701c7b4b796845110295a471fb3a8a15150c60f497ccd725960592362"
+    },
+    {
+      "path": "dashboard/components/metrics.py",
+      "bytes": 4670,
+      "sha256": "da18d94c325babd2e7435d52954f3c7ba3b9e0d9b5f4a14c242d6439b390edd0"
+    },
+    {
+      "path": "dashboard/components/states.py",
+      "bytes": 1669,
+      "sha256": "82d22b39320cc210c4cbf688c983bf537a84b0af2557c909bd92f5e479c2017b"
+    },
+    {
+      "path": "dashboard/components/tables.py",
+      "bytes": 7481,
+      "sha256": "865e8979c4d49faa206f69ad75a7fe269de3b24ec4ea1a6f87a2053543261542"
+    },
+    {
+      "path": "dashboard/pages/views/compare.py",
+      "bytes": 12387,
+      "sha256": "cf75b32f52b00642733bf79be8c18d3d4604f5a98c99ebd8252615bb065cb411"
+    },
+    {
+      "path": "dashboard/pages/views/demand.py",
+      "bytes": 10737,
+      "sha256": "d1380933abe7e8c6c8aa2ed3fe7dd57c79aef784e5a3b568074fb498b9303463"
+    },
+    {
+      "path": "dashboard/pages/views/explain.py",
+      "bytes": 12375,
+      "sha256": "7b4f2b59d8f1c8113fe77d3d98ff5254728d5fee913a5a533b09e62578e57c20"
+    },
+    {
+      "path": "dashboard/pages/views/explore.py",
+      "bytes": 9367,
+      "sha256": "3cd994a00e02eaf188454310a41c8c99a3e4144a867b9c723fb7fb268ea53740"
+    },
+    {
+      "path": "dashboard/pages/views/export.py",
+      "bytes": 8666,
+      "sha256": "d751942b1d520409d708371d22d3c2c73fb4e4212f2a5af681df15057d98778a"
+    },
+    {
+      "path": "dashboard/pages/views/forecast.py",
+      "bytes": 13175,
+      "sha256": "170535c5d0251be3c33bd2dc964152aa1b67a6c50881f794906c78b96652ab2f"
+    },
+    {
+      "path": "dashboard/pages/views/inventory.py",
+      "bytes": 11227,
+      "sha256": "375375b0dc4a5813fb3744699ccbf5286896a1ffe7f7a11a91c4228aab2734fc"
+    },
+    {
+      "path": "dashboard/pages/views/orders.py",
+      "bytes": 16440,
+      "sha256": "f324188523cba18b31ba361190dd0835c588f8d5dc4f6532e499666391d78c07"
+    },
+    {
+      "path": "dashboard/pages/views/overview.py",
+      "bytes": 16695,
+      "sha256": "d8f0e6ff9dea250aa4f6f6138432af91f85d2e917ce33a3a0fd2d4b46772b532"
+    },
+    {
+      "path": "dashboard/pages/views/policies.py",
+      "bytes": 10780,
+      "sha256": "c36df65121c0c502d3cc973b88b1f406e7ea839ee3b1906841d2a95eab14954c"
+    },
+    {
+      "path": "dashboard/pages/views/quality.py",
+      "bytes": 10835,
+      "sha256": "a59f49332c2cb220402332b96d56a5f2e45283107be462dc6fafd10d04a65d73"
+    },
+    {
+      "path": "dashboard/pages/views/whatif.py",
+      "bytes": 14687,
+      "sha256": "d57e126f7f3887cc784c711cbe4bb093ba5e0d12c9c537fb8225f9bb71008cbd"
+    },
+    {
+      "path": "dashboard/README.md",
+      "bytes": 3149,
+      "sha256": "edb8070be32eaf8c22bded17dd5d86e62f49c33da2d2a128afee867103656e36"
+    },
+    {
+      "path": "dashboard/services/__init__.py",
+      "bytes": 218,
+      "sha256": "9149e97a6f11e93902ddfd273008cae0d08988d7fdb4122ce7294b1dd1c6d3ce"
+    },
+    {
+      "path": "dashboard/services/data.py",
+      "bytes": 25719,
+      "sha256": "5c364edb0c410f855df7e80a0ec689db3df6dfec0f369d186e75b94ec1866874"
+    },
+    {
+      "path": "dashboard/services/decisions.py",
+      "bytes": 14615,
+      "sha256": "4b3c17a0113f2eb7a5be070b5eaeb125d31a4169f683c434be8dff1f967509de"
+    },
+    {
+      "path": "dashboard/services/insights.py",
+      "bytes": 17095,
+      "sha256": "149576da04f4d50e6f0bd29657024c143b5746b469398772390403a232efe9d7"
+    },
+    {
+      "path": "dashboard/services/scenarios.py",
+      "bytes": 5436,
+      "sha256": "52ae88e2221ef12cece58d43b53041edc9eb0a0dc899c4042ccdbcaad88c570a"
+    },
+    {
+      "path": "dashboard/services/whatif.py",
+      "bytes": 1334,
+      "sha256": "0e00d93c3398457e9842b0339cdcde87289cba2d56a4e174d760f8a83a49b9f5"
+    },
+    {
+      "path": "dashboard/styles/__init__.py",
+      "bytes": 138,
+      "sha256": "649dcf75351b770dafd565afb6ad7bb9bb46dec4611ff4ba65bef2bba7f95e6e"
+    },
+    {
+      "path": "dashboard/styles/charts.py",
+      "bytes": 2517,
+      "sha256": "968e74b28002ec68e8316e7b91fb406664440ab673411d6ea0282d1ba47a5979"
+    },
+    {
+      "path": "dashboard/styles/theme.py",
+      "bytes": 4806,
+      "sha256": "e3b2fec79a38979cd560145e4bc67763c8dbcca562351465e0ab6dcea46de087"
+    },
+    {
+      "path": "dashboard/styles/tokens.py",
+      "bytes": 1940,
+      "sha256": "262aa9af4aead6ab8b5dee80efdf51dea0d94f1d8e36f0b6890c727a7c35e1b8"
+    },
+    {
+      "path": "docs/DASHBOARD_REDESIGN_REPORT.md",
+      "bytes": 10348,
+      "sha256": "025986f6c00e5a80b9ceb3009b4e13066822c181a9ba1802376f35b580a69fc0"
+    },
+    {
+      "path": "docs/DESIGN_SYSTEM.md",
+      "bytes": 10353,
+      "sha256": "d66954ed5997a077708e09091234db2272f202da341240d11d1836f0827c3d9e"
+    },
+    {
+      "path": "docs/UI_UX_DESIGN_SPECIFICATION.md",
+      "bytes": 13256,
+      "sha256": "b87046ceaca9dbd11e4e580c293b0e27afdb6b3e76c9a1536b9a2174a3dc46ce"
+    },
+    {
+      "path": "docs/USER_MANUAL_UI_V2.md",
+      "bytes": 8275,
+      "sha256": "da9b1b526d0eebf2eb8c5019298af34e534660ff94a53de3a09fbf5d5f101c9f"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 51075,
+      "sha256": "9c0b028b10a9e440920bf9ec2f76e0fa6a4792afb40ba1abf54a8c3afe6633e4"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/compare_desktop_1440.png",
+      "bytes": 144533,
+      "sha256": "19890bda01b314c0ad0ba1fefa122e038138c1502786e74126fe422432ad40e5"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/demand_desktop_1440.png",
+      "bytes": 139142,
+      "sha256": "c4c8a4a00df56ddda98c2b5bd1297b772ae38cbfd90a042d065a73ef7a8dd3ce"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/explain_desktop_1440.png",
+      "bytes": 123918,
+      "sha256": "0aa0180652d8b40e7d96c24d11513c97f8f7cf8a5191917402ed6b47493aa4be"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/explore_desktop_1440.png",
+      "bytes": 132853,
+      "sha256": "e19e28aa46dd94bc0abf4a28d03262be96aa37f83d42203aab8b9f9c07aa320a"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/export_desktop_1440.png",
+      "bytes": 152013,
+      "sha256": "069b290fb815c329967f104bf2e5de33e3062d8b33c01df3604c5f472852c674"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/forecast_desktop_1440.png",
+      "bytes": 141549,
+      "sha256": "50e857070204c8756752d1e90c65a260f9182d02d78a16f6575db234b50e5f08"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/inventory_desktop_1440.png",
+      "bytes": 136503,
+      "sha256": "41cb193927a209cb205c5f4547eeac9cb2218719218d07d303e4b496c9675525"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/orders_1366x768.png",
+      "bytes": 128970,
+      "sha256": "07e197b99c667a2abb6a68778e9d570c8c33bcee23f7c152bc27370dd67fe38f"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/orders_1920x1080.png",
+      "bytes": 193160,
+      "sha256": "7ad21a31b5f9c52a89041a023d3dd0d0491a3066634a3a622e5147a1bff64c02"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/orders_desktop_1440.png",
+      "bytes": 158237,
+      "sha256": "22e831e6f7c7ef4ba6af88e463ce3611da8b948209ee14fabfe667c529f38d5e"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/overview_1366x768.png",
+      "bytes": 128928,
+      "sha256": "bbf5ba6ab6f5d68ced7f133c2e1ae97ba791ebfe738732e83e97829e77fb3841"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/overview_1920x1080.png",
+      "bytes": 189300,
+      "sha256": "48f5a3004d41dc8599736bf155d09658c50c6826eab14ba3e28f13cfc54aedd5"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/overview_desktop_1440.png",
+      "bytes": 151610,
+      "sha256": "baeefde30c48e167cef8f61753fa86ce61c7fb303d9e4910dbb6ff00c4fe3eca"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/policies_desktop_1440.png",
+      "bytes": 146786,
+      "sha256": "fffd0c31e1256591571de73e13db943ddb8b01b3aa9361b2179b40fe0373f4ed"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/quality_desktop_1440.png",
+      "bytes": 132756,
+      "sha256": "3028cd7800198721c64d8082922290d1884d20287b6ce527bc5f82d0da329d49"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after/whatif_desktop_1440.png",
+      "bytes": 134882,
+      "sha256": "bfad2f37ad7edb2e4e1da6b84b1d25a6b701602efb4f80a684b22ffc2e2e7172"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/after_audit.json",
+      "bytes": 4060,
+      "sha256": "c95f1eb544c045dc3c6d53303ed07663a6c67827373d5e17eb81565e47341202"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/baseline_hashes.json",
+      "bytes": 23929,
+      "sha256": "1ec711e2c0abf431ca1febe61de575689ea418e716dbd926204339508b8b6143"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/compare_desktop_1440.png",
+      "bytes": 133022,
+      "sha256": "309254a6a139e69cdbef2fc29c3b058e9cddded3b52c4a9f21194b892c77cc01"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/demand_desktop_1440.png",
+      "bytes": 119430,
+      "sha256": "c0775404161fcc08965b313173cbe5fe8149b2544a618102b51ee108fa3ea31c"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/explain_desktop_1440.png",
+      "bytes": 106491,
+      "sha256": "81ad12a68e498cd3f20a35e9d439f1e3b0b120ed3b26a59068cce5270ce0e0ed"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/explore_desktop_1440.png",
+      "bytes": 126313,
+      "sha256": "fcc0fd0dc6d480f3c62a463a5569fc4d9e5e17133389cc15017be156f39e1e2e"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/export_desktop_1440.png",
+      "bytes": 136819,
+      "sha256": "67e482c98570e018db080b0be36f3c564bda9eeaf8026fdac9393a76b4876b66"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/forecast_desktop_1440.png",
+      "bytes": 113248,
+      "sha256": "777bd9bceb9879de28ba619ec7f94473eccf12b09b5a4737a642cfe77c7481a2"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/inventory_desktop_1440.png",
+      "bytes": 121183,
+      "sha256": "590d85af6ea93a6a68ae1690b08dd0f289ff9a194d0a07ef1fb960a066bc03d1"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/orders_desktop_1440.png",
+      "bytes": 136341,
+      "sha256": "7753072c21b15e73a9d27d7431a0214b90b3049588c804779b7ad88128c73c4b"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/overview_desktop_1440.png",
+      "bytes": 103391,
+      "sha256": "cb185b469af2a61f01568af04768ea3d906c1e4f6ad4ae88c6558a955ff8042c"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/overview_mobile_390.png",
+      "bytes": 41793,
+      "sha256": "21e5188837ea5616811b85b3308bee09e4d01fdc90bf7e12b0d28e7c6bbe6fd7"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/policies_desktop_1440.png",
+      "bytes": 120076,
+      "sha256": "c522ff8685aa1481479144815860eee0e107e971c040e1327dbfa0562bedd455"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/quality_desktop_1440.png",
+      "bytes": 103445,
+      "sha256": "76c7d21030ff4b177ff6f71877721a3b0e6cb1fb28b5ebd1ddfeb754551818f8"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before/whatif_desktop_1440.png",
+      "bytes": 124141,
+      "sha256": "3fa6676080197c8c5275bbe60707f2522b28d7888b97a4dfdb8aa24cf7873fcd"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before_audit.json",
+      "bytes": 2100,
+      "sha256": "3dfd36e03ec5d0183e2d0c1f64e67165917f36587e36e7abdacdfa6298a9680f"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before_server_stderr.log",
+      "bytes": 67,
+      "sha256": "4af68971ed22330f60ea3f1f9d088159530948f04f423629cd111241f508a0a3"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/before_server_stdout.log",
+      "bytes": 93,
+      "sha256": "249c2f34af8f76e711545e181166264e486f01ef74bb58940707bd8e9f53be88"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/mobile/forecast_390x844.png",
+      "bytes": 45333,
+      "sha256": "056e2c8ba1563581cd65911c0030205992891580785f5dc45a5bcb5bc27df05d"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/mobile/orders_390x844.png",
+      "bytes": 46900,
+      "sha256": "45a6b79acc96c8d0bef648383a825eecc7b85a8107cc550be3bba3bce6e2790b"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/mobile/orders_768x1024.png",
+      "bytes": 112966,
+      "sha256": "2f9c8a6ab491bea7577a283cf9d334deedbeb38f3e78004df151aa4261f75452"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/mobile/overview_390x844.png",
+      "bytes": 47200,
+      "sha256": "30a23c7ed84b10a0677bc7dcdce42eeaae9683c0c54195295a74d94e247b94dc"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/mobile/overview_768x1024.png",
+      "bytes": 104896,
+      "sha256": "9b53e51b64ae1d910e5ed0602cadec52e3bb2d1803663e64addb75745b3a37a1"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/mobile/policies_390x844.png",
+      "bytes": 49634,
+      "sha256": "ada9f0627fd910545fa6ea81d5ba0be1f4929229e27c6fe2e764271b35213c35"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/performance_report.json",
+      "bytes": 1802,
+      "sha256": "fa4506066caf5f898a6b0b787429e606ae3ab595ec1ebfa05f711429f4d7c082"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/test_results.xml",
+      "bytes": 26157,
+      "sha256": "8d9b5d29af877996b3564719e3f6d147f48cf2715d9973f53ead1c5793abe4c4"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/ui_redesign_tests.xml",
+      "bytes": 1027,
+      "sha256": "733c27a488415e58f18958e583607c403d9169dcb0d51934fa07e01b52aced7e"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/validation/agent_export_snapshot.json",
+      "bytes": 60420,
+      "sha256": "cbee7b649db7485dfbe02df74ff00d4d181119dc9a6639e79b3745bf08fef792"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/validation/agent_openapi.json",
+      "bytes": 41758,
+      "sha256": "f8bcb74e2c57c6fc10cac4bb8ea50df02d12c6356c60022c3cb8a97b69412011"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/validation/agent_smoke.json",
+      "bytes": 18846,
+      "sha256": "86d8813d0154d7f420e995b8848b7e5847022b613063dd2b7ac70e6db5f6412f"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/validation/server_stderr.log",
+      "bytes": 688,
+      "sha256": "767ec01f8482961015150f6a18e8cbde9e443c2cb7b69103265b052792d75144"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/validation/server_stdout.log",
+      "bytes": 93,
+      "sha256": "954c7b9caaadee4b10f9fe1e241587c35abc57b0a7776d847092b396e492c28c"
+    },
+    {
+      "path": "reports/ui_redesign/20261202T094009_ui_v2/visual_review.md",
+      "bytes": 6877,
+      "sha256": "65109af8ad58f1405b0de8c9d8ea3297ec299106a4a738faea5f24a746647c1d"
+    },
+    {
+      "path": "tests/test_ui_redesign.py",
+      "bytes": 5077,
+      "sha256": "0aee37cab854ebda4521c1a9497b6e834edcfc30a186fbd96fc19a1c9af0d09f"
+    }
+  ]
+}

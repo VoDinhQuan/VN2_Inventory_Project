@@ -1,19 +1,30 @@
-# Retail Inventory Intelligence — VN2
+# VN2 Intelligence — Retail Demand Forecasting & Inventory Optimization
 
-Chạy từ project root:
+Khởi chạy từ project root:
 
-```powershell
-.venv\Scripts\python.exe -m streamlit run dashboard/app.py
+```bat
+run_dashboard.bat
 ```
 
-`app.py` tạo navigation và shared session filters; `pages/views/` chứa 12 script trang trực tiếp. Thư mục `pages/` vẫn đúng phạm vi yêu cầu, nhưng không đặt `.py` ngay cấp đó để tránh v1 auto-discovery chạy child page thiếu entrypoint. Native theme nằm ở `.streamlit/config.toml`; `styles/tokens.py` dùng cùng palette cho Plotly, không CSS selector nội bộ.
+Hoặc dùng trực tiếp `.venv`:
 
-- `services/data.py`: SQLite read-only, parameter-bound cached queries theo DB revision, metrics và descriptive segmentation; không gọi fit.
-- `services/decisions.py`: full-template as-of state + stored point forecasts/quantiles hoặc cached frozen inference cho missing-flags scenario; arithmetic phải khớp đơn đã lưu.
-- `services/scenarios.py`: pure historical MA26 simulation, lead-time-compatible warm-up, no test inputs; `services/whatif.py` chỉ cache kết quả.
-- `components/common.py`: format/Plotly/cards/table/shared filters. `persist_state="session"` giữ lựa chọn khi đổi trang; product options chỉ các cặp thật.
-- `utils/exports.py`: full validated VN2 CSV và ZIP provenance; không ghi đè datasets/models/results/DB.
+```powershell
+.venv\Scripts\python.exe -m streamlit run dashboard/app.py --server.address=127.0.0.1
+```
 
-Lịch sử/test/generate/simulate được ghi nhãn riêng. Official results là replay đã hoàn tất; What-if luôn là historical scenario, không được dùng để sửa model/policy selection của experiment đã khóa. Không có login/RBAC hoặc mua hàng thật.
+## Kiến trúc UI V2
 
-Hướng dẫn từng trang: [USER_MANUAL.md](../docs/USER_MANUAL.md). Test thường xuyên bằng AppTest và pure pytest. `scripts/smoke_dashboard.py` cần server localhost:8765 bật Agent API tạm thời (không bật trong config deploy); `scripts/check_dashboard_browser.py` dùng Chrome local headless/profile riêng, không sửa profile người dùng. Server kiểm thử được dừng sau nghiệm thu.
+- `app.py`: Khởi tạo `st.logo` (`assets/vn2_logo.svg`, `vn2_icon.svg`), `st.navigation` 5 nhóm / 12 trang (`pages/views/*.py`), `page_header`, thẻ trạng thái `V1 Frozen` / `V2 Pending` và thanh `Global Filter Bar` cố định đầu workspace.
+- `.streamlit/config.toml` & `styles/` (`tokens.py`, `theme.py`, `charts.py`): Design tokens tập trung (Deep Navy sidebar `#0F172A`, canvas `#F1F5F9`, semantic palette, Plotly `plotly_white` + locale `vi`), không phụ thuộc selector CSS nội bộ Streamlit.
+- `components/` (`layout.py`, `filters.py`, `metrics.py`, `alerts.py`, `insights.py`, `charts.py`, `tables.py`, `decisions_ui.py`, `states.py`, `common.py`): Bộ 19 thành phần Enterprise tái sử dụng trên cả 12 trang, hỗ trợ `persist_state="session"`, `st.column_config` và lọc phân khúc (`ProductGroup`, `ABC–XYZ`, `SBC`).
+- `services/data.py`: Truy vấn SQLite read-only đẩy điều kiện xuống tầng SQL (`run_results`, `comparison`, `official_forecast_metrics_by_run`, `observations_scoped`, `forecasts_for_sku`, `pair_catalog_enriched`), cache theo DB revision, không fit lại mô hình.
+- `services/insights.py`: Rule-based Business Insights Engine sinh nhận định điều hành, nhu cầu, đặt hàng và biên Pareto thực nghiệm hoàn toàn từ dữ liệu lọc thực tế.
+- `services/decisions.py`: State as-of + `RISK_LEVEL_RULES` heuristic, decision trace thay số đúng công thức policy (`official`, `fixed_wos`, `order_up_to`, `safety_stock`, `projected`, `quantile`) và đối chiếu pipeline/orders đã khóa.
+- `services/scenarios.py` & `services/whatif.py`: Mô phỏng lịch sử thuần MA26 với 26 tuần warm-up trên dữ liệu trước `HISTORY_END`, tách biệt hoàn toàn với Official Test.
+- `utils/exports.py`: Xuất VN2 Order CSV đủ 599 cặp `Store–Product` nguyên không âm đúng thứ tự chuẩn, báo cáo CSV đã lọc và ZIP kèm `provenance.json`.
+
+## Giới hạn & Kiểm chứng
+
+- Dữ liệu hiển thị là **mô phỏng nghiên cứu và quan sát lịch sử V1 (đã đóng băng)** — không phải ERP thời gian thực. Các năng lực V2 chưa huấn luyện hiển thị nhãn `V2 Pending` / `V2 Chưa triển khai`.
+- Tài liệu chi tiết: [DESIGN_SYSTEM.md](../docs/DESIGN_SYSTEM.md), [UI_UX_DESIGN_SPECIFICATION.md](../docs/UI_UX_DESIGN_SPECIFICATION.md), [USER_MANUAL_UI_V2.md](../docs/USER_MANUAL_UI_V2.md), [DASHBOARD_REDESIGN_REPORT.md](../docs/DASHBOARD_REDESIGN_REPORT.md) (giữ nguyên [USER_MANUAL.md](../docs/USER_MANUAL.md) cho phiên bản V1).
+- Kiểm thử bằng `pytest`, `mypy dashboard`, `scripts/smoke_dashboard.py` (yêu cầu `--server.enableAgentApi=true` khi test, không bật mặc định) và Chrome headless CDP qua `reports/ui_redesign/20261202T094009_ui_v2/`.
