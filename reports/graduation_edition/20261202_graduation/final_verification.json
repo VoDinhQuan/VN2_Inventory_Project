@@ -1,0 +1,32 @@
+{
+  "status": "passed",
+  "frozen_files": 536,
+  "changed": [],
+  "database_sha256": "3d2c374a32bc3bdbdc9f774a4e68f63b20607a8f97d0356e8f8a60d3c3e5d4c7",
+  "http_csv": {
+    "rows": 599,
+    "columns": [
+      "Store",
+      "Product",
+      "Orders"
+    ],
+    "quantity_mismatches": 0,
+    "template_order_matches": true
+  },
+  "tests": {
+    "acceptance_03/full_tests.xml": {
+      "tests": 301,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "localized_ui_tests.xml": {
+      "tests": 15,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  },
+  "research_models_retrained": false,
+  "official_decisions_created": false
+}

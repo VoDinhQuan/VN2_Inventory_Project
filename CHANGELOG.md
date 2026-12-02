@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-02 — VN2 Intelligence Graduation Edition
+
+- Nhánh riêng ui/graduation-edition từ36a8658d; thêm dashboard/graduation_app.py và6trang, giữ entry/12views/tests Enterprise. Tái sử dụng backend/SQLite/components, chỉ thêm query/presentation wrappers; không train/research Phase14–18.
+- Ba filters đồng bộ,4KPIoverview,5cấu hình đại diện +16chi tiết; forecast H1–H3 hợp lệ, đúng scoring scope; tồn kho mô phỏng, Order-up-to/CSV đầy đủ template; advanced SHAP/checksum/policies/What-if tách khỏi luồng chính.
+- Test mới15cases; full301pass/0fail/skip/3warnings,15UItests sau Việt hóa nhãn đạt; realHTTP6trang +CSV200; Chrome12viewports có Plotlyrender,0JS/overflow và xem ảnh thực. Frozen536file hashes nguyên vẹn; quantities CSV khớp DB. Giữ các intermediate errors/proofs để truy xuất.
+- Thêm docs/GRADUATION_EDITION.md, plan, QA script/evidence; cập nhật README/status. Không merge main, push hoặc thay frozen research assets.
+
 ## 2026-12-02 — UI Redesign V2: VN2 Intelligence Enterprise Dashboard
 
 - Hoàn tất kiểm toán đối nghịch 16 tiêu chí UI/UX & QA (`reports/ui_review/20261202_adversarial_audit/`): phát hiện và khắc phục toàn bộ 4 High + 5 Medium + 3 Low (sửa chart pipeline trống ở `inventory`, tạo `prepare_scatter_labels` gộp & chống đè nhãn trên `policies`/`compare`, sửa subtitle động `quality`, tắt delta cảnh báo đỏ cho `Δ=0` ở `whatif`, tinh chỉnh `filters.py` cho `1366×768`, đồng bộ chiều cao `InsightCard` bằng `st.container(height="stretch")`, nối chọn dòng `orders_workbench` sang Decision Trace, Việt hóa bảng `failure_cases`/`file_inventory`). Chạy lại sau sửa cuối: `mypy` 37 tệp pass, `227` pytest pass (`215,16s`), `28/28` smoke checks pass, Chrome `1440/1366/1920` 0 JS errors / 0 clipped (`52,410s`), đối soát SQLite & Official CSV khớp `≤ 9.09e-13`, lưu báo cáo tại `docs/UI_UX_QA_ADVERSARIAL_REVIEW_REPORT.md`.

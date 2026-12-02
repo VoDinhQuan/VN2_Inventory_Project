@@ -1,0 +1,197 @@
+{
+  "status": "passed",
+  "accuracy_checks": [
+    {
+      "experiment_id": "EXP01",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 1.6849687127632036,
+        "RMSE": 4.084934652417174,
+        "WAPE": 0.5603673199902797
+      },
+      "max_difference": 0.0
+    },
+    {
+      "experiment_id": "EXP02",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 1.8817816018149907,
+        "RMSE": 4.794245481649981,
+        "WAPE": 0.625821064230214
+      },
+      "max_difference": 0.0
+    },
+    {
+      "experiment_id": "EXP03",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 1.7876207573548013,
+        "RMSE": 4.195052522180738,
+        "WAPE": 0.594506144458411
+      },
+      "max_difference": 8.881784197001252e-16
+    },
+    {
+      "experiment_id": "EXP03B",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 1.766876899014106,
+        "RMSE": 4.173854710365393,
+        "WAPE": 0.5876073930355606
+      },
+      "max_difference": 0.0
+    },
+    {
+      "experiment_id": "EXP04",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 1.9649594703913311,
+        "RMSE": 4.55517503335772,
+        "WAPE": 0.6534833934732246
+      },
+      "max_difference": 4.440892098500626e-16
+    },
+    {
+      "experiment_id": "EXP04S",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 1.7689384126624714,
+        "RMSE": 4.0540905551858195,
+        "WAPE": 0.5882929872958621
+      },
+      "max_difference": 2.220446049250313e-16
+    },
+    {
+      "experiment_id": "EXP05",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 1.9090084048631313,
+        "RMSE": 4.343190761875367,
+        "WAPE": 0.6348758380906553
+      },
+      "max_difference": 0.0
+    },
+    {
+      "experiment_id": "EXP05MS",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 1.7473613018776937,
+        "RMSE": 4.1472022013174366,
+        "WAPE": 0.5811171224551607
+      },
+      "max_difference": 0.0
+    },
+    {
+      "experiment_id": "EXP05S",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 1.7280653148501768,
+        "RMSE": 4.059647180562462,
+        "WAPE": 0.574699887253538
+      },
+      "max_difference": 8.881784197001252e-16
+    },
+    {
+      "experiment_id": "EXP06",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 2.003316776420929,
+        "RMSE": 4.6133993422213075,
+        "WAPE": 0.6662398207107395
+      },
+      "max_difference": 0.0
+    },
+    {
+      "experiment_id": "EXP06S",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 1.7916254429014462,
+        "RMSE": 4.214065160024903,
+        "WAPE": 0.5958379762545617
+      },
+      "max_difference": 2.220446049250313e-16
+    },
+    {
+      "experiment_id": "EXP07",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 2.003316776420929,
+        "RMSE": 4.6133993422213075,
+        "WAPE": 0.6662398207107395
+      },
+      "max_difference": 0.0
+    },
+    {
+      "experiment_id": "EXP08",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 2.003316776420929,
+        "RMSE": 4.6133993422213075,
+        "WAPE": 0.6662398207107395
+      },
+      "max_difference": 0.0
+    },
+    {
+      "experiment_id": "EXP08N",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 2.003316776420929,
+        "RMSE": 4.6133993422213075,
+        "WAPE": 0.6662398207107395
+      },
+      "max_difference": 0.0
+    },
+    {
+      "experiment_id": "EXP10",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 1.9649594703913311,
+        "RMSE": 4.55517503335772,
+        "WAPE": 0.6534833934732246
+      },
+      "max_difference": 4.440892098500626e-16
+    },
+    {
+      "experiment_id": "EXP11",
+      "target_start": "2024-04-29",
+      "target_end": "2024-06-03",
+      "cells": 8985,
+      "expected": {
+        "MAE": 1.9649594703913311,
+        "RMSE": 4.55517503335772,
+        "WAPE": 0.6534833934732246
+      },
+      "max_difference": 4.440892098500626e-16
+    }
+  ]
+}

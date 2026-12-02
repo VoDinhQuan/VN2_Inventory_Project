@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="7" skipped="0" tests="11" time="10.565" timestamp="2026-12-02T19:25:42.651215+07:00" hostname="EBG5BI1"><testcase classname="tests.test_graduation_edition" name="test_all_six_pages_render[overview]" time="1.770"><failure message="assert (not ElementList(_list=[Exception(message=&quot;This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).&quot;)]))&#10;[+1 more line; full report in element text]">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',
+    defa...pecialBlock(
+            type='event',
+            children={
+                0: Html()
+            }
+        )
+    }
+)
+page = 'overview'
+
+    @pytest.mark.parametrize('page',['overview','analysis','forecast','compare','inventory','orders'])
+    def test_all_six_pages_render(app,page):
+        app.switch_page(f'graduation_pages/{page}.py').run(timeout=90)
+&gt;       assert not app.exception and not app.error
+E       assert (not ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]))
+E        +  where ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]) = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',\n    defa...pecialBlock(\n            type='event',\n            children={\n                0: Html()\n            }\n        )\n    }\n).exception
+
+tests\test_graduation_edition.py:26: AssertionError</failure></testcase><testcase classname="tests.test_graduation_edition" name="test_all_six_pages_render[analysis]" time="0.585"><failure message="assert (not ElementList(_list=[Exception(message=&quot;This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).&quot;)]))&#10;[+1 more line; full report in element text]">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',
+    defa...pecialBlock(
+            type='event',
+            children={
+                0: Html()
+            }
+        )
+    }
+)
+page = 'analysis'
+
+    @pytest.mark.parametrize('page',['overview','analysis','forecast','compare','inventory','orders'])
+    def test_all_six_pages_render(app,page):
+        app.switch_page(f'graduation_pages/{page}.py').run(timeout=90)
+&gt;       assert not app.exception and not app.error
+E       assert (not ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]))
+E        +  where ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]) = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',\n    defa...pecialBlock(\n            type='event',\n            children={\n                0: Html()\n            }\n        )\n    }\n).exception
+
+tests\test_graduation_edition.py:26: AssertionError</failure></testcase><testcase classname="tests.test_graduation_edition" name="test_all_six_pages_render[forecast]" time="0.106"><failure message="assert (not ElementList(_list=[Exception(message=&quot;This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).&quot;)]))&#10;[+1 more line; full report in element text]">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',
+    defa...pecialBlock(
+            type='event',
+            children={
+                0: Html()
+            }
+        )
+    }
+)
+page = 'forecast'
+
+    @pytest.mark.parametrize('page',['overview','analysis','forecast','compare','inventory','orders'])
+    def test_all_six_pages_render(app,page):
+        app.switch_page(f'graduation_pages/{page}.py').run(timeout=90)
+&gt;       assert not app.exception and not app.error
+E       assert (not ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]))
+E        +  where ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]) = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',\n    defa...pecialBlock(\n            type='event',\n            children={\n                0: Html()\n            }\n        )\n    }\n).exception
+
+tests\test_graduation_edition.py:26: AssertionError</failure></testcase><testcase classname="tests.test_graduation_edition" name="test_all_six_pages_render[compare]" time="1.894"><failure message="assert (not ElementList(_list=[Exception(message=&quot;This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).&quot;)]))&#10;[+1 more line; full report in element text]">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',
+    defa...pecialBlock(
+            type='event',
+            children={
+                0: Html()
+            }
+        )
+    }
+)
+page = 'compare'
+
+    @pytest.mark.parametrize('page',['overview','analysis','forecast','compare','inventory','orders'])
+    def test_all_six_pages_render(app,page):
+        app.switch_page(f'graduation_pages/{page}.py').run(timeout=90)
+&gt;       assert not app.exception and not app.error
+E       assert (not ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]))
+E        +  where ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]) = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',\n    defa...pecialBlock(\n            type='event',\n            children={\n                0: Html()\n            }\n        )\n    }\n).exception
+
+tests\test_graduation_edition.py:26: AssertionError</failure></testcase><testcase classname="tests.test_graduation_edition" name="test_all_six_pages_render[inventory]" time="0.190"><failure message="assert (not ElementList(_list=[Exception(message=&quot;This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).&quot;)]))&#10;[+1 more line; full report in element text]">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',
+    defa...pecialBlock(
+            type='event',
+            children={
+                0: Html()
+            }
+        )
+    }
+)
+page = 'inventory'
+
+    @pytest.mark.parametrize('page',['overview','analysis','forecast','compare','inventory','orders'])
+    def test_all_six_pages_render(app,page):
+        app.switch_page(f'graduation_pages/{page}.py').run(timeout=90)
+&gt;       assert not app.exception and not app.error
+E       assert (not ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]))
+E        +  where ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]) = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',\n    defa...pecialBlock(\n            type='event',\n            children={\n                0: Html()\n            }\n        )\n    }\n).exception
+
+tests\test_graduation_edition.py:26: AssertionError</failure></testcase><testcase classname="tests.test_graduation_edition" name="test_all_six_pages_render[orders]" time="0.889"><failure message="assert (not ElementList(_list=[Exception(message=&quot;This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).&quot;)]))&#10;[+1 more line; full report in element text]">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',
+    defa...pecialBlock(
+            type='event',
+            children={
+                0: Html()
+            }
+        )
+    }
+)
+page = 'orders'
+
+    @pytest.mark.parametrize('page',['overview','analysis','forecast','compare','inventory','orders'])
+    def test_all_six_pages_render(app,page):
+        app.switch_page(f'graduation_pages/{page}.py').run(timeout=90)
+&gt;       assert not app.exception and not app.error
+E       assert (not ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]))
+E        +  where ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]) = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',\n    defa...pecialBlock(\n            type='event',\n            children={\n                0: Html()\n            }\n        )\n    }\n).exception
+
+tests\test_graduation_edition.py:26: AssertionError</failure></testcase><testcase classname="tests.test_graduation_edition" name="test_filters_dates_and_empty_state" time="0.712"><failure message="assert (not ElementList(_list=[Exception(message=&quot;This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).&quot;)]))&#10;[+1 more line; full report in element text]">app = AppTest(
+    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',
+    defa...pecialBlock(
+            type='event',
+            children={
+                0: Html()
+            }
+        )
+    }
+)
+
+    def test_filters_dates_and_empty_state(app):
+        app.switch_page('graduation_pages/analysis.py').run()
+        app.selectbox(key='ge_store').select(0).run()
+        options=app.selectbox(key='ge_product').options
+        assert len(options)&gt;1
+        app.date_input(key='ge_dates').set_value((date(2024,4,15),date(2024,6,3))).run()
+        assert not app.exception and not app.error and any('Không có dữ liệu lịch sử' in n.value for n in app.info)
+        app.switch_page('graduation_pages/compare.py').run()
+&gt;       assert not app.exception and not app.error and app.selectbox(key='ge_store').value==0
+E       assert (not ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]))
+E        +  where ElementList(_list=[Exception(message="This app has encountered an error. The original error message is redacted to pre...ave been recorded in the logs (if you're on Streamlit Cloud, click on 'Manage app' in the lower right of your app).")]) = AppTest(\n    _script_path='C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\dashboard\\graduation_app.py',\n    defa...pecialBlock(\n            type='event',\n            children={\n                0: Html()\n            }\n        )\n    }\n).exception
+
+tests\test_graduation_edition.py:39: AssertionError</failure></testcase><testcase classname="tests.test_graduation_edition" name="test_overview_reconciles_sql_and_no_fake_kpis" time="0.028" /><testcase classname="tests.test_graduation_edition" name="test_order_up_to_trace_and_full_template_csv" time="0.030" /><testcase classname="tests.test_graduation_edition" name="test_missing_database_is_actionable" time="0.360" /><testcase classname="tests.test_graduation_edition" name="test_metric_zero_denominator" time="0.003" /></testsuite></testsuites>

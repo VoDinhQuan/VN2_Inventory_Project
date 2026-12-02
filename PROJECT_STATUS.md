@@ -4,6 +4,15 @@ Cập nhật: 02/12/2026, Asia/Saigon.
 
 V1 qua Phase0–12 được bảo toàn; Phase13 audit ban đầu có Independent Review PARTIAL PASS. Phase13.1 khắc phục công cụ trong namespace mới, bản chốt schema13.1.1 đạt PASS trong phạm vi remediation. Trên nhánh riêng `ui/enterprise-dashboard-redesign`, **UI Redesign V2 (VN2 Intelligence — Enterprise Inventory Intelligence Dashboard)** đã hoàn tất nâng cấp giao diện cho toàn bộ 12 trang Streamlit từ kết quả V1 đã khóa, không thay đổi dữ liệu gốc, mô hình, simulator hay Official Test; nghiên cứu V2 (Phase 14–20) vẫn giữ nguyên trạng thái chưa triển khai.
 
+## Graduation Edition (`ui/graduation-edition`), 02/12/2026
+
+- Phiên bản giao diện đơn giản hóa đã hoàn thành trên nhánh riêng từ UI mới nhất `36a8658d`; entry `dashboard/graduation_app.py` có6trang: Tổng quan, Phân tích dữ liệu, Dự báo, So sánh, Tồn kho, Đặt hàng. Giữ nguyên `dashboard/app.py`/12views Enterprise và toàn bộ tests cũ để rollback; không thay nghiên cứu V1 hoặc triển khai Phase14–18.
+- Chỉ3filters chung store/product/time; modelpicker chính giới hạn5cấu hình đại diện do người dùng chỉ định. Toàn bộ16kết quả, SBC/ABC–XYZ/checksums, SHAP/importance, policies khác và Historical What-if giữ trong mục mở rộng hoặc Enterprise. Overview chỉ4KPI; dữ liệu mô phỏng có nhãn rõ; không KPIhardcode/random/train mới.
+- Tái sử dụng SQLite/services/components/exporter hiện có. Query wrapper mới đồng bộ cost và accuracy theo scoring window3–8; forecast origin phải có đủ H1–H3; Order-up-to là mặc định, trace đối chiếu đơn đã lưu; CSV luôn đủ toàn bộ template dù đang lọc bảng.
+- Full suite `acceptance_03`: **301pass/0failure/error/skip**,3warnings V1; sau bước cuối Việt hóa legend chạy lại15UItests đều đạt. RealHTTP6trang ready, CSVHTTP200; Chrome6pages×2viewports (1440×900/390×844),0JSerror/overflow,12captures có chờ Plotly render. Đã mở ảnh kiểm tra trực quan, không chỉ tin DOM checks.
+- Frozen536files reference/models/results/DB/src/configs/scripts SHA trước/sau không đổi; CSV599rows và quantities/template order được đối chiếu DB. Không sửa simulator/policies/models/Official Test/database, không chọn tham số bằng test, không push/merge. Các intermediate errors/checks được giữ và giải thích, không dùng packet CLIexit1 làm nghiệm thu.
+- Hướng dẫn chạy/demo3–5phút/mapping12→6/giới hạn: `docs/GRADUATION_EDITION.md`. Evidence: `reports/graduation_edition/20261202_graduation/`, đặc biệt `acceptance_03`, `localized_ui_tests.xml`, `visual_localized`, `final_verification.json`. Đây là thay UI, không đóng19findings nghiên cứu hoặc khẳng định sẵn sàng bảo vệ/production.
+
 ## UI Redesign V2 — Enterprise Dashboard (`ui/enterprise-dashboard-redesign`), 02/12/2026
 
 - Nhánh cô lập `ui/enterprise-dashboard-redesign` (tách từ `v2/phase13-independent-audit` tại `8617f0d8`, không merge vào `main` và không push). Run bằng chứng: `reports/ui_redesign/20261202T094009_ui_v2/`.

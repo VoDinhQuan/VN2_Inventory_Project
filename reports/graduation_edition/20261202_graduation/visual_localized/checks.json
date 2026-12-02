@@ -1,0 +1,162 @@
+{
+  "status": "passed",
+  "records": [
+    {
+      "page": "overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "title": "Tổng quan",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": 0,
+      "rendered_svg_count": 6,
+      "screenshot": "overview_1440.png"
+    },
+    {
+      "page": "analysis",
+      "viewport": [
+        1440,
+        900
+      ],
+      "title": "Phân tích dữ liệu",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": 0,
+      "rendered_svg_count": 3,
+      "screenshot": "analysis_1440.png"
+    },
+    {
+      "page": "forecast",
+      "viewport": [
+        1440,
+        900
+      ],
+      "title": "Dự báo nhu cầu",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": 0,
+      "rendered_svg_count": 3,
+      "screenshot": "forecast_1440.png"
+    },
+    {
+      "page": "compare",
+      "viewport": [
+        1440,
+        900
+      ],
+      "title": "So sánh mô hình",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": 0,
+      "rendered_svg_count": 6,
+      "screenshot": "compare_1440.png"
+    },
+    {
+      "page": "inventory",
+      "viewport": [
+        1440,
+        900
+      ],
+      "title": "Quản lý tồn kho",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": 0,
+      "rendered_svg_count": 3,
+      "screenshot": "inventory_1440.png"
+    },
+    {
+      "page": "orders",
+      "viewport": [
+        1440,
+        900
+      ],
+      "title": "Đề xuất đặt hàng",
+      "width": 1440,
+      "scroll": 1440,
+      "errors": 0,
+      "rendered_svg_count": 0,
+      "screenshot": "orders_1440.png"
+    },
+    {
+      "page": "overview",
+      "viewport": [
+        390,
+        844
+      ],
+      "title": "Tổng quan",
+      "width": 390,
+      "scroll": 390,
+      "errors": 0,
+      "rendered_svg_count": 6,
+      "screenshot": "overview_390.png"
+    },
+    {
+      "page": "analysis",
+      "viewport": [
+        390,
+        844
+      ],
+      "title": "Phân tích dữ liệu",
+      "width": 390,
+      "scroll": 390,
+      "errors": 0,
+      "rendered_svg_count": 3,
+      "screenshot": "analysis_390.png"
+    },
+    {
+      "page": "forecast",
+      "viewport": [
+        390,
+        844
+      ],
+      "title": "Dự báo nhu cầu",
+      "width": 390,
+      "scroll": 390,
+      "errors": 0,
+      "rendered_svg_count": 3,
+      "screenshot": "forecast_390.png"
+    },
+    {
+      "page": "compare",
+      "viewport": [
+        390,
+        844
+      ],
+      "title": "So sánh mô hình",
+      "width": 390,
+      "scroll": 390,
+      "errors": 0,
+      "rendered_svg_count": 6,
+      "screenshot": "compare_390.png"
+    },
+    {
+      "page": "inventory",
+      "viewport": [
+        390,
+        844
+      ],
+      "title": "Quản lý tồn kho",
+      "width": 390,
+      "scroll": 390,
+      "errors": 0,
+      "rendered_svg_count": 3,
+      "screenshot": "inventory_390.png"
+    },
+    {
+      "page": "orders",
+      "viewport": [
+        390,
+        844
+      ],
+      "title": "Đề xuất đặt hàng",
+      "width": 390,
+      "scroll": 390,
+      "errors": 0,
+      "rendered_svg_count": 0,
+      "screenshot": "orders_390.png"
+    }
+  ],
+  "js_exceptions": []
+}

@@ -1,0 +1,69 @@
+{
+  "scope": "Graduation Edition only, not research Phase14?18",
+  "status": "PASS",
+  "base_commit": "36a8658d",
+  "branch": "ui/graduation-edition",
+  "full_tests": {
+    "path": "acceptance_03/full_tests.xml",
+    "passed": 301,
+    "failed": 0,
+    "skipped": 0,
+    "warnings": 3,
+    "note": "Full run before final legend-only localization;15UItests and browser rerun on localized source."
+  },
+  "final_ui_tests": {
+    "path": "localized_ui_tests.xml",
+    "passed": 15,
+    "failed": 0
+  },
+  "http_pages": 6,
+  "http_csv": {
+    "rows": 599,
+    "columns": [
+      "Store",
+      "Product",
+      "Orders"
+    ],
+    "quantity_mismatches": 0,
+    "template_order_matches": true
+  },
+  "browser": {
+    "path": "visual_localized/checks.json",
+    "records": 12,
+    "runtime_js_errors": 0
+  },
+  "frozen": {
+    "files": 536,
+    "changed": []
+  },
+  "source_hashes": {
+    "dashboard/graduation/views.py": "1994e2739f480102d4150e061ba1b19a4d34c92d04aeff5283009720486f64c1",
+    "dashboard/graduation/__init__.py": "854dcc7425c699182782e4d824fa004b3e91c4990beb011f3640c14bd96ffc73",
+    "dashboard/graduation_pages/analysis.py": "3ce81aa05a7eb8630a9b2b6612760356a84d44031d3dd626b93c3ffcc0bf4d18",
+    "dashboard/graduation_pages/compare.py": "a3ae8d29f5d511f61c76b041149e539c34448fe2643197c8b978173409aeb738",
+    "dashboard/graduation_pages/forecast.py": "e576c9d57cd15e456d910f4493ac50ff80c46c3b984521468362ba78a078968e",
+    "dashboard/graduation_pages/inventory.py": "5aaea4d946fab939db551b30f440ebcd5773bed7adfd06b22ce29a815efbb495",
+    "dashboard/graduation_pages/orders.py": "88472603eb6f8d3c1135fc95ba2beb9bc1203355deba82d187394aa6afff0f80",
+    "dashboard/graduation_pages/overview.py": "e89eb106f7a522108045ea87628736da6aa3f3cfe03461313eea0b9b101cc3cd",
+    "dashboard/graduation_app.py": "26aa02eebee752689bb03ee12b3699fe2de350a053e06fd9ca386352b6eb95c6",
+    "dashboard/services/graduation.py": "bd96b1544a0c9633741c34cf83128864179c20d07425a59e11ec6f34e6328794",
+    "tests/test_graduation_edition.py": "e66d0a715c5f1c8907fa11dfa101dba2fb9990a422a372f8951144d3f18bf1f0",
+    "scripts/verify_graduation_edition.py": "190a3ec39faf80798efdb62984532906cb7a0ab6cee2d111e3dd6f21f6f0a805"
+  },
+  "numerical_checks": "numerical_checks.json:16raw SQL/NumPy metric checks; maxdiff8.88e-16",
+  "superseded_packets": [
+    "development.xml (7fails/4passes)",
+    "acceptance (HTTP route bug)",
+    "acceptance_02 (console Unicode exit1 despite check summary)"
+  ],
+  "research_models_retrained": false,
+  "official_decisions_created": false,
+  "raw_model_db_results_modified": false,
+  "limitations": [
+    "Existing3V1warnings",
+    "No fresh clean install",
+    "Mobile tables scroll internally",
+    "No production/security certification"
+  ],
+  "servers": "Owned Streamlit/Chrome test processes stopped"
+}

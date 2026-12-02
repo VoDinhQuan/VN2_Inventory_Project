@@ -1,5 +1,15 @@
 # Retail Inventory Intelligence — VN2
 
+## Graduation Edition — giao diện 6 trang
+
+Phiên bản dành cho đồ án tốt nghiệp, phát triển trên nhánh `ui/graduation-edition`, tái sử dụng backend và các kết quả V1. Chạy từ thư mục dự án:
+
+```powershell
+.venv/Scripts/python.exe -m streamlit run dashboard/graduation_app.py --server.address=127.0.0.1
+```
+
+[Hướng dẫn Graduation Edition và demo 3–5 phút](docs/GRADUATION_EDITION.md). Entry Enterprise 12 trang `dashboard/app.py` cùng toàn bộ chức năng/tests/tài liệu cũ được giữ để đối chiếu và rollback. Không cần huấn luyện lại mô hình. Cần bộ database và artifacts đã bàn giao; không tạo dữ liệu thay thế khi thiếu assets.
+
 Hệ thống hỗ trợ quyết định tồn kho bán lẻ bằng tiếng Việt: audit dữ liệu, dự báo H1–H3, mô phỏng lost sales, so sánh chính sách và dashboard Streamlit. Đây là hệ thống nghiên cứu chạy local; tồn kho và đơn hàng hiển thị là kết quả mô phỏng, không phải trạng thái doanh nghiệp thời gian thực.
 
 Pipeline và phần mềm đã thực hiện qua Phase 0–11; bản thảo và chuẩn bị bảo vệ thuộc Phase12 bên dưới. Xem [PROJECT_STATUS.md](PROJECT_STATUS.md), [báo cáo QA](reports/qa/TEST_REPORT.md) và [giới hạn](docs/KNOWN_LIMITATIONS.md). Kết quả chạy thật và số công bố được phân biệt trong báo cáo thực nghiệm; không cam kết mô hình ML luôn thắng baseline.
@@ -32,7 +42,7 @@ Các thành phần cần có để xem đầy đủ dashboard/QA:
 
 Chỉ load `.joblib` từ bộ tài sản tin cậy và đúng hash: định dạng pickle có khả năng thực thi mã. Không tải file model bất kỳ lên ứng dụng.
 
-## Chạy ứng dụng
+## Chạy ứng dụng Enterprise 12 trang (giữ để rollback)
 
 ```powershell
 .venv/Scripts/python.exe -m streamlit run dashboard/app.py --server.address=127.0.0.1

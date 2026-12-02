@@ -1,0 +1,206 @@
+{
+  "pytest": {
+    "command": [
+      "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "tests",
+      "audit_tools/phase13_1/tests",
+      "--junitxml=reports\\graduation_edition\\20261202_graduation\\acceptance_03\\full_tests.xml"
+    ],
+    "exit_code": 0,
+    "seconds": 275.80188480002107
+  },
+  "http": [
+    {
+      "page": "overview",
+      "status": "ready",
+      "download": null
+    },
+    {
+      "page": "analysis",
+      "status": "ready",
+      "download": null
+    },
+    {
+      "page": "forecast",
+      "status": "ready",
+      "download": null
+    },
+    {
+      "page": "compare",
+      "status": "ready",
+      "download": null
+    },
+    {
+      "page": "inventory",
+      "status": "ready",
+      "download": null
+    },
+    {
+      "page": "orders",
+      "status": "ready",
+      "download": {
+        "status": 200,
+        "bytes": 5824
+      }
+    }
+  ],
+  "browser": {
+    "status": "passed",
+    "records": [
+      {
+        "page": "overview",
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "Tổng quan",
+        "width": 1440,
+        "scroll": 1440,
+        "errors": 0,
+        "screenshot": "overview_1440.png"
+      },
+      {
+        "page": "analysis",
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "Phân tích dữ liệu",
+        "width": 1440,
+        "scroll": 1440,
+        "errors": 0,
+        "screenshot": "analysis_1440.png"
+      },
+      {
+        "page": "forecast",
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "Dự báo nhu cầu",
+        "width": 1440,
+        "scroll": 1440,
+        "errors": 0,
+        "screenshot": "forecast_1440.png"
+      },
+      {
+        "page": "compare",
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "So sánh mô hình",
+        "width": 1440,
+        "scroll": 1440,
+        "errors": 0,
+        "screenshot": "compare_1440.png"
+      },
+      {
+        "page": "inventory",
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "Quản lý tồn kho",
+        "width": 1440,
+        "scroll": 1440,
+        "errors": 0,
+        "screenshot": "inventory_1440.png"
+      },
+      {
+        "page": "orders",
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "Đề xuất đặt hàng",
+        "width": 1440,
+        "scroll": 1440,
+        "errors": 0,
+        "screenshot": "orders_1440.png"
+      },
+      {
+        "page": "overview",
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "Tổng quan",
+        "width": 390,
+        "scroll": 390,
+        "errors": 0,
+        "screenshot": "overview_390.png"
+      },
+      {
+        "page": "analysis",
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "Phân tích dữ liệu",
+        "width": 390,
+        "scroll": 390,
+        "errors": 0,
+        "screenshot": "analysis_390.png"
+      },
+      {
+        "page": "forecast",
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "Dự báo nhu cầu",
+        "width": 390,
+        "scroll": 390,
+        "errors": 0,
+        "screenshot": "forecast_390.png"
+      },
+      {
+        "page": "compare",
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "So sánh mô hình",
+        "width": 390,
+        "scroll": 390,
+        "errors": 0,
+        "screenshot": "compare_390.png"
+      },
+      {
+        "page": "inventory",
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "Quản lý tồn kho",
+        "width": 390,
+        "scroll": 390,
+        "errors": 0,
+        "screenshot": "inventory_390.png"
+      },
+      {
+        "page": "orders",
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "Đề xuất đặt hàng",
+        "width": 390,
+        "scroll": 390,
+        "errors": 0,
+        "screenshot": "orders_390.png"
+      }
+    ],
+    "js_exceptions": []
+  },
+  "frozen": {
+    "checked": 536,
+    "changed": []
+  },
+  "seconds": 366.3310442000511,
+  "status": "passed"
+}
