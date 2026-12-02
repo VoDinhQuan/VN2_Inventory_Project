@@ -40,7 +40,7 @@ def render_global_filter_bar(stamp: data.Revision) -> dict:
 
     with st.container(key="vn2_filter_bar"):
         c_run, c_store, c_prod, c_dates, c_adv, c_reset = st.columns(
-            [0.25, 0.12, 0.12, 0.25, 0.15, 0.11],
+            [0.25, 0.13, 0.13, 0.23, 0.15, 0.11],
             vertical_alignment="bottom",
         )
         with c_run:
@@ -56,7 +56,7 @@ def render_global_filter_bar(stamp: data.Revision) -> dict:
             store = st.selectbox(
                 "Cửa hàng",
                 [None] + sorted(pairs_enriched.store_id.unique().tolist()),
-                format_func=lambda x: "Tất cả" if x is None else f"CH {x}",
+                format_func=lambda x: "Tất cả" if x is None else f"Cửa hàng {x}",
                 key="scope_store",
                 persist_state="session",
             )
@@ -68,7 +68,7 @@ def render_global_filter_bar(stamp: data.Revision) -> dict:
             product = st.selectbox(
                 "Sản phẩm",
                 prod_options,
-                format_func=lambda x: "Tất cả" if x is None else f"SP {x}",
+                format_func=lambda x: "Tất cả" if x is None else f"Sản phẩm {x}",
                 key="scope_product",
                 persist_state="session",
             )

@@ -176,8 +176,8 @@ with c_right:
             "MAE",
             "total_cost",
             "experiment_id",
-            x_tol=0.05,
-            y_tol=0.05,
+            x_tol=0.09,
+            y_tol=0.09,
         )
         fig_sc = go.Figure()
         for pol, grp in placed_sc.groupby("policy_name"):
@@ -191,6 +191,12 @@ with c_right:
                 marker={"size": 10},
                 hovertemplate="%{text}<br>MAE: %{x:.3f}<br>Chi phí: %{y:,.1f} EUR<extra></extra>",
             )
+        xmin, xmax = float(placed_sc["MAE"].min()), float(placed_sc["MAE"].max())
+        xpad = max((xmax - xmin) * 0.18, 0.04)
+        ymin, ymax = float(placed_sc["total_cost"].min()), float(placed_sc["total_cost"].max())
+        ypad = max((ymax - ymin) * 0.14, 90.0)
+        fig_sc.update_xaxes(range=[xmin - xpad, xmax + xpad])
+        fig_sc.update_yaxes(range=[ymin - ypad, ymax + ypad])
         render_chart(
             fig_sc,
             "Sai số dự báo (MAE) vs Tổng chi phí (Tương quan mô tả)",

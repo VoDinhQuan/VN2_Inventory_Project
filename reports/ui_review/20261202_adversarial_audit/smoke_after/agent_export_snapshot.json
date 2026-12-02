@@ -1,0 +1,1306 @@
+{
+  "schema_version": 1,
+  "session_id": "s_060aa05bdbdc2d658e6d306c9a7abfa0",
+  "status": "ready",
+  "observed_at": "2026-12-02T11:17:52Z",
+  "page": {
+    "url_path": "export",
+    "title": "Xuất báo cáo và giới thiệu",
+    "icon": ":material/description:",
+    "help": "Trung tâm xuất báo cáo, provenance JSON, phương pháp luận và tài liệu hướng dẫn."
+  },
+  "pages": [
+    {
+      "url_path": "",
+      "title": "Tổng quan hệ thống",
+      "icon": ":material/dashboard:",
+      "help": "Tổng quan chi phí tồn kho, mức độ phục vụ, xu hướng tuần và nhận định điều hành."
+    },
+    {
+      "url_path": "explore",
+      "title": "Khám phá dữ liệu",
+      "icon": ":material/table_chart:",
+      "help": "Phân tích dữ liệu bán lẻ lịch sử theo cửa hàng, sản phẩm, phân cấp và Pareto."
+    },
+    {
+      "url_path": "quality",
+      "title": "Chất lượng dữ liệu",
+      "icon": ":material/fact_check:",
+      "help": "Kiểm tra tính toàn vẹn, giá trị thiếu, zero vs stockout và đối chiếu checksum nguồn."
+    },
+    {
+      "url_path": "demand",
+      "title": "Phân tích nhu cầu",
+      "icon": ":material/analytics:",
+      "help": "Phân đoạn SBC (ADI/CV²), phân hạng ABC–XYZ, mùa vụ tuần và hồ sơ từng SKU."
+    },
+    {
+      "url_path": "forecast",
+      "title": "Dự báo nhu cầu",
+      "icon": ":material/timeline:",
+      "help": "Trung tâm dự báo H1–H3, khoảng phân vị, sai số theo horizon và phân tích phần dư."
+    },
+    {
+      "url_path": "compare",
+      "title": "So sánh mô hình",
+      "icon": ":material/compare_arrows:",
+      "help": "Bảng xếp hạng toàn bộ mô hình Baseline và ML theo độ chính xác và chi phí tồn kho."
+    },
+    {
+      "url_path": "explain",
+      "title": "Giải thích mô hình",
+      "icon": ":material/psychology:",
+      "help": "Feature importance, Native SHAP (rolling OOF), siêu tham số và giới hạn mô hình."
+    },
+    {
+      "url_path": "inventory",
+      "title": "Quản lý tồn kho",
+      "icon": ":material/inventory_2:",
+      "help": "Trung tâm điều hành tồn kho mô phỏng: on-hand, pipeline đang về, lost sales và rủi ro SKU."
+    },
+    {
+      "url_path": "orders",
+      "title": "Đề xuất đặt hàng",
+      "icon": ":material/shopping_cart:",
+      "help": "Workbench đề xuất đặt hàng thông minh: luồng quyết định, ma trận rủi ro và xuất VN2 CSV."
+    },
+    {
+      "url_path": "policies",
+      "title": "Mô phỏng và tối ưu chính sách",
+      "icon": ":material/tune:",
+      "help": "Phân tích đánh đổi Cost–Service, đường biên Pareto thực nghiệm và grid lịch sử."
+    },
+    {
+      "url_path": "whatif",
+      "title": "Phân tích What-if",
+      "icon": ":material/science:",
+      "help": "Mô phỏng kịch bản độ nhạy chi phí, lead time, coverage và chính sách trên lịch sử."
+    },
+    {
+      "url_path": "export",
+      "title": "Xuất báo cáo và giới thiệu",
+      "icon": ":material/description:",
+      "help": "Trung tâm xuất báo cáo, provenance JSON, phương pháp luận và tài liệu hướng dẫn."
+    }
+  ],
+  "query_params": {},
+  "tree": {
+    "type": "root",
+    "children": [
+      {
+        "type": "main",
+        "children": [
+          {
+            "type": "container",
+            "key": "vn2_top_header",
+            "children": [
+              {
+                "type": "columns",
+                "children": [
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "html",
+                        "props": {
+                          "body": "<div class=\"vn2-breadcrumb\">VN2 INTELLIGENCE / REPORTING / <span style=\"color:#0F172A;\">Xuất báo cáo và giới thiệu</span></div>",
+                          "unsafe_allow_javascript": false
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "html",
+                        "props": {
+                          "body": "<span class=\"vn2-pill\" style=\"color:#0284C7;background:#F0F9FF;border:1px solid #BAE6FD;\">Dữ liệu mô phỏng lịch sử</span> <span class=\"vn2-pill\" style=\"color:#64748B;background:#F8FAFC;border:1px solid #E2E8F0;\">V1 Frozen · V2 Chưa triển khai</span>",
+                          "unsafe_allow_javascript": false
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "title",
+                "props": {
+                  "body": "Xuất báo cáo và giới thiệu"
+                }
+              },
+              {
+                "type": "caption",
+                "props": {
+                  "body": "Hệ thống hỗ trợ ra quyết định tồn kho bán lẻ trên bộ dữ liệu VN2 (mô phỏng nghiên cứu, không phải ERP thời gian thực)."
+                }
+              },
+              {
+                "type": "html",
+                "props": {
+                  "body": "<div class=\"vn2-meta-strip\">\n    <span class=\"vn2-meta-item\"><strong>Phạm vi:</strong> Cửa hàng 61 · SP 124 · 2024-04-29 → 2024-05-06</span>\n    <span class=\"vn2-meta-item\"><strong>Cấu hình:</strong> EXP03 · croston · Order-up-to</span>\n    <span class=\"vn2-meta-item\"><strong>Mốc:</strong> Score 2024-04-29 → 2024-06-03</span>\n</div>",
+                  "unsafe_allow_javascript": false
+                }
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "vn2_filter_bar",
+            "children": [
+              {
+                "type": "columns",
+                "children": [
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "scope_run",
+                        "props": {
+                          "label": "Mô hình / chính sách",
+                          "options": [
+                            "EXP01 · official · Benchmark chính thức",
+                            "EXP02 · ma_26 · Order-up-to",
+                            "EXP03 · croston · Order-up-to",
+                            "EXP03B · sba · Order-up-to",
+                            "EXP04 · lightgbm_raw_scale0 · Order-up-to",
+                            "EXP04S · lightgbm_raw_scale1 · Order-up-to",
+                            "EXP05 · catboost_raw_scale0 · Order-up-to",
+                            "EXP05MS · catboost_mask_scale1 · Order-up-to",
+                            "EXP05S · catboost_raw_scale1 · Order-up-to",
+                            "EXP06 · lightgbm_mask_scale0 · Order-up-to",
+                            "EXP06S · lightgbm_mask_scale1 · Order-up-to",
+                            "EXP07 · lightgbm_mask_scale0 · Tồn kho an toàn",
+                            "EXP08 · lightgbm_mask_scale0 · Theo phân vị",
+                            "EXP08N · lightgbm_mask_scale0 · Theo phân vị",
+                            "EXP10 · lightgbm_raw_scale0 · Tồn kho dự kiến",
+                            "EXP11 · lightgbm_raw_scale0 · Weeks of supply cố định"
+                          ],
+                          "help": "Chọn thực nghiệm đã đóng băng để phân tích. Không fit lại model khi đổi bộ lọc.",
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "value": "EXP03 · croston · Order-up-to"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "scope_store",
+                        "props": {
+                          "label": "Cửa hàng",
+                          "options": [
+                            "Tất cả",
+                            "Cửa hàng 0",
+                            "Cửa hàng 1",
+                            "Cửa hàng 2",
+                            "Cửa hàng 3",
+                            "Cửa hàng 4",
+                            "Cửa hàng 5",
+                            "Cửa hàng 6",
+                            "Cửa hàng 7",
+                            "Cửa hàng 8",
+                            "Cửa hàng 9",
+                            "Cửa hàng 10",
+                            "Cửa hàng 11",
+                            "Cửa hàng 12",
+                            "Cửa hàng 13",
+                            "Cửa hàng 14",
+                            "Cửa hàng 15",
+                            "Cửa hàng 16",
+                            "Cửa hàng 17",
+                            "Cửa hàng 18",
+                            "Cửa hàng 19",
+                            "Cửa hàng 20",
+                            "Cửa hàng 21",
+                            "Cửa hàng 22",
+                            "Cửa hàng 23",
+                            "Cửa hàng 24",
+                            "Cửa hàng 25",
+                            "Cửa hàng 26",
+                            "Cửa hàng 27",
+                            "Cửa hàng 28",
+                            "Cửa hàng 29",
+                            "Cửa hàng 30",
+                            "Cửa hàng 31",
+                            "Cửa hàng 32",
+                            "Cửa hàng 33",
+                            "Cửa hàng 34",
+                            "Cửa hàng 35",
+                            "Cửa hàng 36",
+                            "Cửa hàng 37",
+                            "Cửa hàng 38",
+                            "Cửa hàng 39",
+                            "Cửa hàng 40",
+                            "Cửa hàng 41",
+                            "Cửa hàng 42",
+                            "Cửa hàng 43",
+                            "Cửa hàng 44",
+                            "Cửa hàng 45",
+                            "Cửa hàng 46",
+                            "Cửa hàng 47",
+                            "Cửa hàng 48",
+                            "Cửa hàng 49",
+                            "Cửa hàng 50",
+                            "Cửa hàng 51",
+                            "Cửa hàng 52",
+                            "Cửa hàng 53",
+                            "Cửa hàng 54",
+                            "Cửa hàng 55",
+                            "Cửa hàng 56",
+                            "Cửa hàng 57",
+                            "Cửa hàng 58",
+                            "Cửa hàng 59",
+                            "Cửa hàng 60",
+                            "Cửa hàng 61",
+                            "Cửa hàng 62",
+                            "Cửa hàng 63",
+                            "Cửa hàng 64",
+                            "Cửa hàng 65",
+                            "Cửa hàng 66"
+                          ],
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "value": "Cửa hàng 61"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "scope_product",
+                        "props": {
+                          "label": "Sản phẩm",
+                          "options": [
+                            "Tất cả",
+                            "Sản phẩm 0",
+                            "Sản phẩm 2",
+                            "Sản phẩm 3",
+                            "Sản phẩm 4",
+                            "Sản phẩm 5",
+                            "Sản phẩm 7",
+                            "Sản phẩm 8",
+                            "Sản phẩm 9",
+                            "Sản phẩm 10",
+                            "Sản phẩm 11",
+                            "Sản phẩm 12",
+                            "Sản phẩm 13",
+                            "Sản phẩm 14",
+                            "Sản phẩm 15",
+                            "Sản phẩm 19",
+                            "Sản phẩm 20",
+                            "Sản phẩm 21",
+                            "Sản phẩm 22",
+                            "Sản phẩm 23",
+                            "Sản phẩm 24",
+                            "Sản phẩm 26",
+                            "Sản phẩm 27",
+                            "Sản phẩm 29",
+                            "Sản phẩm 30",
+                            "Sản phẩm 31",
+                            "Sản phẩm 32",
+                            "Sản phẩm 33",
+                            "Sản phẩm 34",
+                            "Sản phẩm 35",
+                            "Sản phẩm 36",
+                            "Sản phẩm 37",
+                            "Sản phẩm 38",
+                            "Sản phẩm 39",
+                            "Sản phẩm 42",
+                            "Sản phẩm 43",
+                            "Sản phẩm 44",
+                            "Sản phẩm 45",
+                            "Sản phẩm 46",
+                            "Sản phẩm 47",
+                            "Sản phẩm 48",
+                            "Sản phẩm 49",
+                            "Sản phẩm 50",
+                            "Sản phẩm 51",
+                            "Sản phẩm 52",
+                            "Sản phẩm 53",
+                            "Sản phẩm 54",
+                            "Sản phẩm 57",
+                            "Sản phẩm 58",
+                            "Sản phẩm 59",
+                            "Sản phẩm 60",
+                            "Sản phẩm 61",
+                            "Sản phẩm 62",
+                            "Sản phẩm 63",
+                            "Sản phẩm 64",
+                            "Sản phẩm 65",
+                            "Sản phẩm 66",
+                            "Sản phẩm 67",
+                            "Sản phẩm 68",
+                            "Sản phẩm 69",
+                            "Sản phẩm 70",
+                            "Sản phẩm 71",
+                            "Sản phẩm 73",
+                            "Sản phẩm 75",
+                            "Sản phẩm 76",
+                            "Sản phẩm 78",
+                            "Sản phẩm 79",
+                            "Sản phẩm 80",
+                            "Sản phẩm 81",
+                            "Sản phẩm 82",
+                            "Sản phẩm 83",
+                            "Sản phẩm 85",
+                            "Sản phẩm 87",
+                            "Sản phẩm 88",
+                            "Sản phẩm 89",
+                            "Sản phẩm 91",
+                            "Sản phẩm 92",
+                            "Sản phẩm 94",
+                            "Sản phẩm 95",
+                            "Sản phẩm 98",
+                            "Sản phẩm 99",
+                            "Sản phẩm 100",
+                            "Sản phẩm 101",
+                            "Sản phẩm 105",
+                            "Sản phẩm 107",
+                            "Sản phẩm 108",
+                            "Sản phẩm 109",
+                            "Sản phẩm 110",
+                            "Sản phẩm 113",
+                            "Sản phẩm 114",
+                            "Sản phẩm 115",
+                            "Sản phẩm 119",
+                            "Sản phẩm 120",
+                            "Sản phẩm 121",
+                            "Sản phẩm 123",
+                            "Sản phẩm 124",
+                            "Sản phẩm 126",
+                            "Sản phẩm 127",
+                            "Sản phẩm 128",
+                            "Sản phẩm 129",
+                            "Sản phẩm 130",
+                            "Sản phẩm 131",
+                            "Sản phẩm 132",
+                            "Sản phẩm 133",
+                            "Sản phẩm 134",
+                            "Sản phẩm 135",
+                            "Sản phẩm 136",
+                            "Sản phẩm 137",
+                            "Sản phẩm 138",
+                            "Sản phẩm 139",
+                            "Sản phẩm 140",
+                            "Sản phẩm 141",
+                            "Sản phẩm 142",
+                            "Sản phẩm 144",
+                            "Sản phẩm 145",
+                            "Sản phẩm 146",
+                            "Sản phẩm 148",
+                            "Sản phẩm 149",
+                            "Sản phẩm 150",
+                            "Sản phẩm 152",
+                            "Sản phẩm 153",
+                            "Sản phẩm 154",
+                            "Sản phẩm 155",
+                            "Sản phẩm 156",
+                            "Sản phẩm 157",
+                            "Sản phẩm 158",
+                            "Sản phẩm 166",
+                            "Sản phẩm 167",
+                            "Sản phẩm 168",
+                            "Sản phẩm 173",
+                            "Sản phẩm 175",
+                            "Sản phẩm 178",
+                            "Sản phẩm 179",
+                            "Sản phẩm 180",
+                            "Sản phẩm 181",
+                            "Sản phẩm 183",
+                            "Sản phẩm 184",
+                            "Sản phẩm 185",
+                            "Sản phẩm 187",
+                            "Sản phẩm 188",
+                            "Sản phẩm 190",
+                            "Sản phẩm 192",
+                            "Sản phẩm 194",
+                            "Sản phẩm 195",
+                            "Sản phẩm 196",
+                            "Sản phẩm 197",
+                            "Sản phẩm 198",
+                            "Sản phẩm 199",
+                            "Sản phẩm 200",
+                            "Sản phẩm 201",
+                            "Sản phẩm 202",
+                            "Sản phẩm 208",
+                            "Sản phẩm 210",
+                            "Sản phẩm 211",
+                            "Sản phẩm 212",
+                            "Sản phẩm 213",
+                            "Sản phẩm 214",
+                            "Sản phẩm 215",
+                            "Sản phẩm 216",
+                            "Sản phẩm 217",
+                            "Sản phẩm 218",
+                            "Sản phẩm 219",
+                            "Sản phẩm 220",
+                            "Sản phẩm 221",
+                            "Sản phẩm 222",
+                            "Sản phẩm 223",
+                            "Sản phẩm 224",
+                            "Sản phẩm 226",
+                            "Sản phẩm 230",
+                            "Sản phẩm 231",
+                            "Sản phẩm 232",
+                            "Sản phẩm 233",
+                            "Sản phẩm 234",
+                            "Sản phẩm 238",
+                            "Sản phẩm 239",
+                            "Sản phẩm 241",
+                            "Sản phẩm 242",
+                            "Sản phẩm 244",
+                            "Sản phẩm 245",
+                            "Sản phẩm 246",
+                            "Sản phẩm 247",
+                            "Sản phẩm 248",
+                            "Sản phẩm 249",
+                            "Sản phẩm 251",
+                            "Sản phẩm 252",
+                            "Sản phẩm 253",
+                            "Sản phẩm 254",
+                            "Sản phẩm 255",
+                            "Sản phẩm 256",
+                            "Sản phẩm 257",
+                            "Sản phẩm 258",
+                            "Sản phẩm 259",
+                            "Sản phẩm 260",
+                            "Sản phẩm 261",
+                            "Sản phẩm 262",
+                            "Sản phẩm 263",
+                            "Sản phẩm 264",
+                            "Sản phẩm 265",
+                            "Sản phẩm 266",
+                            "Sản phẩm 267",
+                            "Sản phẩm 268",
+                            "Sản phẩm 269",
+                            "Sản phẩm 271",
+                            "Sản phẩm 272",
+                            "Sản phẩm 273",
+                            "Sản phẩm 274",
+                            "Sản phẩm 275",
+                            "Sản phẩm 276",
+                            "Sản phẩm 277",
+                            "Sản phẩm 278",
+                            "Sản phẩm 279",
+                            "Sản phẩm 280",
+                            "Sản phẩm 281",
+                            "Sản phẩm 282",
+                            "Sản phẩm 284",
+                            "Sản phẩm 285",
+                            "Sản phẩm 286",
+                            "Sản phẩm 287",
+                            "Sản phẩm 288",
+                            "Sản phẩm 289",
+                            "Sản phẩm 291",
+                            "Sản phẩm 292",
+                            "Sản phẩm 293",
+                            "Sản phẩm 295",
+                            "Sản phẩm 296"
+                          ],
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "value": "Sản phẩm 124"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "date_input",
+                        "key": "scope_dates",
+                        "props": {
+                          "label": "Phạm vi tuần",
+                          "min_value": "2021-04-12",
+                          "max_value": "2024-06-03",
+                          "format": "YYYY/MM/DD",
+                          "help": "Lọc các tuần (thứ Hai). Chi phí giao với score window; phân tích nhu cầu chỉ dùng lịch sử.",
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "maxItems": 2
+                        },
+                        "value": [
+                          "2024-04-29",
+                          "2024-05-06"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "popover",
+                        "props": {
+                          "label": "Phân khúc",
+                          "type": "secondary",
+                          "icon": ":material/tune:",
+                          "disabled": false,
+                          "open": false
+                        },
+                        "children": [
+                          {
+                            "type": "caption",
+                            "props": {
+                              "body": "Lọc bổ sung theo Master & phân đoạn lịch sử (157 tuần)"
+                            }
+                          },
+                          {
+                            "type": "selectbox",
+                            "key": "scope_product_group",
+                            "props": {
+                              "label": "Nhóm sản phẩm",
+                              "options": [
+                                "Tất cả nhóm",
+                                "Nhóm 20318",
+                                "Nhóm 20319",
+                                "Nhóm 30103",
+                                "Nhóm 30104",
+                                "Nhóm 40209",
+                                "Nhóm 40214",
+                                "Nhóm 40215",
+                                "Nhóm 40217",
+                                "Nhóm 50910",
+                                "Nhóm 90214",
+                                "Nhóm 90220",
+                                "Nhóm 90501",
+                                "Nhóm 90529",
+                                "Nhóm 140402",
+                                "Nhóm 140413",
+                                "Nhóm 140423",
+                                "Nhóm 140513",
+                                "Nhóm 140514",
+                                "Nhóm 140605",
+                                "Nhóm 170602",
+                                "Nhóm 170611",
+                                "Nhóm 200106",
+                                "Nhóm 200206",
+                                "Nhóm 200207",
+                                "Nhóm 200302",
+                                "Nhóm 200303",
+                                "Nhóm 200304",
+                                "Nhóm 200307",
+                                "Nhóm 200308",
+                                "Nhóm 200405",
+                                "Nhóm 200408",
+                                "Nhóm 200409",
+                                "Nhóm 200416",
+                                "Nhóm 200417",
+                                "Nhóm 200503",
+                                "Nhóm 200508",
+                                "Nhóm 200509",
+                                "Nhóm 200601",
+                                "Nhóm 200606",
+                                "Nhóm 200607",
+                                "Nhóm 200610",
+                                "Nhóm 200611",
+                                "Nhóm 232202",
+                                "Nhóm 240201",
+                                "Nhóm 250301",
+                                "Nhóm 250401",
+                                "Nhóm 250404",
+                                "Nhóm 250406",
+                                "Nhóm 260001",
+                                "Nhóm 260005",
+                                "Nhóm 260006",
+                                "Nhóm 260007",
+                                "Nhóm 280613",
+                                "Nhóm 280614",
+                                "Nhóm 290113",
+                                "Nhóm 300906",
+                                "Nhóm 301202",
+                                "Nhóm 301239",
+                                "Nhóm 301240",
+                                "Nhóm 301241",
+                                "Nhóm 330011",
+                                "Nhóm 330013",
+                                "Nhóm 371001",
+                                "Nhóm 371004",
+                                "Nhóm 400002",
+                                "Nhóm 400007",
+                                "Nhóm 400011",
+                                "Nhóm 400101",
+                                "Nhóm 400102",
+                                "Nhóm 400104",
+                                "Nhóm 400105",
+                                "Nhóm 400107",
+                                "Nhóm 400201",
+                                "Nhóm 400205",
+                                "Nhóm 400604",
+                                "Nhóm 400702",
+                                "Nhóm 400901",
+                                "Nhóm 400903",
+                                "Nhóm 400905",
+                                "Nhóm 400906",
+                                "Nhóm 401001",
+                                "Nhóm 401003",
+                                "Nhóm 401004",
+                                "Nhóm 401005",
+                                "Nhóm 401009",
+                                "Nhóm 410801",
+                                "Nhóm 411007",
+                                "Nhóm 440402",
+                                "Nhóm 440403",
+                                "Nhóm 440404",
+                                "Nhóm 440405",
+                                "Nhóm 440408",
+                                "Nhóm 450001",
+                                "Nhóm 470103",
+                                "Nhóm 470202",
+                                "Nhóm 470205",
+                                "Nhóm 470207",
+                                "Nhóm 470209",
+                                "Nhóm 470211",
+                                "Nhóm 470213",
+                                "Nhóm 470302",
+                                "Nhóm 470305",
+                                "Nhóm 530401",
+                                "Nhóm 540006",
+                                "Nhóm 540008",
+                                "Nhóm 540010",
+                                "Nhóm 540101",
+                                "Nhóm 540301",
+                                "Nhóm 580003",
+                                "Nhóm 580007",
+                                "Nhóm 590001"
+                              ],
+                              "disabled": false,
+                              "required": false,
+                              "label_visibility": "visible",
+                              "accept_new_options": false,
+                              "filter_mode": "fuzzy",
+                              "on_change": "rerun"
+                            },
+                            "value_schema": {
+                              "type": "string"
+                            },
+                            "clearable": true,
+                            "value": null
+                          },
+                          {
+                            "type": "selectbox",
+                            "key": "scope_abc_xyz",
+                            "props": {
+                              "label": "Phân khúc ABC–XYZ",
+                              "options": [
+                                "Tất cả ABC–XYZ",
+                                "AX",
+                                "AY",
+                                "AZ",
+                                "BY",
+                                "BZ",
+                                "CZ"
+                              ],
+                              "disabled": false,
+                              "required": false,
+                              "label_visibility": "visible",
+                              "accept_new_options": false,
+                              "filter_mode": "fuzzy",
+                              "on_change": "rerun"
+                            },
+                            "value_schema": {
+                              "type": "string"
+                            },
+                            "clearable": true,
+                            "value": null
+                          },
+                          {
+                            "type": "selectbox",
+                            "key": "scope_demand_pattern",
+                            "props": {
+                              "label": "Mẫu nhu cầu (SBC)",
+                              "options": [
+                                "Tất cả pattern",
+                                "Erratic",
+                                "Intermittent",
+                                "Lumpy",
+                                "Smooth"
+                              ],
+                              "disabled": false,
+                              "required": false,
+                              "label_visibility": "visible",
+                              "accept_new_options": false,
+                              "filter_mode": "fuzzy",
+                              "on_change": "rerun"
+                            },
+                            "value_schema": {
+                              "type": "string"
+                            },
+                            "clearable": true,
+                            "value": null
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "button",
+                        "key": "reset_global_filters",
+                        "props": {
+                          "label": "Đặt lại",
+                          "help": "Khôi phục toàn bộ bộ lọc về mặc định (599 cặp, toàn bộ lịch sử + test).",
+                          "type": "secondary",
+                          "disabled": false
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "html",
+                "props": {
+                  "body": "<div style=\"display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:6px;\"><span style=\"font-size:12px;color:#64748B;font-weight:600;\">Bộ lọc đang áp dụng:</span><span class=\"vn2-pill\" style=\"color:#2563EB;background:#EFF6FF;border:1px solid #BFDBFE;\">Cửa hàng 61</span> <span class=\"vn2-pill\" style=\"color:#2563EB;background:#EFF6FF;border:1px solid #BFDBFE;\">Sản phẩm 124</span><span class=\"vn2-pill\" style=\"color:#64748B;background:#F8FAFC;border:1px solid #E2E8F0;\">1 cặp khớp</span></div>",
+                  "unsafe_allow_javascript": false
+                }
+              }
+            ]
+          },
+          {
+            "type": "html",
+            "props": {
+              "body": "<div style=\"background:#F0F9FF;border:1px solid #BAE6FD;border-left:4px solid #0284C7;\n            border-radius:8px;padding:10px 14px;margin-bottom:10px;\">\n    <div style=\"font-size:13px;font-weight:700;color:#0284C7;\">Trung tâm xuất báo cáo &amp; Tài liệu nghiên cứu VN2</div>\n    <div style=\"font-size:13px;color:#0F172A;margin-top:2px;line-height:1.45;\">\n        Mọi gói dữ liệu xuất ra tuân thủ đúng bộ lọc hiện hành và đính kèm provenance JSON truy vết nguồn gốc. Đây là báo cáo mô phỏng nghiên cứu, không phải dữ liệu ERP sản xuất.\n    </div>\n    <div style=\"margin-top:4px;font-size:11px;color:#64748B;\"><strong>Quy tắc:</strong> Chỉ cung cấp các tệp xuất thực tế từ dữ liệu đã xác minh</div>\n</div>",
+              "unsafe_allow_javascript": false
+            }
+          },
+          {
+            "type": "tabs",
+            "key": "$$ID-ee66497273f97c5413b6c02cc03ea6ae-None",
+            "props": {
+              "tabs": [
+                "Trung tâm xuất báo cáo (Export Center)",
+                "Phương pháp luận & Kiến trúc",
+                "Thông tin Đề tài & Giới hạn"
+              ],
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": "Trung tâm xuất báo cáo (Export Center)",
+            "children": [
+              {
+                "type": "tab",
+                "props": {
+                  "label": "Trung tâm xuất báo cáo (Export Center)"
+                },
+                "children": [
+                  {
+                    "type": "subheader",
+                    "props": {
+                      "body": "Gói báo cáo tổng hợp & Provenance",
+                      "icon": ":material/folder_zip:"
+                    }
+                  },
+                  {
+                    "type": "columns",
+                    "children": [
+                      {
+                        "type": "column",
+                        "children": [
+                          {
+                            "type": "container",
+                            "children": [
+                              {
+                                "type": "markdown",
+                                "props": {
+                                  "body": "**Gói báo cáo tổng hợp (ZIP)**"
+                                }
+                              },
+                              {
+                                "type": "caption",
+                                "props": {
+                                  "body": "Chứa 3 CSV theo bộ lọc (Comparison, Simulated Inventory, Forecasts) cùng provenance.json."
+                                }
+                              },
+                              {
+                                "type": "html",
+                                "props": {
+                                  "body": "<div style=\"display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 8px 0;\"><span class=\"vn2-pill\" style=\"color:#2563EB;background:#EFF6FF;border:1px solid #BFDBFE;\">ZIP (CSV + JSON)</span><span class=\"vn2-pill\" style=\"color:#64748B;background:#F8FAFC;border:1px solid #E2E8F0;\">EXP03 · Đã lọc</span></div>",
+                                  "unsafe_allow_javascript": false
+                                }
+                              },
+                              {
+                                "type": "download_button",
+                                "key": "export_report",
+                                "props": {
+                                  "label": "Tải gói báo cáo và provenance",
+                                  "icon": ":material/download:",
+                                  "type": "secondary",
+                                  "disabled": false,
+                                  "url": "../../media/4afab81cfcb63037c08b51f6f9aacafd.zip",
+                                  "file_name": "VN2_decision_report.zip",
+                                  "mime": "application/zip",
+                                  "on_click": "rerun"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "column",
+                        "children": [
+                          {
+                            "type": "container",
+                            "children": [
+                              {
+                                "type": "markdown",
+                                "props": {
+                                  "body": "**Hồ sơ Provenance thực nghiệm**"
+                                }
+                              },
+                              {
+                                "type": "caption",
+                                "props": {
+                                  "body": "Mã run, model ID, policy ID, danh sách forecast origins, hash manifest và công khai kỹ thuật."
+                                }
+                              },
+                              {
+                                "type": "html",
+                                "props": {
+                                  "body": "<div style=\"display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 8px 0;\"><span class=\"vn2-pill\" style=\"color:#2563EB;background:#EFF6FF;border:1px solid #BFDBFE;\">JSON</span><span class=\"vn2-pill\" style=\"color:#64748B;background:#F8FAFC;border:1px solid #E2E8F0;\">EXP03</span></div>",
+                                  "unsafe_allow_javascript": false
+                                }
+                              },
+                              {
+                                "type": "download_button",
+                                "key": "export_manifest",
+                                "props": {
+                                  "label": "Tải provenance JSON",
+                                  "icon": ":material/download:",
+                                  "type": "secondary",
+                                  "disabled": false,
+                                  "url": "../../media/50f573e82b448fb0efa19b769c32cf8a.json",
+                                  "file_name": "VN2_provenance.json",
+                                  "mime": "application/json",
+                                  "on_click": "rerun"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "column",
+                        "children": [
+                          {
+                            "type": "container",
+                            "children": [
+                              {
+                                "type": "markdown",
+                                "props": {
+                                  "body": "**Hướng dẫn sử dụng Tiếng Việt**"
+                                }
+                              },
+                              {
+                                "type": "caption",
+                                "props": {
+                                  "body": "Tài liệu hướng dẫn chi tiết 12 trang chức năng, công thức KPI và giới hạn mô hình."
+                                }
+                              },
+                              {
+                                "type": "html",
+                                "props": {
+                                  "body": "<div style=\"display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 8px 0;\"><span class=\"vn2-pill\" style=\"color:#2563EB;background:#EFF6FF;border:1px solid #BFDBFE;\">Markdown</span><span class=\"vn2-pill\" style=\"color:#64748B;background:#F8FAFC;border:1px solid #E2E8F0;\">Tài liệu dự án</span></div>",
+                                  "unsafe_allow_javascript": false
+                                }
+                              },
+                              {
+                                "type": "download_button",
+                                "key": "manual_download",
+                                "props": {
+                                  "label": "Tải hướng dẫn sử dụng tiếng Việt",
+                                  "icon": ":material/download:",
+                                  "type": "secondary",
+                                  "disabled": false,
+                                  "url": "../../media/0474fa3cb9199d45e5587943b78a065f.markdown",
+                                  "file_name": "VN2_USER_MANUAL.md",
+                                  "mime": "text/markdown",
+                                  "on_click": "rerun"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "subheader",
+                    "props": {
+                      "body": "Báo cáo chuyên đề theo bộ lọc (CSV)",
+                      "icon": ":material/table_view:"
+                    }
+                  },
+                  {
+                    "type": "columns",
+                    "children": [
+                      {
+                        "type": "column",
+                        "children": [
+                          {
+                            "type": "container",
+                            "children": [
+                              {
+                                "type": "markdown",
+                                "props": {
+                                  "body": "**Data Report (Lịch sử)**"
+                                }
+                              },
+                              {
+                                "type": "caption",
+                                "props": {
+                                  "body": "Doanh số quan sát và cờ tồn kho theo bộ lọc hiện tại."
+                                }
+                              },
+                              {
+                                "type": "html",
+                                "props": {
+                                  "body": "<div style=\"display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 8px 0;\"><span class=\"vn2-pill\" style=\"color:#2563EB;background:#EFF6FF;border:1px solid #BFDBFE;\">CSV</span><span class=\"vn2-pill\" style=\"color:#64748B;background:#F8FAFC;border:1px solid #E2E8F0;\">0 dòng</span></div>",
+                                  "unsafe_allow_javascript": false
+                                }
+                              },
+                              {
+                                "type": "download_button",
+                                "key": "export_data_csv",
+                                "props": {
+                                  "label": "Tải xuống",
+                                  "icon": ":material/download:",
+                                  "type": "secondary",
+                                  "disabled": false,
+                                  "url": "../../media/7f4756a1e374da5762a0ba0eefebd5f6.csv",
+                                  "file_name": "VN2_data_report_filtered.csv",
+                                  "mime": "text/csv",
+                                  "on_click": "rerun"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "column",
+                        "children": [
+                          {
+                            "type": "container",
+                            "children": [
+                              {
+                                "type": "markdown",
+                                "props": {
+                                  "body": "**Policy Comparison Report**"
+                                }
+                              },
+                              {
+                                "type": "caption",
+                                "props": {
+                                  "body": "Bảng đối chiếu chi phí và Fill rate của 16 cấu hình trên cùng phạm vi."
+                                }
+                              },
+                              {
+                                "type": "html",
+                                "props": {
+                                  "body": "<div style=\"display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 8px 0;\"><span class=\"vn2-pill\" style=\"color:#2563EB;background:#EFF6FF;border:1px solid #BFDBFE;\">CSV</span><span class=\"vn2-pill\" style=\"color:#64748B;background:#F8FAFC;border:1px solid #E2E8F0;\">16 runs</span></div>",
+                                  "unsafe_allow_javascript": false
+                                }
+                              },
+                              {
+                                "type": "download_button",
+                                "key": "export_policy_csv",
+                                "props": {
+                                  "label": "Tải xuống",
+                                  "icon": ":material/download:",
+                                  "type": "secondary",
+                                  "disabled": false,
+                                  "url": "../../media/4ad5bf6f52d031cfa65eddb935f8bada.csv",
+                                  "file_name": "VN2_policy_comparison.csv",
+                                  "mime": "text/csv",
+                                  "on_click": "rerun"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "column",
+                        "children": [
+                          {
+                            "type": "container",
+                            "children": [
+                              {
+                                "type": "markdown",
+                                "props": {
+                                  "body": "**Forecast Report**"
+                                }
+                              },
+                              {
+                                "type": "caption",
+                                "props": {
+                                  "body": "Dự báo điểm & phân vị (nếu có) H1–H3 kèm Actual hậu kiểm."
+                                }
+                              },
+                              {
+                                "type": "html",
+                                "props": {
+                                  "body": "<div style=\"display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 8px 0;\"><span class=\"vn2-pill\" style=\"color:#2563EB;background:#EFF6FF;border:1px solid #BFDBFE;\">CSV</span><span class=\"vn2-pill\" style=\"color:#64748B;background:#F8FAFC;border:1px solid #E2E8F0;\">6 dòng</span></div>",
+                                  "unsafe_allow_javascript": false
+                                }
+                              },
+                              {
+                                "type": "download_button",
+                                "key": "export_forecast_csv",
+                                "props": {
+                                  "label": "Tải xuống",
+                                  "icon": ":material/download:",
+                                  "type": "secondary",
+                                  "disabled": false,
+                                  "url": "../../media/0fa142e9d65bbd679d0bd409b79d5c48.csv",
+                                  "file_name": "VN2_forecasts_EXP03.csv",
+                                  "mime": "text/csv",
+                                  "on_click": "rerun"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "type": "column",
+                        "children": [
+                          {
+                            "type": "container",
+                            "children": [
+                              {
+                                "type": "markdown",
+                                "props": {
+                                  "body": "**Inventory Simulation Report**"
+                                }
+                              },
+                              {
+                                "type": "caption",
+                                "props": {
+                                  "body": "Trạng thái tồn cuối, nhận hàng, phục vụ, lost sales và chi phí theo tuần."
+                                }
+                              },
+                              {
+                                "type": "html",
+                                "props": {
+                                  "body": "<div style=\"display:flex;gap:6px;flex-wrap:wrap;margin:4px 0 8px 0;\"><span class=\"vn2-pill\" style=\"color:#2563EB;background:#EFF6FF;border:1px solid #BFDBFE;\">CSV</span><span class=\"vn2-pill\" style=\"color:#64748B;background:#F8FAFC;border:1px solid #E2E8F0;\">2 dòng</span></div>",
+                                  "unsafe_allow_javascript": false
+                                }
+                              },
+                              {
+                                "type": "download_button",
+                                "key": "export_inventory_csv",
+                                "props": {
+                                  "label": "Tải xuống",
+                                  "icon": ":material/download:",
+                                  "type": "secondary",
+                                  "disabled": false,
+                                  "url": "../../media/db4ec6e991d4a0b3250eec941fdf7911.csv",
+                                  "file_name": "VN2_inventory_EXP03.csv",
+                                  "mime": "text/csv",
+                                  "on_click": "rerun"
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "tab",
+                "props": {
+                  "label": "Phương pháp luận & Kiến trúc"
+                },
+                "children": []
+              },
+              {
+                "type": "tab",
+                "props": {
+                  "label": "Thông tin Đề tài & Giới hạn"
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "page_complete",
+            "children": [
+              {
+                "type": "caption",
+                "props": {
+                  "body": "VN2 Intelligence · Dữ liệu nguồn kiểm chứng SHA-256 · Dự báo và tồn kho mô phỏng phục vụ nghiên cứu."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "sidebar",
+        "children": [
+          {
+            "type": "html",
+            "props": {
+              "body": "<div style=\"background:#1E293B;border:1px solid #334155;\n            border-radius:8px;padding:10px 12px;margin-top:8px;\">\n    <div style=\"font-size:12px;font-weight:700;color:#F8FAFC;\">VN2 Intelligence · DSS</div>\n    <div style=\"font-size:11px;color:#94A3B8;margin-top:2px;\">\n        Retail Demand Forecasting &amp; Inventory Optimization\n    </div>\n    <div style=\"display:flex;gap:6px;flex-wrap:wrap;margin-top:8px;\">\n        <span class=\"vn2-pill\" style=\"color:#059669;background:#ECFDF5;border:1px solid #A7F3D0;\">V1 Frozen</span>\n        <span class=\"vn2-pill\" style=\"color:#64748B;background:#F8FAFC;border:1px solid #E2E8F0;\">V2 Pending</span>\n    </div>\n</div>",
+              "unsafe_allow_javascript": false
+            }
+          }
+        ]
+      },
+      {
+        "type": "event",
+        "children": []
+      },
+      {
+        "type": "bottom",
+        "children": []
+      }
+    ]
+  },
+  "actions": [
+    {
+      "key": "scope_run",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Mô hình / chính sách"
+    },
+    {
+      "key": "scope_store",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Cửa hàng"
+    },
+    {
+      "key": "scope_product",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Sản phẩm"
+    },
+    {
+      "key": "scope_dates",
+      "kind": "value",
+      "type": "date_input",
+      "label": "Phạm vi tuần"
+    },
+    {
+      "key": "scope_product_group",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Nhóm sản phẩm"
+    },
+    {
+      "key": "scope_abc_xyz",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Phân khúc ABC–XYZ"
+    },
+    {
+      "key": "scope_demand_pattern",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Mẫu nhu cầu (SBC)"
+    },
+    {
+      "key": "reset_global_filters",
+      "kind": "trigger",
+      "type": "button",
+      "label": "Đặt lại"
+    },
+    {
+      "key": "$$ID-ee66497273f97c5413b6c02cc03ea6ae-None",
+      "kind": "value",
+      "type": "tabs"
+    },
+    {
+      "key": "export_report",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải gói báo cáo và provenance"
+    },
+    {
+      "key": "export_manifest",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải provenance JSON"
+    },
+    {
+      "key": "manual_download",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải hướng dẫn sử dụng tiếng Việt"
+    },
+    {
+      "key": "export_data_csv",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải xuống"
+    },
+    {
+      "key": "export_policy_csv",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải xuống"
+    },
+    {
+      "key": "export_forecast_csv",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải xuống"
+    },
+    {
+      "key": "export_inventory_csv",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải xuống"
+    }
+  ]
+}

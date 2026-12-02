@@ -23,7 +23,8 @@ def inject_base_styles() -> None:
     st.html(
         f"""
         <style>
-        html, body, [class*="stApp"] {{
+        html, body, [class*="stApp"], h1, h2, h3, h4, h5, h6,
+        [data-testid="stMetricValue"], [data-testid="stMetricLabel"] {{
             font-family: {FONT_FAMILY};
         }}
         code, pre {{

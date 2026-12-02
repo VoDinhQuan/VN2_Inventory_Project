@@ -101,9 +101,9 @@ def prepare_scatter_labels(
     x_span = max(float(np.nanmax(x_vals) - np.nanmin(x_vals)), 1e-9)
     y_span = max(float(np.nanmax(y_vals) - np.nanmin(y_vals)), 1e-9)
 
-    df["_rx"] = np.round(x_vals / x_span, 3)
-    df["_ry"] = np.round(y_vals / y_span, 3)
-    # Merge identical rounded coordinates into one readable label e.g. "EXP06 / EXP07"
+    df["_rx"] = np.round(x_vals / x_span, 2)
+    df["_ry"] = np.round(y_vals / y_span, 2)
+    # Merge indistinguishable overlapping coordinates into one readable label e.g. "EXP06 / EXP07"
     grouped_rows = []
     for (_, _), grp in df.groupby(["_rx", "_ry"], sort=False):
         row = grp.iloc[0].to_dict()
@@ -112,22 +112,58 @@ def prepare_scatter_labels(
         grouped_rows.append(row)
     out = pd.DataFrame(grouped_rows).sort_values([x_col, y_col]).reset_index(drop=True)
 
-    positions = ["top center", "bottom center", "middle right", "middle left", "top right", "bottom left"]
+    x_vals_out = pd.to_numeric(out[x_col], errors="coerce").to_numpy(dtype=float)
+    y_vals_out = pd.to_numeric(out[y_col], errors="coerce").to_numpy(dtype=float)
+    x_min_val = float(np.nanmin(x_vals_out))
+    y_min_val = float(np.nanmin(y_vals_out))
+
+    # Place each point radially outward from nearby neighbors, respecting plot boundaries
+    dir_map = [
+        (0.0, 1.0, "top center"),
+        (0.0, -1.0, "bottom center"),
+        (1.0, 0.0, "middle right"),
+        (-1.0, 0.0, "middle left"),
+        (0.7, 0.7, "top right"),
+        (-0.7, 0.7, "top left"),
+        (0.7, -0.7, "bottom right"),
+        (-0.7, -0.7, "bottom left"),
+    ]
     assigned: list[str] = []
-    ox = out[x_col].to_numpy(dtype=float)
-    oy = out[y_col].to_numpy(dtype=float)
     for i in range(len(out)):
-        pos_idx = 0
-        for j in range(i):
-            if abs(ox[i] - ox[j]) / x_span <= x_tol and abs(oy[i] - oy[j]) / y_span <= y_tol:
-                pos_idx = (assigned[j] == positions[pos_idx]) * (pos_idx + 1) or ((pos_idx + 1) % len(positions))
-        # Cycle away from any nearby already-placed neighbor's textposition
-        used_near = {
-            assigned[j]
-            for j in range(i)
-            if abs(ox[i] - ox[j]) / x_span <= x_tol * 2.2 and abs(oy[i] - oy[j]) / y_span <= y_tol * 2.2
-        }
-        chosen = next((p for p in positions if p not in used_near), positions[i % len(positions)])
+        nx = (x_vals_out[i] - x_min_val) / x_span
+        ny = (y_vals_out[i] - y_min_val) / y_span
+        near_idx = [
+            j
+            for j in range(len(out))
+            if j != i
+            and abs(x_vals_out[i] - x_vals_out[j]) / x_span <= max(x_tol * 2.2, 0.14)
+            and abs(y_vals_out[i] - y_vals_out[j]) / y_span <= max(y_tol * 2.2, 0.14)
+        ]
+        if near_idx:
+            cx = float(np.mean([(x_vals_out[j] - x_min_val) / x_span for j in near_idx]))
+            cy = float(np.mean([(y_vals_out[j] - y_min_val) / y_span for j in near_idx]))
+            vx, vy = nx - cx, ny - cy
+        else:
+            vx, vy = 0.0, 1.0 if ny < 0.85 else -1.0
+
+        # Score directions by alignment away from neighbor centroid and keep inside plot edges
+        used_near = {assigned[j] for j in near_idx if j < len(assigned)}
+        def _score(item: tuple[float, float, str]) -> tuple[int, float]:
+            dx, dy, name = item
+            edge_penalty = 0
+            if nx > 0.85 and "right" in name:
+                edge_penalty += 2
+            if nx < 0.12 and "left" in name:
+                edge_penalty += 2
+            if ny > 0.90 and "top" in name:
+                edge_penalty += 2
+            if ny < 0.08 and "bottom" in name:
+                edge_penalty += 2
+            used_penalty = 3 if name in used_near else 0
+            dot = dx * vx + dy * vy
+            return (edge_penalty + used_penalty, -dot)
+
+        chosen = min(dir_map, key=_score)[2]
         assigned.append(chosen)
     out["_textpos"] = assigned
     return out.drop(columns=["_rx", "_ry"])
