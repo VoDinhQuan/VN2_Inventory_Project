@@ -7,7 +7,7 @@ from . import data
 
 def _vi(value: float, digits: int=1) -> str:
     if not np.isfinite(value):return 'chưa xác định'
-    return f'{value:,.{digits}f}'.translate(str.maketrans({',':'.','.':','}))
+    return f'{value:,.{digits}f}'.translate(str.maketrans(',.', '.,'))
 
 
 def comparison_insights(frame: pd.DataFrame) -> list[str]:
@@ -44,3 +44,44 @@ def choose_row(frame: pd.DataFrame, positions: list[int]) -> pd.Series:
     position=positions[0] if positions else 0
     if position<0 or position>=len(frame):raise ValueError('Dòng lựa chọn không còn trong bộ lọc.')
     return frame.iloc[position]
+
+
+def benchmark_comparison(frame: pd.DataFrame, run_id: str) -> tuple[pd.DataFrame, float]:
+    """Describe stored results on one scoring scope; never select a research winner."""
+    selected = frame.loc[frame.run_id.eq(run_id)]
+    reference = frame.loc[frame.experiment_id.eq('EXP01')]
+    if selected.empty or reference.empty:
+        return pd.DataFrame(), float('nan')
+    board = pd.concat([reference, selected]).drop_duplicates('run_id').copy()
+    board['method_label'] = board.experiment_id + ' · ' + board.model_name
+    base = float(reference.iloc[0].total_cost)
+    reduction = 1 - float(selected.iloc[0].total_cost) / base if base > 0 else float('nan')
+    return board, reduction
+
+
+def historical_rankings(history: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Aggregate only the supplied, already scoped historical observations."""
+    rankings = []
+    for key in ['product_id', 'store_id']:
+        ranked = history.groupby(key, as_index=False).units.sum()
+        ranked = ranked.sort_values(['units', key], ascending=[False, True]).head(10)
+        ranked[key] = ranked[key].astype(str)
+        rankings.append(ranked)
+    return rankings[0], rankings[1]
+
+
+def filter_order_candidates(frame: pd.DataFrame, only_positive: bool) -> pd.DataFrame:
+    """Filter the workbench view; the full VN2 submission is built separately."""
+    return frame.loc[frame.Orders.gt(0)].copy() if only_positive else frame.copy()
+
+
+def replay_runtime() -> pd.DataFrame:
+    """Recorded global replay seconds, not isolated per-model inference latency."""
+    folder = data.official_run_dir()
+    raw = data.csv(f'results/official_test/{folder}/decision_runtime.csv') if folder else pd.DataFrame()
+    if raw.empty:
+        return pd.DataFrame()
+    return (raw.loc[~raw.experiment.eq('__shared_quantile__')]
+            .groupby('experiment', as_index=False)
+            .agg(decision_runtime_s=('seconds', 'sum'), decision_count=('week', 'nunique'))
+            .rename(columns={'experiment': 'experiment_id'}))

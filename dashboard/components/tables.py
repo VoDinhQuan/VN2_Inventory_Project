@@ -43,9 +43,9 @@ def _default_column_config(
             )
         elif col in {"WAPE"}:
             config[col] = st.column_config.NumberColumn(label, format="percent")
-        elif col in {"Orders", "orders", "on_hand", "pipeline", "inventory_position", "lost_sales", "served", "demand", "end_inventory", "receipts", "start_inventory", "total_sales", "units", "priority", "horizon", "store_id", "product_id", "Store", "Product", "total_orders_weeks1_6", "terminal_pipeline", "n", "n_forecast"}:
+        elif col in {"Orders", "orders", "on_hand", "pipeline", "inventory_position", "lost_sales", "served", "demand", "end_inventory", "receipts", "start_inventory", "total_sales", "units", "priority", "horizon", "store_id", "product_id", "Store", "Product", "total_orders_weeks1_6", "terminal_pipeline", "n", "n_forecast", "decision_count"}:
             config[col] = st.column_config.NumberColumn(label, format="%d", pinned=pinned)
-        elif col in {"MAE", "RMSE", "Bias", "MASE", "average_inventory", "forecast_h1", "forecast_h2", "forecast_h3", "projected_before_receipt", "projected_lead_lost", "target_inventory", "inventory_base", "shortage_risk_units", "prediction", "adi", "cv2_positive", "importance", "mean_abs_shap"}:
+        elif col in {"MAE", "RMSE", "Bias", "MASE", "average_inventory", "forecast_h1", "forecast_h2", "forecast_h3", "projected_before_receipt", "projected_lead_lost", "target_inventory", "inventory_base", "shortage_risk_units", "prediction", "adi", "cv2_positive", "importance", "mean_abs_shap", "forecast_next", "forecast_error", "decision_runtime_s"}:
             config[col] = st.column_config.NumberColumn(label, format="%.2f")
         elif col in {"week_start", "target_week", "forecast_origin", "arrival_week", "decision_week", "Date", "fit_cutoff"}:
             config[col] = st.column_config.TextColumn(label)
@@ -101,6 +101,7 @@ def data_table(
     selection_mode: str = "single-row",
     caption: str | None = None,
     status_styles: dict[str, str] | None = None,
+    best_directions: dict[str, str] | None = None,
 ) -> Any:
     """Render an enterprise DataFrame with column formatting, optional search, and CSV export."""
     if frame.empty:
@@ -131,7 +132,7 @@ def data_table(
     col_cfg = _default_column_config(display, labels, column_config)
 
     data_input: Any = display
-    if highlight_risk or highlight_reduction or (status_styles is not None and 'status' in display.columns):
+    if highlight_risk or highlight_reduction or best_directions or (status_styles is not None and 'status' in display.columns):
         styler = display.style
         if highlight_risk and "risk_level" in display.columns:
             styler = styler.map(_risk_cell_style, subset=["risk_level"])
@@ -139,6 +140,14 @@ def data_table(
             styler = styler.map(_delta_cell_style, subset=["cost_reduction"])
         if status_styles is not None and 'status' in display.columns:
             styler = styler.map(lambda value:status_styles.get(str(value),''),subset=['status'])
+        for column, direction in (best_directions or {}).items():
+            if column not in display or direction not in {'min', 'max'}:
+                raise ValueError('Tiêu chí highlight bảng không hợp lệ.')
+            props = 'background-color:#ECFDF5;color:#065F46;font-weight:600'
+            if direction == 'min':
+                styler = styler.highlight_min(subset=[column], props=props)
+            else:
+                styler = styler.highlight_max(subset=[column], props=props)
         data_input = styler
 
     kwargs: dict[str, Any] = {

@@ -4,6 +4,14 @@ Cập nhật: 03/12/2026, Asia/Saigon.
 
 V1 qua Phase0–12 được bảo toàn; Phase13 audit ban đầu có Independent Review PARTIAL PASS. Phase13.1 khắc phục công cụ trong namespace mới, bản chốt schema13.1.1 đạt PASS trong phạm vi remediation. Trên nhánh riêng `ui/enterprise-dashboard-redesign`, **UI Redesign V2 (VN2 Intelligence — Enterprise Inventory Intelligence Dashboard)** đã hoàn tất nâng cấp giao diện cho toàn bộ 12 trang Streamlit từ kết quả V1 đã khóa, không thay đổi dữ liệu gốc, mô hình, simulator hay Official Test; nghiên cứu V2 (Phase 14–20) vẫn giữ nguyên trạng thái chưa triển khai.
 
+## Retail Analytics 1.1 — 03/12/2026
+
+- Nhánh riêng `ui/retail-analytics-upgrade`, base `376bc6d3`, workspace sạch khi bắt đầu. Nâng sáu trang hiện có: đối chiếu Benchmark theo cấu hình đang xem, top sản phẩm/tổng lượng bán, tooltip metric, highlight từng mục tiêu, chi phí tồn kho thành phần và lọc Orders > 0. Giữ Enterprise 12 trang, không huấn luyện/research mới.
+- Full suite cuối **316 pass, 0 failure/error/skip**, 3 cảnh báo V1; pytest 237,20 giây. Type check 5 file đạt, HTTP 21 thao tác đạt. Chrome 30 tổ hợp trang/viewport đạt không JS error/tràn ngang; 12 desktop kiểm thêm trạng thái render/bộ lọc và ảnh thật. Chọn dòng thực giải thích đúng SKU 182.
+- Bảo toàn **683 checksum** (538 tài sản nghiên cứu +145 bằng chứng UI trước); SQL/NumPy đối soát 16 cấu hình, sai khác metric tối đa 8,88e-16 và cost 9,09e-13 EUR. CSV đủ 599 cặp, đúng số lượng/thứ tự. Không thay nghiên cứu, Official Test, DB hoặc 19 findings gốc.
+- Không gắn nhãn phương pháp đề xuất chỉ từ thứ hạng test; tiết kiệm và fill rate được báo riêng trên cùng phạm vi. Runtime replay có cảnh báo cache/phạm vi; không công bố tăng tốc từ các lượt chụp. Còn giới hạn cold deep-link `/compare` trên server/profile mới: demo bằng URL gốc/launcher và sidebar; chưa chứng nhận cài sạch, accessibility hoặc bảo mật toàn diện.
+- Tài liệu hiện hành `docs/RETAIL_ANALYTICS_GUIDE.md`; kế hoạch, báo cáo triển khai/QA và ảnh/logs theo run `reports/retail_analytics/20261203_upgrade/`. Giữ mọi lỗi harness trung gian. Không merge/push, dừng trong phạm vi UI.
+
 ## Professional Graduation Edition — 03/12/2026
 
 - Nhánh riêng `ui/professional-graduation-edition` từ `a170dd4e`, workspace sạch trước sửa. Giữ 6 trang Graduation và 12 trang Enterprise; `run_dashboard.bat` nay mở đúng `dashboard/graduation_app.py`. Không merge/push hoặc triển khai Phase 14–18.

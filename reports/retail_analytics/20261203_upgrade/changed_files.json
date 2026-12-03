@@ -1,0 +1,23 @@
+{
+  "source_and_documentation": [
+    ".streamlit/config.toml",
+    "CHANGELOG.md",
+    "PROJECT_STATUS.md",
+    "README.md",
+    "dashboard/components/tables.py",
+    "dashboard/graduation/professional.py",
+    "dashboard/graduation/views.py",
+    "dashboard/graduation_app.py",
+    "dashboard/services/professional.py",
+    "docs/RETAIL_ANALYTICS_GUIDE.md",
+    "docs/RETAIL_ANALYTICS_UPGRADE_PLAN.md",
+    "docs/UI_DESIGN_SYSTEM.md",
+    "docs/USER_MANUAL_GRADUATION.md",
+    "run_dashboard.bat",
+    "scripts/check_retail_analytics.py",
+    "scripts/smoke_retail_analytics.py",
+    "scripts/verify_retail_analytics_data.py",
+    "tests/test_retail_analytics.py"
+  ],
+  "evidence_directory": "reports/retail_analytics/20261203_upgrade"
+}

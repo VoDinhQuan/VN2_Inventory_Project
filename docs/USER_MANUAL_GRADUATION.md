@@ -1,5 +1,7 @@
 # VN2 Intelligence — Hướng dẫn Professional Graduation
 
+Tài liệu này mô tả bản 1.0 và được giữ để đối chiếu. Bản 1.1 hiện hành dùng [hướng dẫn Retail Analytics](RETAIL_ANALYTICS_GUIDE.md), bổ sung đối chiếu Benchmark theo cấu hình, phân tích sản phẩm và lọc đơn cần đặt.
+
 ## Khởi động
 
 Mở `run_dashboard.bat` hoặc chạy từ thư mục dự án:

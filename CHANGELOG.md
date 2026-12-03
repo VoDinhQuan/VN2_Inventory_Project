@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03 — Retail Analytics 1.1
+
+- Nâng cấp từ `376bc6d3` trên `ui/retail-analytics-upgrade`: so Benchmark đúng phạm vi, sản lượng/top sản phẩm, bộ chọn gọn, highlight riêng từng metric, runtime có nguồn, chi phí tồn kho và lọc cặp cần đặt. CSV vẫn đầy đủ khi bảng rỗng; bỏ nhãn edition trang trí và nút tải lịch sử trùng chức năng.
+- 316 test đạt/3 cảnh báo cũ, mypy 5 file đạt, HTTP 21 thao tác đạt; Chrome năm viewport, xem ảnh thật 1280/1440 và chọn dòng thực. 683 checksum bảo toàn, 16 cấu hình đối soát độc lập và CSV 599 cặp khớp. Không chỉnh research/model/DB/Official Test.
+- Thêm hướng dẫn, kế hoạch, ba script QA và tests; lưu run báo cáo/ảnh riêng. Công khai probe trung gian và giới hạn deep link lạnh; không claim tăng tốc tổng quát, production hoặc sẵn sàng bảo vệ. Không merge/push hoặc Phase 14–18.
+
 ## 2026-12-03 — Professional Graduation Edition
 
 - Nhánh `ui/professional-graduation-edition`, base `a170dd4e`. Nâng cấp 6 trang với logo, khung ứng dụng, bộ lọc/reset, thẻ KPI, biểu đồ, nhận xét, trạng thái và giải thích dòng đặt hàng. Launcher mở Graduation; giữ Enterprise và tài sản nghiên cứu đã khóa.

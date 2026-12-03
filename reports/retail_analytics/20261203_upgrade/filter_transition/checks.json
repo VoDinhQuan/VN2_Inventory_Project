@@ -1,0 +1,122 @@
+{
+  "status": "passed",
+  "phase": "after",
+  "records": [
+    {
+      "page": "overview",
+      "size": [
+        1280,
+        800
+      ],
+      "seconds": 12.19203799997922,
+      "title": "Tổng quan hệ thống",
+      "viewport": 1280,
+      "width": 1280,
+      "errors": 0,
+      "charts": 4,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 867.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1200,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "overview_1280.png"
+    },
+    {
+      "page": "analysis",
+      "size": [
+        1280,
+        800
+      ],
+      "seconds": 5.5630040999967605,
+      "title": "Phân tích dữ liệu",
+      "viewport": 1280,
+      "width": 1280,
+      "errors": 0,
+      "charts": 3,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 867.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1200,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "analysis_1280.png"
+    },
+    {
+      "page": "compare",
+      "size": [
+        1280,
+        800
+      ],
+      "seconds": 4.2063720999867655,
+      "title": "So sánh mô hình",
+      "viewport": 1280,
+      "width": 1280,
+      "errors": 0,
+      "charts": 4,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 867.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1200,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "compare_1280.png"
+    },
+    {
+      "page": "inventory",
+      "size": [
+        1280,
+        800
+      ],
+      "seconds": 3.851122900028713,
+      "title": "Quản lý tồn kho",
+      "viewport": 1280,
+      "width": 1280,
+      "errors": 0,
+      "charts": 4,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 867.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1200,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "inventory_1280.png"
+    }
+  ],
+  "js_exceptions": [],
+  "seconds": 29.063024300034158,
+  "row_selection": null,
+  "conditions": "fresh local server, fresh isolated Chrome profile, same routes/order/viewports"
+}

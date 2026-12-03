@@ -1,0 +1,1510 @@
+{
+  "schema_version": 1,
+  "session_id": "s_cc36739c7b432ec90be8fe172f7b93c5",
+  "status": "ready",
+  "observed_at": "2026-12-03T09:25:08Z",
+  "page": {
+    "url_path": "",
+    "title": "Tổng quan",
+    "icon": ":material/dashboard:"
+  },
+  "pages": [
+    {
+      "url_path": "",
+      "title": "Tổng quan",
+      "icon": ":material/dashboard:"
+    },
+    {
+      "url_path": "analysis",
+      "title": "Phân tích dữ liệu",
+      "icon": ":material/analytics:"
+    },
+    {
+      "url_path": "forecast",
+      "title": "Dự báo nhu cầu",
+      "icon": ":material/timeline:"
+    },
+    {
+      "url_path": "compare",
+      "title": "So sánh mô hình",
+      "icon": ":material/compare_arrows:"
+    },
+    {
+      "url_path": "inventory",
+      "title": "Quản lý tồn kho",
+      "icon": ":material/inventory_2:"
+    },
+    {
+      "url_path": "orders",
+      "title": "Đề xuất đặt hàng",
+      "icon": ":material/shopping_cart:"
+    }
+  ],
+  "query_params": {},
+  "tree": {
+    "type": "root",
+    "children": [
+      {
+        "type": "main",
+        "children": [
+          {
+            "type": "title",
+            "props": {
+              "body": "Tổng quan hệ thống"
+            }
+          },
+          {
+            "type": "container",
+            "key": "pro_subtitle",
+            "children": [
+              {
+                "type": "caption",
+                "props": {
+                  "body": "Theo dõi chi phí và khả năng phục vụ từ các kết quả mô phỏng đã lưu."
+                }
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "pro_filter",
+            "children": [
+              {
+                "type": "columns",
+                "children": [
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "ge_store",
+                        "props": {
+                          "label": "Cửa hàng",
+                          "options": [
+                            "Tất cả",
+                            "0",
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5",
+                            "6",
+                            "7",
+                            "8",
+                            "9",
+                            "10",
+                            "11",
+                            "12",
+                            "13",
+                            "14",
+                            "15",
+                            "16",
+                            "17",
+                            "18",
+                            "19",
+                            "20",
+                            "21",
+                            "22",
+                            "23",
+                            "24",
+                            "25",
+                            "26",
+                            "27",
+                            "28",
+                            "29",
+                            "30",
+                            "31",
+                            "32",
+                            "33",
+                            "34",
+                            "35",
+                            "36",
+                            "37",
+                            "38",
+                            "39",
+                            "40",
+                            "41",
+                            "42",
+                            "43",
+                            "44",
+                            "45",
+                            "46",
+                            "47",
+                            "48",
+                            "49",
+                            "50",
+                            "51",
+                            "52",
+                            "53",
+                            "54",
+                            "55",
+                            "56",
+                            "57",
+                            "58",
+                            "59",
+                            "60",
+                            "61",
+                            "62",
+                            "63",
+                            "64",
+                            "65",
+                            "66"
+                          ],
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "value": null
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "ge_product",
+                        "props": {
+                          "label": "Sản phẩm",
+                          "options": [
+                            "Tất cả",
+                            "0",
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5",
+                            "6",
+                            "7",
+                            "8",
+                            "9",
+                            "10",
+                            "11",
+                            "12",
+                            "13",
+                            "14",
+                            "15",
+                            "16",
+                            "17",
+                            "18",
+                            "19",
+                            "20",
+                            "21",
+                            "22",
+                            "23",
+                            "24",
+                            "25",
+                            "26",
+                            "27",
+                            "28",
+                            "29",
+                            "30",
+                            "31",
+                            "32",
+                            "33",
+                            "34",
+                            "35",
+                            "36",
+                            "37",
+                            "38",
+                            "39",
+                            "40",
+                            "41",
+                            "42",
+                            "43",
+                            "44",
+                            "45",
+                            "46",
+                            "47",
+                            "48",
+                            "49",
+                            "50",
+                            "51",
+                            "52",
+                            "53",
+                            "54",
+                            "55",
+                            "56",
+                            "57",
+                            "58",
+                            "59",
+                            "60",
+                            "61",
+                            "62",
+                            "63",
+                            "64",
+                            "65",
+                            "66",
+                            "67",
+                            "68",
+                            "69",
+                            "70",
+                            "71",
+                            "72",
+                            "73",
+                            "74",
+                            "75",
+                            "76",
+                            "77",
+                            "78",
+                            "79",
+                            "80",
+                            "81",
+                            "82",
+                            "83",
+                            "84",
+                            "85",
+                            "86",
+                            "87",
+                            "88",
+                            "89",
+                            "90",
+                            "91",
+                            "92",
+                            "93",
+                            "94",
+                            "95",
+                            "96",
+                            "97",
+                            "98",
+                            "99",
+                            "100",
+                            "101",
+                            "102",
+                            "103",
+                            "104",
+                            "105",
+                            "106",
+                            "107",
+                            "108",
+                            "109",
+                            "110",
+                            "111",
+                            "112",
+                            "113",
+                            "114",
+                            "115",
+                            "116",
+                            "117",
+                            "118",
+                            "119",
+                            "120",
+                            "121",
+                            "122",
+                            "123",
+                            "124",
+                            "125",
+                            "126",
+                            "127",
+                            "128",
+                            "129",
+                            "130",
+                            "131",
+                            "132",
+                            "133",
+                            "134",
+                            "135",
+                            "136",
+                            "137",
+                            "138",
+                            "139",
+                            "140",
+                            "141",
+                            "142",
+                            "143",
+                            "144",
+                            "145",
+                            "146",
+                            "147",
+                            "148",
+                            "149",
+                            "150",
+                            "151",
+                            "152",
+                            "153",
+                            "154",
+                            "155",
+                            "156",
+                            "157",
+                            "158",
+                            "159",
+                            "160",
+                            "161",
+                            "162",
+                            "163",
+                            "164",
+                            "165",
+                            "166",
+                            "167",
+                            "168",
+                            "169",
+                            "170",
+                            "171",
+                            "172",
+                            "173",
+                            "174",
+                            "175",
+                            "176",
+                            "177",
+                            "178",
+                            "179",
+                            "180",
+                            "181",
+                            "182",
+                            "183",
+                            "184",
+                            "185",
+                            "186",
+                            "187",
+                            "188",
+                            "189",
+                            "190",
+                            "191",
+                            "192",
+                            "193",
+                            "194",
+                            "195",
+                            "196",
+                            "197",
+                            "198",
+                            "199",
+                            "200",
+                            "201",
+                            "202",
+                            "203",
+                            "204",
+                            "205",
+                            "206",
+                            "207",
+                            "208",
+                            "209",
+                            "210",
+                            "211",
+                            "212",
+                            "213",
+                            "214",
+                            "215",
+                            "216",
+                            "217",
+                            "218",
+                            "219",
+                            "220",
+                            "221",
+                            "222",
+                            "223",
+                            "224",
+                            "225",
+                            "226",
+                            "227",
+                            "228",
+                            "229",
+                            "230",
+                            "231",
+                            "232",
+                            "233",
+                            "234",
+                            "235",
+                            "236",
+                            "237",
+                            "238",
+                            "239",
+                            "240",
+                            "241",
+                            "242",
+                            "243",
+                            "244",
+                            "245",
+                            "246",
+                            "247",
+                            "248",
+                            "249",
+                            "250",
+                            "251",
+                            "252",
+                            "253",
+                            "254",
+                            "255",
+                            "256",
+                            "257",
+                            "258",
+                            "259",
+                            "260",
+                            "261",
+                            "262",
+                            "263",
+                            "264",
+                            "265",
+                            "266",
+                            "267",
+                            "268",
+                            "269",
+                            "270",
+                            "271",
+                            "272",
+                            "273",
+                            "274",
+                            "275",
+                            "276",
+                            "277",
+                            "278",
+                            "279",
+                            "280",
+                            "281",
+                            "282",
+                            "283",
+                            "284",
+                            "285",
+                            "286",
+                            "287",
+                            "288",
+                            "289",
+                            "290",
+                            "291",
+                            "292",
+                            "293",
+                            "294",
+                            "295",
+                            "296"
+                          ],
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "value": null
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "date_input",
+                        "key": "ge_dates",
+                        "props": {
+                          "label": "Thời gian",
+                          "min_value": "2021-04-12",
+                          "max_value": "2024-06-03",
+                          "format": "DD/MM/YYYY",
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "maxItems": 2
+                        },
+                        "value": [
+                          "2021-04-12",
+                          "2024-06-03"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "button",
+                        "key": "pro_reset",
+                        "props": {
+                          "label": "Đặt lại",
+                          "icon": ":material/restart_alt:",
+                          "type": "secondary",
+                          "disabled": false
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "selectbox",
+            "key": "ra_overview_model",
+            "props": {
+              "label": "Mô hình / chính sách đã lưu",
+              "options": [
+                "Official Benchmark · Đối chứng VN2",
+                "Moving Average · Bù lên mức mục tiêu",
+                "Croston · Bù lên mức mục tiêu",
+                "CatBoost Raw + Scaling · Bù lên mức mục tiêu",
+                "LightGBM Mask + Scaling · Bù lên mức mục tiêu"
+              ],
+              "disabled": false,
+              "required": false,
+              "label_visibility": "visible",
+              "accept_new_options": false,
+              "filter_mode": "fuzzy",
+              "on_change": "rerun"
+            },
+            "value_schema": {
+              "type": "string"
+            },
+            "value": "Moving Average · Bù lên mức mục tiêu"
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "VN2 • Kết quả mô phỏng đã lưu, không phải dữ liệu thời gian thực. Cấu hình đang xem là lựa chọn để đối chiếu, không gắn nhãn phương pháp đề xuất từ kết quả test."
+            }
+          },
+          {
+            "type": "columns",
+            "children": [
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_metric_overview_0",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Cửa hàng",
+                          "value": "67",
+                          "help": "Danh mục cửa hàng phù hợp bộ lọc.",
+                          "icon": ":material/store:",
+                          "label_visibility": "visible"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_metric_overview_1",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Sản phẩm",
+                          "value": "297",
+                          "help": "Danh mục sản phẩm phù hợp bộ lọc.",
+                          "icon": ":material/category:",
+                          "label_visibility": "visible"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_metric_overview_2",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Chi phí tồn kho",
+                          "value": "4.085,4 EUR",
+                          "help": "Holding Cost (lưu kho) + Shortage Cost (thiếu hàng), chỉ tuần chấm điểm 3–8 giao bộ lọc.",
+                          "icon": ":material/payments:",
+                          "label_visibility": "visible"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_metric_overview_3",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Mức độ phục vụ",
+                          "value": "84,4 %",
+                          "help": "Fill Rate = tổng lượng phục vụ / tổng nhu cầu mô phỏng; không trung bình tỷ lệ từng SKU.",
+                          "icon": ":material/verified:",
+                          "label_visibility": "visible"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "caption",
+            "props": {
+              "body": "Phạm vi chấm điểm thực tế: 29/04/2024 – 03/06/2024 · EXP02 · ma_26 + order_up_to."
+            }
+          },
+          {
+            "type": "container",
+            "key": "ra_saving",
+            "children": [
+              {
+                "type": "markdown",
+                "props": {
+                  "body": "**Tiết kiệm chi phí so với Benchmark: 5,74 %**"
+                }
+              },
+              {
+                "type": "caption",
+                "props": {
+                  "body": "1 − chi phí cấu hình / chi phí Benchmark trên cùng SKU và tuần chấm điểm. Giá trị âm nghĩa là chi phí cao hơn; không suy ra cải thiện trên mọi mục tiêu."
+                }
+              }
+            ]
+          },
+          {
+            "type": "columns",
+            "children": [
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_chart_ge_cost",
+                    "children": [
+                      {
+                        "type": "markdown",
+                        "props": {
+                          "body": "**Chi phí theo tuần**"
+                        }
+                      },
+                      {
+                        "type": "plotly_chart",
+                        "key": "ge_cost",
+                        "props": {
+                          "alt": "Chi phí theo tuần"
+                        },
+                        "data": {
+                          "spec_omitted": [
+                            "layout.template"
+                          ],
+                          "spec": {
+                            "data": [
+                              {
+                                "hovertemplate": "Nhóm=Lưu kho<br>Tuần=%{x}<br>Giá trị=%{y}<extra></extra>",
+                                "legendgroup": "Lưu kho",
+                                "marker": {
+                                  "color": "#000001",
+                                  "pattern": {
+                                    "shape": ""
+                                  }
+                                },
+                                "name": "Lưu kho",
+                                "orientation": "v",
+                                "showlegend": true,
+                                "textposition": "auto",
+                                "x": [
+                                  "2024-04-29T00:00:00.000000",
+                                  "2024-05-06T00:00:00.000000",
+                                  "2024-05-13T00:00:00.000000",
+                                  "2024-05-20T00:00:00.000000",
+                                  "2024-05-27T00:00:00.000000",
+                                  "2024-06-03T00:00:00.000000"
+                                ],
+                                "xaxis": "x",
+                                "y": [
+                                  366.20000000000005,
+                                  334.4,
+                                  338.8,
+                                  435.59999999999997,
+                                  498.6,
+                                  474.8
+                                ],
+                                "yaxis": "y",
+                                "type": "bar"
+                              },
+                              {
+                                "hovertemplate": "Nhóm=Thiếu hàng<br>Tuần=%{x}<br>Giá trị=%{y}<extra></extra>",
+                                "legendgroup": "Thiếu hàng",
+                                "marker": {
+                                  "color": "#D97706",
+                                  "pattern": {
+                                    "shape": ""
+                                  }
+                                },
+                                "name": "Thiếu hàng",
+                                "orientation": "v",
+                                "showlegend": true,
+                                "textposition": "auto",
+                                "x": [
+                                  "2024-04-29T00:00:00.000000",
+                                  "2024-05-06T00:00:00.000000",
+                                  "2024-05-13T00:00:00.000000",
+                                  "2024-05-20T00:00:00.000000",
+                                  "2024-05-27T00:00:00.000000",
+                                  "2024-06-03T00:00:00.000000"
+                                ],
+                                "xaxis": "x",
+                                "y": [
+                                  257.0,
+                                  679.0,
+                                  282.0,
+                                  178.0,
+                                  103.0,
+                                  138.0
+                                ],
+                                "yaxis": "y",
+                                "type": "bar"
+                              }
+                            ],
+                            "layout": {
+                              "xaxis": {
+                                "anchor": "y",
+                                "domain": [
+                                  0.0,
+                                  1.0
+                                ],
+                                "title": {
+                                  "text": "Tuần"
+                                },
+                                "showgrid": false,
+                                "automargin": true,
+                                "tickformat": "%d/%m/%Y",
+                                "hoverformat": "%d/%m/%Y"
+                              },
+                              "yaxis": {
+                                "anchor": "x",
+                                "domain": [
+                                  0.0,
+                                  1.0
+                                ],
+                                "title": {
+                                  "text": "EUR"
+                                },
+                                "gridcolor": "#E2E8F0",
+                                "zerolinecolor": "#E2E8F0",
+                                "automargin": true
+                              },
+                              "legend": {
+                                "title": {
+                                  "text": ""
+                                },
+                                "tracegroupgap": 0,
+                                "orientation": "h",
+                                "y": 1.02,
+                                "x": 0
+                              },
+                              "margin": {
+                                "t": 36,
+                                "l": 12,
+                                "r": 16,
+                                "b": 30
+                              },
+                              "barmode": "relative",
+                              "font": {
+                                "family": "Inter, Segoe UI, sans-serif",
+                                "size": 12,
+                                "color": "#0F172A"
+                              },
+                              "hoverlabel": {
+                                "font": {
+                                  "color": "#FFFFFF"
+                                },
+                                "bgcolor": "#0F172A"
+                              },
+                              "paper_bgcolor": "#FFFFFF",
+                              "plot_bgcolor": "#FFFFFF",
+                              "height": 290,
+                              "separators": ",.",
+                              "colorway": [
+                                "#2563EB",
+                                "#D97706",
+                                "#059669",
+                                "#0F172A",
+                                "#64748B"
+                              ],
+                              "hovermode": "closest"
+                            }
+                          },
+                          "complete": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_chart_ge_mix",
+                    "children": [
+                      {
+                        "type": "markdown",
+                        "props": {
+                          "body": "**Cơ cấu chi phí (EUR)**"
+                        }
+                      },
+                      {
+                        "type": "plotly_chart",
+                        "key": "ge_mix",
+                        "props": {
+                          "alt": "Cơ cấu chi phí (EUR)"
+                        },
+                        "data": {
+                          "spec_omitted": [
+                            "layout.template"
+                          ],
+                          "spec": {
+                            "data": [
+                              {
+                                "domain": {
+                                  "x": [
+                                    0.0,
+                                    1.0
+                                  ],
+                                  "y": [
+                                    0.0,
+                                    1.0
+                                  ]
+                                },
+                                "hole": 0.67,
+                                "hovertemplate": "label=%{label}<br>Giá trị=%{value}<extra></extra>",
+                                "labels": [
+                                  "Lưu kho",
+                                  "Thiếu hàng"
+                                ],
+                                "legendgroup": "",
+                                "name": "",
+                                "showlegend": true,
+                                "values": [
+                                  2448.4,
+                                  1637.0
+                                ],
+                                "type": "pie"
+                              }
+                            ],
+                            "layout": {
+                              "legend": {
+                                "tracegroupgap": 0,
+                                "title": {
+                                  "text": ""
+                                },
+                                "orientation": "h",
+                                "y": 1.02,
+                                "x": 0
+                              },
+                              "margin": {
+                                "t": 36,
+                                "l": 12,
+                                "r": 16,
+                                "b": 30
+                              },
+                              "piecolorway": [
+                                "#2563EB",
+                                "#D97706"
+                              ],
+                              "font": {
+                                "family": "Inter, Segoe UI, sans-serif",
+                                "size": 12,
+                                "color": "#0F172A"
+                              },
+                              "hoverlabel": {
+                                "font": {
+                                  "color": "#FFFFFF"
+                                },
+                                "bgcolor": "#0F172A"
+                              },
+                              "paper_bgcolor": "#FFFFFF",
+                              "plot_bgcolor": "#FFFFFF",
+                              "height": 290,
+                              "separators": ",.",
+                              "colorway": [
+                                "#2563EB",
+                                "#D97706",
+                                "#059669",
+                                "#0F172A",
+                                "#64748B"
+                              ],
+                              "hovermode": "closest"
+                            }
+                          },
+                          "complete": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "columns",
+            "children": [
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_chart_ra_reference_cost",
+                    "children": [
+                      {
+                        "type": "markdown",
+                        "props": {
+                          "body": "**Chi phí so với đối chứng**"
+                        }
+                      },
+                      {
+                        "type": "plotly_chart",
+                        "key": "ra_reference_cost",
+                        "props": {
+                          "alt": "Chi phí so với đối chứng"
+                        },
+                        "data": {
+                          "spec_omitted": [
+                            "layout.template"
+                          ],
+                          "spec": {
+                            "data": [
+                              {
+                                "hovertemplate": "Chi phí (EUR)=%{x}<br>method_label=%{y}<extra></extra>",
+                                "legendgroup": "",
+                                "marker": {
+                                  "color": "#000001",
+                                  "pattern": {
+                                    "shape": ""
+                                  }
+                                },
+                                "name": "",
+                                "orientation": "h",
+                                "showlegend": false,
+                                "textposition": "auto",
+                                "x": [
+                                  4334.0,
+                                  4085.4
+                                ],
+                                "xaxis": "x",
+                                "y": [
+                                  "EXP01 · official",
+                                  "EXP02 · ma_26"
+                                ],
+                                "yaxis": "y",
+                                "type": "bar"
+                              }
+                            ],
+                            "layout": {
+                              "xaxis": {
+                                "anchor": "y",
+                                "domain": [
+                                  0.0,
+                                  1.0
+                                ],
+                                "title": {
+                                  "text": "EUR"
+                                },
+                                "showgrid": false,
+                                "automargin": true
+                              },
+                              "yaxis": {
+                                "anchor": "x",
+                                "domain": [
+                                  0.0,
+                                  1.0
+                                ],
+                                "title": {
+                                  "text": "Cấu hình"
+                                },
+                                "gridcolor": "#E2E8F0",
+                                "zerolinecolor": "#E2E8F0",
+                                "automargin": true
+                              },
+                              "legend": {
+                                "tracegroupgap": 0,
+                                "title": {
+                                  "text": ""
+                                },
+                                "orientation": "h",
+                                "y": 1.02,
+                                "x": 0
+                              },
+                              "margin": {
+                                "t": 36,
+                                "l": 12,
+                                "r": 16,
+                                "b": 30
+                              },
+                              "barmode": "relative",
+                              "font": {
+                                "family": "Inter, Segoe UI, sans-serif",
+                                "size": 12,
+                                "color": "#0F172A"
+                              },
+                              "hoverlabel": {
+                                "font": {
+                                  "color": "#FFFFFF"
+                                },
+                                "bgcolor": "#0F172A"
+                              },
+                              "paper_bgcolor": "#FFFFFF",
+                              "plot_bgcolor": "#FFFFFF",
+                              "height": 260,
+                              "separators": ",.",
+                              "colorway": [
+                                "#2563EB",
+                                "#D97706",
+                                "#059669",
+                                "#0F172A",
+                                "#64748B"
+                              ],
+                              "hovermode": "closest"
+                            }
+                          },
+                          "complete": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_chart_ra_reference_service",
+                    "children": [
+                      {
+                        "type": "markdown",
+                        "props": {
+                          "body": "**Mức phục vụ so với đối chứng**"
+                        }
+                      },
+                      {
+                        "type": "plotly_chart",
+                        "key": "ra_reference_service",
+                        "props": {
+                          "alt": "Mức phục vụ so với đối chứng"
+                        },
+                        "data": {
+                          "spec_omitted": [
+                            "layout.template"
+                          ],
+                          "spec": {
+                            "data": [
+                              {
+                                "hovertemplate": "Mức phục vụ=%{x}<br>method_label=%{y}<extra></extra>",
+                                "legendgroup": "",
+                                "marker": {
+                                  "color": "#000001",
+                                  "pattern": {
+                                    "shape": ""
+                                  }
+                                },
+                                "name": "",
+                                "orientation": "h",
+                                "showlegend": false,
+                                "textposition": "auto",
+                                "x": [
+                                  0.897489539748954,
+                                  0.8443324457968809
+                                ],
+                                "xaxis": "x",
+                                "y": [
+                                  "EXP01 · official",
+                                  "EXP02 · ma_26"
+                                ],
+                                "yaxis": "y",
+                                "type": "bar"
+                              }
+                            ],
+                            "layout": {
+                              "xaxis": {
+                                "anchor": "y",
+                                "domain": [
+                                  0.0,
+                                  1.0
+                                ],
+                                "title": {
+                                  "text": "Tỷ lệ đáp ứng"
+                                },
+                                "tickformat": ".0%",
+                                "range": [
+                                  0,
+                                  1
+                                ],
+                                "showgrid": false,
+                                "automargin": true
+                              },
+                              "yaxis": {
+                                "anchor": "x",
+                                "domain": [
+                                  0.0,
+                                  1.0
+                                ],
+                                "title": {
+                                  "text": "Cấu hình"
+                                },
+                                "gridcolor": "#E2E8F0",
+                                "zerolinecolor": "#E2E8F0",
+                                "automargin": true
+                              },
+                              "legend": {
+                                "tracegroupgap": 0,
+                                "title": {
+                                  "text": ""
+                                },
+                                "orientation": "h",
+                                "y": 1.02,
+                                "x": 0
+                              },
+                              "margin": {
+                                "t": 36,
+                                "l": 12,
+                                "r": 16,
+                                "b": 30
+                              },
+                              "barmode": "relative",
+                              "font": {
+                                "family": "Inter, Segoe UI, sans-serif",
+                                "size": 12,
+                                "color": "#0F172A"
+                              },
+                              "hoverlabel": {
+                                "font": {
+                                  "color": "#FFFFFF"
+                                },
+                                "bgcolor": "#0F172A"
+                              },
+                              "paper_bgcolor": "#FFFFFF",
+                              "plot_bgcolor": "#FFFFFF",
+                              "height": 260,
+                              "separators": ",.",
+                              "colorway": [
+                                "#2563EB",
+                                "#D97706",
+                                "#059669",
+                                "#0F172A",
+                                "#64748B"
+                              ],
+                              "hovermode": "closest"
+                            }
+                          },
+                          "complete": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "pro_insights",
+            "children": [
+              {
+                "type": "markdown",
+                "props": {
+                  "body": "**Điểm đáng chú ý trong phạm vi đang xem**"
+                }
+              },
+              {
+                "type": "markdown",
+                "props": {
+                  "body": "• Tuần 06/05/2024 có chi phí cao nhất trong phạm vi: 1.013,4 EUR."
+                }
+              },
+              {
+                "type": "markdown",
+                "props": {
+                  "body": "• EXP02 có chi phí thấp nhất trong bảng: 4.085,4 EUR; mức phục vụ 84,4%."
+                }
+              },
+              {
+                "type": "markdown",
+                "props": {
+                  "body": "• EXP01 có mức phục vụ cao nhất: 89,7%; chi phí 4.334,0 EUR."
+                }
+              }
+            ]
+          },
+          {
+            "type": "subheader",
+            "props": {
+              "body": "Sản phẩm cần chú ý theo chi phí thiếu hàng"
+            }
+          },
+          {
+            "type": "dataframe",
+            "props": {
+              "column_config": {
+                "store_id": {
+                  "label": "Cửa hàng",
+                  "type_config": {
+                    "type": "number",
+                    "format": "%d"
+                  }
+                },
+                "product_id": {
+                  "label": "Sản phẩm",
+                  "type_config": {
+                    "type": "number",
+                    "format": "%d"
+                  }
+                },
+                "lost_sales": {
+                  "label": "Mất bán hàng (đv)",
+                  "type_config": {
+                    "type": "number",
+                    "format": "%d"
+                  }
+                },
+                "shortage_cost": {
+                  "label": "Thiếu hàng (EUR)",
+                  "type_config": {
+                    "type": "number",
+                    "format": "%.1f €"
+                  }
+                }
+              },
+              "hide_index": true,
+              "alt": "Dữ liệu chi tiết"
+            },
+            "data": {
+              "columns": [
+                {
+                  "name": "store_id",
+                  "type": "int64"
+                },
+                {
+                  "name": "product_id",
+                  "type": "int64"
+                },
+                {
+                  "name": "lost_sales",
+                  "type": "int64"
+                },
+                {
+                  "name": "shortage_cost",
+                  "type": "double"
+                },
+                {
+                  "name": "__index_level_0__",
+                  "type": "int64"
+                }
+              ],
+              "row_count": 10,
+              "column_count": 5,
+              "complete": true,
+              "preview": {
+                "rows": [
+                  [
+                    63,
+                    124,
+                    64,
+                    64.0,
+                    554
+                  ],
+                  [
+                    40,
+                    17,
+                    60,
+                    60.0,
+                    55
+                  ],
+                  [
+                    61,
+                    124,
+                    54,
+                    54.0,
+                    277
+                  ],
+                  [
+                    25,
+                    124,
+                    39,
+                    39.0,
+                    34
+                  ],
+                  [
+                    61,
+                    48,
+                    39,
+                    39.0,
+                    222
+                  ],
+                  [
+                    14,
+                    124,
+                    39,
+                    39.0,
+                    19
+                  ],
+                  [
+                    2,
+                    124,
+                    33,
+                    33.0,
+                    3
+                  ],
+                  [
+                    61,
+                    54,
+                    30,
+                    30.0,
+                    228
+                  ],
+                  [
+                    61,
+                    47,
+                    30,
+                    30.0,
+                    221
+                  ],
+                  [
+                    60,
+                    47,
+                    29,
+                    29.0,
+                    105
+                  ]
+                ]
+              },
+              "url": "../../media/96113f1ab02a15159a2d6b0b5ce253ad"
+            }
+          },
+          {
+            "type": "columns",
+            "children": [
+              {
+                "type": "column",
+                "children": []
+              },
+              {
+                "type": "column",
+                "children": []
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "graduation_complete",
+            "children": [
+              {
+                "type": "caption",
+                "props": {
+                  "body": "VN2 • Hệ thống hỗ trợ quyết định cho đồ án. Tồn kho và đơn hàng là kết quả mô phỏng."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "sidebar",
+        "children": [
+          {
+            "type": "caption",
+            "props": {
+              "body": "Phiên bản 1.1 · Đồ án Hệ thống thông tin"
+            }
+          },
+          {
+            "type": "popover",
+            "props": {
+              "label": "Hướng dẫn sử dụng",
+              "type": "secondary",
+              "icon": ":material/help:",
+              "disabled": false,
+              "open": false
+            },
+            "children": [
+              {
+                "type": "markdown",
+                "props": {
+                  "body": "Chọn cửa hàng, sản phẩm và thời gian. Dự báo và đơn hàng được xem từ kết quả đã lưu. Tồn kho là mô phỏng, không phải kho doanh nghiệp trực tuyến."
+                }
+              },
+              {
+                "type": "download_button",
+                "key": "professional_manual",
+                "props": {
+                  "label": "Tải hướng dẫn",
+                  "type": "secondary",
+                  "disabled": false,
+                  "url": "../../media/60ee3cbb5d6b9d9609ea17dbb8b5e883.bin",
+                  "file_name": "USER_MANUAL_GRADUATION.md",
+                  "on_click": "rerun"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "event",
+        "children": []
+      },
+      {
+        "type": "bottom",
+        "children": []
+      }
+    ]
+  },
+  "actions": [
+    {
+      "key": "ge_store",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Cửa hàng"
+    },
+    {
+      "key": "ge_product",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Sản phẩm"
+    },
+    {
+      "key": "ge_dates",
+      "kind": "value",
+      "type": "date_input",
+      "label": "Thời gian"
+    },
+    {
+      "key": "pro_reset",
+      "kind": "trigger",
+      "type": "button",
+      "label": "Đặt lại"
+    },
+    {
+      "key": "ra_overview_model",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Mô hình / chính sách đã lưu"
+    },
+    {
+      "key": "professional_manual",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải hướng dẫn"
+    }
+  ]
+}

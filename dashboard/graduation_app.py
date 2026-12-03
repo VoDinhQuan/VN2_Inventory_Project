@@ -10,22 +10,21 @@ from dashboard.services import data
 from dashboard.graduation.professional import styles
 from dashboard.graduation.views import shared_filters
 
-st.set_page_config(page_title='VN2 Intelligence • Professional Graduation',page_icon=':material/inventory_2:',layout='wide')
+st.set_page_config(page_title='VN2 Intelligence | Phân tích tồn kho',page_icon=':material/inventory_2:',layout='wide')
 styles()
 st.logo(str(ROOT/'dashboard/assets/vn2_professional.svg'),size='large',icon_image=str(ROOT/'dashboard/assets/vn2_icon.svg'))
 PAGES=[('overview','Tổng quan','dashboard'),('analysis','Phân tích dữ liệu','analytics'),
        ('forecast','Dự báo nhu cầu','timeline'),('compare','So sánh mô hình','compare_arrows'),
        ('inventory','Quản lý tồn kho','inventory_2'),('orders','Đề xuất đặt hàng','shopping_cart')]
 with st.sidebar:
-    st.caption('Professional Graduation • 1.0')
-    st.caption('Đồ án tốt nghiệp • Hệ thống thông tin')
+    st.caption('Phiên bản 1.1 · Đồ án Hệ thống thông tin')
     with st.popover('Hướng dẫn sử dụng',icon=':material/help:'):
         st.markdown('Chọn cửa hàng, sản phẩm và thời gian. Dự báo và đơn hàng được xem từ kết quả đã lưu. Tồn kho là mô phỏng, không phải kho doanh nghiệp trực tuyến.')
-        manual=ROOT/'docs/USER_MANUAL_GRADUATION.md'
-        if manual.is_file():st.download_button('Tải hướng dẫn',manual.read_bytes(),'USER_MANUAL_GRADUATION.md',key='professional_manual')
+        manual=ROOT/'docs/RETAIL_ANALYTICS_GUIDE.md'
+        if manual.is_file():st.download_button('Tải hướng dẫn',manual.read_bytes(),'RETAIL_ANALYTICS_GUIDE.md',key='professional_manual')
 page=st.navigation([st.Page(f'graduation_pages/{key}.py',title=title,icon=f':material/{icon}:',
                            url_path=key,default=i==0) for i,(key,title,icon) in enumerate(PAGES)])
-st.title(page.title)
+st.title('Tổng quan hệ thống' if page.url_path in ('', 'overview') else page.title)
 DESCRIPTIONS={'overview':'Theo dõi chi phí và khả năng phục vụ từ các kết quả mô phỏng đã lưu.',
  'analysis':'Hiểu dữ liệu bán hàng, tình trạng còn hàng và đặc điểm danh mục.',
  'forecast':'Xem dự báo ba tuần tới và đánh giá trên doanh số quan sát.',

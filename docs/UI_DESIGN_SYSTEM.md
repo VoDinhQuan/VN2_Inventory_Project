@@ -1,5 +1,7 @@
 # VN2 Intelligence — Professional Graduation Design System
 
+Bổ sung bản 1.1: giữ palette và component, nền theme #F8FAFC, sidebar bỏ nhãn edition trang trí. Thiếu đã xảy ra trong mô phỏng dùng đỏ #DC2626/nền #FEE2E2, cảnh báo theo dự báo dùng cam; không gán tồn cao khi chưa có ngưỡng. Bảng so sánh highlight riêng min MAE/RMSE/WAPE/cost và max fill rate. Các quy tắc phạm vi hiện hành nằm trong [hướng dẫn Retail Analytics](RETAIL_ANALYTICS_GUIDE.md); báo cáo bản 1.0 được giữ nguyên.
+
 Ngày 03/12/2026. Phạm vi sáu trang Graduation; entry Enterprise 12 trang được giữ để đối chiếu. Nguyên tắc: **Professional Appearance — Simple Workflow — Reliable Data — Meaningful Insights.**
 
 ## Màu sắc và typography

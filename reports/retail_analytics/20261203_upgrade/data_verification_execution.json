@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/verify_retail_analytics_data.py",
+    "--baseline",
+    "reports\\retail_analytics\\20261203_upgrade\\frozen_before.json",
+    "--csv",
+    "reports\\retail_analytics\\20261203_upgrade\\http_03\\orders.csv",
+    "--output",
+    "reports\\retail_analytics\\20261203_upgrade\\data_verification_final.json"
+  ],
+  "exit_code": 0,
+  "seconds": 9.224366799986456
+}

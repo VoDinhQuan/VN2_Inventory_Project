@@ -1,0 +1,36 @@
+{
+  "status": "VERIFIED_SCOPED_WITH_KNOWN_LIMITATIONS",
+  "scope": "Six-page UI, read-only KPI/export and root/sidebar workflows; no research acceptance claim",
+  "user_date": "2026-12-03",
+  "verified_at_utc": "2026-12-03T09:51:56.361347+00:00",
+  "base_commit": "376bc6d3c8baebf2fe42b6dfef10a0cf8912c7ce",
+  "branch": "ui/retail-analytics-upgrade",
+  "python": "3.11.9",
+  "streamlit": "1.67.0",
+  "pytest": {
+    "tests": 316,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "pytest_exit_code": 0,
+  "mypy_exit_code": 0,
+  "http_checks": 21,
+  "browser_five_viewport_records": 30,
+  "desktop_render_records": 12,
+  "sidebar_records": 12,
+  "frozen_file_count": 683,
+  "frozen_inventory_equal": true,
+  "source_files": 18,
+  "manifest_files": 325,
+  "artifact_manifest_sha256": "29ab821e09b36a2529f5f387162803be1ee91f93ff3c8f362a8073044497d0c9",
+  "known_limitations": [
+    "Cold deep link /compare may display native Page not found: open root first and use sidebar",
+    "Three existing V1 dependency warnings",
+    "No clean-install, public-deployment security, comprehensive accessibility or student rehearsal certification",
+    "Numeric table formats use native column configuration; KPI/Plotly have deterministic Vietnamese formatting",
+    "No claimed general speedup from mixed capture conditions"
+  ],
+  "research_models_retrained": false,
+  "official_decisions_created": false
+}

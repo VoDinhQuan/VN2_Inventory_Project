@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-m",
+    "mypy",
+    "--follow-imports=silent",
+    "--ignore-missing-imports",
+    "dashboard/graduation/professional.py",
+    "dashboard/services/professional.py",
+    "dashboard/graduation/views.py",
+    "dashboard/components/tables.py",
+    "dashboard/graduation_app.py"
+  ],
+  "exit_code": 0,
+  "seconds": 1.2992087000166066
+}

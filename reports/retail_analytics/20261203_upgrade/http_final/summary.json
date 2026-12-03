@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "checks": [
+    "overview",
+    "analysis",
+    "forecast",
+    "compare",
+    "inventory",
+    "orders",
+    "order_export",
+    "positive_orders",
+    "empty_orders",
+    "restore_orders",
+    "overview_candidate",
+    "change_candidate",
+    "store_filter",
+    "reset",
+    "forecast_controls",
+    "history_lookback",
+    "comparison",
+    "full_results_tab",
+    "history",
+    "empty_history",
+    "reset_after_empty"
+  ],
+  "http_csv_status": 200,
+  "csv_bytes": 5824
+}

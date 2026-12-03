@@ -1,6 +1,6 @@
 @echo off
 setlocal
-title VN2 Intelligence - Professional Graduation Edition
+title VN2 Intelligence - Retail Inventory Decision Support
 cd /d "%~dp0"
 if not exist ".venv\Scripts\python.exe" (
   echo Missing .venv. Please follow README.md to install the project environment.

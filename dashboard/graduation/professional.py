@@ -9,7 +9,7 @@ import streamlit as st
 COLORS={'primary':'#2563EB','navy':'#0F172A','success':'#059669','warning':'#D97706',
         'danger':'#DC2626','border':'#E2E8F0','muted':'#64748B'}
 STATUS_STYLES={
-    'Có nhu cầu chưa đáp ứng':'background-color:#FEF3C7;color:#92400E',
+    'Có nhu cầu chưa đáp ứng':'background-color:#FEE2E2;color:#991B1B',
     'Nguy cơ thiếu theo dự báo':'background-color:#FEF3C7;color:#92400E',
     'Đáp ứng đủ trong tuần':'background-color:#ECFDF5;color:#065F46',
     'Không phát sinh nhu cầu':'background-color:#F1F5F9;color:#475569',
@@ -19,14 +19,14 @@ STATUS_STYLES={
 
 def number(value: float, digits: int=0, suffix: str='') -> str:
     if value is None or not math.isfinite(float(value)):return '—'
-    return f'{value:,.{digits}f}'.translate(str.maketrans({',':'.','.':','}))+(f' {suffix}' if suffix else '')
+    return f'{value:,.{digits}f}'.translate(str.maketrans(',.', '.,'))+(f' {suffix}' if suffix else '')
 
 
 def styles() -> None:
     st.html('''<style>
     :root{--primary:#2563EB;--text:#0F172A;--muted:#64748B;--border:#E2E8F0}
     html,body{font-family:Inter,"Be Vietnam Pro","Segoe UI",sans-serif}
-    .stApp{font-family:Inter,"Be Vietnam Pro","Segoe UI",sans-serif}
+    .stApp{font-family:Inter,"Be Vietnam Pro","Segoe UI",sans-serif;font-size:14px}
     h1{font-size:30px!important;line-height:1.4!important;letter-spacing:-.6px;color:var(--text)}
     h2,h3{font-size:19px!important;line-height:1.5!important}
     .stMain{background:#F8FAFC;color:var(--text)}
@@ -37,7 +37,9 @@ def styles() -> None:
     [class*="st-key-pro_chart"]{background:#fff;border-radius:12px}
     .st-key-pro_insights{background:#EFF6FF;border-left:3px solid #2563EB;padding:12px 18px;border-radius:8px;margin:12px 0}
     .st-key-pro_scope{color:#64748B;font-size:12px}
+    .st-key-ra_saving{background:#fff;border:1px solid #E2E8F0;border-radius:12px;padding:12px 18px;margin-bottom:12px}
     a[aria-current="page"]{background:#1E3A5F!important;border-radius:8px}
+    a[aria-current]:hover{background:#1E293B;border-radius:8px}
     @media(max-width:640px){h1{font-size:27px!important}.stMainBlockContainer{padding:1rem}.st-key-pro_filter{padding:8px}}
     </style>''')
 

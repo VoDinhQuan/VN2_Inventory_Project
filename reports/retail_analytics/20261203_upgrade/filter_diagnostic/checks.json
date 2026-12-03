@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "phase": "after",
+  "records": [
+    {
+      "page": "compare",
+      "size": [
+        1280,
+        800
+      ],
+      "seconds": 14.685266299988143,
+      "title": "So sánh mô hình",
+      "viewport": 1280,
+      "width": 1280,
+      "errors": 0,
+      "charts": 4,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 867.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1200,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "compare_1280.png"
+    }
+  ],
+  "js_exceptions": [],
+  "seconds": 17.959750399983022,
+  "row_selection": null,
+  "conditions": "fresh local server, fresh isolated Chrome profile, same routes/order/viewports"
+}
