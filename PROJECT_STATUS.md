@@ -4,6 +4,15 @@ Cập nhật: 03/12/2026, Asia/Saigon.
 
 V1 qua Phase0–12 được bảo toàn; Phase13 audit ban đầu có Independent Review PARTIAL PASS. Phase13.1 khắc phục công cụ trong namespace mới, bản chốt schema13.1.1 đạt PASS trong phạm vi remediation. Trên nhánh riêng `ui/enterprise-dashboard-redesign`, **UI Redesign V2 (VN2 Intelligence — Enterprise Inventory Intelligence Dashboard)** đã hoàn tất nâng cấp giao diện cho toàn bộ 12 trang Streamlit từ kết quả V1 đã khóa, không thay đổi dữ liệu gốc, mô hình, simulator hay Official Test; nghiên cứu V2 (Phase 14–20) vẫn giữ nguyên trạng thái chưa triển khai.
 
+## Graduation Final — 03/12/2026
+
+- Nhánh `graduation/ml-simplified-final` kế thừa commit remote người dùng `a010896b`, là một commit tài liệu sau baseline UI `5917b159`; đã đối chiếu GitHub/fetch, không reset hoặc force push. Chốt LightGBM/CatBoost, Official/MA26/Croston và năm đại diện EXP01/02/03/06S/05S; giữ đủ 16 cấu hình và nâng cao.
+- Không refactor production hoặc đổi website. Snapshot 2.045 file, bảo toàn 2.040 file ngoài năm tài liệu được phép sửa, gồm 55 file UI/theme/launcher. Model/data/feature/simulator/policy/DB/results và evidence cũ giữ nguyên SHA; 12 bảng/135 bindings Phase12 vẫn hợp lệ.
+- Kiểm mới 165 bundles, 192 metric cells historical, 546.288 baseline OOF +751.146 forecasting/quantile rows; tái suy luận 3.594 forecast đại diện sai khác 0. Tái tính 14.376 đơn Order-up-to và parity 16 bộ đơn cũ; không tạo Official decisions hoặc training nghiên cứu mới.
+- Full suite cuối **322 pass, 0 failure/error/skip**, 3 cảnh báo V1; pytest 203,16 giây. HTTP21 thao tác/CSV599 cặp đạt; Chrome sáu trang × hai viewport, chọn dòng thực đúng. Mypy hai công cụ mới và pip check đạt. Các lỗi helper/render được giữ riêng và đã có regression.
+- Bản thảo rút gọn bảy chương riêng với 55 bindings, 7 bảng/3 hình nguồn thật; thêm scope, kiến trúc dễ đọc, giải thích sinh viên và hướng dẫn bảo vệ. Bản nghiên cứu gốc không ghi đè; phân biệt historical/Official pooled/dashboard score window/what-if và công khai ML chưa vượt mọi baseline.
+- Nguồn bàn giao `reports/graduation_final/`, bản hiện hành `reports/thesis/GRADUATION_REPORT_DRAFT.md`. Còn mẫu trường, hồ sơ hành chính, dàn trang/slide nộp, GVHD duyệt và rehearsal. Giữ giới hạn cold deep-link và nghiên cứu V1; không tự chấm điểm/sẵn sàng bảo vệ, không Phase14–20, merge main hoặc push.
+
 ## Retail Analytics 1.1 — 03/12/2026
 
 - Nhánh riêng `ui/retail-analytics-upgrade`, base `376bc6d3`, workspace sạch khi bắt đầu. Nâng sáu trang hiện có: đối chiếu Benchmark theo cấu hình đang xem, top sản phẩm/tổng lượng bán, tooltip metric, highlight từng mục tiêu, chi phí tồn kho thành phần và lọc Orders > 0. Giữ Enterprise 12 trang, không huấn luyện/research mới.

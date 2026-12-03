@@ -1,0 +1,352 @@
+{
+  "status": "passed",
+  "phase": "after",
+  "records": [
+    {
+      "page": "overview",
+      "size": [
+        1280,
+        800
+      ],
+      "seconds": 16.61021830001846,
+      "title": "Tổng quan hệ thống",
+      "viewport": 1280,
+      "width": 1280,
+      "errors": 0,
+      "charts": 4,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 867.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1200,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "overview_1280.png"
+    },
+    {
+      "page": "analysis",
+      "size": [
+        1280,
+        800
+      ],
+      "seconds": 4.971737799991388,
+      "title": "Phân tích dữ liệu",
+      "viewport": 1280,
+      "width": 1280,
+      "errors": 0,
+      "charts": 3,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 867.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1200,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "analysis_1280.png"
+    },
+    {
+      "page": "forecast",
+      "size": [
+        1280,
+        800
+      ],
+      "seconds": 1.9397824999759905,
+      "title": "Dự báo nhu cầu",
+      "viewport": 1280,
+      "width": 1280,
+      "errors": 0,
+      "charts": 1,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 867.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1200,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "forecast_1280.png"
+    },
+    {
+      "page": "compare",
+      "size": [
+        1280,
+        800
+      ],
+      "seconds": 4.468223100004252,
+      "title": "So sánh mô hình",
+      "viewport": 1280,
+      "width": 1280,
+      "errors": 0,
+      "charts": 4,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 867.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1200,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "compare_1280.png"
+    },
+    {
+      "page": "inventory",
+      "size": [
+        1280,
+        800
+      ],
+      "seconds": 2.4155205999850295,
+      "title": "Quản lý tồn kho",
+      "viewport": 1280,
+      "width": 1280,
+      "errors": 0,
+      "charts": 4,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 867.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1200,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "inventory_1280.png"
+    },
+    {
+      "page": "orders",
+      "size": [
+        1280,
+        800
+      ],
+      "seconds": 4.809758799965493,
+      "title": "Đề xuất đặt hàng",
+      "viewport": 1280,
+      "width": 1280,
+      "errors": 0,
+      "charts": 0,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 867.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1200,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "orders_1280.png"
+    },
+    {
+      "page": "overview",
+      "size": [
+        1440,
+        900
+      ],
+      "seconds": 2.2112308999639936,
+      "title": "Tổng quan hệ thống",
+      "viewport": 1440,
+      "width": 1440,
+      "errors": 0,
+      "charts": 4,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 1027.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1360,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "overview_1440.png"
+    },
+    {
+      "page": "analysis",
+      "size": [
+        1440,
+        900
+      ],
+      "seconds": 2.377306199981831,
+      "title": "Phân tích dữ liệu",
+      "viewport": 1440,
+      "width": 1440,
+      "errors": 0,
+      "charts": 3,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 1027.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1360,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "analysis_1440.png"
+    },
+    {
+      "page": "forecast",
+      "size": [
+        1440,
+        900
+      ],
+      "seconds": 1.9419401999912225,
+      "title": "Dự báo nhu cầu",
+      "viewport": 1440,
+      "width": 1440,
+      "errors": 0,
+      "charts": 1,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 1027.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1360,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "forecast_1440.png"
+    },
+    {
+      "page": "compare",
+      "size": [
+        1440,
+        900
+      ],
+      "seconds": 2.4462878000340424,
+      "title": "So sánh mô hình",
+      "viewport": 1440,
+      "width": 1440,
+      "errors": 0,
+      "charts": 4,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 1027.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1360,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "compare_1440.png"
+    },
+    {
+      "page": "inventory",
+      "size": [
+        1440,
+        900
+      ],
+      "seconds": 2.406590699974913,
+      "title": "Quản lý tồn kho",
+      "viewport": 1440,
+      "width": 1440,
+      "errors": 0,
+      "charts": 4,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 1027.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1360,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "inventory_1440.png"
+    },
+    {
+      "page": "orders",
+      "size": [
+        1440,
+        900
+      ],
+      "seconds": 2.008412299968768,
+      "title": "Đề xuất đặt hàng",
+      "viewport": 1440,
+      "width": 1440,
+      "errors": 0,
+      "charts": 0,
+      "filter_height": 85.5,
+      "filter_rect": {
+        "x": 332.5,
+        "y": 137.484375,
+        "width": 1027.5,
+        "height": 85.5,
+        "top": 137.484375,
+        "right": 1360,
+        "bottom": 222.984375,
+        "left": 332.5
+      },
+      "main_scroll": 0,
+      "filter_visibility": "visible",
+      "filter_opacity": "1",
+      "image": "orders_1440.png"
+    }
+  ],
+  "js_exceptions": [],
+  "seconds": 60.77600700000767,
+  "row_selection": {
+    "status": "passed",
+    "expected_product": 182,
+    "detail_title": "Giải thích • Cửa hàng 0 / Sản phẩm 182",
+    "gesture": "real Chrome canvas second-row click"
+  },
+  "navigation_mode": "sidebar links",
+  "conditions": "fresh local server, fresh isolated Chrome profile"
+}

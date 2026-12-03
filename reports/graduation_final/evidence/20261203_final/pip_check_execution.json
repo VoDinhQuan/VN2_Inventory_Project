@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pip",
+    "check"
+  ]
+}

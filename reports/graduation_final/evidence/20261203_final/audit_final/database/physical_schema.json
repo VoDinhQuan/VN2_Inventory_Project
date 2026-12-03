@@ -1,0 +1,2509 @@
+{
+  "ix_forecasts_lookup": {
+    "name": "ix_forecasts_lookup",
+    "type": "index",
+    "sql": "CREATE INDEX ix_forecasts_lookup ON Forecasts(run_id,store_id,product_id,target_week,horizon)"
+  },
+  "ix_forecasts_model": {
+    "name": "ix_forecasts_model",
+    "type": "index",
+    "sql": "CREATE INDEX ix_forecasts_model ON Forecasts(model_id,forecast_origin)"
+  },
+  "ix_metrics_compare": {
+    "name": "ix_metrics_compare",
+    "type": "index",
+    "sql": "CREATE INDEX ix_metrics_compare ON ExperimentMetrics(scope,metric_name,horizon,run_id)"
+  },
+  "ix_orders_arrival": {
+    "name": "ix_orders_arrival",
+    "type": "index",
+    "sql": "CREATE INDEX ix_orders_arrival ON PurchaseOrders(run_id,arrival_week)"
+  },
+  "ix_results_week": {
+    "name": "ix_results_week",
+    "type": "index",
+    "sql": "CREATE INDEX ix_results_week ON SimulationResults(run_id,week_start)"
+  },
+  "ix_sales_split_week": {
+    "name": "ix_sales_split_week",
+    "type": "index",
+    "sql": "CREATE INDEX ix_sales_split_week ON WeeklySales(split,week_start,store_id,product_id)"
+  },
+  "ix_states_week": {
+    "name": "ix_states_week",
+    "type": "index",
+    "sql": "CREATE INDEX ix_states_week ON InventoryStates(run_id,as_of_week)"
+  },
+  "ix_stock_split_week": {
+    "name": "ix_stock_split_week",
+    "type": "index",
+    "sql": "CREATE INDEX ix_stock_split_week ON StockAvailability(split,week_start,store_id,product_id)"
+  },
+  "ix_storeproducts_product": {
+    "name": "ix_storeproducts_product",
+    "type": "index",
+    "sql": "CREATE INDEX ix_storeproducts_product ON StoreProducts(product_id,store_id)"
+  },
+  "sqlite_autoindex_Artifacts_1": {
+    "name": "sqlite_autoindex_Artifacts_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_ExperimentMetrics_1": {
+    "name": "sqlite_autoindex_ExperimentMetrics_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_Forecasts_1": {
+    "name": "sqlite_autoindex_Forecasts_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_ImportBatches_1": {
+    "name": "sqlite_autoindex_ImportBatches_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_ImportBatches_2": {
+    "name": "sqlite_autoindex_ImportBatches_2",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_InventoryPipeline_1": {
+    "name": "sqlite_autoindex_InventoryPipeline_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_InventoryPolicies_1": {
+    "name": "sqlite_autoindex_InventoryPolicies_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_InventoryStates_1": {
+    "name": "sqlite_autoindex_InventoryStates_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_ModelArtifacts_1": {
+    "name": "sqlite_autoindex_ModelArtifacts_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_Models_1": {
+    "name": "sqlite_autoindex_Models_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_PurchaseOrders_1": {
+    "name": "sqlite_autoindex_PurchaseOrders_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_RawInitialStates_1": {
+    "name": "sqlite_autoindex_RawInitialStates_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_RunArtifacts_1": {
+    "name": "sqlite_autoindex_RunArtifacts_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_RunModels_1": {
+    "name": "sqlite_autoindex_RunModels_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_SimulationResults_1": {
+    "name": "sqlite_autoindex_SimulationResults_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_SimulationRuns_1": {
+    "name": "sqlite_autoindex_SimulationRuns_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_SimulationRuns_2": {
+    "name": "sqlite_autoindex_SimulationRuns_2",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_SimulationRuns_3": {
+    "name": "sqlite_autoindex_SimulationRuns_3",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_StockAvailability_1": {
+    "name": "sqlite_autoindex_StockAvailability_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_StoreProducts_1": {
+    "name": "sqlite_autoindex_StoreProducts_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_StoreProducts_2": {
+    "name": "sqlite_autoindex_StoreProducts_2",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_WeeklySales_1": {
+    "name": "sqlite_autoindex_WeeklySales_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_Weeks_1": {
+    "name": "sqlite_autoindex_Weeks_1",
+    "type": "index",
+    "sql": null
+  },
+  "sqlite_autoindex_Weeks_2": {
+    "name": "sqlite_autoindex_Weeks_2",
+    "type": "index",
+    "sql": null
+  },
+  "Artifacts": {
+    "name": "Artifacts",
+    "type": "table",
+    "sql": "CREATE TABLE Artifacts (\n    artifact_id INTEGER PRIMARY KEY,\n    relative_path TEXT NOT NULL,\n    sha256 TEXT NOT NULL CHECK(length(sha256)=64),\n    kind TEXT NOT NULL CHECK(kind IN ('raw','processed','generated','model','protocol','source')),\n    batch_id TEXT NOT NULL REFERENCES ImportBatches(batch_id),\n    UNIQUE(relative_path,sha256)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "artifact_id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "relative_path",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "sha256",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "kind",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "batch_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "ImportBatches",
+        "from": "batch_id",
+        "to": "batch_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "ExperimentMetrics": {
+    "name": "ExperimentMetrics",
+    "type": "table",
+    "sql": "CREATE TABLE ExperimentMetrics (\n    run_id TEXT NOT NULL,\n    model_id TEXT NOT NULL,\n    policy_id TEXT NOT NULL,\n    metric_name TEXT NOT NULL,\n    scope TEXT NOT NULL CHECK(scope IN ('official_score','setup','forecast','quantile','historical_oof')),\n    horizon INTEGER NOT NULL CHECK(horizon BETWEEN 0 AND 3), -- 0 = pooled/not applicable\n    quantile REAL NOT NULL CHECK(quantile=-1 OR (quantile>0 AND quantile<1)),\n    period_start TEXT NOT NULL REFERENCES Weeks(week_start),\n    period_end TEXT NOT NULL REFERENCES Weeks(week_start),\n    value REAL CHECK(abs(value)<=1e308),\n    unit TEXT NOT NULL,\n    sample_count INTEGER CHECK(sample_count>=0),\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id),\n    CHECK(period_start<=period_end),\n    PRIMARY KEY(run_id,model_id,policy_id,metric_name,scope,horizon,quantile),\n    FOREIGN KEY(run_id,model_id,policy_id) REFERENCES RunModels(run_id,model_id,policy_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "run_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "model_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 2,
+        "name": "policy_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 3
+      },
+      {
+        "cid": 3,
+        "name": "metric_name",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 4
+      },
+      {
+        "cid": 4,
+        "name": "scope",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 5
+      },
+      {
+        "cid": 5,
+        "name": "horizon",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 6
+      },
+      {
+        "cid": 6,
+        "name": "quantile",
+        "type": "REAL",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 7
+      },
+      {
+        "cid": 7,
+        "name": "period_start",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 8,
+        "name": "period_end",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 9,
+        "name": "value",
+        "type": "REAL",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 10,
+        "name": "unit",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 11,
+        "name": "sample_count",
+        "type": "INTEGER",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 12,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "RunModels",
+        "from": "run_id",
+        "to": "run_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 1,
+        "table": "RunModels",
+        "from": "model_id",
+        "to": "model_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 2,
+        "table": "RunModels",
+        "from": "policy_id",
+        "to": "policy_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 2,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "period_end",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 3,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "period_start",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "Forecasts": {
+    "name": "Forecasts",
+    "type": "table",
+    "sql": "CREATE TABLE Forecasts (\n    run_id TEXT NOT NULL,\n    model_id TEXT NOT NULL,\n    policy_id TEXT NOT NULL,\n    store_id INTEGER NOT NULL,\n    product_id INTEGER NOT NULL,\n    forecast_origin TEXT NOT NULL REFERENCES Weeks(week_start),\n    target_week TEXT NOT NULL REFERENCES Weeks(week_start),\n    horizon INTEGER NOT NULL CHECK(horizon BETWEEN 1 AND 3),\n    quantile REAL NOT NULL CHECK(quantile=-1 OR (quantile>0 AND quantile<1)),\n    prediction REAL CHECK(prediction>=0 AND prediction<=1e308),\n    prediction_raw REAL CHECK(prediction_raw>=0 AND prediction_raw<=1e308),\n    fit_cutoff TEXT REFERENCES Weeks(week_start),\n    flags_available_through TEXT NOT NULL REFERENCES Weeks(week_start),\n    generated_at TEXT, -- Actual event timestamp if recorded; never invent one for OOF.\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id),\n    CHECK(julianday(target_week)-julianday(forecast_origin)=7*horizon),\n    CHECK(fit_cutoff IS NULL OR fit_cutoff<=forecast_origin),\n    CHECK(flags_available_through<=forecast_origin),\n    PRIMARY KEY(run_id,model_id,policy_id,store_id,product_id,forecast_origin,horizon,quantile),\n    FOREIGN KEY(run_id,model_id,policy_id) REFERENCES RunModels(run_id,model_id,policy_id),\n    FOREIGN KEY(store_id,product_id) REFERENCES StoreProducts(store_id,product_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "run_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "model_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 2,
+        "name": "policy_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 3
+      },
+      {
+        "cid": 3,
+        "name": "store_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 4
+      },
+      {
+        "cid": 4,
+        "name": "product_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 5
+      },
+      {
+        "cid": 5,
+        "name": "forecast_origin",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 6
+      },
+      {
+        "cid": 6,
+        "name": "target_week",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 7,
+        "name": "horizon",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 7
+      },
+      {
+        "cid": 8,
+        "name": "quantile",
+        "type": "REAL",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 8
+      },
+      {
+        "cid": 9,
+        "name": "prediction",
+        "type": "REAL",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 10,
+        "name": "prediction_raw",
+        "type": "REAL",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 11,
+        "name": "fit_cutoff",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 12,
+        "name": "flags_available_through",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 13,
+        "name": "generated_at",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 14,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "StoreProducts",
+        "from": "store_id",
+        "to": "store_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 1,
+        "table": "StoreProducts",
+        "from": "product_id",
+        "to": "product_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "RunModels",
+        "from": "run_id",
+        "to": "run_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 1,
+        "table": "RunModels",
+        "from": "model_id",
+        "to": "model_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 2,
+        "table": "RunModels",
+        "from": "policy_id",
+        "to": "policy_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 2,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 3,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "flags_available_through",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 4,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "fit_cutoff",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 5,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "target_week",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 6,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "forecast_origin",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "ImportBatches": {
+    "name": "ImportBatches",
+    "type": "table",
+    "sql": "CREATE TABLE ImportBatches (\n    batch_id TEXT PRIMARY KEY,\n    fingerprint TEXT NOT NULL UNIQUE,\n    imported_at TEXT NOT NULL,\n    options_json TEXT NOT NULL CHECK(json_valid(options_json)),\n    summary_json TEXT NOT NULL CHECK(json_valid(summary_json))\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "batch_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "fingerprint",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "imported_at",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "options_json",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "summary_json",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": []
+  },
+  "InventoryPipeline": {
+    "name": "InventoryPipeline",
+    "type": "table",
+    "sql": "CREATE TABLE InventoryPipeline (\n    run_id TEXT NOT NULL,\n    store_id INTEGER NOT NULL,\n    product_id INTEGER NOT NULL,\n    as_of_week TEXT NOT NULL,\n    arrival_week TEXT NOT NULL REFERENCES Weeks(week_start),\n    quantity INTEGER NOT NULL CHECK(quantity>=0),\n    CHECK(arrival_week>as_of_week),\n    PRIMARY KEY(run_id,store_id,product_id,as_of_week,arrival_week),\n    FOREIGN KEY(run_id,store_id,product_id,as_of_week) REFERENCES InventoryStates(run_id,store_id,product_id,as_of_week)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "run_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "store_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 2,
+        "name": "product_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 3
+      },
+      {
+        "cid": 3,
+        "name": "as_of_week",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 4
+      },
+      {
+        "cid": 4,
+        "name": "arrival_week",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 5
+      },
+      {
+        "cid": 5,
+        "name": "quantity",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "InventoryStates",
+        "from": "run_id",
+        "to": "run_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 1,
+        "table": "InventoryStates",
+        "from": "store_id",
+        "to": "store_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 2,
+        "table": "InventoryStates",
+        "from": "product_id",
+        "to": "product_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 3,
+        "table": "InventoryStates",
+        "from": "as_of_week",
+        "to": "as_of_week",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "arrival_week",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "InventoryPolicies": {
+    "name": "InventoryPolicies",
+    "type": "table",
+    "sql": "CREATE TABLE InventoryPolicies (\n    policy_id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    parameters_json TEXT NOT NULL CHECK(json_valid(parameters_json)),\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "policy_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "name",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "parameters_json",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "InventoryStates": {
+    "name": "InventoryStates",
+    "type": "table",
+    "sql": "CREATE TABLE InventoryStates (\n    run_id TEXT NOT NULL,\n    model_id TEXT NOT NULL,\n    policy_id TEXT NOT NULL,\n    store_id INTEGER NOT NULL,\n    product_id INTEGER NOT NULL,\n    as_of_week TEXT NOT NULL REFERENCES Weeks(week_start),\n    end_inventory INTEGER NOT NULL CHECK(end_inventory>=0),\n    cumulative_holding REAL NOT NULL CHECK(cumulative_holding>=0 AND cumulative_holding<=1e308),\n    cumulative_shortage REAL NOT NULL CHECK(cumulative_shortage>=0 AND cumulative_shortage<=1e308),\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id),\n    PRIMARY KEY(run_id,store_id,product_id,as_of_week),\n    FOREIGN KEY(run_id,model_id,policy_id) REFERENCES RunModels(run_id,model_id,policy_id),\n    FOREIGN KEY(store_id,product_id) REFERENCES StoreProducts(store_id,product_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "run_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "model_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "policy_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "store_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 4,
+        "name": "product_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 3
+      },
+      {
+        "cid": 5,
+        "name": "as_of_week",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 4
+      },
+      {
+        "cid": 6,
+        "name": "end_inventory",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 7,
+        "name": "cumulative_holding",
+        "type": "REAL",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 8,
+        "name": "cumulative_shortage",
+        "type": "REAL",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 9,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "StoreProducts",
+        "from": "store_id",
+        "to": "store_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 1,
+        "table": "StoreProducts",
+        "from": "product_id",
+        "to": "product_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "RunModels",
+        "from": "run_id",
+        "to": "run_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 1,
+        "table": "RunModels",
+        "from": "model_id",
+        "to": "model_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 2,
+        "table": "RunModels",
+        "from": "policy_id",
+        "to": "policy_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 2,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 3,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "as_of_week",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "ModelArtifacts": {
+    "name": "ModelArtifacts",
+    "type": "table",
+    "sql": "CREATE TABLE ModelArtifacts (\n    model_id TEXT NOT NULL REFERENCES Models(model_id),\n    artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id),\n    horizon INTEGER NOT NULL CHECK(horizon BETWEEN 1 AND 3),\n    fit_cutoff TEXT NOT NULL REFERENCES Weeks(week_start),\n    PRIMARY KEY(model_id,artifact_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "model_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 2,
+        "name": "horizon",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "fit_cutoff",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "fit_cutoff",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 2,
+        "seq": 0,
+        "table": "Models",
+        "from": "model_id",
+        "to": "model_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "Models": {
+    "name": "Models",
+    "type": "table",
+    "sql": "CREATE TABLE Models (\n    model_id TEXT PRIMARY KEY,\n    name TEXT NOT NULL,\n    family TEXT NOT NULL,\n    version_scope TEXT NOT NULL CHECK(version_scope IN ('algorithm','final','rolling_oof')),\n    training_cutoff TEXT REFERENCES Weeks(week_start),\n    config_json TEXT NOT NULL CHECK(json_valid(config_json)),\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "model_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "name",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "family",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "version_scope",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "training_cutoff",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "config_json",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 6,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "training_cutoff",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "Products": {
+    "name": "Products",
+    "type": "table",
+    "sql": "CREATE TABLE Products (\n    product_id INTEGER PRIMARY KEY,\n    product_group INTEGER NOT NULL,\n    division INTEGER NOT NULL,\n    department INTEGER NOT NULL,\n    department_group INTEGER NOT NULL,\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "product_id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "product_group",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "division",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "department",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "department_group",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "PurchaseOrders": {
+    "name": "PurchaseOrders",
+    "type": "table",
+    "sql": "CREATE TABLE PurchaseOrders (\n    run_id TEXT NOT NULL,\n    model_id TEXT NOT NULL,\n    policy_id TEXT NOT NULL,\n    store_id INTEGER NOT NULL,\n    product_id INTEGER NOT NULL,\n    decision_week TEXT NOT NULL REFERENCES Weeks(week_start),\n    forecast_origin TEXT NOT NULL REFERENCES Weeks(week_start),\n    arrival_week TEXT NOT NULL REFERENCES Weeks(week_start),\n    quantity INTEGER NOT NULL CHECK(quantity>=0),\n    recorded_at TEXT NOT NULL,\n    status TEXT NOT NULL CHECK(status='simulated'),\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id),\n    CHECK(julianday(decision_week)-julianday(forecast_origin)=7),\n    CHECK(arrival_week>=decision_week),\n    PRIMARY KEY(run_id,store_id,product_id,decision_week),\n    FOREIGN KEY(run_id,model_id,policy_id) REFERENCES RunModels(run_id,model_id,policy_id),\n    FOREIGN KEY(store_id,product_id) REFERENCES StoreProducts(store_id,product_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "run_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "model_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "policy_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "store_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 4,
+        "name": "product_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 3
+      },
+      {
+        "cid": 5,
+        "name": "decision_week",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 4
+      },
+      {
+        "cid": 6,
+        "name": "forecast_origin",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 7,
+        "name": "arrival_week",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 8,
+        "name": "quantity",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 9,
+        "name": "recorded_at",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 10,
+        "name": "status",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 11,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "StoreProducts",
+        "from": "store_id",
+        "to": "store_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 1,
+        "table": "StoreProducts",
+        "from": "product_id",
+        "to": "product_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "RunModels",
+        "from": "run_id",
+        "to": "run_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 1,
+        "table": "RunModels",
+        "from": "model_id",
+        "to": "model_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 2,
+        "table": "RunModels",
+        "from": "policy_id",
+        "to": "policy_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 2,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 3,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "arrival_week",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 4,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "forecast_origin",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 5,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "decision_week",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "RawInitialStates": {
+    "name": "RawInitialStates",
+    "type": "table",
+    "sql": "CREATE TABLE RawInitialStates (\n    store_id INTEGER NOT NULL,\n    product_id INTEGER NOT NULL,\n    as_of_week TEXT NOT NULL REFERENCES Weeks(week_start),\n    start_inventory INTEGER NOT NULL CHECK(start_inventory>=0),\n    served INTEGER NOT NULL CHECK(served>=0),\n    missed_sales INTEGER NOT NULL CHECK(missed_sales>=0),\n    end_inventory INTEGER NOT NULL CHECK(end_inventory>=0),\n    transit_w1 INTEGER NOT NULL CHECK(transit_w1>=0),\n    transit_w2 INTEGER NOT NULL CHECK(transit_w2>=0),\n    holding_cost REAL NOT NULL CHECK(holding_cost>=0 AND holding_cost<=1e308),\n    shortage_cost REAL NOT NULL CHECK(shortage_cost>=0 AND shortage_cost<=1e308),\n    cumulative_holding REAL NOT NULL CHECK(cumulative_holding>=0 AND cumulative_holding<=1e308),\n    cumulative_shortage REAL NOT NULL CHECK(cumulative_shortage>=0 AND cumulative_shortage<=1e308),\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id),\n    PRIMARY KEY(store_id,product_id,as_of_week),\n    FOREIGN KEY(store_id,product_id) REFERENCES StoreProducts(store_id,product_id)\n    -- Do not impose start-served=end on source initialization placeholders.\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "store_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "product_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 2,
+        "name": "as_of_week",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 3
+      },
+      {
+        "cid": 3,
+        "name": "start_inventory",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "served",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "missed_sales",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 6,
+        "name": "end_inventory",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 7,
+        "name": "transit_w1",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 8,
+        "name": "transit_w2",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 9,
+        "name": "holding_cost",
+        "type": "REAL",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 10,
+        "name": "shortage_cost",
+        "type": "REAL",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 11,
+        "name": "cumulative_holding",
+        "type": "REAL",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 12,
+        "name": "cumulative_shortage",
+        "type": "REAL",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 13,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "StoreProducts",
+        "from": "store_id",
+        "to": "store_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 1,
+        "table": "StoreProducts",
+        "from": "product_id",
+        "to": "product_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 2,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "as_of_week",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "RunArtifacts": {
+    "name": "RunArtifacts",
+    "type": "table",
+    "sql": "CREATE TABLE RunArtifacts (\n    run_id TEXT NOT NULL REFERENCES SimulationRuns(run_id),\n    artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id),\n    PRIMARY KEY(run_id,artifact_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "run_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "SimulationRuns",
+        "from": "run_id",
+        "to": "run_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "RunModels": {
+    "name": "RunModels",
+    "type": "table",
+    "sql": "CREATE TABLE RunModels (\n    run_id TEXT NOT NULL,\n    model_id TEXT NOT NULL REFERENCES Models(model_id),\n    policy_id TEXT NOT NULL,\n    role TEXT NOT NULL CHECK(role IN ('primary','quantile_auxiliary')),\n    PRIMARY KEY(run_id,model_id,policy_id),\n    FOREIGN KEY(run_id,policy_id) REFERENCES SimulationRuns(run_id,policy_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "run_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "model_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 2,
+        "name": "policy_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 3
+      },
+      {
+        "cid": 3,
+        "name": "role",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "SimulationRuns",
+        "from": "run_id",
+        "to": "run_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 1,
+        "table": "SimulationRuns",
+        "from": "policy_id",
+        "to": "policy_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "Models",
+        "from": "model_id",
+        "to": "model_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "SchemaInfo": {
+    "name": "SchemaInfo",
+    "type": "table",
+    "sql": "CREATE TABLE SchemaInfo (\n    singleton INTEGER PRIMARY KEY CHECK(singleton=1),\n    version INTEGER NOT NULL,\n    schema_sha256 TEXT NOT NULL\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "singleton",
+        "type": "INTEGER",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "version",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "schema_sha256",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": []
+  },
+  "SimulationResults": {
+    "name": "SimulationResults",
+    "type": "table",
+    "sql": "CREATE TABLE SimulationResults (\n    run_id TEXT NOT NULL,\n    model_id TEXT NOT NULL,\n    policy_id TEXT NOT NULL,\n    store_id INTEGER NOT NULL,\n    product_id INTEGER NOT NULL,\n    week_start TEXT NOT NULL,\n    simulation_week INTEGER NOT NULL CHECK(simulation_week BETWEEN 1 AND 8),\n    receipts INTEGER NOT NULL CHECK(receipts>=0),\n    start_inventory INTEGER NOT NULL CHECK(start_inventory>=0),\n    demand INTEGER NOT NULL CHECK(demand>=0),\n    served INTEGER NOT NULL CHECK(served>=0),\n    lost_sales INTEGER NOT NULL CHECK(lost_sales>=0),\n    holding_cost REAL NOT NULL CHECK(holding_cost>=0 AND holding_cost<=1e308),\n    shortage_cost REAL NOT NULL CHECK(shortage_cost>=0 AND shortage_cost<=1e308),\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id),\n    CHECK(served+lost_sales=demand AND served<=start_inventory),\n    PRIMARY KEY(run_id,store_id,product_id,week_start),\n    FOREIGN KEY(run_id,model_id,policy_id) REFERENCES RunModels(run_id,model_id,policy_id),\n    FOREIGN KEY(run_id,store_id,product_id,week_start) REFERENCES InventoryStates(run_id,store_id,product_id,as_of_week)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "run_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "model_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "policy_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "store_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 4,
+        "name": "product_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 3
+      },
+      {
+        "cid": 5,
+        "name": "week_start",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 4
+      },
+      {
+        "cid": 6,
+        "name": "simulation_week",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 7,
+        "name": "receipts",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 8,
+        "name": "start_inventory",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 9,
+        "name": "demand",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 10,
+        "name": "served",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 11,
+        "name": "lost_sales",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 12,
+        "name": "holding_cost",
+        "type": "REAL",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 13,
+        "name": "shortage_cost",
+        "type": "REAL",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 14,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "InventoryStates",
+        "from": "run_id",
+        "to": "run_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 1,
+        "table": "InventoryStates",
+        "from": "store_id",
+        "to": "store_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 2,
+        "table": "InventoryStates",
+        "from": "product_id",
+        "to": "product_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 3,
+        "table": "InventoryStates",
+        "from": "week_start",
+        "to": "as_of_week",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "RunModels",
+        "from": "run_id",
+        "to": "run_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 1,
+        "table": "RunModels",
+        "from": "model_id",
+        "to": "model_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 2,
+        "table": "RunModels",
+        "from": "policy_id",
+        "to": "policy_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 2,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "SimulationRuns": {
+    "name": "SimulationRuns",
+    "type": "table",
+    "sql": "CREATE TABLE SimulationRuns (\n    run_id TEXT PRIMARY KEY,\n    source_run_id TEXT NOT NULL,\n    experiment_id TEXT NOT NULL,\n    primary_model_id TEXT NOT NULL REFERENCES Models(model_id),\n    policy_id TEXT NOT NULL REFERENCES InventoryPolicies(policy_id),\n    scope TEXT NOT NULL CHECK(scope IN ('official_test','historical_oof')),\n    flags_mode TEXT NOT NULL CHECK(flags_mode IN ('updated','frozen_week0','historical')),\n    lead_time INTEGER CHECK(lead_time>=0),\n    review_period INTEGER CHECK(review_period>0),\n    holding_rate REAL CHECK(holding_rate>=0 AND holding_rate<=1e308),\n    shortage_rate REAL CHECK(shortage_rate>=0 AND shortage_rate<=1e308),\n    score_start TEXT NOT NULL REFERENCES Weeks(week_start),\n    score_end TEXT NOT NULL REFERENCES Weeks(week_start),\n    seed INTEGER,\n    git_commit TEXT,\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id),\n    batch_id TEXT NOT NULL REFERENCES ImportBatches(batch_id),\n    CHECK(score_start<=score_end),\n    UNIQUE(source_run_id,experiment_id),\n    UNIQUE(run_id,policy_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "run_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "source_run_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "experiment_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "primary_model_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "policy_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "scope",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 6,
+        "name": "flags_mode",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 7,
+        "name": "lead_time",
+        "type": "INTEGER",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 8,
+        "name": "review_period",
+        "type": "INTEGER",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 9,
+        "name": "holding_rate",
+        "type": "REAL",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 10,
+        "name": "shortage_rate",
+        "type": "REAL",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 11,
+        "name": "score_start",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 12,
+        "name": "score_end",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 13,
+        "name": "seed",
+        "type": "INTEGER",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 14,
+        "name": "git_commit",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 15,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 16,
+        "name": "batch_id",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "ImportBatches",
+        "from": "batch_id",
+        "to": "batch_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 2,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "score_end",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 3,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "score_start",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 4,
+        "seq": 0,
+        "table": "InventoryPolicies",
+        "from": "policy_id",
+        "to": "policy_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 5,
+        "seq": 0,
+        "table": "Models",
+        "from": "primary_model_id",
+        "to": "model_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "StockAvailability": {
+    "name": "StockAvailability",
+    "type": "table",
+    "sql": "CREATE TABLE StockAvailability (\n    store_id INTEGER NOT NULL,\n    product_id INTEGER NOT NULL,\n    week_start TEXT NOT NULL,\n    split TEXT NOT NULL CHECK(split IN ('historical','official_test')),\n    in_stock INTEGER CHECK(in_stock IN (0,1)), -- NULL = unknown, not False\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id),\n    PRIMARY KEY(store_id,product_id,week_start),\n    FOREIGN KEY(store_id,product_id) REFERENCES StoreProducts(store_id,product_id),\n    FOREIGN KEY(week_start,split) REFERENCES Weeks(week_start,split)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "store_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "product_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 2,
+        "name": "week_start",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 3
+      },
+      {
+        "cid": 3,
+        "name": "split",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "in_stock",
+        "type": "INTEGER",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "week_start",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 1,
+        "table": "Weeks",
+        "from": "split",
+        "to": "split",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "StoreProducts",
+        "from": "store_id",
+        "to": "store_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 1,
+        "table": "StoreProducts",
+        "from": "product_id",
+        "to": "product_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 2,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "StoreProducts": {
+    "name": "StoreProducts",
+    "type": "table",
+    "sql": "CREATE TABLE StoreProducts (\n    store_id INTEGER NOT NULL REFERENCES Stores(store_id),\n    product_id INTEGER NOT NULL REFERENCES Products(product_id),\n    template_ordinal INTEGER NOT NULL UNIQUE CHECK(template_ordinal>=0),\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id),\n    PRIMARY KEY(store_id,product_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "store_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "product_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 2,
+        "name": "template_ordinal",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "Products",
+        "from": "product_id",
+        "to": "product_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 2,
+        "seq": 0,
+        "table": "Stores",
+        "from": "store_id",
+        "to": "store_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "Stores": {
+    "name": "Stores",
+    "type": "table",
+    "sql": "CREATE TABLE Stores (\n    store_id INTEGER PRIMARY KEY,\n    store_format INTEGER NOT NULL,\n    format_code INTEGER NOT NULL,\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "store_id",
+        "type": "INTEGER",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "store_format",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "format_code",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "WeeklySales": {
+    "name": "WeeklySales",
+    "type": "table",
+    "sql": "CREATE TABLE WeeklySales (\n    store_id INTEGER NOT NULL,\n    product_id INTEGER NOT NULL,\n    week_start TEXT NOT NULL,\n    split TEXT NOT NULL CHECK(split IN ('historical','official_test')),\n    units INTEGER CHECK(units>=0), -- NULL = missing; 0 = observed zero\n    source_artifact_id INTEGER NOT NULL REFERENCES Artifacts(artifact_id),\n    PRIMARY KEY(store_id,product_id,week_start),\n    FOREIGN KEY(store_id,product_id) REFERENCES StoreProducts(store_id,product_id),\n    FOREIGN KEY(week_start,split) REFERENCES Weeks(week_start,split)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "store_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "product_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 2
+      },
+      {
+        "cid": 2,
+        "name": "week_start",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 3
+      },
+      {
+        "cid": 3,
+        "name": "split",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "units",
+        "type": "INTEGER",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 5,
+        "name": "source_artifact_id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": [
+      {
+        "id": 0,
+        "seq": 0,
+        "table": "Weeks",
+        "from": "week_start",
+        "to": "week_start",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 0,
+        "seq": 1,
+        "table": "Weeks",
+        "from": "split",
+        "to": "split",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 0,
+        "table": "StoreProducts",
+        "from": "store_id",
+        "to": "store_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 1,
+        "seq": 1,
+        "table": "StoreProducts",
+        "from": "product_id",
+        "to": "product_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      },
+      {
+        "id": 2,
+        "seq": 0,
+        "table": "Artifacts",
+        "from": "source_artifact_id",
+        "to": "artifact_id",
+        "on_update": "NO ACTION",
+        "on_delete": "NO ACTION",
+        "match": "NONE"
+      }
+    ]
+  },
+  "Weeks": {
+    "name": "Weeks",
+    "type": "table",
+    "sql": "CREATE TABLE Weeks (\n    week_start TEXT PRIMARY KEY CHECK(length(week_start)=10 AND date(week_start,'+0 days') IS week_start AND strftime('%w',week_start)='1'),\n    split TEXT NOT NULL CHECK(split IN ('historical','official_test','projection')),\n    UNIQUE(week_start,split)\n) STRICT",
+    "columns": [
+      {
+        "cid": 0,
+        "name": "week_start",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "split",
+        "type": "TEXT",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "foreign_keys": []
+  },
+  "HistoricalObservations": {
+    "name": "HistoricalObservations",
+    "type": "view",
+    "sql": "CREATE VIEW HistoricalObservations AS\nSELECT s.store_id,s.product_id,s.week_start,s.units,a.in_stock\nFROM WeeklySales s LEFT JOIN StockAvailability a USING(store_id,product_id,week_start)\nWHERE s.split='historical'"
+  },
+  "InventoryPositions": {
+    "name": "InventoryPositions",
+    "type": "view",
+    "sql": "CREATE VIEW InventoryPositions AS\nSELECT s.*,s.end_inventory+COALESCE((SELECT SUM(p.quantity) FROM InventoryPipeline p\n WHERE p.run_id=s.run_id AND p.store_id=s.store_id AND p.product_id=s.product_id AND p.as_of_week=s.as_of_week),0) AS inventory_position\nFROM InventoryStates s"
+  },
+  "RunCostSummary": {
+    "name": "RunCostSummary",
+    "type": "view",
+    "sql": "CREATE VIEW RunCostSummary AS\nSELECT r.run_id,r.primary_model_id AS model_id,r.policy_id,\n SUM(v.holding_cost+v.shortage_cost) AS total_cost,\n SUM(v.holding_cost) AS holding_cost,SUM(v.shortage_cost) AS shortage_cost,\n SUM(v.lost_sales) AS lost_sales,1.0*SUM(v.served)/NULLIF(SUM(v.demand),0) AS fill_rate,\n AVG(s.end_inventory) AS average_inventory\nFROM SimulationRuns r JOIN SimulationResults v ON v.run_id=r.run_id\nJOIN InventoryStates s ON s.run_id=v.run_id AND s.store_id=v.store_id AND s.product_id=v.product_id AND s.as_of_week=v.week_start\nWHERE v.week_start BETWEEN r.score_start AND r.score_end\nGROUP BY r.run_id,r.primary_model_id,r.policy_id"
+  }
+}

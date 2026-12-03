@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "baseline": {
+    "baseline_files": 2045,
+    "protected_files": 2040,
+    "website_files_unchanged": 55,
+    "changed_protected": []
+  },
+  "original_thesis": {
+    "original_tables_reconstructed": 12,
+    "original_bindings_preserved": 135
+  },
+  "csv": {
+    "status": "passed",
+    "csv_rows": 599,
+    "quantity_mismatches": 0,
+    "template_order": true,
+    "decision_week": "2024-04-15"
+  },
+  "new_draft_chapters": 7,
+  "draft_bindings": 55,
+  "draft_tables": 7,
+  "draft_figures": 3
+}

@@ -1,0 +1,18 @@
+{
+  "source_and_documentation": [
+    "CHANGELOG.md",
+    "PROJECT_STATUS.md",
+    "README.md",
+    "docs/FINAL_CHECKLIST.md",
+    "docs/GRADUATION_DEFENSE_GUIDE.md",
+    "docs/ML_EXPLANATION_FOR_STUDENT.md",
+    "docs/ML_GRADUATION_SCOPE.md",
+    "docs/SIMPLIFIED_ARCHITECTURE.md",
+    "reports/thesis/GRADUATION_REPORT_DRAFT.md",
+    "scripts/build_graduation_report.py",
+    "scripts/verify_graduation_final.py",
+    "tests/test_graduation_final.py"
+  ],
+  "protected_preexisting_files": 2040,
+  "website_files_unchanged": 55
+}

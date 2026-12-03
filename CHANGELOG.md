@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-03 — Graduation ML Simplified Final
+
+- Giữ commit scope remote `a010896b` trên nhánh yêu cầu `graduation/ml-simplified-final`; website Retail Analytics/launcher và production research không thay. Thu gọn đường học/trình bày về hai họ ML, ba đối chứng, năm cấu hình và Order-up-to; giữ đủ 16 cấu hình.
+- Thêm kiến trúc dễ đọc, giải thích sinh viên, hướng dẫn bảo vệ và bản thảo bảy chương riêng. Bản hiện hành có 55 bindings, 7 bảng, 3 hình dữ liệu thật; sửa selector số tuần ở renderer mới và một chữ số rounding trong scope, không sửa metric nguồn. Giữ bản lỗi và evidence cũ.
+- Hai công cụ kiểm/tạo báo cáo chỉ đọc, sáu regression helper mới; full322 tests đạt/3warnings, HTTP21/CSV599, Chrome12 desktop, model165/inference3594/parity16 bộ đơn đã lưu kiểm chứng. Tài liệu/checklist công khai phạm vi và các việc trường/sinh viên còn thiếu.
+- Không train/tune, tạo Official decisions mới, refactor frozen source, merge/push hoặc Phase14–20. Báo cáo bàn giao/QA ở `reports/graduation_final/`.
+
 ## 2026-12-03 — Retail Analytics 1.1
 
 - Nâng cấp từ `376bc6d3` trên `ui/retail-analytics-upgrade`: so Benchmark đúng phạm vi, sản lượng/top sản phẩm, bộ chọn gọn, highlight riêng từng metric, runtime có nguồn, chi phí tồn kho và lọc cặp cần đặt. CSV vẫn đầy đủ khi bảng rỗng; bỏ nhãn edition trang trí và nút tải lịch sử trùng chức năng.

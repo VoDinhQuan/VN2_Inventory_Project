@@ -43,7 +43,7 @@ Nguồn: [EXPERIMENT_RESULTS.md](EXPERIMENT_RESULTS.md), bảng mục 4, run 202
 | EXP06S | 1.7418 | 4065.0 | 78.2712 |
 | EXP05S | 1.6968 | 4290.0 | 73.6497 |
 
-LightGBM giảm 269 EUR (6.2067%) so với Benchmark, nhưng giảm 11.4778 điểm phần trăm fill. Croston rẻ hơn LightGBM 52.6 EUR và fill cao hơn trong test này; Benchmark có pooled MAE thấp nhất và fill cao nhất trong 5 đại diện. Không gọi ML luôn thắng hoặc phương pháp rẻ nhất là khuyến nghị triển khai thực tế. So sánh Benchmark gồm khác biệt cả forecast và policy.
+LightGBM giảm 269 EUR (6.2067%) so với Benchmark, nhưng giảm 11.4777 điểm phần trăm fill khi tính từ giá trị chưa làm tròn. Croston rẻ hơn LightGBM 52.6 EUR và fill cao hơn trong test này; Benchmark có pooled MAE thấp nhất và fill cao nhất trong 5 đại diện. Không gọi ML luôn thắng hoặc phương pháp rẻ nhất là khuyến nghị triển khai thực tế. So sánh Benchmark gồm khác biệt cả forecast và policy.
 
 Scaling của LightGBM mask: EXP06 4853.6 EUR → EXP06S 4065.0 EUR, giảm 788.6 EUR trong phép ablation đã chạy; không chứng minh scaling luôn tốt hơn. Lịch sử: CatBoost mask + scale MAE 2.0189 so SBA 2.0355 (khoảng 0.81%); không tuyên bố ý nghĩa thống kê.
 
@@ -57,3 +57,11 @@ Sales quan sát không xác định latent demand; dữ liệu ít biến ngoạ
 Giữ nguyên [hướng dẫn Retail Analytics](RETAIL_ANALYTICS_GUIDE.md). Chạy app từ launcher. Kiểm tra 6 trang, giữ 3 filters, forecast H1–H3, 5/16 cấu hình, trace order và CSV đủ template 599 cặp. Chạy tests/test_graduation_edition.py với bộ assets hợp lệ; không tự tạo dữ liệu thay thế. Kiểm tra trực quan bằng trình duyệt và đối chiếu với máy người dùng. Các bước runtime còn cần thực thi trên máy có tài sản.
 
 Bản nghiên cứu đầy đủ: [THESIS_FULL.md](../reports/thesis/THESIS_FULL.md). Bản trình bày gọn độc lập: [GRADUATION_REPORT_DRAFT.md](../reports/thesis/GRADUATION_REPORT_DRAFT.md). Không ghi đè template/render/bằng chứng Phase12.
+
+## 7. Bản hoàn thiện đã kiểm chứng
+
+Tài liệu phạm vi ban đầu được giữ từ commit người dùng `a010896b`; chỉ sửa chênh lệch fill làm tròn ở trên và bổ sung các chỉ dẫn hiện hành. Lượt mới kiểm metadata của toàn bộ bundles, tái tạo forecast bằng trọng số đã lưu, đối chiếu OOF/SQL/Order-up-to và giữ nguyên byte website/launcher. Không giảm feature hoặc thay trọng số để làm mô hình dễ trình bày hơn.
+
+Đường đọc mới: [giải thích ML cho sinh viên](ML_EXPLANATION_FOR_STUDENT.md), [kiến trúc giản lược](SIMPLIFIED_ARCHITECTURE.md), [hướng dẫn bảo vệ](GRADUATION_DEFENSE_GUIDE.md). [QA hiện tại](../reports/graduation_final/QA_REPORT.md) chứa lần chạy mới; không dùng XML lịch sử như thể đã kiểm lại. Bản thảo rút gọn có riêng bảng historical, Official pooled và dashboard score window. CatBoost mask + scaling trong ví dụ historical nâng cao không được đổi tên thành EXP05S raw + scaling.
+
+Giữ 16 cấu hình và các entry nghiên cứu để truy xuất. Không refactor production code trong lượt này vì chưa có lợi ích đủ lớn để bù rủi ro import/serialization; phần đơn giản hóa nằm ở luồng học, entry kiểm chứng chỉ đọc và tài liệu.

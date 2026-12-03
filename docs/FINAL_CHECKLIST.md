@@ -1,3 +1,24 @@
+# Checklist Graduation Final — cập nhật 03/12/2026
+
+Phần này phản ánh lượt hoàn thiện hiện tại; checklist Phase 12 phía dưới giữ nguyên làm lịch sử và để bảo toàn evidence bindings. Dấu [x] chỉ việc đã có bằng chứng, không thay cho duyệt GVHD hoặc diễn tập cá nhân.
+
+- [x] Chốt LightGBM/CatBoost, ba đối chứng và năm cấu hình đại diện; giữ đủ 16 cấu hình.
+- [x] Giữ nguyên website Retail Analytics, launcher và tài sản nghiên cứu theo baseline SHA.
+- [x] Kiểm mới source/imports, model metadata/inference, OOF, SQLite, order arithmetic và fixed-order parity.
+- [x] Full suite cuối 322 test đạt, 0 failure/error/skip; ba warnings cũ được ghi nhận.
+- [x] HTTP đạt 21 thao tác; Chrome chạy đủ sáu trang, filter/H1–H3/chọn dòng/CSV; ảnh mới được lưu riêng.
+- [x] Có bản thảo bảy chương rút gọn riêng, tài liệu giải thích sinh viên, kiến trúc và hướng dẫn bảo vệ.
+- [x] Số trong bản thảo được dựng từ nguồn thật qua bindings; pooled/score-window/historical/what-if được phân biệt.
+- [ ] Nhận và áp dụng mẫu/rubric/chuẩn trích dẫn của trường; hiện APA 7 tạm thời.
+- [ ] Cung cấp thông tin hành chính thật và hoàn thiện bản dàn trang nộp.
+- [ ] Sinh viên tự thao tác demo, tự giải thích một fold và một đơn, diễn tập có đồng hồ.
+- [ ] GVHD duyệt nội dung/kết luận và phiên bản nộp.
+- [ ] Kiểm quyền phân phối, bộ tài sản offline và khả năng cài/chạy trên máy trình diễn khác.
+
+Chi tiết: [hướng dẫn bảo vệ](GRADUATION_DEFENSE_GUIDE.md), [bản thảo gọn](../reports/thesis/GRADUATION_REPORT_DRAFT.md), [QA mới](../reports/graduation_final/QA_REPORT.md). Không tự gán điểm hoặc chứng nhận production/sẵn sàng bảo vệ từ tests.
+
+---
+
 # Checklist trước khi nộp và bảo vệ
 
 Ngày 29/11/2026. Dấu[x] chỉ việc có bằng chứng; ô[ ] là việc chưa hoàn thành hoặc cần chính sinh viên/giảng viên xác nhận. Không thay trạng thái thành[x] chỉ vì đã có kế hoạch.

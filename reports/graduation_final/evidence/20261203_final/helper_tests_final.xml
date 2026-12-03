@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="5" time="0.328" timestamp="2026-12-03T17:41:44.533385+07:00" hostname="EBG5BI1"><testcase classname="tests.test_graduation_final" name="test_metric_reference_expected_values_and_zero_denominator" time="0.001" /><testcase classname="tests.test_graduation_final" name="test_initial_pipeline_is_preserved_separately_from_generated_state" time="0.012" /><testcase classname="tests.test_graduation_final" name="test_changed_or_deleted_protected_source_fails" time="0.024" /><testcase classname="tests.test_graduation_final" name="test_report_renderer_rejects_missing_or_malformed_bindings" time="0.001" /><testcase classname="tests.test_graduation_final" name="test_report_locale_and_ambiguous_source_fail_closed" time="0.014"><failure message="NameError: name 'baseline' is not defined">tmp_path = WindowsPath('C:/Users/admin/AppData/Local/Temp/pytest-of-admin/pytest-73/test_report_locale_and_ambiguo0')
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x0000025868711290&gt;
+
+    def test_report_locale_and_ambiguous_source_fail_closed(tmp_path, monkeypatch):
+        assert builder.vi(1234.567,2)=='1.234,57'
+        assert builder.vi(.125,1,100)=='12,5'
+        assert builder.vi(float('nan'))=='—'
+        monkeypatch.setattr(builder,'ROOT',tmp_path)
+        p=tmp_path/'values.csv';p.write_text('model,score\na,3\na,4\n',encoding='utf-8')
+        with pytest.raises(ValueError,match='exactly one'):
+            builder.read_reference({'file':'values.csv','where':{'model':'a'},'column':'score'})
+        p.unlink()
+        with pytest.raises(ValueError, match='Protected files changed'):
+&gt;           verifier.preserve_baseline(baseline)
+                                       ^^^^^^^^
+E           NameError: name 'baseline' is not defined
+
+tests\test_graduation_final.py:67: NameError</failure></testcase></testsuite></testsuites>

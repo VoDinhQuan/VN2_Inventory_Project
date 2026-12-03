@@ -1,0 +1,2137 @@
+{
+  "facts": {
+    "hist.stores": {
+      "value": 67.0,
+      "rendered": "67",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/data_audit/file_inventory.csv",
+          "row0": true,
+          "column": "stores"
+        }
+      ],
+      "source_hashes": {
+        "reports/data_audit/file_inventory.csv": "90bbb0ef08bc626cf8414579215d0a512f8370715fd2e1530b21347776abce24"
+      }
+    },
+    "hist.products": {
+      "value": 297.0,
+      "rendered": "297",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/data_audit/file_inventory.csv",
+          "row0": true,
+          "column": "products"
+        }
+      ],
+      "source_hashes": {
+        "reports/data_audit/file_inventory.csv": "90bbb0ef08bc626cf8414579215d0a512f8370715fd2e1530b21347776abce24"
+      }
+    },
+    "hist.pairs": {
+      "value": 599.0,
+      "rendered": "599",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/data_audit/file_inventory.csv",
+          "row0": true,
+          "column": "unique_pairs"
+        }
+      ],
+      "source_hashes": {
+        "reports/data_audit/file_inventory.csv": "90bbb0ef08bc626cf8414579215d0a512f8370715fd2e1530b21347776abce24"
+      }
+    },
+    "hist.weeks": {
+      "value": 157.0,
+      "rendered": "157",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/data_audit/file_inventory.csv",
+          "where": {
+            "file": "Week 0 - 2024-04-08 - Sales.csv"
+          },
+          "column": "weeks"
+        }
+      ],
+      "source_hashes": {
+        "reports/data_audit/file_inventory.csv": "90bbb0ef08bc626cf8414579215d0a512f8370715fd2e1530b21347776abce24"
+      }
+    },
+    "hist.observations": {
+      "value": 94043.0,
+      "rendered": "94.043",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/eda/summary.json",
+          "field": "observations"
+        }
+      ],
+      "source_hashes": {
+        "reports/eda/summary.json": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa"
+      }
+    },
+    "hist.sales": {
+      "value": 276648.0,
+      "rendered": "276.648",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/eda/summary.json",
+          "field": "total_sales"
+        }
+      ],
+      "source_hashes": {
+        "reports/eda/summary.json": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa"
+      }
+    },
+    "hist.zeros": {
+      "value": 40614.0,
+      "rendered": "40.614",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/eda/summary.json",
+          "field": "zero_sales"
+        }
+      ],
+      "source_hashes": {
+        "reports/eda/summary.json": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa"
+      }
+    },
+    "hist.zero_pct": {
+      "value": 0.4318662739385175,
+      "rendered": "43,1866",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/eda/summary.json",
+          "field": "zero_ratio"
+        }
+      ],
+      "source_hashes": {
+        "reports/eda/summary.json": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa"
+      }
+    },
+    "hist.false_flags": {
+      "value": 10517.0,
+      "rendered": "10.517",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/eda/summary.json",
+          "field": "false_flags"
+        }
+      ],
+      "source_hashes": {
+        "reports/eda/summary.json": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa"
+      }
+    },
+    "hist.false_pct": {
+      "value": 0.11183182161351722,
+      "rendered": "11,1832",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/eda/summary.json",
+          "field": "stockout_ratio"
+        }
+      ],
+      "source_hashes": {
+        "reports/eda/summary.json": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa"
+      }
+    },
+    "hist.zero_true": {
+      "value": 30097.0,
+      "rendered": "30.097",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/eda/summary.json",
+          "field": "zero_true"
+        }
+      ],
+      "source_hashes": {
+        "reports/eda/summary.json": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa"
+      }
+    },
+    "hist.missing": {
+      "value": 0.0,
+      "rendered": "0",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/eda/summary.json",
+          "field": "missing_cells"
+        }
+      ],
+      "source_hashes": {
+        "reports/eda/summary.json": "c982038d5bed58c151e0a56f172d4fe56f0d46fa629723acc1271b5b0f52adaa"
+      }
+    },
+    "EXP01.score": {
+      "value": 4334.0,
+      "rendered": "4.334,0",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "score"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP01.holding_cost": {
+      "value": 3256.0,
+      "rendered": "3.256,0",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "holding_cost"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP01.shortage_cost": {
+      "value": 1078.0,
+      "rendered": "1.078,0",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "shortage_cost"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP01.fill_rate": {
+      "value": 0.897489539748954,
+      "rendered": "89,7490",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "fill_rate"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP01.cost_reduction": {
+      "value": 0.0,
+      "rendered": "0,0000",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "cost_reduction"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP01.MAE": {
+      "value": 1.6540190860052866,
+      "rendered": "1,6540",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "MAE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP01.RMSE": {
+      "value": 3.9497929268400456,
+      "rendered": "3,9498",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "RMSE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP01.WAPE": {
+      "value": 0.5526210463050107,
+      "rendered": "55,2621",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "WAPE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP01.Bias": {
+      "value": 0.057966157589643234,
+      "rendered": "0,0580",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "Bias"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP01.average_inventory": {
+      "value": 4.52977184195882,
+      "rendered": "4,5298",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "average_inventory"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP01.n": {
+      "value": 10782.0,
+      "rendered": "10.782",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "n"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP02.score": {
+      "value": 4085.4,
+      "rendered": "4.085,4",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP02"
+          },
+          "column": "score"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP02.holding_cost": {
+      "value": 2448.4,
+      "rendered": "2.448,4",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP02"
+          },
+          "column": "holding_cost"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP02.shortage_cost": {
+      "value": 1637.0,
+      "rendered": "1.637,0",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP02"
+          },
+          "column": "shortage_cost"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP02.fill_rate": {
+      "value": 0.8443324457968809,
+      "rendered": "84,4332",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP02"
+          },
+          "column": "fill_rate"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP02.cost_reduction": {
+      "value": 0.0573604060913705,
+      "rendered": "5,7360",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP02"
+          },
+          "column": "cost_reduction"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP02.MAE": {
+      "value": 1.8201989070102593,
+      "rendered": "1,8202",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP02"
+          },
+          "column": "MAE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP02.RMSE": {
+      "value": 4.573951684890325,
+      "rendered": "4,5740",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP02"
+          },
+          "column": "RMSE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP02.WAPE": {
+      "value": 0.6081430577107811,
+      "rendered": "60,8143",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP02"
+          },
+          "column": "WAPE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP02.Bias": {
+      "value": 0.4418261204571722,
+      "rendered": "0,4418",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP02"
+          },
+          "column": "Bias"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP02.average_inventory": {
+      "value": 3.406232609905398,
+      "rendered": "3,4062",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP02"
+          },
+          "column": "average_inventory"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP02.n": {
+      "value": 10782.0,
+      "rendered": "10.782",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP02"
+          },
+          "column": "n"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP03.score": {
+      "value": 4012.4,
+      "rendered": "4.012,4",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP03"
+          },
+          "column": "score"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP03.holding_cost": {
+      "value": 1939.4,
+      "rendered": "1.939,4",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP03"
+          },
+          "column": "holding_cost"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP03.shortage_cost": {
+      "value": 2073.0,
+      "rendered": "2.073,0",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP03"
+          },
+          "column": "shortage_cost"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP03.fill_rate": {
+      "value": 0.8028718143780905,
+      "rendered": "80,2872",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP03"
+          },
+          "column": "fill_rate"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP03.cost_reduction": {
+      "value": 0.07420396862021228,
+      "rendered": "7,4204",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP03"
+          },
+          "column": "cost_reduction"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP03.MAE": {
+      "value": 1.7323861211933713,
+      "rendered": "1,7324",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP03"
+          },
+          "column": "MAE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP03.RMSE": {
+      "value": 3.9922129308202177,
+      "rendered": "3,9922",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP03"
+          },
+          "column": "RMSE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP03.WAPE": {
+      "value": 0.5788041014752233,
+      "rendered": "57,8804",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP03"
+          },
+          "column": "WAPE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP03.Bias": {
+      "value": 0.10670492579175092,
+      "rendered": "0,1067",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP03"
+          },
+          "column": "Bias"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP03.average_inventory": {
+      "value": 2.6981079577072897,
+      "rendered": "2,6981",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP03"
+          },
+          "column": "average_inventory"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP03.n": {
+      "value": 10782.0,
+      "rendered": "10.782",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP03"
+          },
+          "column": "n"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP06S.score": {
+      "value": 4065.0,
+      "rendered": "4.065,0",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "score"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP06S.holding_cost": {
+      "value": 1780.0,
+      "rendered": "1.780,0",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "holding_cost"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP06S.shortage_cost": {
+      "value": 2285.0,
+      "rendered": "2.285,0",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "shortage_cost"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP06S.fill_rate": {
+      "value": 0.7827120578166603,
+      "rendered": "78,2712",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "fill_rate"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP06S.cost_reduction": {
+      "value": 0.062067374250115326,
+      "rendered": "6,2067",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "cost_reduction"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP06S.MAE": {
+      "value": 1.741834727569647,
+      "rendered": "1,7418",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "MAE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP06S.RMSE": {
+      "value": 4.040366223279981,
+      "rendered": "4,0404",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "RMSE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP06S.WAPE": {
+      "value": 0.5819609566687098,
+      "rendered": "58,1961",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "WAPE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP06S.Bias": {
+      "value": -0.05788489126272794,
+      "rendered": "-0,0579",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "Bias"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP06S.average_inventory": {
+      "value": 2.4763494713411243,
+      "rendered": "2,4763",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "average_inventory"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP06S.n": {
+      "value": 10782.0,
+      "rendered": "10.782",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "n"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP05S.score": {
+      "value": 4290.0,
+      "rendered": "4.290,0",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP05S"
+          },
+          "column": "score"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP05S.holding_cost": {
+      "value": 1519.0,
+      "rendered": "1.519,0",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP05S"
+          },
+          "column": "holding_cost"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP05S.shortage_cost": {
+      "value": 2771.0,
+      "rendered": "2.771,0",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP05S"
+          },
+          "column": "shortage_cost"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP05S.fill_rate": {
+      "value": 0.7364967668314949,
+      "rendered": "73,6497",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP05S"
+          },
+          "column": "fill_rate"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP05S.cost_reduction": {
+      "value": 0.010152284263959421,
+      "rendered": "1,0152",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP05S"
+          },
+          "column": "cost_reduction"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP05S.MAE": {
+      "value": 1.6967523646662128,
+      "rendered": "1,6968",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP05S"
+          },
+          "column": "MAE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP05S.RMSE": {
+      "value": 3.972410563497192,
+      "rendered": "3,9724",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP05S"
+          },
+          "column": "RMSE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP05S.WAPE": {
+      "value": 0.5668985775411703,
+      "rendered": "56,6899",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP05S"
+          },
+          "column": "WAPE"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP05S.Bias": {
+      "value": -0.30856822077838647,
+      "rendered": "-0,3086",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP05S"
+          },
+          "column": "Bias"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP05S.average_inventory": {
+      "value": 2.1132442960489706,
+      "rendered": "2,1132",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP05S"
+          },
+          "column": "average_inventory"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "EXP05S.n": {
+      "value": 10782.0,
+      "rendered": "10.782",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP05S"
+          },
+          "column": "n"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "lgbm.saving_eur": {
+      "value": 269.0,
+      "rendered": "269,0",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "subtract",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "score"
+        },
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "score"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "lgbm.fill_gap_pp": {
+      "value": 0.11477748193229365,
+      "rendered": "11,4777",
+      "digits": 4,
+      "multiplier": 100.0,
+      "operation": "subtract",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP01"
+          },
+          "column": "fill_rate"
+        },
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "fill_rate"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "croston_lgbm.cost_gap": {
+      "value": 52.59999999999991,
+      "rendered": "52,6",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "subtract",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "score"
+        },
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP03"
+          },
+          "column": "score"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "scaling.lgbm.cost_gap": {
+      "value": 788.6000000000004,
+      "rendered": "788,6",
+      "digits": 1,
+      "multiplier": 1.0,
+      "operation": "subtract",
+      "references": [
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06"
+          },
+          "column": "score"
+        },
+        {
+          "file": "results/official_test/20261127T195727_7863611b/comparison.csv",
+          "where": {
+            "experiment": "EXP06S"
+          },
+          "column": "score"
+        }
+      ],
+      "source_hashes": {
+        "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f"
+      }
+    },
+    "lightgbm.capacity": {
+      "value": 15.0,
+      "rendered": "15",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/forecasting/selected_params.json",
+          "field": "lightgbm.num_leaves"
+        }
+      ],
+      "source_hashes": {
+        "results/forecasting/selected_params.json": "7a78aa90828d311bd8196da9e401ef9d529eaa3ce8b167df632696e9eaf4cb69"
+      }
+    },
+    "lightgbm.learning_rate": {
+      "value": 0.09983034563220446,
+      "rendered": "0,09983035",
+      "digits": 8,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/forecasting/selected_params.json",
+          "field": "lightgbm.learning_rate"
+        }
+      ],
+      "source_hashes": {
+        "results/forecasting/selected_params.json": "7a78aa90828d311bd8196da9e401ef9d529eaa3ce8b167df632696e9eaf4cb69"
+      }
+    },
+    "catboost.capacity": {
+      "value": 5.0,
+      "rendered": "5",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/forecasting/selected_params.json",
+          "field": "catboost.depth"
+        }
+      ],
+      "source_hashes": {
+        "results/forecasting/selected_params.json": "7a78aa90828d311bd8196da9e401ef9d529eaa3ce8b167df632696e9eaf4cb69"
+      }
+    },
+    "catboost.learning_rate": {
+      "value": 0.09983034563220446,
+      "rendered": "0,09983035",
+      "digits": 8,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "results/forecasting/selected_params.json",
+          "field": "catboost.learning_rate"
+        }
+      ],
+      "source_hashes": {
+        "results/forecasting/selected_params.json": "7a78aa90828d311bd8196da9e401ef9d529eaa3ce8b167df632696e9eaf4cb69"
+      }
+    },
+    "current.tests": {
+      "value": 322.0,
+      "rendered": "322",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/graduation_final/evidence/20261203_final/full_tests_acceptance.xml",
+          "field": "tests"
+        }
+      ],
+      "source_hashes": {
+        "reports/graduation_final/evidence/20261203_final/full_tests_acceptance.xml": "fc9a433e17a209383a95d2cb79543b20e19a77a2a3b2e565b4c5dadf1416cc01"
+      }
+    },
+    "current.failures": {
+      "value": 0.0,
+      "rendered": "0",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/graduation_final/evidence/20261203_final/full_tests_acceptance.xml",
+          "field": "failures"
+        }
+      ],
+      "source_hashes": {
+        "reports/graduation_final/evidence/20261203_final/full_tests_acceptance.xml": "fc9a433e17a209383a95d2cb79543b20e19a77a2a3b2e565b4c5dadf1416cc01"
+      }
+    },
+    "current.errors": {
+      "value": 0.0,
+      "rendered": "0",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/graduation_final/evidence/20261203_final/full_tests_acceptance.xml",
+          "field": "errors"
+        }
+      ],
+      "source_hashes": {
+        "reports/graduation_final/evidence/20261203_final/full_tests_acceptance.xml": "fc9a433e17a209383a95d2cb79543b20e19a77a2a3b2e565b4c5dadf1416cc01"
+      }
+    },
+    "current.skipped": {
+      "value": 0.0,
+      "rendered": "0",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/graduation_final/evidence/20261203_final/full_tests_acceptance.xml",
+          "field": "skipped"
+        }
+      ],
+      "source_hashes": {
+        "reports/graduation_final/evidence/20261203_final/full_tests_acceptance.xml": "fc9a433e17a209383a95d2cb79543b20e19a77a2a3b2e565b4c5dadf1416cc01"
+      }
+    },
+    "current.bundles": {
+      "value": 165.0,
+      "rendered": "165",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/graduation_final/evidence/20261203_final/audit_final/verification.json",
+          "check": "historical_oof_and_all_model_metadata",
+          "field": "training_bundles_checked"
+        }
+      ],
+      "source_hashes": {
+        "reports/graduation_final/evidence/20261203_final/audit_final/verification.json": "4ed8956b2b0d8774cd9dbb164bbb75765bef36c29500050c4ee61c9a78ba632e"
+      }
+    },
+    "current.inference_rows": {
+      "value": 3594.0,
+      "rendered": "3.594",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/graduation_final/evidence/20261203_final/audit_final/verification.json",
+          "check": "saved_final_model_inference",
+          "field": "inference_rows"
+        }
+      ],
+      "source_hashes": {
+        "reports/graduation_final/evidence/20261203_final/audit_final/verification.json": "4ed8956b2b0d8774cd9dbb164bbb75765bef36c29500050c4ee61c9a78ba632e"
+      }
+    },
+    "current.order_rows": {
+      "value": 14376.0,
+      "rendered": "14.376",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/graduation_final/evidence/20261203_final/audit_final/verification.json",
+          "check": "metrics_scopes_and_order_formula",
+          "field": "order_up_to_decisions_recomputed"
+        }
+      ],
+      "source_hashes": {
+        "reports/graduation_final/evidence/20261203_final/audit_final/verification.json": "4ed8956b2b0d8774cd9dbb164bbb75765bef36c29500050c4ee61c9a78ba632e"
+      }
+    },
+    "current.ui_files": {
+      "value": 55.0,
+      "rendered": "55",
+      "digits": 0,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/graduation_final/evidence/20261203_final/audit_final/verification.json",
+          "check": "baseline_after_checks",
+          "field": "website_files_unchanged"
+        }
+      ],
+      "source_hashes": {
+        "reports/graduation_final/evidence/20261203_final/audit_final/verification.json": "4ed8956b2b0d8774cd9dbb164bbb75765bef36c29500050c4ee61c9a78ba632e"
+      }
+    },
+    "dashboard.EXP01.MAE": {
+      "value": 1.6849687127632036,
+      "rendered": "1,6850",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/graduation_final/evidence/20261203_final/audit_final/tables/dashboard_score_window.csv",
+          "where": {
+            "experiment_id": "EXP01"
+          },
+          "column": "MAE"
+        }
+      ],
+      "source_hashes": {
+        "reports/graduation_final/evidence/20261203_final/audit_final/tables/dashboard_score_window.csv": "2df2addb2aefa95cadc5c1129297f7f0f69ff28a20546ef92006876290a1cb2f"
+      }
+    },
+    "dashboard.EXP06S.MAE": {
+      "value": 1.7916254429014464,
+      "rendered": "1,7916",
+      "digits": 4,
+      "multiplier": 1.0,
+      "operation": "direct",
+      "references": [
+        {
+          "file": "reports/graduation_final/evidence/20261203_final/audit_final/tables/dashboard_score_window.csv",
+          "where": {
+            "experiment_id": "EXP06S"
+          },
+          "column": "MAE"
+        }
+      ],
+      "source_hashes": {
+        "reports/graduation_final/evidence/20261203_final/audit_final/tables/dashboard_score_window.csv": "2df2addb2aefa95cadc5c1129297f7f0f69ff28a20546ef92006876290a1cb2f"
+      }
+    }
+  },
+  "tables": {
+    "historical": {
+      "source": "reports/graduation_final/evidence/20261203_final/audit_final/tables/historical_pooled.csv",
+      "sha256": "aa4b7b9ce224898d00ec57ed80d4d5e8f0680586dc17c2cce432c79c6d7e2d3b",
+      "columns": [
+        [
+          "model",
+          "Mô hình",
+          null,
+          1
+        ],
+        [
+          "n",
+          "Số forecast",
+          0,
+          1
+        ],
+        [
+          "MAE",
+          "MAE (đv)",
+          4,
+          1
+        ],
+        [
+          "RMSE",
+          "RMSE (đv)",
+          4,
+          1
+        ],
+        [
+          "WAPE",
+          "WAPE (%)",
+          4,
+          100
+        ],
+        [
+          "Bias",
+          "Bias (đv)",
+          4,
+          1
+        ]
+      ],
+      "rows": 4,
+      "rendered": "| Mô hình | Số forecast | MAE (đv) | RMSE (đv) | WAPE (%) | Bias (đv) |\n| --- | --- | --- | --- | --- | --- |\n| catboost_raw_scale1 | 68.286 | 2,0270 | 7,1000 | 61,2293 | 0,0588 |\n| croston | 68.286 | 2,0694 | 7,3984 | 62,5101 | 0,0022 |\n| lightgbm_mask_scale1 | 68.286 | 2,0692 | 7,2778 | 62,5030 | 0,0969 |\n| ma_26 | 68.286 | 2,0741 | 7,5532 | 62,6514 | -0,0268 |"
+    },
+    "official_forecast": {
+      "source": "reports/graduation_final/evidence/20261203_final/audit_final/tables/official_pooled.csv",
+      "sha256": "8960d4fb130ec43a9f4a49a99004a91f326685cd502a9d8e34acd6329d2fc464",
+      "columns": [
+        [
+          "experiment",
+          "EXP",
+          null,
+          1
+        ],
+        [
+          "n",
+          "Số forecast",
+          0,
+          1
+        ],
+        [
+          "MAE",
+          "MAE (đv)",
+          4,
+          1
+        ],
+        [
+          "RMSE",
+          "RMSE (đv)",
+          4,
+          1
+        ],
+        [
+          "WAPE",
+          "WAPE (%)",
+          4,
+          100
+        ],
+        [
+          "Bias",
+          "Bias (đv)",
+          4,
+          1
+        ]
+      ],
+      "rows": 5,
+      "rendered": "| EXP | Số forecast | MAE (đv) | RMSE (đv) | WAPE (%) | Bias (đv) |\n| --- | --- | --- | --- | --- | --- |\n| EXP01 | 10.782 | 1,6540 | 3,9498 | 55,2621 | 0,0580 |\n| EXP02 | 10.782 | 1,8202 | 4,5740 | 60,8143 | 0,4418 |\n| EXP03 | 10.782 | 1,7324 | 3,9922 | 57,8804 | 0,1067 |\n| EXP06S | 10.782 | 1,7418 | 4,0404 | 58,1961 | -0,0579 |\n| EXP05S | 10.782 | 1,6968 | 3,9724 | 56,6899 | -0,3086 |"
+    },
+    "inventory": {
+      "source": "reports/graduation_final/evidence/20261203_final/audit_final/tables/official_pooled.csv",
+      "sha256": "8960d4fb130ec43a9f4a49a99004a91f326685cd502a9d8e34acd6329d2fc464",
+      "columns": [
+        [
+          "experiment",
+          "EXP",
+          null,
+          1
+        ],
+        [
+          "score",
+          "Total EUR",
+          1,
+          1
+        ],
+        [
+          "holding_cost",
+          "Holding EUR",
+          1,
+          1
+        ],
+        [
+          "shortage_cost",
+          "Shortage EUR",
+          1,
+          1
+        ],
+        [
+          "fill_rate",
+          "Fill (%)",
+          4,
+          100
+        ],
+        [
+          "average_inventory",
+          "TB tồn/cặp-tuần (đv)",
+          4,
+          1
+        ],
+        [
+          "cost_reduction",
+          "Giảm cost (%)",
+          4,
+          100
+        ]
+      ],
+      "rows": 5,
+      "rendered": "| EXP | Total EUR | Holding EUR | Shortage EUR | Fill (%) | TB tồn/cặp-tuần (đv) | Giảm cost (%) |\n| --- | --- | --- | --- | --- | --- | --- |\n| EXP01 | 4.334,0 | 3.256,0 | 1.078,0 | 89,7490 | 4,5298 | 0,0000 |\n| EXP02 | 4.085,4 | 2.448,4 | 1.637,0 | 84,4332 | 3,4062 | 5,7360 |\n| EXP03 | 4.012,4 | 1.939,4 | 2.073,0 | 80,2872 | 2,6981 | 7,4204 |\n| EXP06S | 4.065,0 | 1.780,0 | 2.285,0 | 78,2712 | 2,4763 | 6,2067 |\n| EXP05S | 4.290,0 | 1.519,0 | 2.771,0 | 73,6497 | 2,1132 | 1,0152 |"
+    },
+    "dashboard": {
+      "source": "reports/graduation_final/evidence/20261203_final/audit_final/tables/dashboard_score_window.csv",
+      "sha256": "2df2addb2aefa95cadc5c1129297f7f0f69ff28a20546ef92006876290a1cb2f",
+      "columns": [
+        [
+          "experiment_id",
+          "EXP",
+          null,
+          1
+        ],
+        [
+          "n_forecast",
+          "Số forecast",
+          0,
+          1
+        ],
+        [
+          "MAE",
+          "MAE (đv)",
+          4,
+          1
+        ],
+        [
+          "RMSE",
+          "RMSE (đv)",
+          4,
+          1
+        ],
+        [
+          "WAPE",
+          "WAPE (%)",
+          4,
+          100
+        ],
+        [
+          "Bias",
+          "Bias (đv)",
+          4,
+          1
+        ]
+      ],
+      "rows": 5,
+      "rendered": "| EXP | Số forecast | MAE (đv) | RMSE (đv) | WAPE (%) | Bias (đv) |\n| --- | --- | --- | --- | --- | --- |\n| EXP01 | 8.985 | 1,6850 | 4,0849 | 56,0367 | 0,0372 |\n| EXP02 | 8.985 | 1,8818 | 4,7942 | 62,5821 | 0,4315 |\n| EXP03 | 8.985 | 1,7876 | 4,1951 | 59,4506 | 0,0987 |\n| EXP05S | 8.985 | 1,7281 | 4,0596 | 57,4700 | -0,2680 |\n| EXP06S | 8.985 | 1,7916 | 4,2141 | 59,5838 | -0,0282 |"
+    },
+    "scaling": {
+      "source": "reports/graduation_final/evidence/20261203_final/audit_final/tables/scaling_ablation.csv",
+      "sha256": "58f226649f02604b72ed8aacc5a250ff7ea268db253bd92ab22dfbd0550131b3",
+      "columns": [
+        [
+          "experiment",
+          "EXP",
+          null,
+          1
+        ],
+        [
+          "forecast_model",
+          "Mô hình",
+          null,
+          1
+        ],
+        [
+          "MAE",
+          "MAE pooled (đv)",
+          4,
+          1
+        ],
+        [
+          "score",
+          "Total EUR",
+          1,
+          1
+        ],
+        [
+          "fill_rate",
+          "Fill (%)",
+          4,
+          100
+        ]
+      ],
+      "rows": 4,
+      "rendered": "| EXP | Mô hình | MAE pooled (đv) | Total EUR | Fill (%) |\n| --- | --- | --- | --- | --- |\n| EXP05 | catboost_raw_scale0 | 1,8708 | 4.715,8 | 74,8003 |\n| EXP05S | catboost_raw_scale1 | 1,6968 | 4.290,0 | 73,6497 |\n| EXP06 | lightgbm_mask_scale0 | 1,9708 | 4.853,6 | 76,0841 |\n| EXP06S | lightgbm_mask_scale1 | 1,7418 | 4.065,0 | 78,2712 |"
+    },
+    "horizons": {
+      "source": "reports/graduation_final/evidence/20261203_final/audit_final/tables/historical_horizons.csv",
+      "sha256": "215954ceeeceb1ca7d4e2342d469a028d999282cf406bcb7c40aa3d44c93ce97",
+      "columns": [
+        [
+          "model",
+          "Mô hình",
+          null,
+          1
+        ],
+        [
+          "horizon",
+          "H",
+          0,
+          1
+        ],
+        [
+          "MAE",
+          "MAE (đv)",
+          4,
+          1
+        ],
+        [
+          "RMSE",
+          "RMSE (đv)",
+          4,
+          1
+        ],
+        [
+          "WAPE",
+          "WAPE (%)",
+          4,
+          100
+        ]
+      ],
+      "rows": 12,
+      "rendered": "| Mô hình | H | MAE (đv) | RMSE (đv) | WAPE (%) |\n| --- | --- | --- | --- | --- |\n| catboost_raw_scale1 | 1 | 1,9700 | 7,3434 | 59,3097 |\n| catboost_raw_scale1 | 2 | 1,9973 | 7,3423 | 60,3639 |\n| catboost_raw_scale1 | 3 | 2,1136 | 6,5876 | 64,0280 |\n| croston | 1 | 2,0406 | 7,1692 | 61,4355 |\n| croston | 2 | 2,0765 | 7,4254 | 62,7557 |\n| croston | 3 | 2,0911 | 7,5944 | 63,3452 |\n| lightgbm_mask_scale1 | 1 | 2,0046 | 7,5466 | 60,3510 |\n| lightgbm_mask_scale1 | 2 | 2,0616 | 7,4709 | 62,3053 |\n| lightgbm_mask_scale1 | 3 | 2,1413 | 6,7922 | 64,8665 |\n| ma_26 | 1 | 2,0595 | 7,4800 | 62,0042 |\n| ma_26 | 2 | 2,0768 | 7,5676 | 62,7664 |\n| ma_26 | 3 | 2,0859 | 7,6113 | 63,1872 |"
+    },
+    "weekly": {
+      "source": "reports/graduation_final/evidence/20261203_final/audit_final/tables/weekly_costs.csv",
+      "sha256": "3b2d10c2e65ff2607571efa6d239a2c2471c0ea8c3ef0a5364d01466784c7969",
+      "columns": [
+        [
+          "experiment",
+          "EXP",
+          null,
+          1
+        ],
+        [
+          1,
+          "W1 (EUR)",
+          1,
+          1
+        ],
+        [
+          2,
+          "W2 (EUR)",
+          1,
+          1
+        ],
+        [
+          3,
+          "W3 (EUR)",
+          1,
+          1
+        ],
+        [
+          4,
+          "W4 (EUR)",
+          1,
+          1
+        ],
+        [
+          5,
+          "W5 (EUR)",
+          1,
+          1
+        ],
+        [
+          6,
+          "W6 (EUR)",
+          1,
+          1
+        ],
+        [
+          7,
+          "W7 (EUR)",
+          1,
+          1
+        ],
+        [
+          8,
+          "W8 (EUR)",
+          1,
+          1
+        ]
+      ],
+      "rows": 5,
+      "rendered": "| EXP | W1 (EUR) | W2 (EUR) | W3 (EUR) | W4 (EUR) | W5 (EUR) | W6 (EUR) | W7 (EUR) | W8 (EUR) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| EXP01 | 380,6 | 533,2 | 784,8 | 915,4 | 733,2 | 603,2 | 604,0 | 693,4 |\n| EXP02 | 380,6 | 533,2 | 623,2 | 1.013,4 | 620,8 | 613,6 | 601,6 | 612,8 |\n| EXP03 | 380,6 | 533,2 | 789,4 | 1.030,6 | 566,0 | 572,6 | 513,0 | 540,8 |\n| EXP05S | 380,6 | 533,2 | 1.115,6 | 1.035,8 | 575,2 | 618,6 | 437,2 | 507,6 |\n| EXP06S | 380,6 | 533,2 | 878,0 | 1.025,2 | 576,0 | 595,4 | 467,2 | 523,2 |"
+    }
+  },
+  "bindings": [
+    {
+      "token": "F:hist.stores",
+      "rendered": "67"
+    },
+    {
+      "token": "F:hist.products",
+      "rendered": "297"
+    },
+    {
+      "token": "F:hist.pairs",
+      "rendered": "599"
+    },
+    {
+      "token": "F:hist.weeks",
+      "rendered": "157"
+    },
+    {
+      "token": "F:EXP03.score",
+      "rendered": "4.012,4"
+    },
+    {
+      "token": "F:EXP06S.score",
+      "rendered": "4.065,0"
+    },
+    {
+      "token": "F:EXP01.score",
+      "rendered": "4.334,0"
+    },
+    {
+      "token": "F:EXP03.fill_rate",
+      "rendered": "80,2872"
+    },
+    {
+      "token": "F:EXP06S.fill_rate",
+      "rendered": "78,2712"
+    },
+    {
+      "token": "F:EXP01.fill_rate",
+      "rendered": "89,7490"
+    },
+    {
+      "token": "F:hist.observations",
+      "rendered": "94.043"
+    },
+    {
+      "token": "F:hist.pairs",
+      "rendered": "599"
+    },
+    {
+      "token": "F:hist.sales",
+      "rendered": "276.648"
+    },
+    {
+      "token": "F:hist.zeros",
+      "rendered": "40.614"
+    },
+    {
+      "token": "F:hist.zero_pct",
+      "rendered": "43,1866"
+    },
+    {
+      "token": "F:hist.false_flags",
+      "rendered": "10.517"
+    },
+    {
+      "token": "F:hist.false_pct",
+      "rendered": "11,1832"
+    },
+    {
+      "token": "F:hist.zero_true",
+      "rendered": "30.097"
+    },
+    {
+      "token": "F:hist.missing",
+      "rendered": "0"
+    },
+    {
+      "token": "F:lightgbm.capacity",
+      "rendered": "15"
+    },
+    {
+      "token": "F:lightgbm.learning_rate",
+      "rendered": "0,09983035"
+    },
+    {
+      "token": "F:catboost.capacity",
+      "rendered": "5"
+    },
+    {
+      "token": "F:catboost.learning_rate",
+      "rendered": "0,09983035"
+    },
+    {
+      "token": "T:historical",
+      "rendered": "| Mô hình | Số forecast | MAE (đv) | RMSE (đv) | WAPE (%) | Bias (đv) |\n| --- | --- | --- | --- | --- | --- |\n| catboost_raw_scale1 | 68.286 | 2,0270 | 7,1000 | 61,2293 | 0,0588 |\n| croston | 68.286 | 2,0694 | 7,3984 | 62,5101 | 0,0022 |\n| lightgbm_mask_scale1 | 68.286 | 2,0692 | 7,2778 | 62,5030 | 0,0969 |\n| ma_26 | 68.286 | 2,0741 | 7,5532 | 62,6514 | -0,0268 |"
+    },
+    {
+      "token": "T:horizons",
+      "rendered": "| Mô hình | H | MAE (đv) | RMSE (đv) | WAPE (%) |\n| --- | --- | --- | --- | --- |\n| catboost_raw_scale1 | 1 | 1,9700 | 7,3434 | 59,3097 |\n| catboost_raw_scale1 | 2 | 1,9973 | 7,3423 | 60,3639 |\n| catboost_raw_scale1 | 3 | 2,1136 | 6,5876 | 64,0280 |\n| croston | 1 | 2,0406 | 7,1692 | 61,4355 |\n| croston | 2 | 2,0765 | 7,4254 | 62,7557 |\n| croston | 3 | 2,0911 | 7,5944 | 63,3452 |\n| lightgbm_mask_scale1 | 1 | 2,0046 | 7,5466 | 60,3510 |\n| lightgbm_mask_scale1 | 2 | 2,0616 | 7,4709 | 62,3053 |\n| lightgbm_mask_scale1 | 3 | 2,1413 | 6,7922 | 64,8665 |\n| ma_26 | 1 | 2,0595 | 7,4800 | 62,0042 |\n| ma_26 | 2 | 2,0768 | 7,5676 | 62,7664 |\n| ma_26 | 3 | 2,0859 | 7,6113 | 63,1872 |"
+    },
+    {
+      "token": "T:official_forecast",
+      "rendered": "| EXP | Số forecast | MAE (đv) | RMSE (đv) | WAPE (%) | Bias (đv) |\n| --- | --- | --- | --- | --- | --- |\n| EXP01 | 10.782 | 1,6540 | 3,9498 | 55,2621 | 0,0580 |\n| EXP02 | 10.782 | 1,8202 | 4,5740 | 60,8143 | 0,4418 |\n| EXP03 | 10.782 | 1,7324 | 3,9922 | 57,8804 | 0,1067 |\n| EXP06S | 10.782 | 1,7418 | 4,0404 | 58,1961 | -0,0579 |\n| EXP05S | 10.782 | 1,6968 | 3,9724 | 56,6899 | -0,3086 |"
+    },
+    {
+      "token": "F:EXP01.MAE",
+      "rendered": "1,6540"
+    },
+    {
+      "token": "F:EXP06S.MAE",
+      "rendered": "1,7418"
+    },
+    {
+      "token": "F:EXP05S.MAE",
+      "rendered": "1,6968"
+    },
+    {
+      "token": "F:EXP05S.Bias",
+      "rendered": "-0,3086"
+    },
+    {
+      "token": "I:official_mae",
+      "rendered": "![MAE pooled — sáu origins × H1–H3](../graduation_final/evidence/20261203_final/render_02/figures/official_mae.png)"
+    },
+    {
+      "token": "T:inventory",
+      "rendered": "| EXP | Total EUR | Holding EUR | Shortage EUR | Fill (%) | TB tồn/cặp-tuần (đv) | Giảm cost (%) |\n| --- | --- | --- | --- | --- | --- | --- |\n| EXP01 | 4.334,0 | 3.256,0 | 1.078,0 | 89,7490 | 4,5298 | 0,0000 |\n| EXP02 | 4.085,4 | 2.448,4 | 1.637,0 | 84,4332 | 3,4062 | 5,7360 |\n| EXP03 | 4.012,4 | 1.939,4 | 2.073,0 | 80,2872 | 2,6981 | 7,4204 |\n| EXP06S | 4.065,0 | 1.780,0 | 2.285,0 | 78,2712 | 2,4763 | 6,2067 |\n| EXP05S | 4.290,0 | 1.519,0 | 2.771,0 | 73,6497 | 2,1132 | 1,0152 |"
+    },
+    {
+      "token": "F:lgbm.saving_eur",
+      "rendered": "269,0"
+    },
+    {
+      "token": "F:EXP06S.cost_reduction",
+      "rendered": "6,2067"
+    },
+    {
+      "token": "F:lgbm.fill_gap_pp",
+      "rendered": "11,4777"
+    },
+    {
+      "token": "F:croston_lgbm.cost_gap",
+      "rendered": "52,6"
+    },
+    {
+      "token": "I:cost_components",
+      "rendered": "![Chi phí lưu kho và thiếu hàng — Week 3–8](../graduation_final/evidence/20261203_final/render_02/figures/cost_components.png)"
+    },
+    {
+      "token": "I:cost_service",
+      "rendered": "![Đánh đổi chi phí và mức phục vụ — Week 3–8](../graduation_final/evidence/20261203_final/render_02/figures/cost_service.png)"
+    },
+    {
+      "token": "T:scaling",
+      "rendered": "| EXP | Mô hình | MAE pooled (đv) | Total EUR | Fill (%) |\n| --- | --- | --- | --- | --- |\n| EXP05 | catboost_raw_scale0 | 1,8708 | 4.715,8 | 74,8003 |\n| EXP05S | catboost_raw_scale1 | 1,6968 | 4.290,0 | 73,6497 |\n| EXP06 | lightgbm_mask_scale0 | 1,9708 | 4.853,6 | 76,0841 |\n| EXP06S | lightgbm_mask_scale1 | 1,7418 | 4.065,0 | 78,2712 |"
+    },
+    {
+      "token": "F:scaling.lgbm.cost_gap",
+      "rendered": "788,6"
+    },
+    {
+      "token": "T:dashboard",
+      "rendered": "| EXP | Số forecast | MAE (đv) | RMSE (đv) | WAPE (%) | Bias (đv) |\n| --- | --- | --- | --- | --- | --- |\n| EXP01 | 8.985 | 1,6850 | 4,0849 | 56,0367 | 0,0372 |\n| EXP02 | 8.985 | 1,8818 | 4,7942 | 62,5821 | 0,4315 |\n| EXP03 | 8.985 | 1,7876 | 4,1951 | 59,4506 | 0,0987 |\n| EXP05S | 8.985 | 1,7281 | 4,0596 | 57,4700 | -0,2680 |\n| EXP06S | 8.985 | 1,7916 | 4,2141 | 59,5838 | -0,0282 |"
+    },
+    {
+      "token": "F:EXP01.MAE",
+      "rendered": "1,6540"
+    },
+    {
+      "token": "F:dashboard.EXP01.MAE",
+      "rendered": "1,6850"
+    },
+    {
+      "token": "F:EXP06S.MAE",
+      "rendered": "1,7418"
+    },
+    {
+      "token": "F:dashboard.EXP06S.MAE",
+      "rendered": "1,7916"
+    },
+    {
+      "token": "T:weekly",
+      "rendered": "| EXP | W1 (EUR) | W2 (EUR) | W3 (EUR) | W4 (EUR) | W5 (EUR) | W6 (EUR) | W7 (EUR) | W8 (EUR) |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- |\n| EXP01 | 380,6 | 533,2 | 784,8 | 915,4 | 733,2 | 603,2 | 604,0 | 693,4 |\n| EXP02 | 380,6 | 533,2 | 623,2 | 1.013,4 | 620,8 | 613,6 | 601,6 | 612,8 |\n| EXP03 | 380,6 | 533,2 | 789,4 | 1.030,6 | 566,0 | 572,6 | 513,0 | 540,8 |\n| EXP05S | 380,6 | 533,2 | 1.115,6 | 1.035,8 | 575,2 | 618,6 | 437,2 | 507,6 |\n| EXP06S | 380,6 | 533,2 | 878,0 | 1.025,2 | 576,0 | 595,4 | 467,2 | 523,2 |"
+    },
+    {
+      "token": "F:current.tests",
+      "rendered": "322"
+    },
+    {
+      "token": "F:current.failures",
+      "rendered": "0"
+    },
+    {
+      "token": "F:current.errors",
+      "rendered": "0"
+    },
+    {
+      "token": "F:current.skipped",
+      "rendered": "0"
+    },
+    {
+      "token": "F:current.bundles",
+      "rendered": "165"
+    },
+    {
+      "token": "F:current.inference_rows",
+      "rendered": "3.594"
+    },
+    {
+      "token": "F:current.order_rows",
+      "rendered": "14.376"
+    },
+    {
+      "token": "F:current.ui_files",
+      "rendered": "55"
+    },
+    {
+      "token": "F:hist.pairs",
+      "rendered": "599"
+    }
+  ],
+  "document_sha256": "c457617e164323fc72d1b3c408d2127de7de8d8a40be53c9c927a67d82b37689",
+  "template_sha256": "2f9793180a19bcd14b58200e5312c824faf7455eea9c10316351ebe3da18f974",
+  "figure_links": {
+    "I:cost_components": "![Chi phí lưu kho và thiếu hàng — Week 3–8](../graduation_final/evidence/20261203_final/render_02/figures/cost_components.png)",
+    "I:official_mae": "![MAE pooled — sáu origins × H1–H3](../graduation_final/evidence/20261203_final/render_02/figures/official_mae.png)",
+    "I:cost_service": "![Đánh đổi chi phí và mức phục vụ — Week 3–8](../graduation_final/evidence/20261203_final/render_02/figures/cost_service.png)"
+  },
+  "source_audit": "reports/graduation_final/evidence/20261203_final/audit_final"
+}

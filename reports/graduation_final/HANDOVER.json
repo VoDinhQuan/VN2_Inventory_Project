@@ -1,0 +1,35 @@
+{
+  "status": "VERIFIED_LOCAL_SCOPE_WITH_LIMITATIONS",
+  "user_date": "2026-12-03",
+  "branch": "graduation/ml-simplified-final",
+  "preserved_remote_parent": "a010896b3d09b3f3c93d9c01fbf66c5db18c0fdc",
+  "ui_baseline": "5917b1599403f6d18c39fefe113c318cbfe828f9",
+  "pytest": {
+    "tests": 322,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "http_checks": 21,
+  "browser_records": 12,
+  "model_bundles_verified": 165,
+  "inference_rows_reproduced": 3594,
+  "inference_max_difference": 0,
+  "order_up_to_rows_recomputed": 14376,
+  "frozen_baseline_files": 2040,
+  "website_files_unchanged": 55,
+  "original_thesis_bindings": 135,
+  "new_report_bindings": 55,
+  "new_report_tables": 7,
+  "new_report_figures": 3,
+  "new_chapters": 7,
+  "manifest_files": 135,
+  "manifest_sha256": "b6624442673b27c0d76dfaa3322d84394f140a2f063af5743ec0fb7756e2ba86",
+  "research_training_performed": false,
+  "new_official_orders": false,
+  "remaining": [
+    "University template and administrative details",
+    "Final submission layout/slides, advisor review and measured student rehearsal",
+    "Original research limits, prior test exposure and baseline cold deep link limitation"
+  ]
+}

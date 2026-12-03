@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-m",
+    "mypy",
+    "--explicit-package-bases",
+    "--follow-imports=silent",
+    "--ignore-missing-imports",
+    "scripts/verify_graduation_final.py",
+    "scripts/build_graduation_report.py"
+  ],
+  "exit_code": 0,
+  "seconds": 1.4785432000062428
+}

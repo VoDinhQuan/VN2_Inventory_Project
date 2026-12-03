@@ -1,5 +1,19 @@
 # Retail Inventory Intelligence — VN2
 
+## Graduation Final — lộ trình đồ án gọn
+
+Nhánh `graduation/ml-simplified-final` giữ nguyên website Retail Analytics 1.1 và toàn bộ nghiên cứu đã khóa. Trọng tâm trình bày: LightGBM, CatBoost; Official Benchmark, MA26, Croston; Order-up-to. Năm đại diện là EXP01/02/03/06S/05S, còn đủ 16 cấu hình trong phần nâng cao. Không phải một lần huấn luyện hay chọn lại mô hình trên test.
+
+Đọc theo thứ tự: [phạm vi ML](docs/ML_GRADUATION_SCOPE.md) → [giải thích cho sinh viên](docs/ML_EXPLANATION_FOR_STUDENT.md) → [kiến trúc dễ đọc](docs/SIMPLIFIED_ARCHITECTURE.md) → [bản thảo gọn](reports/thesis/GRADUATION_REPORT_DRAFT.md) → [chuẩn bị bảo vệ](docs/GRADUATION_DEFENSE_GUIDE.md). [Checklist](docs/FINAL_CHECKLIST.md) giữ rõ việc đã kiểm và việc sinh viên/GVHD còn phải làm.
+
+Mở bằng chuột `run_dashboard.bat`. Công cụ kiểm chứng mới chỉ đọc artifacts và ghi vào output mới:
+
+```powershell
+.venv/Scripts/python.exe -X utf8 scripts/verify_graduation_final.py --baseline reports/graduation_final/evidence/20261203_final/baseline_files.json --output reports/graduation_final/evidence/MOT_RUN_MOI
+```
+
+[Bàn giao và phạm vi thay đổi](reports/graduation_final/IMPLEMENTATION_REPORT.md) · [QA thực thi mới](reports/graduation_final/QA_REPORT.md). Cần bộ assets/database hợp lệ trên máy; không tạo dữ liệu thay thế nếu bare clone thiếu tài sản. Các lệnh train/replay legacy bên dưới mô tả nghiên cứu gốc và có thể ghi đầu ra canonical; chúng không cần cho luồng demo.
+
 ## VN2 Intelligence — Retail Analytics, phiên bản 1.1
 
 Giao diện sáu trang trên nhánh `ui/retail-analytics-upgrade`, kế thừa bản `376bc6d3` và tái sử dụng backend/kết quả V1. Có đối chiếu Benchmark theo cấu hình đang xem, phân tích sản phẩm, chi phí tồn kho và lọc cặp cần đặt hàng. Trên Windows mở `run_dashboard.bat` hoặc chạy từ thư mục dự án:

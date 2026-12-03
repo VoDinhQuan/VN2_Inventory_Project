@@ -1,0 +1,11 @@
+{
+  "repository": "VoDinhQuan/VN2_Inventory_Project",
+  "remote_branch": "graduation/ml-simplified-final",
+  "remote_head": "a010896b3d09b3f3c93d9c01fbf66c5db18c0fdc",
+  "message": "docs: define focused graduation ML scope without changing frozen research",
+  "files": [
+    "docs/ML_GRADUATION_SCOPE.md"
+  ],
+  "url": "https://github.com/VoDinhQuan/VN2_Inventory_Project/commit/a010896b3d09b3f3c93d9c01fbf66c5db18c0fdc",
+  "strategy": "Read-only connector and git fetch; one documentation-only commit ahead of UI baseline. Preserve existing remote commit; no force push."
+}
