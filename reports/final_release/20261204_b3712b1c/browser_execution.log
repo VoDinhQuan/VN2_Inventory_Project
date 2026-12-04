@@ -1,0 +1,26 @@
+overview 1440 clipped metrics: []
+analysis 1440 clipped metrics: []
+forecast 1440 clipped metrics: []
+compare 1440 clipped metrics: []
+inventory 1440 clipped metrics: []
+orders 1440 clipped metrics: []
+2026-12-04 23:50:22.585 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-04 23:50:22.587 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-04 23:50:22.587 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-04 23:50:22.589 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-04 23:50:22.589 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-04 23:50:22.589 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-04 23:50:25.764 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-04 23:50:25.776 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-04 23:50:25.778 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+2026-12-04 23:50:25.781 WARNING streamlit.runtime.caching.cache_data_api: No runtime found, using MemoryCacheStorageManager
+Traceback (most recent call last):
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\scripts\check_antigravity_takeover.py", line 336, in <module>
+    main()
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\scripts\check_antigravity_takeover.py", line 115, in main
+    actions = exercise_controls(page, ready, navigate, out)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\scripts\check_antigravity_takeover.py", line 209, in exercise_controls
+    assert first_plot.evaluate('(el)=>el.data[0].visible')=='legendonly'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,25 @@
+{
+  "diagrams": [
+    {
+      "file": "reports/thesis_release/20261204/diagrams/architecture.mmd",
+      "diagram_type": "flowchart-v2",
+      "status": "parsed_and_rendered"
+    },
+    {
+      "file": "reports/thesis_release/20261204/diagrams/erd.mmd",
+      "diagram_type": "er",
+      "status": "parsed_and_rendered"
+    },
+    {
+      "file": "reports/thesis_release/20261204/diagrams/forecast_flow.mmd",
+      "diagram_type": "flowchart-v2",
+      "status": "parsed_and_rendered"
+    },
+    {
+      "file": "reports/thesis_release/20261204/diagrams/order_flow.mmd",
+      "diagram_type": "flowchart-v2",
+      "status": "parsed_and_rendered"
+    }
+  ],
+  "browser_errors": []
+}

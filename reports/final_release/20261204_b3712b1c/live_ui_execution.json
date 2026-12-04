@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-m",
+    "pytest",
+    "tests/test_antigravity_takeover.py",
+    "tests/test_graduation_edition.py",
+    "tests/test_professional_graduation.py",
+    "tests/test_retail_analytics.py",
+    "tests/test_retail_redesign.py",
+    "-q",
+    "--junitxml=reports\\final_release\\20261204_b3712b1c\\live_ui_tests.xml"
+  ],
+  "exit_code": 0,
+  "seconds": 35.7954193999758
+}

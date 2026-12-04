@@ -1,0 +1,147 @@
+{
+  "included": {
+    ".gitignore": {
+      "files": 1,
+      "bytes": 683
+    },
+    "AGENTS.md": {
+      "files": 1,
+      "bytes": 2207
+    },
+    "CHANGELOG.md": {
+      "files": 1,
+      "bytes": 25110
+    },
+    "HANDOVER.md": {
+      "files": 1,
+      "bytes": 13099
+    },
+    "PROJECT_STATUS.md": {
+      "files": 1,
+      "bytes": 65098
+    },
+    "pyproject.toml": {
+      "files": 1,
+      "bytes": 83
+    },
+    "README.md": {
+      "files": 1,
+      "bytes": 14676
+    },
+    "requirements-browser-qa.txt": {
+      "files": 1,
+      "bytes": 91
+    },
+    "requirements-lock.txt": {
+      "files": 1,
+      "bytes": 2576
+    },
+    "requirements-phase10-lock.txt": {
+      "files": 1,
+      "bytes": 2764
+    },
+    "requirements-phase6-lock.txt": {
+      "files": 1,
+      "bytes": 2675
+    },
+    "requirements-qa.txt": {
+      "files": 1,
+      "bytes": 100
+    },
+    "requirements-runtime.txt": {
+      "files": 1,
+      "bytes": 344
+    },
+    "run_dashboard.bat": {
+      "files": 1,
+      "bytes": 368
+    },
+    ".streamlit": {
+      "files": 1,
+      "bytes": 1690
+    },
+    "audit_tools": {
+      "files": 16,
+      "bytes": 59754
+    },
+    "configs": {
+      "files": 5,
+      "bytes": 2184
+    },
+    "dashboard": {
+      "files": 56,
+      "bytes": 391190
+    },
+    "data": {
+      "files": 2,
+      "bytes": 7390847
+    },
+    "database": {
+      "files": 4,
+      "bytes": 702745032
+    },
+    "docs": {
+      "files": 85,
+      "bytes": 599765
+    },
+    "models": {
+      "files": 165,
+      "bytes": 11250936
+    },
+    "notebooks": {
+      "files": 3,
+      "bytes": 1773177
+    },
+    "reference": {
+      "files": 20,
+      "bytes": 4844375
+    },
+    "reports": {
+      "files": 2141,
+      "bytes": 813438145
+    },
+    "results": {
+      "files": 304,
+      "bytes": 33891082
+    },
+    "scripts": {
+      "files": 40,
+      "bytes": 286747
+    },
+    "src": {
+      "files": 40,
+      "bytes": 195339
+    },
+    "tests": {
+      "files": 32,
+      "bytes": 114359
+    }
+  },
+  "pruned": [
+    ".git",
+    ".mypy_cache",
+    ".pytest_cache",
+    ".venv",
+    "audit_tools/__pycache__",
+    "audit_tools/phase13_1/__pycache__",
+    "audit_tools/phase13_1/tests/__pycache__",
+    "dashboard/__pycache__",
+    "dashboard/components/__pycache__",
+    "dashboard/graduation/__pycache__",
+    "dashboard/services/__pycache__",
+    "dashboard/styles/__pycache__",
+    "dashboard/utils/__pycache__",
+    "reports/antigravity_redesign/takeover_20261204/frozen_reference_final/workspace",
+    "reports/antigravity_redesign/takeover_20261204/frozen_reference_suite/workspace",
+    "reports/phase13/__pycache__",
+    "reports/qa/clean_env",
+    "reports/qa/work",
+    "scripts/__pycache__",
+    "src/__pycache__",
+    "src/models/__pycache__",
+    "src/policies/__pycache__",
+    "src/repositories/__pycache__",
+    "tests/__pycache__"
+  ],
+  "note": "Logical file bytes, not disk allocation; excluded cache/environment/QA copies are not included."
+}

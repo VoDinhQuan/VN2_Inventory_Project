@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/check_antigravity_takeover.py",
+    "--output",
+    "reports\\final_release\\20261204_b3712b1c\\browser",
+    "--widths",
+    "1440",
+    "--interactions"
+  ],
+  "exit_code": 1,
+  "seconds": 47.49561450001784
+}

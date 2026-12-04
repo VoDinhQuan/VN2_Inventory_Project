@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\scripts\\verify_offline_release.py",
+    "--manifest",
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\final_release\\20261204_b3712b1c\\offline_files.json",
+    "--output",
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\reports\\final_release\\20261204_b3712b1c\\offline_verification.json"
+  ],
+  "exit_code": 0
+}

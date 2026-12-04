@@ -1,0 +1,4 @@
+# Preserve textual execution evidence; raw browser traces remain local via *.zip.
+!*.log
+__pycache__/
+.pytest_cache/

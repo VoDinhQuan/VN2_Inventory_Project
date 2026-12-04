@@ -1,0 +1,35 @@
+{
+  "completed_date": "2026-12-05",
+  "run_started_date": "2026-12-04",
+  "application_baseline": "b3712b1c",
+  "release_manifest_sha256": "e5961f6bcab9be3c81ce1fa7dfaad0dd66fafbd256884c0f6cf973deaee7afa9",
+  "manifest_revalidation": "passed",
+  "preserved_files": 2881,
+  "prior_evidence_files": 365,
+  "offline_files": 565,
+  "offline_bytes": 752831558,
+  "submission_checks": [
+    {
+      "file": "orders_original.csv",
+      "pairs": 599,
+      "template_order_matches": true,
+      "nonnegative_integer": true,
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f"
+    },
+    {
+      "file": "orders_empty_view.csv",
+      "pairs": 599,
+      "template_order_matches": true,
+      "nonnegative_integer": true,
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f"
+    },
+    {
+      "file": "advanced_orders.csv",
+      "pairs": 599,
+      "template_order_matches": true,
+      "nonnegative_integer": true,
+      "sha256": "0ce0cd1545b04f91d8fc569cbc95c50444d72fd07c66b85b28d4a740cc32cdc3"
+    }
+  ],
+  "note": "Final receipt is an external anchor for release_manifest.json and is intentionally not a member of its earlier inventory. Git local commit records both. No signature/cross-machine certification is claimed."
+}

@@ -1,5 +1,15 @@
 # Retail Inventory Intelligence — VN2
 
+## Graduation Release — chốt 05/12/2026
+
+Dừng phát triển tính năng trên `ui/antigravity-final-redesign`, giữ ứng dụng baseline `b3712b1c` và entry `dashboard/graduation_app.py`. Không đổi UI/ML/dataset/database/frozen results hoặc policy. [Hồ sơ release](reports/final_release/20261204_b3712b1c/RELEASE_REPORT.md) · [QA mới](reports/final_release/20261204_b3712b1c/QA_REPORT.md) · [Manual hiện hành](docs/release/USER_MANUAL.md) · [Demo/checklist](docs/release/DEMO_AND_ACCEPTANCE.md).
+
+Chạy `run_dashboard.bat`, hoặc `.venv/Scripts/python.exe -m streamlit run dashboard/graduation_app.py --server.address=127.0.0.1`. Trên máy nhận cần bộ assets hợp lệ và Python3.11.9/requirements-runtime cùng constraints; bare clone chưa đủ. [Inventory, SHA và hướng dẫn offline](docs/release/OFFLINE_HANDOVER.md) xác định file/bytes và giới hạn quyền phân phối/cài sạch; chưa phát hành gói raw/PDF public.
+
+Release chạy mới **44 UI tests +7 CLI tests**, sáu trang live/45 thao tác/12 CSV, SQLite integrity/FK và372 registry hashes đạt. **336 snapshot tests** là bằng chứng baseline đã kiểm lại XML/collection/source; **root vẫn333 pass/2 fail/1 error** do reference20-vs18. Giữ hai UI files và frozen guard; xem [test profiles và lệnh đúng](docs/release/TEST_PROFILES.md). Không dùng PASS của snapshot để nói root đã PASS.
+
+[Bản báo cáo cập nhật riêng](reports/thesis_release/20261204/README.md) có bảy chương, sáu ảnh, sơ đồ và [kết quả16 cấu hình có nguồn](reports/thesis_release/20261204/EXPERIMENT_SUMMARY.md). Bản thảo gốc và findings khoa học giữ nguyên. Các mục bên dưới là lịch sử các phiên bản/pipeline nghiên cứu; không cần train/import/replay để demo.
+
 ## Phiên bản hiện hành — tiếp quản Antigravity, 04/12/2026
 
 Nhánh `ui/antigravity-final-redesign` tiếp tục từ WIP `0a0e51ff`, giữ thiết kế Antigravity và entry `dashboard/graduation_app.py`. Hoàn thiện sáu trang, nhãn phạm vi/ngày lọc, reset, biểu đồ, bảng và giải thích đơn; không đổi ML/dữ liệu/database/results.

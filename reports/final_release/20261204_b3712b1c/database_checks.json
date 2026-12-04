@@ -1,0 +1,36 @@
+{
+  "sha256": "3d2c374a32bc3bdbdc9f774a4e68f63b20607a8f97d0356e8f8a60d3c3e5d4c7",
+  "bytes": 702697472,
+  "integrity_check": [
+    {
+      "integrity_check": "ok"
+    }
+  ],
+  "foreign_key_check": [],
+  "registered_artifacts": 372,
+  "artifact_hash_mismatches": [],
+  "row_counts": {
+    "SchemaInfo": 1,
+    "ImportBatches": 1,
+    "Artifacts": 372,
+    "Weeks": 167,
+    "Stores": 67,
+    "Products": 297,
+    "StoreProducts": 599,
+    "WeeklySales": 98835,
+    "StockAvailability": 98835,
+    "RawInitialStates": 599,
+    "Models": 29,
+    "ModelArtifacts": 165,
+    "InventoryPolicies": 7,
+    "SimulationRuns": 35,
+    "RunModels": 36,
+    "RunArtifacts": 6580,
+    "Forecasts": 1502292,
+    "InventoryStates": 76672,
+    "InventoryPipeline": 153344,
+    "PurchaseOrders": 57504,
+    "SimulationResults": 76672,
+    "ExperimentMetrics": 818
+  }
+}

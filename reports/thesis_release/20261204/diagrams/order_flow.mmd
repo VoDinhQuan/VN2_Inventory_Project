@@ -1,0 +1,18 @@
+flowchart TD
+  A["Chọn cấu hình / tuần quyết định k, k=1..6"] --> B["Origin cuối tuần k−1"]
+  B --> C["Week0: RawInitialStates; các tuần sau: InventoryStates + InventoryPipeline"]
+  C --> D["On-hand / arrivals / inventory position"]
+  B --> E["Forecast H1–H3 đã lưu tại origin"]
+  E --> F["Dự kiến phục vụ và lost sales trong lead time • không backorder"]
+  D --> F
+  E --> G["Frozen policy target và uncertainty áp dụng"]
+  D --> G
+  F --> G
+  G --> H["decide: lượng nguyên không âm; Benchmark rounding riêng"]
+  H --> I{"Khớp PurchaseOrders đã lưu?"}
+  I -- "Không" --> J["Báo lỗi trace • không tạo số thay thế"]
+  I -- "Có" --> K["Giải thích mục tiêu/cơ sở/lượng đặt • nhãn simulated"]
+  K --> L["Lọc/tìm kiếm/chọn dòng để xem"]
+  K --> M["Exporter luôn đủ 599 cặp/thứ tự template"]
+  N["Đơn k tới đầu k+2 • target H3 từ origin k−1"] -.-> K
+  O["Realized demand sau origin không dùng tính trace"] -.-> G

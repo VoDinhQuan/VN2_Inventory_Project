@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-05 — Graduation Release / dừng phát triển tính năng
+
+- Chốt baseline ứng dụng `b3712b1c`, không đổi dashboard/src/ML/data/DB/results/policy. Không di chuyển reference/ui vì ảnh hưởng checksum/evidence/tools; chuẩn hóa snapshot acceptance, công khai root FAIL.
+- Chạy mới44 UI tests,7 CLI regression cases, sáu trang Chrome/45 actions/12 CSV, SQLite integrity/FK/372 registry hashes và16 numerical comparisons. Đối chiếu bằng chứng snapshot336 với collection/current source; không gọi là full root pass hoặc một lần thí nghiệm Official mới.
+- Thêm verifier inventory fail closed, manifest/file sizes, kiểm launcher/requirements/quyền phân phối, manual/demo/checklist và hồ sơ release có version. Giữ probe browser đầu thất bại; bản harness riêng chờ state Plotly thay fixed sleep, không đổi assertion/app.
+- Tạo bản tài liệu báo cáo riêng `reports/thesis_release/20261204/`, bảng có nguồn và scope, sáu ảnh thực, bốn sơ đồ Mermaid đã parse/render local; giữ bản thảo/bindings/evidence cũ. Chưa chứng nhận cài sạch offline hoặc quyền public redistribution; không push/merge, không đóng findings khoa học.
+
 ## 2026-12-04 — Hoàn thiện Antigravity Final Redesign
 
 - Tiếp quản WIP `0a0e51ff` trên `ui/antigravity-final-redesign`, giữ thiết kế/sáu trang/entry. Sửa bốn file UI có mục tiêu: alt, header, scope/date, state/reset, metrics wrap, missing actual, projected inventory, policy context và trạng thái.

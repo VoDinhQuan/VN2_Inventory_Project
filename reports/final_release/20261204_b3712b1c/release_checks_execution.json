@@ -1,0 +1,51 @@
+{
+  "release_tests": {
+    "exit_code": 0,
+    "seconds": 5.917361600033473,
+    "command": [
+      "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+      "-X",
+      "utf8",
+      "-m",
+      "pytest",
+      "reports\\final_release\\20261204_b3712b1c\\test_release_verifier.py",
+      "-q",
+      "--junitxml=reports\\final_release\\20261204_b3712b1c\\release_tests.xml"
+    ]
+  },
+  "types": {
+    "exit_code": 0,
+    "seconds": 4.5578613000107,
+    "command": [
+      "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+      "-m",
+      "mypy",
+      "scripts/verify_offline_release.py",
+      "--ignore-missing-imports"
+    ]
+  },
+  "dependencies": {
+    "exit_code": 0,
+    "seconds": 3.415230500046164,
+    "command": [
+      "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "check"
+    ]
+  },
+  "runtime_requirements": {
+    "exit_code": 0,
+    "seconds": 3.2113291999557987,
+    "command": [
+      "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+      "-m",
+      "pip",
+      "install",
+      "--no-index",
+      "--dry-run",
+      "-r",
+      "requirements-runtime.txt"
+    ]
+  }
+}

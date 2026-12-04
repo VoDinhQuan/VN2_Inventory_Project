@@ -1,0 +1,176 @@
+{
+  "status": "passed",
+  "files": [
+    {
+      "file": "advanced_orders.csv",
+      "rows": 599,
+      "columns": [
+        "Store",
+        "Product",
+        "Orders"
+      ],
+      "sha256": "0ce0cd1545b04f91d8fc569cbc95c50444d72fd07c66b85b28d4a740cc32cdc3"
+    },
+    {
+      "file": "all_models.csv",
+      "rows": 16,
+      "columns": [
+        "experiment_id",
+        "model_name",
+        "policy_name",
+        "MAE",
+        "RMSE",
+        "WAPE",
+        "total_cost",
+        "fill_rate",
+        "cost_reduction"
+      ],
+      "sha256": "8ff1140f9d0d422580a39073cd727889ffd4f2168034ba78074b758b4493fca9"
+    },
+    {
+      "file": "attention.csv",
+      "rows": 10,
+      "columns": [
+        "store_id",
+        "product_id",
+        "lost_sales",
+        "shortage_cost"
+      ],
+      "sha256": "248c174445e5d08708cf9685df22a657e7a0fbf083c50e76a59e2fd7f4d6640f"
+    },
+    {
+      "file": "comparison.csv",
+      "rows": 16,
+      "columns": [
+        "run_id",
+        "experiment_id",
+        "model_name",
+        "policy_name",
+        "total_cost",
+        "holding_cost",
+        "shortage_cost",
+        "fill_rate",
+        "lost_sales",
+        "average_inventory",
+        "cost_reduction",
+        "n_forecast",
+        "MAE",
+        "RMSE",
+        "WAPE",
+        "Bias"
+      ],
+      "sha256": "5aa607812c952d50179ef435705e4b08ee62a8eb961a0b39741343b75bbd8610"
+    },
+    {
+      "file": "demand_coverage.csv",
+      "rows": 6,
+      "columns": [
+        "week_start",
+        "actual",
+        "prediction",
+        "n_pairs",
+        "expected_pairs"
+      ],
+      "sha256": "a1804ef4ce28db2b77e2d0f4079eb30652a0060a7689cf3d6e508411551ef090"
+    },
+    {
+      "file": "forecast.csv",
+      "rows": 3,
+      "columns": [
+        "target_week",
+        "horizon",
+        "prediction",
+        "actual",
+        "forecast_error",
+        "method"
+      ],
+      "sha256": "1aae1c3c128df817eccdf4feff2d241ecdab64750151c1ac47271505da847e27"
+    },
+    {
+      "file": "history_filtered.csv",
+      "rows": 157,
+      "columns": [
+        "store_id",
+        "product_id",
+        "week_start",
+        "units",
+        "in_stock",
+        "split"
+      ],
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8"
+    },
+    {
+      "file": "inventory.csv",
+      "rows": 599,
+      "columns": [
+        "store_id",
+        "product_id",
+        "week_start",
+        "demand",
+        "end_inventory",
+        "pipeline",
+        "forecast_next",
+        "lost_sales",
+        "status",
+        "holding_cost",
+        "shortage_cost",
+        "total_cost"
+      ],
+      "sha256": "585a800882844ba6d5b43f3b6cedeffc5996553a9169a56c3c7795a08656c2c6"
+    },
+    {
+      "file": "orders_empty_view.csv",
+      "rows": 599,
+      "columns": [
+        "Store",
+        "Product",
+        "Orders"
+      ],
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f"
+    },
+    {
+      "file": "orders_original.csv",
+      "rows": 599,
+      "columns": [
+        "Store",
+        "Product",
+        "Orders"
+      ],
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f"
+    },
+    {
+      "file": "representatives.csv",
+      "rows": 5,
+      "columns": [
+        "experiment_id",
+        "Mô hình",
+        "MAE",
+        "RMSE",
+        "WAPE",
+        "total_cost",
+        "fill_rate",
+        "cost_reduction"
+      ],
+      "sha256": "bcaef087a48d6de22017c54994ab2a8c9e037c382d725a2c78a980c7e1f93dab"
+    },
+    {
+      "file": "runtime.csv",
+      "rows": 16,
+      "columns": [
+        "experiment_id",
+        "decision_runtime_s",
+        "decision_count"
+      ],
+      "sha256": "938718e5f6cedafda11a71c7728bd771162fc06a6fff653b02f7cfefc897260c"
+    }
+  ],
+  "checks": [
+    "all downloads nonempty",
+    "three submissions match SQL",
+    "empty view export unchanged",
+    "history selection and values match SQL",
+    "forecast H1-H3 match SQL",
+    "two full comparison costs match SQL",
+    "inventory values and component costs match SQL"
+  ]
+}

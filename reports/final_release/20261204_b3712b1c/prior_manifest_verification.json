@@ -1,0 +1,11 @@
+{
+  "evidence_files": 365,
+  "evidence_changes": [],
+  "unexpected_source_changes": [],
+  "declared_updated_docs": [
+    "CHANGELOG.md",
+    "HANDOVER.md",
+    "PROJECT_STATUS.md",
+    "README.md"
+  ]
+}

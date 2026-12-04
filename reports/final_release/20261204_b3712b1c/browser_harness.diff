@@ -1,0 +1,26 @@
+--- original_harness
++++ release_version
+@@ -13,7 +13,7 @@
+ import time
+ import urllib.request
+ 
+-ROOT = Path(__file__).resolve().parents[1]
++ROOT = Path(__file__).resolve().parents[3]
+ sys.path.insert(0, str(ROOT))
+ from scripts.verify_graduation_edition import port
+ 
+@@ -205,10 +205,12 @@
+         first_plot=page.locator('.st-key-pro_chart_ge_cost .js-plotly-plot').first
+     legend=first_plot.locator('.legend .traces').first
+     legend.click(force=True)
+-    page.wait_for_timeout(450)
++    page.wait_for_function("(el)=>el.data[0].visible==='legendonly'",
++                           arg=first_plot.element_handle(), timeout=10000)
+     assert first_plot.evaluate('(el)=>el.data[0].visible')=='legendonly'
+     legend.click(force=True)
+-    page.wait_for_timeout(450)
++    page.wait_for_function("(el)=>el.data[0].visible!=='legendonly'",
++                           arg=first_plot.element_handle(), timeout=10000)
+     assert first_plot.evaluate('(el)=>el.data[0].visible')!='legendonly'
+     record('Plotly legend hides/restores cost trace')
+     choose('ge_store','overview',label='0')

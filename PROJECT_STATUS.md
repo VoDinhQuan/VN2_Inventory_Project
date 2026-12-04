@@ -1,6 +1,14 @@
 # Trạng thái dự án VN2
 
-Cập nhật: 04/12/2026, Asia/Saigon.
+Cập nhật: 05/12/2026, Asia/Saigon.
+
+## Graduation Release — chốt phạm vi phát triển
+
+- Baseline `b3712b1c`, nhánh `ui/antigravity-final-redesign`. Giữ nguyên UI/research/dataset/DB/models/results/policy; không train, replay/tune Official Test hoặc đóng findings. Không mở Phase14, push hay merge.
+- Release kiểm mới44 UI tests và7 CLI regressions đạt; Playwright sáu trang1440/45 actions/12 CSV khớp SQL, DB integrity/FK và372 artifact hashes đạt;16 configurations đối chiếu số học, maxdiff4,55e−13. Bốn Mermaid parse/render local; ảnh sáu trang đã xem.
+- Snapshot336 của baseline giữ nguyên XML/collection/source match; không nói vừa chạy full suite mới. Root vẫn333 pass/2 fail/1 error do20-vs18 reference; giữ UI design assets tại chỗ vì liên quan evidence/tools. Không sửa/nới guard/tests/manifests. `docs/release/TEST_PROFILES.md` chuẩn hóa lệnh acceptance.
+- Hồ sơ mới `reports/final_release/20261204_b3712b1c/`; manual/offline/demo/checklist tại `docs/release/`. Inventory byte/SHA đề xuất bản demo gọn, không mang cache/.git/venv/QA copies; không xóa nghiên cứu/evidence. Chưa đóng gói public raw/PDF khi thiếu căn cứ quyền phân phối trọn bộ; chưa chứng nhận cài sạch/wheelhouse offline.
+- `reports/thesis_release/20261204/` là phiên bản tài liệu cập nhật riêng với nguồn, scope metrics, năm đại diện/cả16 kết quả, sơ đồ và ảnh; mọi bản nghiên cứu gốc giữ nguyên. Chuẩn bị máy bảo vệ/GVHD/dàn trang và các findings khoa học vẫn là việc còn lại. Xem RELEASE_REPORT/QA_REPORT và HANDOVER; không suy UI acceptance thành đủ điều kiện bảo vệ vô điều kiện.
 
 V1 qua Phase0–12 được bảo toàn; Phase13 audit ban đầu có Independent Review PARTIAL PASS. Phase13.1 khắc phục công cụ trong namespace mới, bản chốt schema13.1.1 đạt PASS trong phạm vi remediation. Trên nhánh riêng `ui/enterprise-dashboard-redesign`, **UI Redesign V2 (VN2 Intelligence — Enterprise Inventory Intelligence Dashboard)** đã hoàn tất nâng cấp giao diện cho toàn bộ 12 trang Streamlit từ kết quả V1 đã khóa, không thay đổi dữ liệu gốc, mô hình, simulator hay Official Test; nghiên cứu V2 (Phase 14–20) vẫn giữ nguyên trạng thái chưa triển khai.
 

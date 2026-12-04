@@ -1,0 +1,20 @@
+flowchart TD
+  USER["Người dùng local / trình duyệt"] --> APP["dashboard/graduation_app.py • st.navigation"]
+  APP --> PAGES["Sáu graduation_pages → graduation/views.py"]
+  PAGES --> UI["Components / professional / retail.css / theme"]
+  PAGES --> SVC["services/data, graduation, professional, retail"]
+  SVC --> CACHE["Cache theo revision DB / mtime artifact"]
+  CACHE --> DB[("SQLite snapshot chỉ đọc • database/vn2.sqlite3")]
+  CACHE --> ART[("Results / manifests / SHAP OOF / runtime")]
+  PAGES --> DEC["services/decisions • tái dựng trace và kiểm orders"]
+  DEC --> DB
+  DEC --> POL["Frozen policies / inventory state / pipeline"]
+  DEC -. "Nhánh frozen_week0 cần quantiles" .-> MODEL[("Final bundles tin cậy • không fit")]
+  PAGES --> WHATIF["Submit What-if lịch sử • session riêng"]
+  WHATIF --> ENGINE["scenarios / inventory_engine • không ghi Official"]
+  DB --> WHATIF
+  SVC --> CSV["CSV tải về local"]
+  DEC --> CSV
+  RESEARCH["Pipeline nghiên cứu đã chạy và đóng băng"] -. "import đã kiểm trước release" .-> DB
+  RESEARCH -.-> ART
+  RESEARCH -.-> MODEL

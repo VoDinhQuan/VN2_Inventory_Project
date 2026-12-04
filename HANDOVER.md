@@ -1,5 +1,15 @@
 # VN2 Intelligence — tiếp quản Antigravity
 
+## Graduation Release — hoàn tất hồ sơ 05/12/2026
+
+Baseline `b3712b1c`, đúng nhánh `ui/antigravity-final-redesign`, workspace sạch trước thao tác. Phiên bắt đầu04/12, sang ngày05/12 vẫn giữ run ID. **Dừng phát triển tính năng.** Kế hoạch/tiêu chí và báo cáo ở `reports/final_release/20261204_b3712b1c/{PLAN,RELEASE_REPORT,QA_REPORT}.md`.
+
+- Đã kiểm mới44 UI tests +7 CLI tests, sáu trang1440/45 actions/12 CSV, DB integrity/FK/372 registry SHA và16 numerical comparisons; bốn Mermaid render local. Browser lượt đầu timing assertion fail được giữ, probe xác nhận async Plotly; bản harness riêng chỉ chờ state thật thay sleep, không sửa ứng dụng/tiêu chí.
+- Snapshot336 cũ đã đối chiếu XML/collection/executable SHA; root333/2fail/1error vẫn FAIL. Không di chuyển reference/ui vì baseline/tools/evidence gắn đường dẫn; chuẩn hóa `docs/release/TEST_PROFILES.md`. Không sửa frozen guard hoặc test.
+- Đã tạo `docs/release/` manual/offline/demo/checklist, verifier `scripts/verify_offline_release.py`, inventory và source/experiment evidence run mới; `reports/thesis_release/20261204/` có bản thảo cập nhật, nguồn/bảng, sáu ảnh và bốn sơ đồ. Chỉ root README/STATUS/CHANGELOG/HANDOVER được cập nhật trong files cũ; dashboard/src/configs/data/models/DB/results/reference/thesis gốc/evidence cũ giữ SHA.
+- Bản demo gọn có danh sách file/bytes/SHA; không mang .git/cache/venv/QA copies. Không tạo public raw/PDF bundle khi chưa đủ căn cứ quyền phân phối. Chưa thử cài sạch/wheelhouse offline, projector, browser chặn mạng hoàn toàn hoặc máy bảo vệ khác; cần tác giả/GVHD chuẩn bị theo checklist.
+- Không còn source UI đang sửa dở, không có tính năng mới chờ làm. Việc tiếp theo là viết/dàn trang/duyệt báo cáo và rehearsal, không mở phase nghiên cứu mới. 19 findings giữ trạng thái cũ; không push/merge. Phần tiếp quản dưới đây giữ nguyên làm lịch sử, không thay thế kết luận release.
+
 Cập nhật 04/12/2026, Asia/Saigon. Trạng thái: hoàn thiện sáu trang trong phạm vi UI; đã nghiệm thu bằng live browser và frozen-reference test profile. Không có source ứng dụng đang sửa dở.
 
 ## Bàn giao cuối — đọc trước khi tiếp tục

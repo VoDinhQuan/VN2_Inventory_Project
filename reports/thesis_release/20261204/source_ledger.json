@@ -1,0 +1,21 @@
+{
+  "sources": {
+    "results/official_test/20261127T195727_7863611b/comparison.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "results/official_test/20261127T195727_7863611b/weekly_costs.csv": "56d1fa84abece1713ec90d491d19283454dc9144cc9450ca202920a5e7b215fa",
+    "results/official_test/20261127T195727_7863611b/forecast_metrics_horizon.csv": "76565df6c4ea8b57f626d7898c6eee1fba84ee663a08584db896b2c8de78a537",
+    "results/official_test/20261127T195727_7863611b/manifest.json": "4cc0ccb72f540795f6dd13794a21f0126c00a9ee7b53b264c7cc312fe2c03f9b",
+    "results/official_test/20261127T195727_7863611b/official_parity.csv": "fdab28fdbdb9d4f593b1a5480ba4d641c0c087d2b74322e2a189eaad0874f63c",
+    "database/vn2.sqlite3": "3d2c374a32bc3bdbdc9f774a4e68f63b20607a8f97d0356e8f8a60d3c3e5d4c7",
+    "reports/thesis/GRADUATION_REPORT_DRAFT.md": "c457617e164323fc72d1b3c408d2127de7de8d8a40be53c9c927a67d82b37689",
+    "reports/graduation_final/evidence/20261203_final/render_02/bindings.json": "c32af7ebb01c7589e2791e78b99d531daa7a1d173deee322efe23fb2ac1ee548"
+  },
+  "provenance": "Existing frozen experiment, no retraining, replay, new orders or selection.",
+  "legacy_draft_bindings": "55 bindings from preserved render_02; new experiment tables reconciled directly to SQLite.",
+  "generated_tables": {
+    "tables/forecast_metrics_horizon.csv": "76565df6c4ea8b57f626d7898c6eee1fba84ee663a08584db896b2c8de78a537",
+    "tables/forecast_score_window.csv": "9a77f6f1509b3d3ebc38d5019b5bebd72538fba8039cd648145658977c001bbc",
+    "tables/models_16.csv": "14683e1a99135b598414d87cfa159d544d50da2e9306ab45d3eddbaf6bb3b92f",
+    "tables/representatives_5.csv": "8960d4fb130ec43a9f4a49a99004a91f326685cd502a9d8e34acd6329d2fc464",
+    "tables/weekly_costs.csv": "56d1fa84abece1713ec90d491d19283454dc9144cc9450ca202920a5e7b215fa"
+  }
+}

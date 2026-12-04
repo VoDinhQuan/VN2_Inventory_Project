@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "reports\\final_release\\20261204_b3712b1c\\browser_harness.py",
+    "--output",
+    "reports\\final_release\\20261204_b3712b1c\\browser_final",
+    "--widths",
+    "1440",
+    "--interactions"
+  ],
+  "exit_code": 0,
+  "seconds": 117.82052050001221
+}

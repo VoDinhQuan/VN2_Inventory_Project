@@ -1,0 +1,14 @@
+flowchart TD
+  A["Chọn model / Store–Product / origin"] --> B["data.ready: kiểm schema / snapshot revision"]
+  B --> C["Truy vấn Forecasts đã lưu • run/model/policy"]
+  C --> D["Ghép WeeklySales bằng cặp và target_week"]
+  D --> E["H1–H3: target = origin + 7h ngày"]
+  E --> F{"Có actual từng target?"}
+  F -- "Có" --> G["Vẽ Actual vs Forecast / tính scope metric"]
+  F -- "Chưa có" --> H["Giữ missing • không thay bằng 0"]
+  G --> I["Hiển thị / tải CSV"]
+  H --> I
+  J["Lookback13/26/52"] --> K["Chỉ cắt phần lịch sử hiển thị"]
+  K --> I
+  L["Training causal và rolling validation đã thực hiện offline"] -. "frozen artifacts → import SQLite trước release" .-> C
+  M["SHAP OOF H1 có cutoff/provenance"] -. "Giải thích nâng cao riêng" .-> I
