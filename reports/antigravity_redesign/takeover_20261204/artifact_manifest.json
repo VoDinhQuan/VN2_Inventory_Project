@@ -1,0 +1,1484 @@
+{
+  "run_id": "antigravity-takeover-20261204",
+  "branch": "ui/antigravity-final-redesign",
+  "base_commit": "0a0e51ff13f5be96329b870059b40af4fcfc0134",
+  "freeze_tag": "4083d592b0efb1a8741c2831eaef6be66b7e1a00",
+  "source_and_docs": {
+    "CHANGELOG.md": "cea5e6b9f253ac9867334e505044cb4b09187ff180089436f989e4cd0fceb71d",
+    "HANDOVER.md": "dbcb8c9d350656208c9ffa0c5be80d07a4c013d3c8c57ecb5ac153514927ff66",
+    "PROJECT_STATUS.md": "b53fe7908a199d6fe159c33132bfc79755feca6179481ba598301192ee514fff",
+    "README.md": "f47bcaf94301e5b63fac2ce7cce359467e7d8bcccee8bd3feb9639907d965165",
+    "dashboard/components/retail.py": "5a227a379a3899e0f1dedcf3132c407b11ad8e44a4c88ba85a2606d843cbd05f",
+    "dashboard/graduation/professional.py": "9d1095bee25de78a08655667ea214021168653f3d4111426e8833218772b0405",
+    "dashboard/graduation/views.py": "05760c714eabb9eccdb552e68077c3a6c041f762129cc1c09d17feacc2cca0af",
+    "dashboard/styles/retail.css": "d3f96e363ce86e5399a38f632905af65d95fcfede9b351c721f9ec203b1b4299",
+    "docs/ANTIGRAVITY_TAKEOVER_GUIDE.md": "0b9265e7fffd08ed92759426c37aaa42548877436da6b891fafd4b64c2122b8c",
+    "requirements-browser-qa.txt": "82babef4331db00314d0daca3eaf2afb3b9b2e81cf51a56ebff7b7873cbd1df8",
+    "scripts/check_antigravity_takeover.py": "15bb502a23f751a0e37889288015ed369eae2dd7fc89d1bca28c0a91193b8a65",
+    "scripts/run_ui_acceptance.py": "3bea73f0364e9e69eaab8a5ff5b2e02bb1451975aaa3db29839737732b2eb43c",
+    "tests/test_antigravity_takeover.py": "128065498647568c5596e1c05c9d2c627363259c4bd12eb682f4130a60503392"
+  },
+  "evidence": {
+    "reports/antigravity_redesign/takeover_20261204/.gitignore": {
+      "sha256": "ef98d6bdf674053262a5d7d10c47aae6c8a56dc2158e9be5bb661dc892165042",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/antigravity_source_before.json": {
+      "sha256": "48697596d6f9722a15bc75398dfdef4bc2b54f4328b077a24db19c7e6c08c72c",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_ui_tests.log": {
+      "sha256": "6549b2bd5b5feb101b2179da8bf0ff83b25512ad07f8a2bb137487da070f60f4",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_ui_tests.xml": {
+      "sha256": "d83b6acc0743581e013d327802757ec7d5d1fed85ad77e36771eee4b9fab9c17",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/check_advanced_eda.py": {
+      "sha256": "8cf05e67557e8bb8f5d3693fe021b5f6fb6fcadac1ac9247fbfd817091567202",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/collection.json": {
+      "sha256": "5ce67c296582b2b8015df7280a0062ea73786586165913e934113e8ca381c79d",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/collection.log": {
+      "sha256": "34b1d608b189a6289fa60ed07fbf06007bbbf5e58cc2cbf8b5615401ce7b4f84",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/csv_probe_01.json": {
+      "sha256": "9447af7f0758da58c6d96af1a8c096927206d5e4744ce124fb6976a2c109a073",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/csv_verification.json": {
+      "sha256": "fb2987247a17acf17e75279e9bb69e9aab7d9ff3ef8471486bd7af83d57cfd05",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/data_acceptance.log": {
+      "sha256": "7dc20b001f6224ae17d9c2102495de4bac87dcccb39471048ca2765513aad7f8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/data_execution.json": {
+      "sha256": "798dda535176575961ac94a4ccf5493861ad7771382d44825574ff27fb28bf74",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/environment_checks.json": {
+      "sha256": "4a894c44fa702641fecbc1465646dc5b65f86c7d0fe0c01f4ce3c26d03e89086",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/final_verification.json": {
+      "sha256": "52b153321d7d0ea41a9ed2cd3fd4753905d991575cf1c4313cb303471b9fb1b8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/full_tests.log": {
+      "sha256": "81e60343daf9d6df7e092f001ec10f24666cb01eb4c59fe1209668c405bf5444",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/full_tests.xml": {
+      "sha256": "870ca6addee660a2515b394195bfffe1e024fdf54c929d483ecce1f905a5a3e7",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/HANDOVER.json": {
+      "sha256": "62b454dc2fac1d918fe2f94da973e9ed65db45d26c81760fad1a6b0f454db070",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/historical_baselines.json": {
+      "sha256": "a1472099a1b9972fed7064cbfcdad103c81798f4e044265e697257399cdb157c",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/IMPLEMENTATION_REPORT.md": {
+      "sha256": "fa688190beff0381ccb2e5a215dc2701f0bd6d6b78bd8bd0f9bac22a9f80b6e2",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/live_ui_final.xml": {
+      "sha256": "d77f8cf5e5d0b8b4e49a6a59ddfa8895f6271dab8ac1c933eebce82d935641a0",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/mypy.log": {
+      "sha256": "718df785efbbd4b57e63b5f64aff2c5b5592e433447681f759b307f97a3ec96a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/mypy_final.log": {
+      "sha256": "718df785efbbd4b57e63b5f64aff2c5b5592e433447681f759b307f97a3ec96a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/mypy_final_execution.json": {
+      "sha256": "2fae01e1369f6e9e5fc9f12cecaf066bed0db4aab8338438d0a58e58abec84d5",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/pip_check.log": {
+      "sha256": "672aec65a45bed50e70229c70934a7eebf0462595c459b83023027645d57cccf",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/pip_freeze.log": {
+      "sha256": "de26e6c743ba072c7fc1898f5d98b8d911feecb0fb7c85694090dd139d6ce54b",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/protected_before.json": {
+      "sha256": "9cfa330ea499cc776fefba233b8e68fd5085a33d807d12ad2602769f7789f442",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/QA_REPORT.md": {
+      "sha256": "067b2b9abd55aa5cc1806790f8dda9680c7d672088eb9dbb121eb60be3b23bf6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/regression_01.xml": {
+      "sha256": "79ca84b7c0e4829289aef8e420d2a1c4e4acac8e71588ef55c8a2144f35ba521",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/TAKEOVER_AUDIT.md": {
+      "sha256": "802d07ceca767e828f75ed3ef5b6f3beb01a50d794b3da12d336cd9c4b979c0f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/test_execution.json": {
+      "sha256": "49489fb19898f3083ab6817e86e25e66fcb8e07f71f9d84af50c100fd2b0aa7f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/test_source_parity.json": {
+      "sha256": "b91f2c9878cd71ee5fca922dd2d0674b1efcdd53cc422ace12ffba16813d2501",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/verify_exports.py": {
+      "sha256": "7bcc436ee6075185f73db8608d9f6341bea77a706fc98436b2189931e983f63e",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/advanced_eda/checks.json": {
+      "sha256": "20920800168e8e92fc47453e92bb5b6421ca0459acc92f45e8427c84b657e72d",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/advanced_eda/distribution.png": {
+      "sha256": "7b59d22dd1cb7177a93237f44121fa8f458fabb074e5c87eae19a3e21a5519fe",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/advanced_eda/groups_and_checksums.png": {
+      "sha256": "e440ba7d786a69f5730bcb4ddad91651aa568ac195eebadf716910f5414d0054",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/advanced_eda/server.log": {
+      "sha256": "ff9ba812310d69dce6c95c45fadf50ee847fee4360a3d46f280ad7f2ae726dd2",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/analysis_1280_mid.png": {
+      "sha256": "33c8aef5bc3cd46ee996cab06fdcf82337e29d7f70e9beed3f938aaa1c6226fe",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/analysis_1280_top.png": {
+      "sha256": "b65754036856f86c98a7e38eb138de3ade89232a43e3ba7a4289f6b1d0dbce61",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/analysis_1440_mid.png": {
+      "sha256": "3322e83882be8afa7da5cb658aec180574de50ff669babd96370391731f597b6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/analysis_1440_top.png": {
+      "sha256": "9b6bc751575e3f7fb79e53552895cbff8bf8001797717351075fba30edf85432",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/analysis_1920_mid.png": {
+      "sha256": "5f3c46cadb7b182d27a91479a66aed9cf06ae635956376ad9738d9d63a410f3a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/analysis_1920_top.png": {
+      "sha256": "87c5b2f0333c67359ab0fae18efa1b0b9eeab9aeb50c7cee8d3a0868437c3a26",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/checks.json": {
+      "sha256": "7d25fb747191c8f5fc355f9afea9c90f73d5f164249a8435b8fc792fa02d2851",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/compare_1280_mid.png": {
+      "sha256": "99bc0e5a772147a6e42be4ba83cf7dd0bacd159586980ad6acb56e0ea2692e11",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/compare_1280_top.png": {
+      "sha256": "342db81eae2ec42f2b7d01f961b9333385e285e8f6939e7fc4ab72817f254f31",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/compare_1440_mid.png": {
+      "sha256": "3cfcb1ee4c0df9f94fd8614244d27e2d529a28dc8d249748471b25ed9bce2027",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/compare_1440_top.png": {
+      "sha256": "3187fd1fe8be95b1004a44b755d07d2bc495d63582347f9f3b375354ec996646",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/compare_1920_mid.png": {
+      "sha256": "4863b2e70cabb55aeddf29ab9a5343b2f6019769b748e56c12f21eb66c595a9a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/compare_1920_top.png": {
+      "sha256": "a1057c27e596dbb6395ea094d35b820c097248b5c6335347068638dbb02a6140",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/forecast_1280_mid.png": {
+      "sha256": "8b6e2d8194b1e421b4878c1b7b6192845de426cec0549586877661577e9e4aa6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/forecast_1280_top.png": {
+      "sha256": "b1715f52e2245f419744716c2a893cbb319851aa60c3c3d3337edcc947a78a16",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/forecast_1440_mid.png": {
+      "sha256": "b9d0ed7e3dfbe07856a2590f23c26cb8616aa431dcad43baf4c1dd40ba76aed7",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/forecast_1440_top.png": {
+      "sha256": "571026345fd9641933e893be3b9cee53e4c205314577fc7d9a925460ba3fdaa7",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/forecast_1920_mid.png": {
+      "sha256": "2e6b0b854205d3ceafa2eadc7283e131236f4666cbd8f034ecc711536716026a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/forecast_1920_top.png": {
+      "sha256": "5bf5cdcb827c2571c2db8612ab8bc50d7c0d370b426818316fcd587518c52fe1",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/inventory_1280_mid.png": {
+      "sha256": "990ee09cfbd2bfd5fa665ce70ff676ff58a48c903914039320555c964568c2dc",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/inventory_1280_top.png": {
+      "sha256": "3ea28557234489a35dd2ad98722be4a95788c1857e2d34cafc383dc8b6539d32",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/inventory_1440_mid.png": {
+      "sha256": "1edb51b4e064b99869eb12a35554b2220771b7f879a93e958dd865230afba1c8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/inventory_1440_top.png": {
+      "sha256": "c30bf9668411cd2fb6b720d002c4a3469148036b3af5521d2981a9b17b8ddd80",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/inventory_1920_mid.png": {
+      "sha256": "470dd07ed665358df62e340bfaf3671154aaa49e165b920c829abd5606c924db",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/inventory_1920_top.png": {
+      "sha256": "4bd562f2b693ece022fb83041833a9bf324df340d3a2edf57e7a97441025855f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/orders_1280_mid.png": {
+      "sha256": "81264e8e67e56e226d82e2a3c93cb6bcd77d93074e28e751308e415605b3be39",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/orders_1280_top.png": {
+      "sha256": "9772f8458a459182c97a2acde44b8708a86d61a68e06e915b66156da51b7b050",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/orders_1440_mid.png": {
+      "sha256": "c71da7d167a68e95892d5abd80c58eea2b6302061e7560b46425b05d54bb197e",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/orders_1440_top.png": {
+      "sha256": "cf86d1c124fd579f68fe11b9449e3af71c5af2fc6e482f362d85a0c014a78e09",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/orders_1920_mid.png": {
+      "sha256": "b0cc0db7280ab9493e40f94e8358dbf4259275dc36961c087afb4b7561e18078",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/orders_1920_top.png": {
+      "sha256": "d966389e9929525713381531066753f9376cbf7e387e284da9716aa3d05540c0",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/overview_1280_mid.png": {
+      "sha256": "e8a4a9f18a45e0904e617ac97c4de46d0608988ac09134d2624907c5b268b333",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/overview_1280_top.png": {
+      "sha256": "09deff0fa0e6bed1a06c866827f096b0120bcfbe9aff610964caf2d085f6e25e",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/overview_1440_mid.png": {
+      "sha256": "f52bb383569c1e1c5c60f2ea699bf645f6b5920bc248d07133a05da54bb02e08",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/overview_1440_top.png": {
+      "sha256": "a91136697e91ebe200858f45684f655fcb217bcfebcc4eabddbb642b68766675",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/overview_1920_mid.png": {
+      "sha256": "f7cbec29c73cc32d67df6b483bbdba94e5f2622593ba5f193106fdbf0fd1e16e",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/overview_1920_top.png": {
+      "sha256": "08ba72de8302ea5852b0cd7b2d1160f53e6c31d427dc73910ee799963070e8d1",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/server.log": {
+      "sha256": "f828077dcff65d456164ab590a8b302d26718f73dbdbf28a5a8bfa35975c674e",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/after_01/trace.zip": {
+      "sha256": "464c6bacf649b322717592e80485748258e5aeef172612fb9cf53165b546f5c5",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/agent_probe/response.json": {
+      "sha256": "9c7ecf8dda8252d7722576b14d1672abc3c36f65f8db0f5caf4de177eb45c8d5",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/agent_probe/server.log": {
+      "sha256": "b18a388ab239e566452a57c7ddf3381531c997696deec68cef58096a33975a62",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/analysis_1440_mid.png": {
+      "sha256": "ceae49793e002dc8997c302d5c9ca79aee1a67bb586abd4f926f01a2466f2bb9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/analysis_1440_top.png": {
+      "sha256": "2794f8d394479660b3bac8ccf70489a9b96b716328fc875612e2a7c5f5ba7f0b",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/checks.json": {
+      "sha256": "10786f8176152dfc354142e5581404af68166006c88a092c0413d62baea5f00f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/compare_1440_mid.png": {
+      "sha256": "371b25c06062ee8188d9bd6895c1faa74896d733f95e68e438ea89042791370a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/compare_1440_top.png": {
+      "sha256": "15326a45742b6d8b39294b2a2dd122c82cba3a6e1e0cbd0d3f75fedfa175e24f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/forecast_1440_mid.png": {
+      "sha256": "0a8bce41094ca795756c55b8129bf616ac862c71e5fd6600ccbcbeeb84b00981",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/forecast_1440_top.png": {
+      "sha256": "3ef5113f17c7861d7fbd63f82295f064ddfb9843a75e98c70475f3e5799b7262",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/inventory_1440_mid.png": {
+      "sha256": "ea1d32906d0cbfb7616ba24ec8d9cb12563806ddde769c7bc06f292a627729f9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/inventory_1440_top.png": {
+      "sha256": "be9c243086b3154d8a42c257b006700ac1dafdbd6459aed2ec1e6c97749a76db",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/orders_1440_mid.png": {
+      "sha256": "224a4ef27b3d824d0ab448d7444b163b1dc1d3e7b2fc3580dc0699ef8a363ae6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/orders_1440_top.png": {
+      "sha256": "792e8a315672371edf74d0ed8ce9c04c3f4539984d978016e8293bc18725edab",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/overview_1440_mid.png": {
+      "sha256": "c3cc3f863a30f3af780f0c782b5c6df6047f789fc5a17490196980f7e6aa33b6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/overview_1440_top.png": {
+      "sha256": "58857cfc34476e225f5688b7d35eb3cf5fdcc2f98fec634fabddcd7452628396",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/prototype_analysis.png": {
+      "sha256": "0111284ddd4d3031f9c8dfbb57cbfa5131d77391eaaa338b7e1b12eee7a4eba9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/prototype_compare.png": {
+      "sha256": "45ea2035f7c6ff962137933b3b9ff02f823da6a845654d59b598264914f215ad",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/prototype_forecast.png": {
+      "sha256": "0131ac688fba3a3d78b5103657e97b7f98a7e88fed62d1c78b16ea27e54e5c57",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/prototype_inventory.png": {
+      "sha256": "56deea4f7c53373e900caeb7431e508b2d6c973b9a7ec9a34f55f5f945fcf356",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/prototype_orders.png": {
+      "sha256": "284571a2ba6c1be785ac770a2147eba638a8d95802d5c0a2524f9e861a4fb5fd",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/prototype_overview.png": {
+      "sha256": "a0377d60feb475989cb142e51c8656b87f4828cc020fae37db3fe19cc518c3eb",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/server.log": {
+      "sha256": "397aae8df62a2c7f5247b5ce65cc05715403d3de4a99145fdb34d1133b495ab6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/before_browser/trace.zip": {
+      "sha256": "f99d0a4b41ed98ea7b7a686ac8242eae2227d525ab79c2242f97dfd6af0239d9",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/actions.json": {
+      "sha256": "70cee89d90bb75b16404ff9d79f68dcdcc62295f70c748475aebc24cf93da1c0",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/analysis_1280_mid.png": {
+      "sha256": "76b29399d8d744ac80693b275357807fab58b0262af8210abc22c493478e0d7a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/analysis_1280_top.png": {
+      "sha256": "d8cf3b596df164e975db4b805f39b8e2fd0bc8bfa6eb19659f36dd03624d8580",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/analysis_1440_mid.png": {
+      "sha256": "aa52ec902777f940f23d4242643c1d9cbf0cbe9e800d57feff31bf502c1313b9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/analysis_1440_top.png": {
+      "sha256": "46d6521d4a53d1d0be2d31c951437b5863a7b0bcf5647e5b8fbecbe965e27049",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/analysis_1920_mid.png": {
+      "sha256": "65163d219924a17dbcb45e548dce2e13cee0fec48b701b2264d62622cf49e377",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/analysis_1920_top.png": {
+      "sha256": "c71b1fc08c057c7280a5048b508be09e2eb91e271de7f4c9cf9c95726ea78c25",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/checks.json": {
+      "sha256": "3231ece3a8adb964fcae725267e97dbcbbf21c2018d93f817092b7f43c567c0b",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/compare_1280_mid.png": {
+      "sha256": "4875f9dc586cce4c0924711be6a833b6c2cbf652da88f72a47c3ebeb582894b8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/compare_1280_top.png": {
+      "sha256": "3d19ad973ba3e255d1ed345bd2c2b646091c1fb11e75b6890d610ff196c2beee",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/compare_1440_mid.png": {
+      "sha256": "3a3ee1255211e3d5265ab7e14569adc08494be949ec8be4fae8d71ea8b94c665",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/compare_1440_top.png": {
+      "sha256": "74a12a73bd092f86b8881915eb09413c4cdb5d41ce080afceee1f45262126ae1",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/compare_1920_mid.png": {
+      "sha256": "3d760da2d1366dc2727da1a0fc5adc9b87d16d6f05219efba32ca3317eaaef83",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/compare_1920_top.png": {
+      "sha256": "1bdc2d304e5616ccbd463fc4ab1be51bebebfb6a3d63a06939a652d7a343ab2f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/forecast_1280_mid.png": {
+      "sha256": "fe9b03900072ade8414a8f49711e2fbaf6c213fada6e239e828f8f1df9fa3408",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/forecast_1280_top.png": {
+      "sha256": "74af89bf473fae0d5f632b05a5b0acbbace4736cf047fc40d6919806d31fa9b6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/forecast_1440_mid.png": {
+      "sha256": "22a6b9ed7a135e1b52b9eeff163c0f30481d76e17e88c389e03788b749157e3d",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/forecast_1440_top.png": {
+      "sha256": "eed7349999e97d4a3425bb1b4a18469778a2b3ad07718f73e94fad197b6716d0",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/forecast_1920_mid.png": {
+      "sha256": "55f36e87bc5dba46a99102c3294b05257b484768e54be90e85695b5d1ff32185",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/forecast_1920_top.png": {
+      "sha256": "191859d8c32b9799a2184c94334e84daf0a6c7babf9a1185bdaa9ad9a79d2409",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/inventory_1280_mid.png": {
+      "sha256": "30f25a83ce9aaf8c11bc38cb966252dd3b64e78d2c0f84ca081e5d24cf4fae56",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/inventory_1280_top.png": {
+      "sha256": "6eec6348eb946457d3de1a07344948d24e9fa20eead3f1fd54b4e54c827db4d9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/inventory_1440_mid.png": {
+      "sha256": "2ae13e2c8d6452169bb54b1418caa2bfe23a3806e1a44afe20b1cb3b451408e2",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/inventory_1440_top.png": {
+      "sha256": "807cbb35d56f7319e25f837baa7ac79b9e74e3e26e90d7c36b29b0f51c4256f1",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/inventory_1920_mid.png": {
+      "sha256": "44526b069c8e3a601ad4d26156d09d22c41bb10ba96563823b1e6f8af5355237",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/inventory_1920_top.png": {
+      "sha256": "aab4c13ecc2316f1866bc367518facee3db1c64ed54e5039f5053336fd10dc8a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/orders_1280_mid.png": {
+      "sha256": "57b3123eac44293857ff9b4cb44e8e5bbf50abb4197559ba6e5f6d517a24f201",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/orders_1280_top.png": {
+      "sha256": "69cb73a34780f165a10aa76f4d88709fa608ffe1e82d821c75e9778fbce5480e",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/orders_1440_mid.png": {
+      "sha256": "555fd9c6ba1ef431deff396a5aa68575aeb33052aa0515b010ff89f2f0181d45",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/orders_1440_top.png": {
+      "sha256": "5934866c9ae7f4b05acb6fc36c22436bb3aba1d980b157d9c1f34dbc24d6b89a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/orders_1920_mid.png": {
+      "sha256": "b14220a89a4a5ef3dba2f120659b88a9e15a796c84516c705737022677985b9e",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/orders_1920_top.png": {
+      "sha256": "1fe32bc3a877d782b71464df9db55e008b12e2adea34aa65faf2d1ae4c2d6c9d",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/order_selected.png": {
+      "sha256": "8e9017933a3c48f2d215dac18c509575ba2272eb353363685550f8b375d03449",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/overview_1280_mid.png": {
+      "sha256": "2d62aff7440b3dd59a83f2a85e3378f078c51aa4c198f8d610476aabf754bd6b",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/overview_1280_top.png": {
+      "sha256": "dd66e6a94fedbc439a59224ba11aab35bd7d0026821590e2b766caff76edb60a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/overview_1440_mid.png": {
+      "sha256": "3d570614fb0da26a85cb471dc2405e6e6a89d6151b996de639e816dcc9d08f77",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/overview_1440_top.png": {
+      "sha256": "7feb927e1e9b5f3c988879949e181d31f034e03139f622f61dbe0831e9114880",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/overview_1920_mid.png": {
+      "sha256": "6a25c53c20eb000eeac00ccba90ec2c4be8a9965abe4a5752e728f8f8c497efb",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/overview_1920_top.png": {
+      "sha256": "7178d3f38dcb6cf259f034bd5184bfddccfbfb6001fdcc29a9b952dbc2442f79",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/prototype_analysis.png": {
+      "sha256": "0111284ddd4d3031f9c8dfbb57cbfa5131d77391eaaa338b7e1b12eee7a4eba9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/prototype_compare.png": {
+      "sha256": "45ea2035f7c6ff962137933b3b9ff02f823da6a845654d59b598264914f215ad",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/prototype_forecast.png": {
+      "sha256": "0131ac688fba3a3d78b5103657e97b7f98a7e88fed62d1c78b16ea27e54e5c57",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/prototype_inventory.png": {
+      "sha256": "56deea4f7c53373e900caeb7431e508b2d6c973b9a7ec9a34f55f5f945fcf356",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/prototype_orders.png": {
+      "sha256": "284571a2ba6c1be785ac770a2147eba638a8d95802d5c0a2524f9e861a4fb5fd",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/prototype_overview.png": {
+      "sha256": "a0377d60feb475989cb142e51c8656b87f4828cc020fae37db3fe19cc518c3eb",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/server.log": {
+      "sha256": "2738a30d31e3024fb4200a991dc8e0c042ea5b938372e353ac9ce5eba43cb9de",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/trace.zip": {
+      "sha256": "9ef4e5f9d9e2912f1e4552d8a6004cfe51fb1ea4d5a660aa146b6b81854e2ab0",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/downloads/advanced_orders.csv": {
+      "sha256": "0ce0cd1545b04f91d8fc569cbc95c50444d72fd07c66b85b28d4a740cc32cdc3",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/downloads/all_models.csv": {
+      "sha256": "8ff1140f9d0d422580a39073cd727889ffd4f2168034ba78074b758b4493fca9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/downloads/attention.csv": {
+      "sha256": "248c174445e5d08708cf9685df22a657e7a0fbf083c50e76a59e2fd7f4d6640f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/downloads/comparison.csv": {
+      "sha256": "5aa607812c952d50179ef435705e4b08ee62a8eb961a0b39741343b75bbd8610",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/downloads/demand_coverage.csv": {
+      "sha256": "a1804ef4ce28db2b77e2d0f4079eb30652a0060a7689cf3d6e508411551ef090",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/downloads/forecast.csv": {
+      "sha256": "1aae1c3c128df817eccdf4feff2d241ecdab64750151c1ac47271505da847e27",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/downloads/history_filtered.csv": {
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/downloads/inventory.csv": {
+      "sha256": "585a800882844ba6d5b43f3b6cedeffc5996553a9169a56c3c7795a08656c2c6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/downloads/orders_empty_view.csv": {
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/downloads/orders_original.csv": {
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/downloads/representatives.csv": {
+      "sha256": "bcaef087a48d6de22017c54994ab2a8c9e037c382d725a2c78a980c7e1f93dab",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/browser_acceptance/downloads/runtime.csv": {
+      "sha256": "938718e5f6cedafda11a71c7728bd771162fc06a6fff653b02f7cfefc897260c",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/data_acceptance/demand_h1.csv": {
+      "sha256": "4f9e7396c69d99dd9bd0dd6247690db4e2083de27a9454d2feb5ca181303cb4b",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/data_acceptance/demand_h2.csv": {
+      "sha256": "709ca35d56f5411112aa25cfedbc305a0576642d30a466e17e948636098c251f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/data_acceptance/demand_h3.csv": {
+      "sha256": "8f5a46f649af784087d5ce000e5d420f987b93212639f24085e5263dad69b208",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/data_acceptance/verification.json": {
+      "sha256": "c352068bc6be34a1d7ab0ba43212e4b3e66936fc986825369758e291fc10c452",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/frozen_reference_final/execution.json": {
+      "sha256": "caaaa52cb59487d973c32069180b7cc02f49343f3c77b5c657dd55cd3e65c2e6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/frozen_reference_final/tests.log": {
+      "sha256": "68e2fe975f9d5083ce6bf2ae1f21d6b1221737de42a7fa2eee2011970eb3b472",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/frozen_reference_final/tests.xml": {
+      "sha256": "4e61199c3ec327d47e10a67d457542e9d4cf4f079b3de5ffab5ef1574e159398",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/frozen_reference_suite/execution.json": {
+      "sha256": "a7f94f9ddbdfdbfc7fd390cf5cb8de2de2246a91b812c4297c751f8b30d13f1c",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/frozen_reference_suite/tests.log": {
+      "sha256": "474e0530797bbd436805827ca44a9201e723e4e59b3b4b2ece613094bd1f86b2",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/frozen_reference_suite/tests.xml": {
+      "sha256": "69c3e7e0c772503fe0116c69b9fb727e08b5b5b624c646d6dfc4e9f382a16463",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_01/openapi.json": {
+      "sha256": "f8bcb74e2c57c6fc10cac4bb8ea50df02d12c6356c60022c3cb8a97b69412011",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_01/server.log": {
+      "sha256": "bf19faa3ac89897e867fd046abb115bf5f712ef4735f5aa99457e23dd2f81b4b",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/analysis.json": {
+      "sha256": "a290ffbaf822c2d64bdea713fee049e1672148b6cb02f63642e20a51aa94d761",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/change_candidate.json": {
+      "sha256": "13f216130465ca18437aadcacc96f5f1c0d5c8acedde63cae0813d93dd2c5864",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/compare.json": {
+      "sha256": "78b280fbd50d763a2e0577cc7c7a0efeb9b5a6a8c37c04f5f5d78279c3923d16",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/comparison.json": {
+      "sha256": "54a5cf9c67ac38cca017e6c2e7938bc25bc1c5666fc7e880980d50db35c19df9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/empty_history.json": {
+      "sha256": "d71e7daa3d25cb164c1341824a0e56901309d63cc34a003c2b6c358629769554",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/empty_orders.json": {
+      "sha256": "84a730277db7f6ae256ffe71dc07dd85e31147ad0138193cae51679f7a39c17e",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/forecast.json": {
+      "sha256": "c6207ffec45c1f854173cbb97001c505bb2e6f3b6cb7b5d3edfa9fa0d09d9db1",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/forecast_controls.json": {
+      "sha256": "24c2842e35f53fd571f73487654506a46ed2b46d88c86cb2df5f8588adc58dca",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/full_results_tab.json": {
+      "sha256": "73e3a236aab19d6eb691674a5ba1c69f002d04b7d2e9050acd8c6353774393fc",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/history.json": {
+      "sha256": "18501894b425d0de538d0cc04a12d4058fe9be3d91d27fde28fbb21fa5bbc3c9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/history_lookback.json": {
+      "sha256": "5b18e6767b2a5b666ed0c4694543cbafc66872dcd58c23ac46dfee39cfb88920",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/inventory.json": {
+      "sha256": "6744fb526594c02e4e38d3848d25c1392f8c6a00505a9d76a65ab40a2ea5a917",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/openapi.json": {
+      "sha256": "f8bcb74e2c57c6fc10cac4bb8ea50df02d12c6356c60022c3cb8a97b69412011",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/orders.csv": {
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/orders.json": {
+      "sha256": "2438cb2413c8047cce7b1f19594cbe9854631d2a6063e6f195b1fec647bbc574",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/order_export.json": {
+      "sha256": "2438cb2413c8047cce7b1f19594cbe9854631d2a6063e6f195b1fec647bbc574",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/overview.json": {
+      "sha256": "fad17917dc7616310c82f41b4d21a1272837c637db4bf85f4028dc94adc9464a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/overview_candidate.json": {
+      "sha256": "3111f3ebaba48f774ac606d67e7e96a62a088323b51cfe9f53f1b43684a83a12",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/positive_orders.json": {
+      "sha256": "5fda9dc3794589083a6962d21ac812616d06d2e63d24c3df7a06cce045eb8814",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/reset.json": {
+      "sha256": "409567955b1141d6d5f4618c4a6e4ee4edfb854cc9a183faf46d2cb1a63ee76d",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/reset_after_empty.json": {
+      "sha256": "3a6ba1b87bd79112d04e70c861503a0a6af9361368e405dc66af6e73a4913987",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/restore_orders.json": {
+      "sha256": "263b4d0cdfbdb1debdff1db76ea3a4aa20f132761df0e3469d47499d56f97463",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/server.log": {
+      "sha256": "32407dc1e70746c7f9ac7966b866ad19ea28f5be611548fdb2f1476e692f5a94",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/store_filter.json": {
+      "sha256": "6eadcb194a6c3dc4e1a011e514e81996485f571166a322bb5d45eda8a0484efa",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_02/summary.json": {
+      "sha256": "80b3b905d82ba82eb1925e01cb138eb7383f337bef3276dea6ba6cb2ccd1247a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/analysis.json": {
+      "sha256": "fa006ed68797b5589046fbb86972fa03c98717ead6802211b983f1c1f7b198fb",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/change_candidate.json": {
+      "sha256": "726548a040231790885061e0ce1e4463deca10a950ac063a0d160975ccce4687",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/compare.json": {
+      "sha256": "558bfd5e4f292302e4837b4cc16977547640fce76fab15054fe58dbeecb4ca2a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/comparison.json": {
+      "sha256": "adb3c4eff5f216a3f81fc28531f35633c557322578e5d6d240e84bcf60bd9eef",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/empty_history.json": {
+      "sha256": "aeaa98c242ef0ed9af92ca09632b7697ff47460188b08cf3599e73fa1b7e2550",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/empty_orders.json": {
+      "sha256": "ee2663339a305b628ec9e1b21b62cedb54cd4e21f444043451661e7a34160410",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/forecast.json": {
+      "sha256": "6200e5d6dff3352170bff29e78cb9467a93431b6503cd8ee933c32552c190617",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/forecast_controls.json": {
+      "sha256": "451b6d1c8421b3fa72ff5fcdbd29f3a684fbfb7ade9d81c46ed9b3c66b4905f6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/full_results_tab.json": {
+      "sha256": "565a07a21dbd376a02fa457e88f1099e986aa52cf13ea167791d3e2bf742542f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/history.json": {
+      "sha256": "e4b0a2f2486719732ce91afa72984a92107df7aadcbd602bde74d7a5beaa0df0",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/history_lookback.json": {
+      "sha256": "c071622d9c888f4d6b1cc715048ebffda222850af1e5155420f448b75a1de78c",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/inventory.json": {
+      "sha256": "1ec65213afd6caf33d5cae3d54cb7e5e6e0040fd868eed8138208ced1073f444",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/openapi.json": {
+      "sha256": "f8bcb74e2c57c6fc10cac4bb8ea50df02d12c6356c60022c3cb8a97b69412011",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/orders.csv": {
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/orders.json": {
+      "sha256": "c0964e5275c079ee4b21a4d701fbb5a5ae6588032372cb5ffedea4d643318dbb",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/order_export.json": {
+      "sha256": "c0964e5275c079ee4b21a4d701fbb5a5ae6588032372cb5ffedea4d643318dbb",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/overview.json": {
+      "sha256": "bdcd9d43ccea11241482444c53fee3a823dedd661bb530abccb52f60cf4480a5",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/overview_candidate.json": {
+      "sha256": "bee1df6b040c8df150e5983a799e7456e0711595cd488280031e1de819b546a1",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/positive_orders.json": {
+      "sha256": "688c74559b57bc19caccadceea5e1144e08bc5b45a0f76332941ace6e968c71b",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/reset.json": {
+      "sha256": "26a5b472905dfc086882bf1bf12eb5e769c97b15879a625855433bfed945545d",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/reset_after_empty.json": {
+      "sha256": "be6b5685dc2bd32d4a689219bd646c6ae57d5eebfd95601074ce050a5b022e2e",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/restore_orders.json": {
+      "sha256": "29845dff480728aed786fa02843896823bf9b8b911a088735c4fbe704fd8439b",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/server.log": {
+      "sha256": "7661cad5e6f8de77934762542ff365adad002311328e4710c826f90bf21a0bb9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/store_filter.json": {
+      "sha256": "88608b1897b65907eb095891cce3cfa9612cc96c6cfe05333972baa44fb84fe9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/http_final/summary.json": {
+      "sha256": "80b3b905d82ba82eb1925e01cb138eb7383f337bef3276dea6ba6cb2ccd1247a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/actions.json": {
+      "sha256": "c40b3bf096bc8fcfd2d1267ee24b89f64a5b83fd42039c48bad1a8d99e051ed0",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/analysis_1280_mid.png": {
+      "sha256": "33c8aef5bc3cd46ee996cab06fdcf82337e29d7f70e9beed3f938aaa1c6226fe",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/analysis_1280_top.png": {
+      "sha256": "b851b93657a960f453096e0991764e9a076e55f2c1c30abde29752a532f4e0f3",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/compare_1280_mid.png": {
+      "sha256": "99bc0e5a772147a6e42be4ba83cf7dd0bacd159586980ad6acb56e0ea2692e11",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/compare_1280_top.png": {
+      "sha256": "68d7851a7eef106e3975ff46838561b4bc856afe462994fda5dcdc480f3fcc69",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/failure.json": {
+      "sha256": "53e8ef82c15530c98f3437a7b04e4ee31ed7cc3e5ca5a86bd1d9cb7ee438df06",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/forecast_1280_mid.png": {
+      "sha256": "8b6e2d8194b1e421b4878c1b7b6192845de426cec0549586877661577e9e4aa6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/forecast_1280_top.png": {
+      "sha256": "23246aa85803cfd4945c9c3f1b0e1437b624945e5c4597e22868e86e8a32c2cf",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/inventory_1280_mid.png": {
+      "sha256": "990ee09cfbd2bfd5fa665ce70ff676ff58a48c903914039320555c964568c2dc",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/inventory_1280_top.png": {
+      "sha256": "2fcdf02f9f281a2c378e73f7076f0c74af5c3b9a44509558dfbe2197e1404ff3",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/orders_1280_mid.png": {
+      "sha256": "81264e8e67e56e226d82e2a3c93cb6bcd77d93074e28e751308e415605b3be39",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/orders_1280_top.png": {
+      "sha256": "df0a1ccb716d2bcacb4d8bee2e7fe89bafb5890efdd738f7f729cc20db6372b7",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/overview_1280_mid.png": {
+      "sha256": "e8a4a9f18a45e0904e617ac97c4de46d0608988ac09134d2624907c5b268b333",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/overview_1280_top.png": {
+      "sha256": "5a5dbe1eaf4d30e24f2748b2eac1904ef668f902e70eae9cb566e71a8afd7191",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_01/server.log": {
+      "sha256": "1db2c12cdc09c5610315d16e384b99b95e435703f35649ea8c68982a34de07bf",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_02/actions.json": {
+      "sha256": "c40b3bf096bc8fcfd2d1267ee24b89f64a5b83fd42039c48bad1a8d99e051ed0",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_02/failure.json": {
+      "sha256": "da730a0becfbc82123c136361a76f1408f65644d34536d6faff3045d607aa7c4",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_02/interaction_failure.html": {
+      "sha256": "e3da01b1c56804025768160b3a9abea9cd796d89cd1cc77edbd947fbe7dec984",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_02/interaction_failure.png": {
+      "sha256": "1e293a43805fbc9195666392954a22f095c67b7d2911a30b0d6ec9415357ef69",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_02/interaction_failure_trace.zip": {
+      "sha256": "0015f71efaeb23857934c5ad1c5ac41fee044c0dd3f1bd670e09c6abfb684ce4",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_02/server.log": {
+      "sha256": "d8db3b3bee3c0bae986e531c0af74efeb18c36e7791a5867c5d1a5cfe82d2dad",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_03/actions.json": {
+      "sha256": "004a450c357d41c43cf11b9aa174acbb5d40e9cd6a39254e3bb15bf2b7a67b8a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_03/failure.json": {
+      "sha256": "da730a0becfbc82123c136361a76f1408f65644d34536d6faff3045d607aa7c4",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_03/interaction_failure.html": {
+      "sha256": "74089fd6c04ea82c3b58e802b79fbb30c1a0423cb7f4a81ff824cdf0d1819583",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_03/interaction_failure.png": {
+      "sha256": "a6081e6e57f834537140eb0ed0487be0b0eafc0d44ba24a8eb9e58f2b8ce76d2",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_03/interaction_failure_trace.zip": {
+      "sha256": "d2141b11bdd5d17974d3ce8d54de53a7a1b59dae52d0997effe3cabef1ce6c81",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_03/server.log": {
+      "sha256": "8dfa1f2ca104c58e3e623b9d567f1d6c97a2c52ee9bdada363740c135c61e876",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_03/downloads/history_filtered.csv": {
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_04/actions.json": {
+      "sha256": "004a450c357d41c43cf11b9aa174acbb5d40e9cd6a39254e3bb15bf2b7a67b8a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_04/failure.json": {
+      "sha256": "eeb0efd7ef14a716c6b0712de1f9724b7cc4519b4aa865f57b087cce28f5d79f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_04/interaction_failure.html": {
+      "sha256": "28ffc71fc1b4a2196bf1fb5563f36c7abff5f698a3711b71073ae2f8d3c4b13f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_04/interaction_failure.png": {
+      "sha256": "b73a8e03234a3ef334316bb5e35d9b0ba99d3bad07840ad852f0b7f7d18e8d80",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_04/interaction_failure_trace.zip": {
+      "sha256": "ef006144e144016a5e3dd36602694da961ff40749a144c803834e08da33e648d",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_04/server.log": {
+      "sha256": "cd6795a586d94b7a364046eb23f348c207d76a89fc431f3e37dd57d39f9c360c",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_04/downloads/history_filtered.csv": {
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_05/actions.json": {
+      "sha256": "004a450c357d41c43cf11b9aa174acbb5d40e9cd6a39254e3bb15bf2b7a67b8a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_05/failure.json": {
+      "sha256": "603fd18763c39efbe7e1c9e155c46e8d994b31982adc3b31022d98a33d9706d7",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_05/interaction_failure.html": {
+      "sha256": "33c8d1c98807ec6489658bd0f8526e325fc40d069b1ded820be5c702d70e0cd2",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_05/interaction_failure.png": {
+      "sha256": "98c656427bb29153449ff3a5d047ed655b295a95b21058ed304a00e1e1db9d20",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_05/interaction_failure_trace.zip": {
+      "sha256": "ae45b04e00046a5409eae0ac98b46e3ad98a21bf9accb25663be69e8a2f30cbc",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_05/server.log": {
+      "sha256": "7f5ab01449a18fa26bf7d71cd54822c1c8a1b4c4cb7a015ed656934636dfcb26",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_05/downloads/history_filtered.csv": {
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_06/actions.json": {
+      "sha256": "e054df24d4599dcf1540eea2bb521f555e436e7f5e33a21f12f70eb12528fcad",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_06/failure.json": {
+      "sha256": "da730a0becfbc82123c136361a76f1408f65644d34536d6faff3045d607aa7c4",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_06/interaction_failure.html": {
+      "sha256": "61e3cb77aa387243fef76764176a665f062ad4bc5815b7d1618ce64d9c7e559c",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_06/interaction_failure.png": {
+      "sha256": "25b2040044940a017db85a1b898aaeffa7cd75159e9d826fb8ff9a292c605e66",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_06/interaction_failure_trace.zip": {
+      "sha256": "63b9bacdaea86d03ad4cadf4d0988105671ea2dc5fe43dcfb61bf3e212835221",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_06/server.log": {
+      "sha256": "38972d5842d21de9b1c6d36aceb41df0a7397b258ae8ac4a6aea766d583a175e",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_06/downloads/attention.csv": {
+      "sha256": "248c174445e5d08708cf9685df22a657e7a0fbf083c50e76a59e2fd7f4d6640f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_06/downloads/demand_coverage.csv": {
+      "sha256": "a1804ef4ce28db2b77e2d0f4079eb30652a0060a7689cf3d6e508411551ef090",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_06/downloads/history_filtered.csv": {
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_07/actions.json": {
+      "sha256": "e054df24d4599dcf1540eea2bb521f555e436e7f5e33a21f12f70eb12528fcad",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_07/failure.json": {
+      "sha256": "5a3bbe85e99a004bdf53b4a0268fa1d945c06b78fa836a3d73bdeddf5395e2a2",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_07/interaction_failure.html": {
+      "sha256": "49403b9144fdd7b7d241744b433c1a1dbf88d02f990037bd39609327c570b789",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_07/interaction_failure.png": {
+      "sha256": "1a92f2da48bfad1714f71fd0f0b0a485ec76238e21d071e5b459de012082b54d",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_07/interaction_failure_trace.zip": {
+      "sha256": "642dfa9fd781e1f8a7e2fd59596998062ece39e97c7624e28f8a69a4521c1b1f",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_07/server.log": {
+      "sha256": "5641de062cfef22f1f8f03f80221a44f4ede30e6aae6c7aab2cb373b54b75d3e",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_07/downloads/attention.csv": {
+      "sha256": "248c174445e5d08708cf9685df22a657e7a0fbf083c50e76a59e2fd7f4d6640f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_07/downloads/demand_coverage.csv": {
+      "sha256": "a1804ef4ce28db2b77e2d0f4079eb30652a0060a7689cf3d6e508411551ef090",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_07/downloads/history_filtered.csv": {
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/actions.json": {
+      "sha256": "a39c4901ae0a2663663475df19b4aa666d962ce331f472fa4d3490a018f90058",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/failure.json": {
+      "sha256": "db24abfc7a1664267e9c9c500a90c05799a6a247e91b9ea1a83b2ab35ec294b3",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/interaction_failure.html": {
+      "sha256": "5d6d7fcd8a8ea4b955045939364735c64cd2052a4c552ce554d2af97c398ada2",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/interaction_failure.png": {
+      "sha256": "2a8ed72133c7839dd9efcac7ddad7e7c9823f8ea4ae930781a57ee36314172b6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/interaction_failure_trace.zip": {
+      "sha256": "93d0b7fbba64dfe17643871026b19da551036ab709be52dd7277bdf399ae3168",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/server.log": {
+      "sha256": "bfa8f631bf48b5d1134cc5670c3dde59d586e783cecc27d035049e0b876bde3f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/downloads/all_models.csv": {
+      "sha256": "8ff1140f9d0d422580a39073cd727889ffd4f2168034ba78074b758b4493fca9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/downloads/attention.csv": {
+      "sha256": "248c174445e5d08708cf9685df22a657e7a0fbf083c50e76a59e2fd7f4d6640f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/downloads/comparison.csv": {
+      "sha256": "5aa607812c952d50179ef435705e4b08ee62a8eb961a0b39741343b75bbd8610",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/downloads/demand_coverage.csv": {
+      "sha256": "a1804ef4ce28db2b77e2d0f4079eb30652a0060a7689cf3d6e508411551ef090",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/downloads/forecast.csv": {
+      "sha256": "1aae1c3c128df817eccdf4feff2d241ecdab64750151c1ac47271505da847e27",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/downloads/history_filtered.csv": {
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/downloads/inventory.csv": {
+      "sha256": "585a800882844ba6d5b43f3b6cedeffc5996553a9169a56c3c7795a08656c2c6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/downloads/orders_original.csv": {
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/downloads/representatives.csv": {
+      "sha256": "bcaef087a48d6de22017c54994ab2a8c9e037c382d725a2c78a980c7e1f93dab",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_08/downloads/runtime.csv": {
+      "sha256": "938718e5f6cedafda11a71c7728bd771162fc06a6fff653b02f7cfefc897260c",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/actions.json": {
+      "sha256": "b8631863010a9e7f05b2f72b99c1cba21266cff31858547cabfc89a8d7f4eccf",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/failure.json": {
+      "sha256": "98647538d523bd00c953d066a3a34b8c517baac61488112baedb2f3709019583",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/interaction_failure.html": {
+      "sha256": "acbc4cb8e286d5e5cb509f1357a2a638207847c8bc14205287c2ad2a21563ab2",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/interaction_failure.png": {
+      "sha256": "fbd902b25c45c920f3cb4276e5e87f7c1d117c0ec3548ac620b1e2829dffc421",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/interaction_failure_trace.zip": {
+      "sha256": "003ac27499d43417e6c0cd3ca95a745cf7e1d91e2b5bcd213a271ced6bf411bf",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/server.log": {
+      "sha256": "50d346fb426377af673739bcc41b29078c4e564e115653984a2432d8864f7a7e",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/downloads/all_models.csv": {
+      "sha256": "8ff1140f9d0d422580a39073cd727889ffd4f2168034ba78074b758b4493fca9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/downloads/attention.csv": {
+      "sha256": "248c174445e5d08708cf9685df22a657e7a0fbf083c50e76a59e2fd7f4d6640f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/downloads/comparison.csv": {
+      "sha256": "5aa607812c952d50179ef435705e4b08ee62a8eb961a0b39741343b75bbd8610",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/downloads/demand_coverage.csv": {
+      "sha256": "a1804ef4ce28db2b77e2d0f4079eb30652a0060a7689cf3d6e508411551ef090",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/downloads/forecast.csv": {
+      "sha256": "1aae1c3c128df817eccdf4feff2d241ecdab64750151c1ac47271505da847e27",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/downloads/history_filtered.csv": {
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/downloads/inventory.csv": {
+      "sha256": "585a800882844ba6d5b43f3b6cedeffc5996553a9169a56c3c7795a08656c2c6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/downloads/orders_empty_view.csv": {
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/downloads/orders_original.csv": {
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/downloads/representatives.csv": {
+      "sha256": "bcaef087a48d6de22017c54994ab2a8c9e037c382d725a2c78a980c7e1f93dab",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_09/downloads/runtime.csv": {
+      "sha256": "938718e5f6cedafda11a71c7728bd771162fc06a6fff653b02f7cfefc897260c",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_10/actions.json": {
+      "sha256": "83762189fd3e2353e5c1f17106b30ec757a711f4357c2fc09a774c6bf9a78fba",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_10/failure.json": {
+      "sha256": "ac7335f9febee086d08c8df7b9990baf2533dd23fc65a03342e81452cf73721c",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_10/interaction_failure.html": {
+      "sha256": "45ae73cefbaa7e7c81792ff082ea8e2d8c93d0293d22797d37ee128a173e49be",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_10/interaction_failure.png": {
+      "sha256": "72754a383e917165329e09e6477a6c576cf1802dff5f92f3d6f40d7ddf571211",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_10/interaction_failure_trace.zip": {
+      "sha256": "65c32289410e49a6d4c440ba8f9d14d651230f2178dec59fbab6f222eaf20ea9",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_10/server.log": {
+      "sha256": "af11da1dbd17b701bd964a133c4d9fd812ac34f9cf3efa198fef7e512a0c56f0",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_10/downloads/attention.csv": {
+      "sha256": "248c174445e5d08708cf9685df22a657e7a0fbf083c50e76a59e2fd7f4d6640f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_10/downloads/demand_coverage.csv": {
+      "sha256": "a1804ef4ce28db2b77e2d0f4079eb30652a0060a7689cf3d6e508411551ef090",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_10/downloads/forecast.csv": {
+      "sha256": "1aae1c3c128df817eccdf4feff2d241ecdab64750151c1ac47271505da847e27",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_10/downloads/history_filtered.csv": {
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_11/actions.json": {
+      "sha256": "83762189fd3e2353e5c1f17106b30ec757a711f4357c2fc09a774c6bf9a78fba",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_11/failure.json": {
+      "sha256": "0daebb0543377702ed87ea61276908fbf5e9c12aa6080452c2cc270c498cb297",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_11/interaction_failure.html": {
+      "sha256": "95c7eb830f88af9c2ba5895d141f0bc0414d3c3e4cdd1cbbc352ee5f8c8a89b3",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_11/interaction_failure.png": {
+      "sha256": "72754a383e917165329e09e6477a6c576cf1802dff5f92f3d6f40d7ddf571211",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_11/interaction_failure_trace.zip": {
+      "sha256": "a414c40699579dbdbc26e825202766eabccccdc48d3d72b10ed47b21db38101f",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_11/server.log": {
+      "sha256": "1e23ea43918836098b758b4591a0a43250f41dceed16f96a96d94996e9d98dfc",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_11/downloads/attention.csv": {
+      "sha256": "248c174445e5d08708cf9685df22a657e7a0fbf083c50e76a59e2fd7f4d6640f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_11/downloads/demand_coverage.csv": {
+      "sha256": "a1804ef4ce28db2b77e2d0f4079eb30652a0060a7689cf3d6e508411551ef090",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_11/downloads/forecast.csv": {
+      "sha256": "1aae1c3c128df817eccdf4feff2d241ecdab64750151c1ac47271505da847e27",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_11/downloads/history_filtered.csv": {
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/actions.json": {
+      "sha256": "70cee89d90bb75b16404ff9d79f68dcdcc62295f70c748475aebc24cf93da1c0",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/checks.json": {
+      "sha256": "ba06005129e79f56a81f8ae0c510fe866ab5415b70b19320d87708b9fe103ab1",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/order_selected.png": {
+      "sha256": "512a9a91d09d08b2642cf608db3b5b7aabb525be7627221c1d72ea30bac4736a",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/server.log": {
+      "sha256": "4fea36690950d6c0c4fa8bc916977294dc1fc8d02889acf84d8d8cc4b42d29a6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/trace.zip": {
+      "sha256": "39b0969abe6e8d7ce3ff17370493046840a6cff60fa83c13f364bdc7e27196bc",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/downloads/advanced_orders.csv": {
+      "sha256": "0ce0cd1545b04f91d8fc569cbc95c50444d72fd07c66b85b28d4a740cc32cdc3",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/downloads/all_models.csv": {
+      "sha256": "8ff1140f9d0d422580a39073cd727889ffd4f2168034ba78074b758b4493fca9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/downloads/attention.csv": {
+      "sha256": "248c174445e5d08708cf9685df22a657e7a0fbf083c50e76a59e2fd7f4d6640f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/downloads/comparison.csv": {
+      "sha256": "5aa607812c952d50179ef435705e4b08ee62a8eb961a0b39741343b75bbd8610",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/downloads/demand_coverage.csv": {
+      "sha256": "a1804ef4ce28db2b77e2d0f4079eb30652a0060a7689cf3d6e508411551ef090",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/downloads/forecast.csv": {
+      "sha256": "1aae1c3c128df817eccdf4feff2d241ecdab64750151c1ac47271505da847e27",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/downloads/history_filtered.csv": {
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/downloads/inventory.csv": {
+      "sha256": "585a800882844ba6d5b43f3b6cedeffc5996553a9169a56c3c7795a08656c2c6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/downloads/orders_empty_view.csv": {
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/downloads/orders_original.csv": {
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/downloads/representatives.csv": {
+      "sha256": "bcaef087a48d6de22017c54994ab2a8c9e037c382d725a2c78a980c7e1f93dab",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_12/downloads/runtime.csv": {
+      "sha256": "938718e5f6cedafda11a71c7728bd771162fc06a6fff653b02f7cfefc897260c",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/actions.json": {
+      "sha256": "70cee89d90bb75b16404ff9d79f68dcdcc62295f70c748475aebc24cf93da1c0",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/checks.json": {
+      "sha256": "8f78f4f99199ccea4cae058a65cb0bdf79f57fbc52f3c99812d1e3d10aa7aad7",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/order_selected.png": {
+      "sha256": "8cd3aeafa2f0e37656760d5abe5eb93a531934f57dcdd3c524aa98f8584824d1",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/server.log": {
+      "sha256": "b4bd751b0e36fe8c8e92f773ca9055275021f20c8b91c4f954f91b7ed74b61bb",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/trace.zip": {
+      "sha256": "bb7490274be95c77ddedb03b91c4f040c9e43ac36a34ebba269dcd30833cb352",
+      "local_only": true
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/downloads/advanced_orders.csv": {
+      "sha256": "0ce0cd1545b04f91d8fc569cbc95c50444d72fd07c66b85b28d4a740cc32cdc3",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/downloads/all_models.csv": {
+      "sha256": "8ff1140f9d0d422580a39073cd727889ffd4f2168034ba78074b758b4493fca9",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/downloads/attention.csv": {
+      "sha256": "248c174445e5d08708cf9685df22a657e7a0fbf083c50e76a59e2fd7f4d6640f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/downloads/comparison.csv": {
+      "sha256": "5aa607812c952d50179ef435705e4b08ee62a8eb961a0b39741343b75bbd8610",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/downloads/demand_coverage.csv": {
+      "sha256": "a1804ef4ce28db2b77e2d0f4079eb30652a0060a7689cf3d6e508411551ef090",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/downloads/forecast.csv": {
+      "sha256": "1aae1c3c128df817eccdf4feff2d241ecdab64750151c1ac47271505da847e27",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/downloads/history_filtered.csv": {
+      "sha256": "1c91f713ea7af091087d67c3f6eadedb6cf2b6f6e4aeaeda8cc0746d19dccaa8",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/downloads/inventory.csv": {
+      "sha256": "585a800882844ba6d5b43f3b6cedeffc5996553a9169a56c3c7795a08656c2c6",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/downloads/orders_empty_view.csv": {
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/downloads/orders_original.csv": {
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/downloads/representatives.csv": {
+      "sha256": "bcaef087a48d6de22017c54994ab2a8c9e037c382d725a2c78a980c7e1f93dab",
+      "local_only": false
+    },
+    "reports/antigravity_redesign/takeover_20261204/interactions_13/downloads/runtime.csv": {
+      "sha256": "938718e5f6cedafda11a71c7728bd771162fc06a6fff653b02f7cfefc897260c",
+      "local_only": false
+    }
+  },
+  "excluded": "Independent copied workspace directories and Python caches; raw trace ZIPs kept local and hashed, not staged."
+}

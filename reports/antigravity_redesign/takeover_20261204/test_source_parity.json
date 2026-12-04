@@ -1,0 +1,12 @@
+{
+  "profile": "isolated frozen research references + current application/tests",
+  "pytest_exit_code": 0,
+  "pytest_cases": 336,
+  "collection_matches_xml": true,
+  "application_tests_and_research_assets_byte_identical_to_live": true,
+  "snapshot_runner_strict_copy_gate": "rejected because a non-pytest browser harness changed; original record retained",
+  "changed_files": [
+    "scripts/check_antigravity_takeover.py"
+  ],
+  "reason": "Browser harness was developed and executed separately on the live workspace; no application/test/ML/data/database/results change during the isolated test run."
+}

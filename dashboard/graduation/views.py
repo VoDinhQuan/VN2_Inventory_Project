@@ -81,6 +81,7 @@ def shared_filters(stamp: data.Revision, active_page: str = 'overview') -> tuple
             format_func=lambda x: 'Tất cả' if x is None else str(x),
             key='ge_store',
             persist_state='session',
+            placeholder='Tất cả',
         )
     choices = pairs if store is None else pairs.loc[pairs.store_id.eq(store)]
     products = [None] + sorted(choices.product_id.unique().tolist())
@@ -93,11 +94,13 @@ def shared_filters(stamp: data.Revision, active_page: str = 'overview') -> tuple
             format_func=lambda x: 'Tất cả' if x is None else str(x),
             key='ge_product',
             persist_state='session',
+            placeholder='Tất cả',
         )
     with c:
+        if 'ge_dates' not in st.session_state:
+            st.session_state['ge_dates'] = (date.fromisoformat(first), date.fromisoformat(last))
         period = st.date_input(
             'Phạm vi thời gian',
-            value=(date.fromisoformat(first), date.fromisoformat(last)),
             min_value=date.fromisoformat(first),
             max_value=date.fromisoformat(last),
             format='DD/MM/YYYY',
@@ -105,6 +108,7 @@ def shared_filters(stamp: data.Revision, active_page: str = 'overview') -> tuple
             persist_state='session',
         )
     active_meta: dict | None = None
+    matched_pairs = len(choices if product is None else choices.loc[choices.product_id.eq(product)])
     with d:
         if active_page in MODEL_PAGES:
             picker_key, default_exp = MODEL_PAGES[active_page]
@@ -112,7 +116,7 @@ def shared_filters(stamp: data.Revision, active_page: str = 'overview') -> tuple
         elif active_page == 'analysis':
             st.html(
                 '<div class="ri-scope-lbl">Phạm vi mô hình</div>'
-                '<div class="st-key-ri_scope_badge">Dữ liệu lịch sử VN2 · Tất cả chuỗi</div>'
+                f'<div class="st-key-ri_scope_badge">Lịch sử VN2 · {number(matched_pairs)} cặp đang lọc</div>'
             )
         else:
             st.html(
@@ -128,11 +132,10 @@ def shared_filters(stamp: data.Revision, active_page: str = 'overview') -> tuple
     with e:
         st.button('Đặt lại', icon=':material/restart_alt:', on_click=reset, key='pro_reset', width='stretch')
 
-    if len(period) != 2:
+    if not isinstance(period, (tuple, list)) or len(period) != 2:
         st.info('Chọn đủ ngày bắt đầu và kết thúc.')
         st.stop()
 
-    matched_pairs = len(choices if product is None else choices.loc[choices.product_id.eq(product)])
     scope = {
         'run_id': active_meta['run_id'] if active_meta else service.run_id(stamp, 'EXP01'),
         'store': store,
@@ -159,14 +162,16 @@ def render_notice(
             '<span class="ri-notice-sep">|</span>'
             f'<span>{escape(n_pairs)} cặp thực tế · Chỉ tuần quan sát lịch sử</span>'
         )
-        right_html = '<span>Lịch sử: 12/04/2021 – 08/04/2024</span>'
+        observed = data.observations_scoped(stamp, scope, include_test=False)
+        date_column, period_label = 'week_start', 'Lịch sử đang xem'
     elif active_page == 'compare':
         left_html = (
             '<strong>Đối chiếu 16 cấu hình &amp; 5 đại diện</strong>'
             '<span class="ri-notice-sep">|</span>'
             f'<span>{escape(n_pairs)} cặp thực tế · Giao bộ lọc đang chọn</span>'
         )
-        right_html = '<span>Score window: 29/04 – 03/06/2024</span>'
+        observed = data.score_rows(stamp, scope['run_id'], scope)
+        date_column, period_label = 'week_start', 'Tuần chấm điểm đang xem'
     else:
         meta = active_meta or data.run(stamp, scope['run_id'])
         left_html = (
@@ -174,9 +179,34 @@ def render_notice(
             '<span class="ri-notice-sep">|</span>'
             f'<span>Mô phỏng lịch sử VN2 · {escape(n_pairs)} cặp thực tế</span>'
         )
-        right_html = (
-            f"<span>Score window: {pd.Timestamp(meta['score_start']):%d/%m} – {pd.Timestamp(meta['score_end']):%d/%m/%Y}</span>"
-        )
+        date_column = 'week_start'
+        if active_page == 'inventory':
+            observed = data.run_results(stamp, meta['run_id'], scope)
+            period_label = 'Tuần mô phỏng đang xem (gồm khởi tạo nếu có)'
+        elif active_page == 'orders':
+            observed = data.query(
+                'SELECT DISTINCT decision_week FROM PurchaseOrders WHERE run_id=? AND decision_week BETWEEN ? AND ? ORDER BY decision_week',
+                (meta['run_id'], scope['start'], scope['end']), stamp)
+            date_column, period_label = 'decision_week', 'Tuần quyết định đang xem'
+        elif active_page == 'forecast':
+            clauses = ['run_id=?', 'quantile=-1', 'target_week BETWEEN ? AND ?']
+            params = [meta['run_id'], scope['start'], scope['end']]
+            for field, column in [('store','store_id'), ('product','product_id')]:
+                if scope.get(field) is not None:
+                    clauses.append(column+'=?')
+                    params.append(int(scope[field]))
+            observed = data.query(
+                'SELECT DISTINCT target_week AS week_start FROM Forecasts WHERE '+' AND '.join(clauses),
+                tuple(params), stamp)
+            period_label = 'Tuần đích trong bộ lọc chung'
+        else:
+            observed = data.score_rows(stamp, meta['run_id'], scope)
+            period_label = 'Tuần chấm điểm đang xem'
+    if observed.empty:
+        right_html = '<span>Chưa có tuần dữ liệu khớp khoảng lọc</span>'
+    else:
+        dates = pd.to_datetime(observed[date_column])
+        right_html = f'<span>{period_label}: {dates.min():%d/%m/%Y} – {dates.max():%d/%m/%Y}</span>'
     with st.container(key='ri_notice'):
         st.html(f'<div class="ri-notice-row"><span>{left_html}</span>{right_html}</div>')
 
@@ -380,6 +410,7 @@ def overview() -> None:
                     fig,
                     '',
                     'ri_overview_demand',
+                    alt=f'Nhu cầu thực tế quan sát và dự báo H{horizon} theo tuần đích, đơn vị sản phẩm',
                     x_title=None,
                     y_title='Đơn vị',
                     height=245,
@@ -473,7 +504,7 @@ def analysis() -> None:
                 (
                     f'Cờ hết hàng (In Stock = False): {stockout_pct}',
                     'Cờ hết hàng chỉ cho biết trạng thái; không xác định lượng cầu bị mất.',
-                    'red' if stockout_pct != '—' else 'blue',
+                    'red' if len(known) and known.eq(False).any() else 'green' if len(known) else 'blue',
                 ),
             ],
             title='Thông tin phân tích',
@@ -615,10 +646,9 @@ def forecast() -> None:
                 '</div>'
             )
             metrics = service.point_metrics(frame)
-            m_cols = st.columns(3)
-            for mcol, name in zip(m_cols, ['MAE', 'RMSE', 'WAPE']):
-                val = metrics.get(name, float('nan'))
-                with mcol:
+            with st.grid('auto', min_column_width=110, key='ri_forecast_scores'):
+                for name in ['MAE', 'RMSE', 'WAPE']:
+                    val = metrics.get(name, float('nan'))
                     st.metric(
                         name,
                         number(val * 100, 1, '%') if name == 'WAPE' else number(val, 3, 'đv'),
@@ -635,7 +665,7 @@ def forecast() -> None:
                 '</div></div>'
                 '<div class="ri-insight-row"><span class="ri-kicon">i</span><div>'
                 f'<div class="ri-insight-title">Origin {pd.Timestamp(origin):%d/%m/%Y}</div>'
-                f'<div class="ri-insight-body">Tổng dự báo ba tuần: {number(point.prediction.sum(), 2)} đv (thực tế: {number(point.actual.sum(), 2)} đv).</div>'
+                f'<div class="ri-insight-body">Tổng dự báo ba tuần: {number(point.prediction.sum(), 2)} đv (actual hậu kiểm đủ 3 tuần: {number(point.actual.sum(min_count=len(point)), 2)} đv).</div>'
                 '</div></div>'
             )
 
@@ -977,13 +1007,13 @@ def inventory() -> None:
                     y_title='Tổ hợp',
                     height=420,
                 )
-                st.caption('Cùng SKU và tuần chấm điểm 3–8 giao bộ lọc.')
+                st.caption('Cùng SKU và tuần chấm điểm 3–8 giao bộ lọc. Các cấu hình có thể khác cả forecast và policy; không quy toàn bộ chênh lệch cho riêng chính sách.')
 
 
 def download_orders(full: pd.DataFrame, stamp: data.Revision, prefix: str) -> None:
     """Export the complete stored decision, independently of workbench filters."""
     payload = vn2_csv(full[['store_id', 'product_id', 'Orders']], data.pairs(stamp))
-    st.caption('CSV VN2 luôn giữ toàn bộ 599 cặp theo đúng template gốc (cửa hàng, sản phẩm, lượng đặt nguyên không âm); bộ lọc chỉ thu gọn bảng xem.')
+    st.caption(f'CSV VN2 luôn giữ toàn bộ {number(len(data.pairs(stamp)))} cặp theo đúng template gốc (cửa hàng, sản phẩm, lượng đặt nguyên không âm); bộ lọc chỉ thu gọn bảng xem.')
     st.download_button('Tải đơn hàng CSV chuẩn VN2', payload, 'vn2_orders.csv', 'text/csv', key=f'{prefix}_orders_csv', type='primary')
 
 
@@ -1063,7 +1093,7 @@ def order_detail(stamp: data.Revision, scope: dict, meta: dict, prefix: str = 'g
     with st.container(key=f'ri_panel_orders_{prefix}'):
         section(
             'Danh sách đề xuất đặt hàng',
-            'Chọn một dòng trong bảng để cập nhật bảng giải thích phía trên. File VN2 luôn xuất đủ 599 cặp.',
+            'Chọn một dòng trong bảng để cập nhật bảng giải thích phía trên. File VN2 luôn xuất đủ danh mục template.',
             prefix + '_order_list',
         )
         shown = selected[['store_id', 'product_id', 'on_hand', 'pipeline', 'forecast_h1', 'forecast_h2', 'forecast_h3', 'Orders', 'status']]
@@ -1097,6 +1127,9 @@ def order_detail(stamp: data.Revision, scope: dict, meta: dict, prefix: str = 'g
             f'Dự báo H1: {number(picked.forecast_h1, 2)} | H2: {number(picked.forecast_h2, 2)} | H3: {number(picked.forecast_h3, 2)} đv · '
             f'Nhận hàng tuần {pd.Timestamp(picked.arrival_week):%d/%m/%Y}.'
         )
+        st.caption('Tồn dự kiến ngay trước khi nhận đơn mới: ' + number(picked.projected_before_receipt, 2, 'đv')
+                   + ' · Thiếu ước tính trong lead time: ' + number(picked.projected_lead_lost, 2, 'đv')
+                   + '. Đây là dự tính theo forecast, không thay thế cơ sở tồn của chính sách.')
         with st.expander('Công thức và đối chiếu chi tiết'):
             st.info('Công thức chính sách: ' + str(picked.policy_formula_vi))
             st.write(picked.reason_vi)

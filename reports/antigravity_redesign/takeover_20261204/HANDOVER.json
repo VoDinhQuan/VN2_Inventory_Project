@@ -1,0 +1,46 @@
+{
+  "run_id": "antigravity-takeover-20261204",
+  "branch": "ui/antigravity-final-redesign",
+  "base_commit": "0a0e51ff13f5be96329b870059b40af4fcfc0134",
+  "entry": "dashboard/graduation_app.py",
+  "verification": {
+    "scope": "six-page live UI and isolated frozen-reference test profile",
+    "status": "passed_in_declared_profiles",
+    "root_full_suite": {
+      "status": "failed_reference_inventory_compatibility",
+      "failures": 2,
+      "errors": 1,
+      "reason": "two UI design assets added to reference; original frozen guard retained"
+    },
+    "isolated_tests": 336,
+    "test_id_collection_matches_xml": true,
+    "strict_snapshot_copy_gate_exit": 0,
+    "current_source_matches_tested_copy_except_declared_post_test_docs": true,
+    "protected_files": 2437,
+    "changed_protected": [],
+    "browser_page_viewports": 18,
+    "plot_instances": 45,
+    "browser_actions": 45,
+    "browser_csv_files": 12,
+    "http_checks": 21,
+    "advanced_eda": "passed",
+    "database": {
+      "sha256": "3d2c374a32bc3bdbdc9f774a4e68f63b20607a8f97d0356e8f8a60d3c3e5d4c7",
+      "integrity": [
+        {
+          "quick_check": "ok"
+        }
+      ]
+    },
+    "official_configs_reconciled": 16,
+    "max_numerical_difference": 9.094947017729282e-13,
+    "freeze_tag": "4083d592b0efb1a8741c2831eaef6be66b7e1a00",
+    "research_findings_closed": false,
+    "new_official_decisions": false
+  },
+  "manual": "docs/ANTIGRAVITY_TAKEOVER_GUIDE.md",
+  "handover": "HANDOVER.md",
+  "public_push": false,
+  "merge_main": false,
+  "note": "Full root profile retains strict frozen-reference rejection; final test profile and live UI are identified explicitly."
+}

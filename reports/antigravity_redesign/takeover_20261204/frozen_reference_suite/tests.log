@@ -1,0 +1,17 @@
+........................................................................ [ 21%]
+........................................................................ [ 42%]
+........................................................................ [ 64%]
+........................................................................ [ 85%]
+................................................                         [100%]
+============================== warnings summary ===============================
+tests/test_forecasting.py::test_schema_training_vocab_and_excludes_labels
+  C:\Users\admin\Documents\VN2_Inventory_Project\reports\antigravity_redesign\takeover_20261204\frozen_reference_suite\workspace\src\forecasting.py:62: Pandas4Warning: Constructing a Categorical with a dtype and values containing non-null entries not in that dtype's categories is deprecated and will raise in a future version.
+    x[c]=v if family=='catboost' else pd.Categorical(v,categories=self.categories[c])
+
+tests/test_model_inference.py::test_fit_cutoff_roundtrip_shap_and_prediction_invariance[lightgbm]
+tests/test_model_inference.py::test_fit_cutoff_roundtrip_shap_and_prediction_invariance[lightgbm]
+  C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+    eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+336 passed, 3 warnings in 536.34s (0:08:56)

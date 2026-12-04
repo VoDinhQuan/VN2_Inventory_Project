@@ -1,6 +1,14 @@
 # Retail Inventory Intelligence — VN2
 
-## Giao diện hiện hành — Retail Analytics Redesign, 04/12/2026
+## Phiên bản hiện hành — tiếp quản Antigravity, 04/12/2026
+
+Nhánh `ui/antigravity-final-redesign` tiếp tục từ WIP `0a0e51ff`, giữ thiết kế Antigravity và entry `dashboard/graduation_app.py`. Hoàn thiện sáu trang, nhãn phạm vi/ngày lọc, reset, biểu đồ, bảng và giải thích đơn; không đổi ML/dữ liệu/database/results.
+
+Mở `run_dashboard.bat` hoặc chạy `.venv/Scripts/python.exe -m streamlit run dashboard/graduation_app.py --server.address=127.0.0.1`. [HANDOVER.md](HANDOVER.md) ghi trạng thái và cách tiếp tục; [hướng dẫn sau tiếp quản](docs/ANTIGRAVITY_TAKEOVER_GUIDE.md), [audit](reports/antigravity_redesign/takeover_20261204/TAKEOVER_AUDIT.md) và [QA/ảnh nghiệm thu](reports/antigravity_redesign/takeover_20261204/QA_REPORT.md) ghi bằng chứng thực thi.
+
+Playwright kiểm 18 tổ hợp trang/desktop, 45 biểu đồ và 45 thao tác; 12 CSV tải thật được kiểm riêng, HTTP21 đạt. Full336 tests đạt trong **snapshot có reference V1**, giữ nguyên source/manifest và có copy guard exit0. **Pytest trực tiếp ở root vẫn bị guard V1 chặn** vì hai design files trong `reference/ui/` làm inventory thành 20 thay vì 18. Dùng `scripts/run_ui_acceptance.py` theo hướng dẫn; không nới guard hoặc sửa dữ liệu để làm xanh kết quả. Đây là giới hạn profile tái lập, được công khai cùng log thất bại.
+
+## Bản trước — Retail Analytics Redesign, 04/12/2026
 
 Sáu trang tiếng Việt trên nhánh `ui/retail-redesign-20261204`: Tổng quan, Phân tích dữ liệu, Dự báo, So sánh, Tồn kho và Đặt hàng. Tổ chức lại layout chung, KPI/biểu đồ/bảng, actual–forecast tổng quan theo một horizon và giải thích quyết định chọn dòng. Dữ liệu, models và kết quả nghiên cứu được bảo toàn.
 

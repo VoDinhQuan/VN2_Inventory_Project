@@ -1,0 +1,6 @@
+{
+  "error": "Error('Locator.fill: Error: strict mode violation: locator(\".st-key-ge_dates input\") resolved to 2 elements:\\n    1) <input form=\"\" step=\"60\" type=\"date\" tabindex=\"-1\" value=\"2021-04-12\"/> aka locator(\"input[type=\\\\\"date\\\\\"]\").first\\n    2) <input form=\"\" step=\"60\" type=\"date\" tabindex=\"-1\" value=\"2024-06-03\"/> aka locator(\"input[type=\\\\\"date\\\\\"]\").nth(1)\\n\\nCall log:\\n  - waiting for locator(\".st-key-ge_dates input\")\\n')",
+  "pages": [],
+  "actions": [],
+  "js_errors": []
+}

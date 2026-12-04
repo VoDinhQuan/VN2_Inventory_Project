@@ -1,0 +1,78 @@
+2026-12-04 19:55:52.648 Uvicorn server started on 127.0.0.1:56550
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:56550
+
+2026-12-04 19:56:04.059 `alt` was empty or whitespace-only and will be ignored. Pass a non-empty description, or omit `alt`.
+Stack (most recent call last):
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 443, in _run_script_thread
+    self._run_script(request.rerun_data)
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 961, in _run_script
+    ) = exec_func_with_error_handling(code_to_exec, ctx)
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 136, in exec_func_with_error_handling
+    result = func()
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 934, in code_to_exec
+    _mpa_v1(self._main_script_path)
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 181, in _mpa_v1
+    page.run()
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\navigation\page.py", line 574, in run
+    exec(code, module.__dict__)  # noqa: S102
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\dashboard\graduation_app.py", line 122, in <module>
+    page.run()
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\navigation\page.py", line 574, in run
+    exec(code, module.__dict__)  # noqa: S102
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\dashboard\graduation_pages\overview.py", line 3, in <module>
+    overview()
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\dashboard\graduation\views.py", line 379, in overview
+    render_chart(
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\dashboard\graduation\professional.py", line 152, in chart
+    _draw()
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\dashboard\graduation\professional.py", line 146, in _draw
+    st.plotly_chart(fig, width='stretch', key=key, alt=title, config={'displayModeBar': False})
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 732, in wrapped_func
+    result = non_optional_func(*args, **kwargs)
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\elements\plotly_chart.py", line 902, in plotly_chart
+    normalized_alt = normalize_alt(alt)
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\elements\lib\utils.py", line 159, in normalize_alt
+    _LOGGER.warning("%s", _EMPTY_ALT_WARNING, stack_info=True)
+2026-12-04 19:56:07.937 `alt` was empty or whitespace-only and will be ignored. Pass a non-empty description, or omit `alt`.
+Stack (most recent call last):
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1002, in _bootstrap
+    self._bootstrap_inner()
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 443, in _run_script_thread
+    self._run_script(request.rerun_data)
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 961, in _run_script
+    ) = exec_func_with_error_handling(code_to_exec, ctx)
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\exec_code.py", line 136, in exec_func_with_error_handling
+    result = func()
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\runtime\scriptrunner\script_runner.py", line 936, in code_to_exec
+    exec(code, module.__dict__)  # noqa: S102
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\dashboard\graduation_app.py", line 122, in <module>
+    page.run()
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\navigation\page.py", line 574, in run
+    exec(code, module.__dict__)  # noqa: S102
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\dashboard\graduation_pages\overview.py", line 3, in <module>
+    overview()
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\dashboard\graduation\views.py", line 379, in overview
+    render_chart(
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\dashboard\graduation\professional.py", line 152, in chart
+    _draw()
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\dashboard\graduation\professional.py", line 146, in _draw
+    st.plotly_chart(fig, width='stretch', key=key, alt=title, config={'displayModeBar': False})
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\runtime\metrics_util.py", line 732, in wrapped_func
+    result = non_optional_func(*args, **kwargs)
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\elements\plotly_chart.py", line 902, in plotly_chart
+    normalized_alt = normalize_alt(alt)
+  File "C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\streamlit\elements\lib\utils.py", line 159, in normalize_alt
+    _LOGGER.warning("%s", _EMPTY_ALT_WARNING, stack_info=True)

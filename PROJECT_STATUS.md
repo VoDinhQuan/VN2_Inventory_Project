@@ -4,6 +4,15 @@ Cập nhật: 04/12/2026, Asia/Saigon.
 
 V1 qua Phase0–12 được bảo toàn; Phase13 audit ban đầu có Independent Review PARTIAL PASS. Phase13.1 khắc phục công cụ trong namespace mới, bản chốt schema13.1.1 đạt PASS trong phạm vi remediation. Trên nhánh riêng `ui/enterprise-dashboard-redesign`, **UI Redesign V2 (VN2 Intelligence — Enterprise Inventory Intelligence Dashboard)** đã hoàn tất nâng cấp giao diện cho toàn bộ 12 trang Streamlit từ kết quả V1 đã khóa, không thay đổi dữ liệu gốc, mô hình, simulator hay Official Test; nghiên cứu V2 (Phase 14–20) vẫn giữ nguyên trạng thái chưa triển khai.
 
+## Tiếp quản Antigravity — 04/12/2026
+
+- Trên nhánh `ui/antigravity-final-redesign`, base WIP `0a0e51ff` sau `52bd176d`; workspace sạch trước sửa. Giữ shell/logo/menu/filter ngang và sáu trang, không xây lại hoặc đổi kiến trúc/ML. Chỉ sửa có mục tiêu bốn file presentation/component/CSS; entry và launcher giữ nguyên.
+- Đã sửa alt rỗng, header 60px, nhãn scope/date theo rows, placeholder/reset/date state, actual thiếu khác 0, metric grid, phục hồi projected inventory/lead-time loss và giải thích policy. Không đổi số liệu nguồn, model hoặc kết quả thực nghiệm.
+- Trước sửa 39 UI tests đạt. Lượt live sau date-state fix 44 UI tests đạt; full336 tests cuối trong snapshot reference V1 đạt 0 fail/error/skip, 3 warnings V1, pytest 387,65 giây/subprocess 398,16 giây, copy guard/source change check exit0. Không sửa legacy tests hoặc frozen guard.
+- Full trực tiếp root ghi 333 pass, 2 fail, 1 error do thêm hai design files dưới reference/ui (20 vs 18 của manifest). Giữ nguyên kết quả thất bại và cung cấp runner snapshot độc lập; không trình bày kết quả snapshot như root đã pass. Lượt snapshot đầu 336 pass nhưng runner copy gate từ chối vì harness QA đang chỉnh; lượt cuối đã chốt không còn thay đổi.
+- Playwright Chrome 18 tổ hợp desktop (1280/1440/1920), 45 plot instances có data, 45 thao tác và 12 CSV tải thật đạt; có click dòng sản phẩm182, legend, dates/reset, đủ5 forecast models, sort/tab16, inventory, policies/What-if form/help. Browser nâng cao EDA/distribution/segmentation/checksum đạt riêng. HTTP21 đạt, đã xem ảnh thật sáu trang và đối chiếu HTML.
+- SHA2.437 protected files, đối chiếu cả baseline retail2.113/Antigravity186, SQL16 configs/CSV599, database quick_check/SHA giữ nguyên. Không sửa research source/artifacts/thesis hoặc đóng19 findings, không train/tune nghiên cứu hoặc tạo Official decisions mới, không merge/push. `HANDOVER.md`, manual và QA mới ở `reports/antigravity_redesign/takeover_20261204/`. Cài sạch, accessibility/public security, mobile và cold deep link vẫn chưa chứng nhận trong lượt này.
+
 ## Retail Analytics Redesign — 04/12/2026
 
 - Nhánh riêng `ui/retail-redesign-20261204`, base `c443cbba`, workspace sạch trước sửa. Đã đọc và render file HTML preview người dùng chỉ ở Downloads; lưu nguyên bản/SHA, chỉ dùng bố cục, không dùng dữ liệu minh họa.

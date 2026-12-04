@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "checks": [
+    "historical distribution rendered",
+    "segmentation table rendered",
+    "checksum button rendered actual second table"
+  ],
+  "js_errors": []
+}

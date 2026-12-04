@@ -1,0 +1,2098 @@
+{
+  "schema_version": 1,
+  "session_id": "s_1726c7fdc40ac1426830d184a225ecd4",
+  "status": "ready",
+  "observed_at": "2026-12-04T13:45:44Z",
+  "page": {
+    "url_path": "forecast",
+    "title": "Dự báo nhu cầu",
+    "icon": ":material/timeline:"
+  },
+  "pages": [
+    {
+      "url_path": "",
+      "title": "Tổng quan",
+      "icon": ":material/dashboard:"
+    },
+    {
+      "url_path": "analysis",
+      "title": "Phân tích dữ liệu",
+      "icon": ":material/analytics:"
+    },
+    {
+      "url_path": "forecast",
+      "title": "Dự báo nhu cầu",
+      "icon": ":material/timeline:"
+    },
+    {
+      "url_path": "compare",
+      "title": "So sánh mô hình",
+      "icon": ":material/compare_arrows:"
+    },
+    {
+      "url_path": "inventory",
+      "title": "Quản lý tồn kho",
+      "icon": ":material/inventory_2:"
+    },
+    {
+      "url_path": "orders",
+      "title": "Đề xuất đặt hàng",
+      "icon": ":material/shopping_cart:"
+    }
+  ],
+  "query_params": {},
+  "tree": {
+    "type": "root",
+    "children": [
+      {
+        "type": "main",
+        "children": [
+          {
+            "type": "container",
+            "key": "ri_topbar",
+            "children": [
+              {
+                "type": "html",
+                "props": {
+                  "body": "<div class=\"ri-topbar-inner\"><div class=\"ri-crumb\"><span class=\"ri-crumb-muted\">Không gian làm việc</span><span class=\"ri-crumb-sep\">/</span><strong>Dự báo nhu cầu</strong></div><span class=\"ri-status-tag\"><span class=\"ri-status-dot\"></span>Dữ liệu nghiên cứu · SQLite đã lưu</span></div>",
+                  "unsafe_allow_javascript": false
+                }
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "ri_header",
+            "children": [
+              {
+                "type": "columns",
+                "children": [
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "title",
+                        "props": {
+                          "body": "Dự báo nhu cầu"
+                        }
+                      },
+                      {
+                        "type": "container",
+                        "key": "pro_subtitle",
+                        "children": [
+                          {
+                            "type": "caption",
+                            "props": {
+                              "body": "Đối chiếu nhu cầu thực tế và kết quả dự báo theo từng tuần."
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "popover",
+                        "props": {
+                          "label": "Hướng dẫn",
+                          "type": "secondary",
+                          "icon": ":material/info:",
+                          "disabled": false,
+                          "open": false
+                        },
+                        "children": [
+                          {
+                            "type": "markdown",
+                            "props": {
+                              "body": "Chọn cặp Store–Product, origin và số tuần lịch sử để xem dự báo H1–H3 đã lưu và hậu kiểm với thực tế quan sát."
+                            }
+                          },
+                          {
+                            "type": "caption",
+                            "props": {
+                              "body": "Số liệu hiển thị hoàn toàn từ SQLite và artifacts kiểm chứng; không tự huấn luyện lại trên bộ Test."
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "pro_filter",
+            "children": [
+              {
+                "type": "columns",
+                "children": [
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "ge_store",
+                        "props": {
+                          "label": "Cửa hàng",
+                          "options": [
+                            "Tất cả",
+                            "0",
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5",
+                            "6",
+                            "7",
+                            "8",
+                            "9",
+                            "10",
+                            "11",
+                            "12",
+                            "13",
+                            "14",
+                            "15",
+                            "16",
+                            "17",
+                            "18",
+                            "19",
+                            "20",
+                            "21",
+                            "22",
+                            "23",
+                            "24",
+                            "25",
+                            "26",
+                            "27",
+                            "28",
+                            "29",
+                            "30",
+                            "31",
+                            "32",
+                            "33",
+                            "34",
+                            "35",
+                            "36",
+                            "37",
+                            "38",
+                            "39",
+                            "40",
+                            "41",
+                            "42",
+                            "43",
+                            "44",
+                            "45",
+                            "46",
+                            "47",
+                            "48",
+                            "49",
+                            "50",
+                            "51",
+                            "52",
+                            "53",
+                            "54",
+                            "55",
+                            "56",
+                            "57",
+                            "58",
+                            "59",
+                            "60",
+                            "61",
+                            "62",
+                            "63",
+                            "64",
+                            "65",
+                            "66"
+                          ],
+                          "placeholder": "Tất cả",
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "clearable": true,
+                        "value": null
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "ge_product",
+                        "props": {
+                          "label": "Sản phẩm",
+                          "options": [
+                            "Tất cả",
+                            "0",
+                            "1",
+                            "2",
+                            "3",
+                            "4",
+                            "5",
+                            "6",
+                            "7",
+                            "8",
+                            "9",
+                            "10",
+                            "11",
+                            "12",
+                            "13",
+                            "14",
+                            "15",
+                            "16",
+                            "17",
+                            "18",
+                            "19",
+                            "20",
+                            "21",
+                            "22",
+                            "23",
+                            "24",
+                            "25",
+                            "26",
+                            "27",
+                            "28",
+                            "29",
+                            "30",
+                            "31",
+                            "32",
+                            "33",
+                            "34",
+                            "35",
+                            "36",
+                            "37",
+                            "38",
+                            "39",
+                            "40",
+                            "41",
+                            "42",
+                            "43",
+                            "44",
+                            "45",
+                            "46",
+                            "47",
+                            "48",
+                            "49",
+                            "50",
+                            "51",
+                            "52",
+                            "53",
+                            "54",
+                            "55",
+                            "56",
+                            "57",
+                            "58",
+                            "59",
+                            "60",
+                            "61",
+                            "62",
+                            "63",
+                            "64",
+                            "65",
+                            "66",
+                            "67",
+                            "68",
+                            "69",
+                            "70",
+                            "71",
+                            "72",
+                            "73",
+                            "74",
+                            "75",
+                            "76",
+                            "77",
+                            "78",
+                            "79",
+                            "80",
+                            "81",
+                            "82",
+                            "83",
+                            "84",
+                            "85",
+                            "86",
+                            "87",
+                            "88",
+                            "89",
+                            "90",
+                            "91",
+                            "92",
+                            "93",
+                            "94",
+                            "95",
+                            "96",
+                            "97",
+                            "98",
+                            "99",
+                            "100",
+                            "101",
+                            "102",
+                            "103",
+                            "104",
+                            "105",
+                            "106",
+                            "107",
+                            "108",
+                            "109",
+                            "110",
+                            "111",
+                            "112",
+                            "113",
+                            "114",
+                            "115",
+                            "116",
+                            "117",
+                            "118",
+                            "119",
+                            "120",
+                            "121",
+                            "122",
+                            "123",
+                            "124",
+                            "125",
+                            "126",
+                            "127",
+                            "128",
+                            "129",
+                            "130",
+                            "131",
+                            "132",
+                            "133",
+                            "134",
+                            "135",
+                            "136",
+                            "137",
+                            "138",
+                            "139",
+                            "140",
+                            "141",
+                            "142",
+                            "143",
+                            "144",
+                            "145",
+                            "146",
+                            "147",
+                            "148",
+                            "149",
+                            "150",
+                            "151",
+                            "152",
+                            "153",
+                            "154",
+                            "155",
+                            "156",
+                            "157",
+                            "158",
+                            "159",
+                            "160",
+                            "161",
+                            "162",
+                            "163",
+                            "164",
+                            "165",
+                            "166",
+                            "167",
+                            "168",
+                            "169",
+                            "170",
+                            "171",
+                            "172",
+                            "173",
+                            "174",
+                            "175",
+                            "176",
+                            "177",
+                            "178",
+                            "179",
+                            "180",
+                            "181",
+                            "182",
+                            "183",
+                            "184",
+                            "185",
+                            "186",
+                            "187",
+                            "188",
+                            "189",
+                            "190",
+                            "191",
+                            "192",
+                            "193",
+                            "194",
+                            "195",
+                            "196",
+                            "197",
+                            "198",
+                            "199",
+                            "200",
+                            "201",
+                            "202",
+                            "203",
+                            "204",
+                            "205",
+                            "206",
+                            "207",
+                            "208",
+                            "209",
+                            "210",
+                            "211",
+                            "212",
+                            "213",
+                            "214",
+                            "215",
+                            "216",
+                            "217",
+                            "218",
+                            "219",
+                            "220",
+                            "221",
+                            "222",
+                            "223",
+                            "224",
+                            "225",
+                            "226",
+                            "227",
+                            "228",
+                            "229",
+                            "230",
+                            "231",
+                            "232",
+                            "233",
+                            "234",
+                            "235",
+                            "236",
+                            "237",
+                            "238",
+                            "239",
+                            "240",
+                            "241",
+                            "242",
+                            "243",
+                            "244",
+                            "245",
+                            "246",
+                            "247",
+                            "248",
+                            "249",
+                            "250",
+                            "251",
+                            "252",
+                            "253",
+                            "254",
+                            "255",
+                            "256",
+                            "257",
+                            "258",
+                            "259",
+                            "260",
+                            "261",
+                            "262",
+                            "263",
+                            "264",
+                            "265",
+                            "266",
+                            "267",
+                            "268",
+                            "269",
+                            "270",
+                            "271",
+                            "272",
+                            "273",
+                            "274",
+                            "275",
+                            "276",
+                            "277",
+                            "278",
+                            "279",
+                            "280",
+                            "281",
+                            "282",
+                            "283",
+                            "284",
+                            "285",
+                            "286",
+                            "287",
+                            "288",
+                            "289",
+                            "290",
+                            "291",
+                            "292",
+                            "293",
+                            "294",
+                            "295",
+                            "296"
+                          ],
+                          "placeholder": "Tất cả",
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "clearable": true,
+                        "value": null
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "date_input",
+                        "key": "ge_dates",
+                        "props": {
+                          "label": "Phạm vi thời gian",
+                          "min_value": "2021-04-12",
+                          "max_value": "2024-06-03",
+                          "format": "DD/MM/YYYY",
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "format": "date"
+                          },
+                          "maxItems": 2
+                        },
+                        "value": [
+                          "2021-04-12",
+                          "2024-06-03"
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "ge_forecast_model",
+                        "props": {
+                          "label": "Mô hình / chính sách đã lưu",
+                          "options": [
+                            "Official Benchmark · Đối chứng VN2",
+                            "Moving Average · Bù lên mức mục tiêu",
+                            "Croston · Bù lên mức mục tiêu",
+                            "CatBoost Raw + Scaling · Bù lên mức mục tiêu",
+                            "LightGBM Mask + Scaling · Bù lên mức mục tiêu"
+                          ],
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "value": "Moving Average · Bù lên mức mục tiêu"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "button",
+                        "key": "pro_reset",
+                        "props": {
+                          "label": "Đặt lại",
+                          "icon": ":material/restart_alt:",
+                          "type": "secondary",
+                          "disabled": false
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "ri_notice",
+            "children": [
+              {
+                "type": "html",
+                "props": {
+                  "body": "<div class=\"ri-notice-row\"><span><strong>EXP02 · ma_26 + order_up_to</strong><span class=\"ri-notice-sep\">|</span><span>Mô phỏng lịch sử VN2 · 599 cặp thực tế</span></span><span>Tuần đích trong bộ lọc chung: 15/04/2024 – 03/06/2024</span></div>",
+                  "unsafe_allow_javascript": false
+                }
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "ri_subfilter",
+            "children": [
+              {
+                "type": "columns",
+                "children": [
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "ge_forecast_pair",
+                        "props": {
+                          "label": "Chuỗi cần dự báo",
+                          "options": [
+                            "Cửa hàng 0 · Sản phẩm 126",
+                            "Cửa hàng 0 · Sản phẩm 182",
+                            "Cửa hàng 1 · Sản phẩm 124",
+                            "Cửa hàng 2 · Sản phẩm 124",
+                            "Cửa hàng 2 · Sản phẩm 126",
+                            "Cửa hàng 3 · Sản phẩm 126",
+                            "Cửa hàng 4 · Sản phẩm 124",
+                            "Cửa hàng 4 · Sản phẩm 126",
+                            "Cửa hàng 5 · Sản phẩm 126",
+                            "Cửa hàng 6 · Sản phẩm 124",
+                            "Cửa hàng 7 · Sản phẩm 126",
+                            "Cửa hàng 8 · Sản phẩm 126",
+                            "Cửa hàng 9 · Sản phẩm 49",
+                            "Cửa hàng 9 · Sản phẩm 124",
+                            "Cửa hàng 9 · Sản phẩm 126",
+                            "Cửa hàng 10 · Sản phẩm 126",
+                            "Cửa hàng 11 · Sản phẩm 126",
+                            "Cửa hàng 12 · Sản phẩm 124",
+                            "Cửa hàng 13 · Sản phẩm 103",
+                            "Cửa hàng 14 · Sản phẩm 124",
+                            "Cửa hàng 14 · Sản phẩm 126",
+                            "Cửa hàng 15 · Sản phẩm 126",
+                            "Cửa hàng 16 · Sản phẩm 126",
+                            "Cửa hàng 17 · Sản phẩm 126",
+                            "Cửa hàng 18 · Sản phẩm 124",
+                            "Cửa hàng 18 · Sản phẩm 126",
+                            "Cửa hàng 19 · Sản phẩm 17",
+                            "Cửa hàng 19 · Sản phẩm 103",
+                            "Cửa hàng 20 · Sản phẩm 126",
+                            "Cửa hàng 21 · Sản phẩm 124",
+                            "Cửa hàng 21 · Sản phẩm 126",
+                            "Cửa hàng 22 · Sản phẩm 126",
+                            "Cửa hàng 23 · Sản phẩm 124",
+                            "Cửa hàng 24 · Sản phẩm 126",
+                            "Cửa hàng 25 · Sản phẩm 124",
+                            "Cửa hàng 25 · Sản phẩm 126",
+                            "Cửa hàng 26 · Sản phẩm 126",
+                            "Cửa hàng 27 · Sản phẩm 124",
+                            "Cửa hàng 27 · Sản phẩm 126",
+                            "Cửa hàng 28 · Sản phẩm 17",
+                            "Cửa hàng 28 · Sản phẩm 103",
+                            "Cửa hàng 29 · Sản phẩm 17",
+                            "Cửa hàng 30 · Sản phẩm 126",
+                            "Cửa hàng 31 · Sản phẩm 126",
+                            "Cửa hàng 32 · Sản phẩm 124",
+                            "Cửa hàng 32 · Sản phẩm 126",
+                            "Cửa hàng 33 · Sản phẩm 126",
+                            "Cửa hàng 34 · Sản phẩm 17",
+                            "Cửa hàng 34 · Sản phẩm 103",
+                            "Cửa hàng 35 · Sản phẩm 17",
+                            "Cửa hàng 36 · Sản phẩm 124",
+                            "Cửa hàng 36 · Sản phẩm 126",
+                            "Cửa hàng 37 · Sản phẩm 103",
+                            "Cửa hàng 38 · Sản phẩm 126",
+                            "Cửa hàng 39 · Sản phẩm 17",
+                            "Cửa hàng 40 · Sản phẩm 17",
+                            "Cửa hàng 40 · Sản phẩm 103",
+                            "Cửa hàng 41 · Sản phẩm 17",
+                            "Cửa hàng 41 · Sản phẩm 103",
+                            "Cửa hàng 42 · Sản phẩm 17",
+                            "Cửa hàng 42 · Sản phẩm 103",
+                            "Cửa hàng 43 · Sản phẩm 17",
+                            "Cửa hàng 44 · Sản phẩm 17",
+                            "Cửa hàng 44 · Sản phẩm 103",
+                            "Cửa hàng 45 · Sản phẩm 17",
+                            "Cửa hàng 45 · Sản phẩm 103",
+                            "Cửa hàng 46 · Sản phẩm 126",
+                            "Cửa hàng 47 · Sản phẩm 124",
+                            "Cửa hàng 48 · Sản phẩm 126",
+                            "Cửa hàng 49 · Sản phẩm 17",
+                            "Cửa hàng 49 · Sản phẩm 103",
+                            "Cửa hàng 50 · Sản phẩm 126",
+                            "Cửa hàng 51 · Sản phẩm 124",
+                            "Cửa hàng 52 · Sản phẩm 126",
+                            "Cửa hàng 52 · Sản phẩm 239",
+                            "Cửa hàng 53 · Sản phẩm 17",
+                            "Cửa hàng 54 · Sản phẩm 17",
+                            "Cửa hàng 54 · Sản phẩm 103",
+                            "Cửa hàng 55 · Sản phẩm 103",
+                            "Cửa hàng 56 · Sản phẩm 126",
+                            "Cửa hàng 57 · Sản phẩm 17",
+                            "Cửa hàng 58 · Sản phẩm 17",
+                            "Cửa hàng 59 · Sản phẩm 126",
+                            "Cửa hàng 60 · Sản phẩm 2",
+                            "Cửa hàng 60 · Sản phẩm 3",
+                            "Cửa hàng 60 · Sản phẩm 4",
+                            "Cửa hàng 60 · Sản phẩm 7",
+                            "Cửa hàng 60 · Sản phẩm 8",
+                            "Cửa hàng 60 · Sản phẩm 10",
+                            "Cửa hàng 60 · Sản phẩm 18",
+                            "Cửa hàng 60 · Sản phẩm 19",
+                            "Cửa hàng 60 · Sản phẩm 20",
+                            "Cửa hàng 60 · Sản phẩm 21",
+                            "Cửa hàng 60 · Sản phẩm 22",
+                            "Cửa hàng 60 · Sản phẩm 23",
+                            "Cửa hàng 60 · Sản phẩm 25",
+                            "Cửa hàng 60 · Sản phẩm 28",
+                            "Cửa hàng 60 · Sản phẩm 29",
+                            "Cửa hàng 60 · Sản phẩm 30",
+                            "Cửa hàng 60 · Sản phẩm 33",
+                            "Cửa hàng 60 · Sản phẩm 39",
+                            "Cửa hàng 60 · Sản phẩm 40",
+                            "Cửa hàng 60 · Sản phẩm 41",
+                            "Cửa hàng 60 · Sản phẩm 42",
+                            "Cửa hàng 60 · Sản phẩm 45",
+                            "Cửa hàng 60 · Sản phẩm 47",
+                            "Cửa hàng 60 · Sản phẩm 48",
+                            "Cửa hàng 60 · Sản phẩm 49",
+                            "Cửa hàng 60 · Sản phẩm 51",
+                            "Cửa hàng 60 · Sản phẩm 55",
+                            "Cửa hàng 60 · Sản phẩm 56",
+                            "Cửa hàng 60 · Sản phẩm 61",
+                            "Cửa hàng 60 · Sản phẩm 64",
+                            "Cửa hàng 60 · Sản phẩm 65",
+                            "Cửa hàng 60 · Sản phẩm 67",
+                            "Cửa hàng 60 · Sản phẩm 87",
+                            "Cửa hàng 60 · Sản phẩm 88",
+                            "Cửa hàng 60 · Sản phẩm 89",
+                            "Cửa hàng 60 · Sản phẩm 91",
+                            "Cửa hàng 60 · Sản phẩm 92",
+                            "Cửa hàng 60 · Sản phẩm 94",
+                            "Cửa hàng 60 · Sản phẩm 99",
+                            "Cửa hàng 60 · Sản phẩm 100",
+                            "Cửa hàng 60 · Sản phẩm 105",
+                            "Cửa hàng 60 · Sản phẩm 106",
+                            "Cửa hàng 60 · Sản phẩm 109",
+                            "Cửa hàng 60 · Sản phẩm 111",
+                            "Cửa hàng 60 · Sản phẩm 112",
+                            "Cửa hàng 60 · Sản phẩm 114",
+                            "Cửa hàng 60 · Sản phẩm 116",
+                            "Cửa hàng 60 · Sản phẩm 121",
+                            "Cửa hàng 60 · Sản phẩm 122",
+                            "Cửa hàng 60 · Sản phẩm 124",
+                            "Cửa hàng 60 · Sản phẩm 125",
+                            "Cửa hàng 60 · Sản phẩm 126",
+                            "Cửa hàng 60 · Sản phẩm 128",
+                            "Cửa hàng 60 · Sản phẩm 153",
+                            "Cửa hàng 60 · Sản phẩm 154",
+                            "Cửa hàng 60 · Sản phẩm 156",
+                            "Cửa hàng 60 · Sản phẩm 163",
+                            "Cửa hàng 60 · Sản phẩm 164",
+                            "Cửa hàng 60 · Sản phẩm 165",
+                            "Cửa hàng 60 · Sản phẩm 166",
+                            "Cửa hàng 60 · Sản phẩm 167",
+                            "Cửa hàng 60 · Sản phẩm 168",
+                            "Cửa hàng 60 · Sản phẩm 169",
+                            "Cửa hàng 60 · Sản phẩm 170",
+                            "Cửa hàng 60 · Sản phẩm 172",
+                            "Cửa hàng 60 · Sản phẩm 174",
+                            "Cửa hàng 60 · Sản phẩm 175",
+                            "Cửa hàng 60 · Sản phẩm 176",
+                            "Cửa hàng 60 · Sản phẩm 180",
+                            "Cửa hàng 60 · Sản phẩm 192",
+                            "Cửa hàng 60 · Sản phẩm 201",
+                            "Cửa hàng 60 · Sản phẩm 210",
+                            "Cửa hàng 60 · Sản phẩm 211",
+                            "Cửa hàng 60 · Sản phẩm 213",
+                            "Cửa hàng 60 · Sản phẩm 214",
+                            "Cửa hàng 60 · Sản phẩm 215",
+                            "Cửa hàng 60 · Sản phẩm 216",
+                            "Cửa hàng 60 · Sản phẩm 226",
+                            "Cửa hàng 60 · Sản phẩm 229",
+                            "Cửa hàng 60 · Sản phẩm 235",
+                            "Cửa hàng 60 · Sản phẩm 236",
+                            "Cửa hàng 60 · Sản phẩm 237",
+                            "Cửa hàng 60 · Sản phẩm 240",
+                            "Cửa hàng 60 · Sản phẩm 243",
+                            "Cửa hàng 60 · Sản phẩm 250",
+                            "Cửa hàng 60 · Sản phẩm 263",
+                            "Cửa hàng 60 · Sản phẩm 265",
+                            "Cửa hàng 60 · Sản phẩm 266",
+                            "Cửa hàng 60 · Sản phẩm 267",
+                            "Cửa hàng 60 · Sản phẩm 268",
+                            "Cửa hàng 60 · Sản phẩm 270",
+                            "Cửa hàng 60 · Sản phẩm 272",
+                            "Cửa hàng 60 · Sản phẩm 276",
+                            "Cửa hàng 60 · Sản phẩm 278",
+                            "Cửa hàng 60 · Sản phẩm 279",
+                            "Cửa hàng 60 · Sản phẩm 280",
+                            "Cửa hàng 60 · Sản phẩm 281",
+                            "Cửa hàng 60 · Sản phẩm 282",
+                            "Cửa hàng 60 · Sản phẩm 289",
+                            "Cửa hàng 60 · Sản phẩm 296",
+                            "Cửa hàng 61 · Sản phẩm 0",
+                            "Cửa hàng 61 · Sản phẩm 2",
+                            "Cửa hàng 61 · Sản phẩm 3",
+                            "Cửa hàng 61 · Sản phẩm 4",
+                            "Cửa hàng 61 · Sản phẩm 5",
+                            "Cửa hàng 61 · Sản phẩm 7",
+                            "Cửa hàng 61 · Sản phẩm 8",
+                            "Cửa hàng 61 · Sản phẩm 9",
+                            "Cửa hàng 61 · Sản phẩm 10",
+                            "Cửa hàng 61 · Sản phẩm 11",
+                            "Cửa hàng 61 · Sản phẩm 12",
+                            "Cửa hàng 61 · Sản phẩm 13",
+                            "Cửa hàng 61 · Sản phẩm 14",
+                            "Cửa hàng 61 · Sản phẩm 15",
+                            "Cửa hàng 61 · Sản phẩm 19",
+                            "Cửa hàng 61 · Sản phẩm 20",
+                            "Cửa hàng 61 · Sản phẩm 21",
+                            "Cửa hàng 61 · Sản phẩm 22",
+                            "Cửa hàng 61 · Sản phẩm 23",
+                            "Cửa hàng 61 · Sản phẩm 24",
+                            "Cửa hàng 61 · Sản phẩm 26",
+                            "Cửa hàng 61 · Sản phẩm 27",
+                            "Cửa hàng 61 · Sản phẩm 29",
+                            "Cửa hàng 61 · Sản phẩm 30",
+                            "Cửa hàng 61 · Sản phẩm 31",
+                            "Cửa hàng 61 · Sản phẩm 32",
+                            "Cửa hàng 61 · Sản phẩm 33",
+                            "Cửa hàng 61 · Sản phẩm 34",
+                            "Cửa hàng 61 · Sản phẩm 35",
+                            "Cửa hàng 61 · Sản phẩm 36",
+                            "Cửa hàng 61 · Sản phẩm 37",
+                            "Cửa hàng 61 · Sản phẩm 38",
+                            "Cửa hàng 61 · Sản phẩm 39",
+                            "Cửa hàng 61 · Sản phẩm 42",
+                            "Cửa hàng 61 · Sản phẩm 43",
+                            "Cửa hàng 61 · Sản phẩm 44",
+                            "Cửa hàng 61 · Sản phẩm 45",
+                            "Cửa hàng 61 · Sản phẩm 46",
+                            "Cửa hàng 61 · Sản phẩm 47",
+                            "Cửa hàng 61 · Sản phẩm 48",
+                            "Cửa hàng 61 · Sản phẩm 49",
+                            "Cửa hàng 61 · Sản phẩm 50",
+                            "Cửa hàng 61 · Sản phẩm 51",
+                            "Cửa hàng 61 · Sản phẩm 52",
+                            "Cửa hàng 61 · Sản phẩm 53",
+                            "Cửa hàng 61 · Sản phẩm 54",
+                            "Cửa hàng 61 · Sản phẩm 57",
+                            "Cửa hàng 61 · Sản phẩm 58",
+                            "Cửa hàng 61 · Sản phẩm 59",
+                            "Cửa hàng 61 · Sản phẩm 60",
+                            "Cửa hàng 61 · Sản phẩm 61",
+                            "Cửa hàng 61 · Sản phẩm 62",
+                            "Cửa hàng 61 · Sản phẩm 63",
+                            "Cửa hàng 61 · Sản phẩm 64",
+                            "Cửa hàng 61 · Sản phẩm 65",
+                            "Cửa hàng 61 · Sản phẩm 66",
+                            "Cửa hàng 61 · Sản phẩm 67",
+                            "Cửa hàng 61 · Sản phẩm 68",
+                            "Cửa hàng 61 · Sản phẩm 69",
+                            "Cửa hàng 61 · Sản phẩm 70",
+                            "Cửa hàng 61 · Sản phẩm 71",
+                            "Cửa hàng 61 · Sản phẩm 73",
+                            "Cửa hàng 61 · Sản phẩm 75",
+                            "Cửa hàng 61 · Sản phẩm 76",
+                            "Cửa hàng 61 · Sản phẩm 78",
+                            "Cửa hàng 61 · Sản phẩm 79",
+                            "Cửa hàng 61 · Sản phẩm 80",
+                            "Cửa hàng 61 · Sản phẩm 81",
+                            "Cửa hàng 61 · Sản phẩm 82",
+                            "Cửa hàng 61 · Sản phẩm 83",
+                            "Cửa hàng 61 · Sản phẩm 85",
+                            "Cửa hàng 61 · Sản phẩm 87",
+                            "Cửa hàng 61 · Sản phẩm 88",
+                            "Cửa hàng 61 · Sản phẩm 89",
+                            "Cửa hàng 61 · Sản phẩm 91",
+                            "Cửa hàng 61 · Sản phẩm 92",
+                            "Cửa hàng 61 · Sản phẩm 94",
+                            "Cửa hàng 61 · Sản phẩm 95",
+                            "Cửa hàng 61 · Sản phẩm 98",
+                            "Cửa hàng 61 · Sản phẩm 99",
+                            "Cửa hàng 61 · Sản phẩm 100",
+                            "Cửa hàng 61 · Sản phẩm 101",
+                            "Cửa hàng 61 · Sản phẩm 105",
+                            "Cửa hàng 61 · Sản phẩm 107",
+                            "Cửa hàng 61 · Sản phẩm 108",
+                            "Cửa hàng 61 · Sản phẩm 109",
+                            "Cửa hàng 61 · Sản phẩm 110",
+                            "Cửa hàng 61 · Sản phẩm 113",
+                            "Cửa hàng 61 · Sản phẩm 114",
+                            "Cửa hàng 61 · Sản phẩm 115",
+                            "Cửa hàng 61 · Sản phẩm 119",
+                            "Cửa hàng 61 · Sản phẩm 120",
+                            "Cửa hàng 61 · Sản phẩm 121",
+                            "Cửa hàng 61 · Sản phẩm 123",
+                            "Cửa hàng 61 · Sản phẩm 124",
+                            "Cửa hàng 61 · Sản phẩm 126",
+                            "Cửa hàng 61 · Sản phẩm 127",
+                            "Cửa hàng 61 · Sản phẩm 128",
+                            "Cửa hàng 61 · Sản phẩm 129",
+                            "Cửa hàng 61 · Sản phẩm 130",
+                            "Cửa hàng 61 · Sản phẩm 131",
+                            "Cửa hàng 61 · Sản phẩm 132",
+                            "Cửa hàng 61 · Sản phẩm 133",
+                            "Cửa hàng 61 · Sản phẩm 134",
+                            "Cửa hàng 61 · Sản phẩm 135",
+                            "Cửa hàng 61 · Sản phẩm 136",
+                            "Cửa hàng 61 · Sản phẩm 137",
+                            "Cửa hàng 61 · Sản phẩm 138",
+                            "Cửa hàng 61 · Sản phẩm 139",
+                            "Cửa hàng 61 · Sản phẩm 140",
+                            "Cửa hàng 61 · Sản phẩm 141",
+                            "Cửa hàng 61 · Sản phẩm 142",
+                            "Cửa hàng 61 · Sản phẩm 144",
+                            "Cửa hàng 61 · Sản phẩm 145",
+                            "Cửa hàng 61 · Sản phẩm 146",
+                            "Cửa hàng 61 · Sản phẩm 148",
+                            "Cửa hàng 61 · Sản phẩm 149",
+                            "Cửa hàng 61 · Sản phẩm 150",
+                            "Cửa hàng 61 · Sản phẩm 152",
+                            "Cửa hàng 61 · Sản phẩm 153",
+                            "Cửa hàng 61 · Sản phẩm 154",
+                            "Cửa hàng 61 · Sản phẩm 155",
+                            "Cửa hàng 61 · Sản phẩm 156",
+                            "Cửa hàng 61 · Sản phẩm 157",
+                            "Cửa hàng 61 · Sản phẩm 158",
+                            "Cửa hàng 61 · Sản phẩm 166",
+                            "Cửa hàng 61 · Sản phẩm 167",
+                            "Cửa hàng 61 · Sản phẩm 168",
+                            "Cửa hàng 61 · Sản phẩm 173",
+                            "Cửa hàng 61 · Sản phẩm 175",
+                            "Cửa hàng 61 · Sản phẩm 178",
+                            "Cửa hàng 61 · Sản phẩm 179",
+                            "Cửa hàng 61 · Sản phẩm 180",
+                            "Cửa hàng 61 · Sản phẩm 181",
+                            "Cửa hàng 61 · Sản phẩm 183",
+                            "Cửa hàng 61 · Sản phẩm 184",
+                            "Cửa hàng 61 · Sản phẩm 185",
+                            "Cửa hàng 61 · Sản phẩm 187",
+                            "Cửa hàng 61 · Sản phẩm 188",
+                            "Cửa hàng 61 · Sản phẩm 190",
+                            "Cửa hàng 61 · Sản phẩm 192",
+                            "Cửa hàng 61 · Sản phẩm 194",
+                            "Cửa hàng 61 · Sản phẩm 195",
+                            "Cửa hàng 61 · Sản phẩm 196",
+                            "Cửa hàng 61 · Sản phẩm 197",
+                            "Cửa hàng 61 · Sản phẩm 198",
+                            "Cửa hàng 61 · Sản phẩm 199",
+                            "Cửa hàng 61 · Sản phẩm 200",
+                            "Cửa hàng 61 · Sản phẩm 201",
+                            "Cửa hàng 61 · Sản phẩm 202",
+                            "Cửa hàng 61 · Sản phẩm 208",
+                            "Cửa hàng 61 · Sản phẩm 210",
+                            "Cửa hàng 61 · Sản phẩm 211",
+                            "Cửa hàng 61 · Sản phẩm 212",
+                            "Cửa hàng 61 · Sản phẩm 213",
+                            "Cửa hàng 61 · Sản phẩm 214",
+                            "Cửa hàng 61 · Sản phẩm 215",
+                            "Cửa hàng 61 · Sản phẩm 216",
+                            "Cửa hàng 61 · Sản phẩm 217",
+                            "Cửa hàng 61 · Sản phẩm 218",
+                            "Cửa hàng 61 · Sản phẩm 219",
+                            "Cửa hàng 61 · Sản phẩm 220",
+                            "Cửa hàng 61 · Sản phẩm 221",
+                            "Cửa hàng 61 · Sản phẩm 222",
+                            "Cửa hàng 61 · Sản phẩm 223",
+                            "Cửa hàng 61 · Sản phẩm 224",
+                            "Cửa hàng 61 · Sản phẩm 226",
+                            "Cửa hàng 61 · Sản phẩm 230",
+                            "Cửa hàng 61 · Sản phẩm 231",
+                            "Cửa hàng 61 · Sản phẩm 232",
+                            "Cửa hàng 61 · Sản phẩm 233",
+                            "Cửa hàng 61 · Sản phẩm 234",
+                            "Cửa hàng 61 · Sản phẩm 238",
+                            "Cửa hàng 61 · Sản phẩm 239",
+                            "Cửa hàng 61 · Sản phẩm 241",
+                            "Cửa hàng 61 · Sản phẩm 242",
+                            "Cửa hàng 61 · Sản phẩm 244",
+                            "Cửa hàng 61 · Sản phẩm 245",
+                            "Cửa hàng 61 · Sản phẩm 246",
+                            "Cửa hàng 61 · Sản phẩm 247",
+                            "Cửa hàng 61 · Sản phẩm 248",
+                            "Cửa hàng 61 · Sản phẩm 249",
+                            "Cửa hàng 61 · Sản phẩm 251",
+                            "Cửa hàng 61 · Sản phẩm 252",
+                            "Cửa hàng 61 · Sản phẩm 253",
+                            "Cửa hàng 61 · Sản phẩm 254",
+                            "Cửa hàng 61 · Sản phẩm 255",
+                            "Cửa hàng 61 · Sản phẩm 256",
+                            "Cửa hàng 61 · Sản phẩm 257",
+                            "Cửa hàng 61 · Sản phẩm 258",
+                            "Cửa hàng 61 · Sản phẩm 259",
+                            "Cửa hàng 61 · Sản phẩm 260",
+                            "Cửa hàng 61 · Sản phẩm 261",
+                            "Cửa hàng 61 · Sản phẩm 262",
+                            "Cửa hàng 61 · Sản phẩm 263",
+                            "Cửa hàng 61 · Sản phẩm 264",
+                            "Cửa hàng 61 · Sản phẩm 265",
+                            "Cửa hàng 61 · Sản phẩm 266",
+                            "Cửa hàng 61 · Sản phẩm 267",
+                            "Cửa hàng 61 · Sản phẩm 268",
+                            "Cửa hàng 61 · Sản phẩm 269",
+                            "Cửa hàng 61 · Sản phẩm 271",
+                            "Cửa hàng 61 · Sản phẩm 272",
+                            "Cửa hàng 61 · Sản phẩm 273",
+                            "Cửa hàng 61 · Sản phẩm 274",
+                            "Cửa hàng 61 · Sản phẩm 275",
+                            "Cửa hàng 61 · Sản phẩm 276",
+                            "Cửa hàng 61 · Sản phẩm 277",
+                            "Cửa hàng 61 · Sản phẩm 278",
+                            "Cửa hàng 61 · Sản phẩm 279",
+                            "Cửa hàng 61 · Sản phẩm 280",
+                            "Cửa hàng 61 · Sản phẩm 281",
+                            "Cửa hàng 61 · Sản phẩm 282",
+                            "Cửa hàng 61 · Sản phẩm 284",
+                            "Cửa hàng 61 · Sản phẩm 285",
+                            "Cửa hàng 61 · Sản phẩm 286",
+                            "Cửa hàng 61 · Sản phẩm 287",
+                            "Cửa hàng 61 · Sản phẩm 288",
+                            "Cửa hàng 61 · Sản phẩm 289",
+                            "Cửa hàng 61 · Sản phẩm 291",
+                            "Cửa hàng 61 · Sản phẩm 292",
+                            "Cửa hàng 61 · Sản phẩm 293",
+                            "Cửa hàng 61 · Sản phẩm 295",
+                            "Cửa hàng 61 · Sản phẩm 296",
+                            "Cửa hàng 62 · Sản phẩm 1",
+                            "Cửa hàng 62 · Sản phẩm 2",
+                            "Cửa hàng 62 · Sản phẩm 6",
+                            "Cửa hàng 62 · Sản phẩm 8",
+                            "Cửa hàng 62 · Sản phẩm 12",
+                            "Cửa hàng 62 · Sản phẩm 13",
+                            "Cửa hàng 62 · Sản phẩm 14",
+                            "Cửa hàng 62 · Sản phẩm 19",
+                            "Cửa hàng 62 · Sản phẩm 20",
+                            "Cửa hàng 62 · Sản phẩm 21",
+                            "Cửa hàng 62 · Sản phẩm 22",
+                            "Cửa hàng 62 · Sản phẩm 23",
+                            "Cửa hàng 62 · Sản phẩm 29",
+                            "Cửa hàng 62 · Sản phẩm 37",
+                            "Cửa hàng 62 · Sản phẩm 40",
+                            "Cửa hàng 62 · Sản phẩm 47",
+                            "Cửa hàng 62 · Sản phẩm 48",
+                            "Cửa hàng 62 · Sản phẩm 50",
+                            "Cửa hàng 62 · Sản phẩm 52",
+                            "Cửa hàng 62 · Sản phẩm 61",
+                            "Cửa hàng 62 · Sản phẩm 63",
+                            "Cửa hàng 62 · Sản phẩm 64",
+                            "Cửa hàng 62 · Sản phẩm 70",
+                            "Cửa hàng 62 · Sản phẩm 72",
+                            "Cửa hàng 62 · Sản phẩm 74",
+                            "Cửa hàng 62 · Sản phẩm 77",
+                            "Cửa hàng 62 · Sản phẩm 80",
+                            "Cửa hàng 62 · Sản phẩm 84",
+                            "Cửa hàng 62 · Sản phẩm 86",
+                            "Cửa hàng 62 · Sản phẩm 87",
+                            "Cửa hàng 62 · Sản phẩm 88",
+                            "Cửa hàng 62 · Sản phẩm 89",
+                            "Cửa hàng 62 · Sản phẩm 90",
+                            "Cửa hàng 62 · Sản phẩm 91",
+                            "Cửa hàng 62 · Sản phẩm 92",
+                            "Cửa hàng 62 · Sản phẩm 93",
+                            "Cửa hàng 62 · Sản phẩm 94",
+                            "Cửa hàng 62 · Sản phẩm 96",
+                            "Cửa hàng 62 · Sản phẩm 99",
+                            "Cửa hàng 62 · Sản phẩm 100",
+                            "Cửa hàng 62 · Sản phẩm 102",
+                            "Cửa hàng 62 · Sản phẩm 104",
+                            "Cửa hàng 62 · Sản phẩm 107",
+                            "Cửa hàng 62 · Sản phẩm 112",
+                            "Cửa hàng 62 · Sản phẩm 113",
+                            "Cửa hàng 62 · Sản phẩm 114",
+                            "Cửa hàng 62 · Sản phẩm 117",
+                            "Cửa hàng 62 · Sản phẩm 118",
+                            "Cửa hàng 62 · Sản phẩm 119",
+                            "Cửa hàng 62 · Sản phẩm 120",
+                            "Cửa hàng 62 · Sản phẩm 121",
+                            "Cửa hàng 62 · Sản phẩm 126",
+                            "Cửa hàng 62 · Sản phẩm 128",
+                            "Cửa hàng 62 · Sản phẩm 135",
+                            "Cửa hàng 62 · Sản phẩm 136",
+                            "Cửa hàng 62 · Sản phẩm 141",
+                            "Cửa hàng 62 · Sản phẩm 143",
+                            "Cửa hàng 62 · Sản phẩm 146",
+                            "Cửa hàng 62 · Sản phẩm 147",
+                            "Cửa hàng 62 · Sản phẩm 148",
+                            "Cửa hàng 62 · Sản phẩm 151",
+                            "Cửa hàng 62 · Sản phẩm 153",
+                            "Cửa hàng 62 · Sản phẩm 154",
+                            "Cửa hàng 62 · Sản phẩm 155",
+                            "Cửa hàng 62 · Sản phẩm 156",
+                            "Cửa hàng 62 · Sản phẩm 159",
+                            "Cửa hàng 62 · Sản phẩm 160",
+                            "Cửa hàng 62 · Sản phẩm 161",
+                            "Cửa hàng 62 · Sản phẩm 162",
+                            "Cửa hàng 62 · Sản phẩm 163",
+                            "Cửa hàng 62 · Sản phẩm 164",
+                            "Cửa hàng 62 · Sản phẩm 165",
+                            "Cửa hàng 62 · Sản phẩm 166",
+                            "Cửa hàng 62 · Sản phẩm 169",
+                            "Cửa hàng 62 · Sản phẩm 170",
+                            "Cửa hàng 62 · Sản phẩm 171",
+                            "Cửa hàng 62 · Sản phẩm 172",
+                            "Cửa hàng 62 · Sản phẩm 175",
+                            "Cửa hàng 62 · Sản phẩm 176",
+                            "Cửa hàng 62 · Sản phẩm 177",
+                            "Cửa hàng 62 · Sản phẩm 178",
+                            "Cửa hàng 62 · Sản phẩm 190",
+                            "Cửa hàng 62 · Sản phẩm 191",
+                            "Cửa hàng 62 · Sản phẩm 192",
+                            "Cửa hàng 62 · Sản phẩm 198",
+                            "Cửa hàng 62 · Sản phẩm 199",
+                            "Cửa hàng 62 · Sản phẩm 202",
+                            "Cửa hàng 62 · Sản phẩm 203",
+                            "Cửa hàng 62 · Sản phẩm 204",
+                            "Cửa hàng 62 · Sản phẩm 205",
+                            "Cửa hàng 62 · Sản phẩm 206",
+                            "Cửa hàng 62 · Sản phẩm 209",
+                            "Cửa hàng 62 · Sản phẩm 210",
+                            "Cửa hàng 62 · Sản phẩm 213",
+                            "Cửa hàng 62 · Sản phẩm 214",
+                            "Cửa hàng 62 · Sản phẩm 216",
+                            "Cửa hàng 62 · Sản phẩm 217",
+                            "Cửa hàng 62 · Sản phẩm 218",
+                            "Cửa hàng 62 · Sản phẩm 224",
+                            "Cửa hàng 62 · Sản phẩm 225",
+                            "Cửa hàng 62 · Sản phẩm 226",
+                            "Cửa hàng 62 · Sản phẩm 233",
+                            "Cửa hàng 62 · Sản phẩm 238",
+                            "Cửa hàng 62 · Sản phẩm 239",
+                            "Cửa hàng 62 · Sản phẩm 246",
+                            "Cửa hàng 62 · Sản phẩm 248",
+                            "Cửa hàng 62 · Sản phẩm 254",
+                            "Cửa hàng 62 · Sản phẩm 262",
+                            "Cửa hàng 62 · Sản phẩm 268",
+                            "Cửa hàng 62 · Sản phẩm 271",
+                            "Cửa hàng 62 · Sản phẩm 276",
+                            "Cửa hàng 62 · Sản phẩm 278",
+                            "Cửa hàng 62 · Sản phẩm 279",
+                            "Cửa hàng 62 · Sản phẩm 281",
+                            "Cửa hàng 62 · Sản phẩm 282",
+                            "Cửa hàng 62 · Sản phẩm 283",
+                            "Cửa hàng 62 · Sản phẩm 284",
+                            "Cửa hàng 62 · Sản phẩm 287",
+                            "Cửa hàng 62 · Sản phẩm 288",
+                            "Cửa hàng 62 · Sản phẩm 289",
+                            "Cửa hàng 62 · Sản phẩm 291",
+                            "Cửa hàng 62 · Sản phẩm 294",
+                            "Cửa hàng 62 · Sản phẩm 296",
+                            "Cửa hàng 63 · Sản phẩm 2",
+                            "Cửa hàng 63 · Sản phẩm 19",
+                            "Cửa hàng 63 · Sản phẩm 23",
+                            "Cửa hàng 63 · Sản phẩm 27",
+                            "Cửa hàng 63 · Sản phẩm 30",
+                            "Cửa hàng 63 · Sản phẩm 47",
+                            "Cửa hàng 63 · Sản phẩm 48",
+                            "Cửa hàng 63 · Sản phẩm 49",
+                            "Cửa hàng 63 · Sản phẩm 53",
+                            "Cửa hàng 63 · Sản phẩm 54",
+                            "Cửa hàng 63 · Sản phẩm 56",
+                            "Cửa hàng 63 · Sản phẩm 63",
+                            "Cửa hàng 63 · Sản phẩm 73",
+                            "Cửa hàng 63 · Sản phẩm 83",
+                            "Cửa hàng 63 · Sản phẩm 87",
+                            "Cửa hàng 63 · Sản phẩm 88",
+                            "Cửa hàng 63 · Sản phẩm 92",
+                            "Cửa hàng 63 · Sản phẩm 97",
+                            "Cửa hàng 63 · Sản phẩm 99",
+                            "Cửa hàng 63 · Sản phẩm 100",
+                            "Cửa hàng 63 · Sản phẩm 107",
+                            "Cửa hàng 63 · Sản phẩm 111",
+                            "Cửa hàng 63 · Sản phẩm 113",
+                            "Cửa hàng 63 · Sản phẩm 119",
+                            "Cửa hàng 63 · Sản phẩm 124",
+                            "Cửa hàng 63 · Sản phẩm 126",
+                            "Cửa hàng 63 · Sản phẩm 128",
+                            "Cửa hàng 63 · Sản phẩm 135",
+                            "Cửa hàng 63 · Sản phẩm 136",
+                            "Cửa hàng 63 · Sản phẩm 138",
+                            "Cửa hàng 63 · Sản phẩm 154",
+                            "Cửa hàng 63 · Sản phẩm 160",
+                            "Cửa hàng 63 · Sản phẩm 168",
+                            "Cửa hàng 63 · Sản phẩm 169",
+                            "Cửa hàng 63 · Sản phẩm 178",
+                            "Cửa hàng 63 · Sản phẩm 186",
+                            "Cửa hàng 63 · Sản phẩm 188",
+                            "Cửa hàng 63 · Sản phẩm 189",
+                            "Cửa hàng 63 · Sản phẩm 200",
+                            "Cửa hàng 63 · Sản phẩm 207",
+                            "Cửa hàng 63 · Sản phẩm 213",
+                            "Cửa hàng 63 · Sản phẩm 214",
+                            "Cửa hàng 63 · Sản phẩm 218",
+                            "Cửa hàng 63 · Sản phẩm 227",
+                            "Cửa hàng 63 · Sản phẩm 228",
+                            "Cửa hàng 63 · Sản phẩm 234",
+                            "Cửa hàng 63 · Sản phẩm 237",
+                            "Cửa hàng 63 · Sản phẩm 239",
+                            "Cửa hàng 63 · Sản phẩm 240",
+                            "Cửa hàng 63 · Sản phẩm 268",
+                            "Cửa hàng 63 · Sản phẩm 278",
+                            "Cửa hàng 63 · Sản phẩm 279",
+                            "Cửa hàng 63 · Sản phẩm 284",
+                            "Cửa hàng 63 · Sản phẩm 290",
+                            "Cửa hàng 64 · Sản phẩm 4",
+                            "Cửa hàng 64 · Sản phẩm 16",
+                            "Cửa hàng 64 · Sản phẩm 17",
+                            "Cửa hàng 64 · Sản phẩm 20",
+                            "Cửa hàng 64 · Sản phẩm 21",
+                            "Cửa hàng 64 · Sản phẩm 23",
+                            "Cửa hàng 64 · Sản phẩm 55",
+                            "Cửa hàng 64 · Sản phẩm 63",
+                            "Cửa hàng 64 · Sản phẩm 103",
+                            "Cửa hàng 64 · Sản phẩm 150",
+                            "Cửa hàng 64 · Sản phẩm 193",
+                            "Cửa hàng 64 · Sản phẩm 238",
+                            "Cửa hàng 65 · Sản phẩm 126",
+                            "Cửa hàng 66 · Sản phẩm 124",
+                            "Cửa hàng 66 · Sản phẩm 126"
+                          ],
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "value": "Cửa hàng 0 · Sản phẩm 126"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "ge_forecast_origin",
+                        "props": {
+                          "label": "Thời điểm dự báo — tuần đã biết",
+                          "options": [
+                            "08/04/2024",
+                            "15/04/2024",
+                            "22/04/2024",
+                            "29/04/2024",
+                            "06/05/2024",
+                            "13/05/2024"
+                          ],
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "value": "08/04/2024"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "selectbox",
+                        "key": "pro_lookback",
+                        "props": {
+                          "label": "Số tuần lịch sử hiển thị",
+                          "options": [
+                            "13",
+                            "26",
+                            "52"
+                          ],
+                          "disabled": false,
+                          "required": false,
+                          "label_visibility": "visible",
+                          "accept_new_options": false,
+                          "filter_mode": "fuzzy",
+                          "on_change": "rerun"
+                        },
+                        "value_schema": {
+                          "type": "string"
+                        },
+                        "value": "26"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "ri_section_forecast_result",
+            "children": [
+              {
+                "type": "html",
+                "props": {
+                  "body": "<div class=\"ri-section-bar\"><h2 class=\"ri-section-title\">Chỉ số dự báo H1–H3</h2><span class=\"ri-section-right\">Cửa hàng 0 · Sản phẩm 126 · Origin 08/04/2024</span></div>",
+                  "unsafe_allow_javascript": false
+                }
+              }
+            ]
+          },
+          {
+            "type": "columns",
+            "children": [
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_metric_h1",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Dự báo sau 1 tuần",
+                          "value": "1,85 đv",
+                          "help": "Dự báo đã lưu cho chuỗi và origin đang xem; không fit mới.",
+                          "icon": ":material/timeline:",
+                          "label_visibility": "visible"
+                        }
+                      },
+                      {
+                        "type": "container",
+                        "key": "ri_metric_note_h1",
+                        "children": [
+                          {
+                            "type": "caption",
+                            "props": {
+                              "body": "Tuần đích 15/04/2024"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_metric_h2",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Dự báo sau 2 tuần",
+                          "value": "1,85 đv",
+                          "help": "Dự báo đã lưu cho chuỗi và origin đang xem; không fit mới.",
+                          "icon": ":material/timeline:",
+                          "label_visibility": "visible"
+                        }
+                      },
+                      {
+                        "type": "container",
+                        "key": "ri_metric_note_h2",
+                        "children": [
+                          {
+                            "type": "caption",
+                            "props": {
+                              "body": "Tuần đích 22/04/2024"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_metric_h3",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Dự báo sau 3 tuần",
+                          "value": "1,85 đv",
+                          "help": "Dự báo đã lưu cho chuỗi và origin đang xem; không fit mới.",
+                          "icon": ":material/timeline:",
+                          "label_visibility": "visible"
+                        }
+                      },
+                      {
+                        "type": "container",
+                        "key": "ri_metric_note_h3",
+                        "children": [
+                          {
+                            "type": "caption",
+                            "props": {
+                              "body": "Tuần đích 29/04/2024"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_metric_h_total",
+                    "children": [
+                      {
+                        "type": "metric",
+                        "props": {
+                          "label": "Tổng 3 tuần (H1–H3)",
+                          "value": "5,54 đv",
+                          "help": "Tổng lượng dự báo đã lưu qua cả ba tuần đích H1–H3 của origin đang xem.",
+                          "icon": ":material/functions:",
+                          "label_visibility": "visible"
+                        }
+                      },
+                      {
+                        "type": "container",
+                        "key": "ri_metric_note_h_total",
+                        "children": [
+                          {
+                            "type": "caption",
+                            "props": {
+                              "body": "Phương pháp: ma_26"
+                            }
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "columns",
+            "children": [
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "pro_chart_ge_forecast_plot",
+                    "children": [
+                      {
+                        "type": "html",
+                        "props": {
+                          "body": "<div class=\"ri-panel-head\"><div><div class=\"ri-panel-title\">Nhu cầu thực tế và dự báo H1–H3</div><p class=\"ri-panel-sub\">Đường navy: lịch sử · Đường xanh: dự báo · Chấm đoạn: hậu kiểm</p></div><span class=\"ri-panel-badge\">EXP02</span></div>",
+                          "unsafe_allow_javascript": false
+                        }
+                      },
+                      {
+                        "type": "plotly_chart",
+                        "key": "ge_forecast_plot",
+                        "props": {
+                          "alt": "Nhu cầu thực tế và dự báo H1–H3"
+                        },
+                        "data": {
+                          "spec_omitted": [
+                            "layout.template"
+                          ],
+                          "spec": {
+                            "data": [
+                              {
+                                "line": {
+                                  "color": "#0F172A",
+                                  "width": 2.2
+                                },
+                                "name": "Doanh số đã biết",
+                                "x": [
+                                  "2023-10-16T00:00:00.000000",
+                                  "2023-10-23T00:00:00.000000",
+                                  "2023-10-30T00:00:00.000000",
+                                  "2023-11-06T00:00:00.000000",
+                                  "2023-11-13T00:00:00.000000",
+                                  "2023-11-20T00:00:00.000000",
+                                  "2023-11-27T00:00:00.000000",
+                                  "2023-12-04T00:00:00.000000",
+                                  "2023-12-11T00:00:00.000000",
+                                  "2023-12-18T00:00:00.000000",
+                                  "2023-12-25T00:00:00.000000",
+                                  "2024-01-01T00:00:00.000000",
+                                  "2024-01-08T00:00:00.000000",
+                                  "2024-01-15T00:00:00.000000",
+                                  "2024-01-22T00:00:00.000000",
+                                  "2024-01-29T00:00:00.000000",
+                                  "2024-02-05T00:00:00.000000",
+                                  "2024-02-12T00:00:00.000000",
+                                  "2024-02-19T00:00:00.000000",
+                                  "2024-02-26T00:00:00.000000",
+                                  "2024-03-04T00:00:00.000000",
+                                  "2024-03-11T00:00:00.000000",
+                                  "2024-03-18T00:00:00.000000",
+                                  "2024-03-25T00:00:00.000000",
+                                  "2024-04-01T00:00:00.000000",
+                                  "2024-04-08T00:00:00.000000"
+                                ],
+                                "y": [
+                                  0,
+                                  2,
+                                  0,
+                                  0,
+                                  6,
+                                  11,
+                                  0,
+                                  2,
+                                  4,
+                                  11,
+                                  0,
+                                  0,
+                                  2,
+                                  2,
+                                  0,
+                                  0,
+                                  0,
+                                  2,
+                                  2,
+                                  0,
+                                  0,
+                                  0,
+                                  0,
+                                  0,
+                                  2,
+                                  2
+                                ],
+                                "type": "scatter"
+                              },
+                              {
+                                "line": {
+                                  "color": "#2563EB",
+                                  "width": 2.5
+                                },
+                                "marker": {
+                                  "size": 7
+                                },
+                                "mode": "lines+markers",
+                                "name": "Dự báo",
+                                "x": [
+                                  "2024-04-15T00:00:00.000000",
+                                  "2024-04-22T00:00:00.000000",
+                                  "2024-04-29T00:00:00.000000"
+                                ],
+                                "y": [
+                                  1.8461538461538463,
+                                  1.8461538461538463,
+                                  1.8461538461538463
+                                ],
+                                "type": "scatter"
+                              },
+                              {
+                                "line": {
+                                  "color": "#0F172A",
+                                  "dash": "dot",
+                                  "width": 2
+                                },
+                                "mode": "lines+markers",
+                                "name": "Thực tế hậu kiểm",
+                                "x": [
+                                  "2024-04-15T00:00:00.000000",
+                                  "2024-04-22T00:00:00.000000",
+                                  "2024-04-29T00:00:00.000000"
+                                ],
+                                "y": [
+                                  0,
+                                  0,
+                                  0
+                                ],
+                                "type": "scatter"
+                              }
+                            ],
+                            "layout": {
+                              "shapes": [
+                                {
+                                  "fillcolor": "#DBEAFE",
+                                  "layer": "below",
+                                  "line": {
+                                    "width": 0
+                                  },
+                                  "opacity": 0.35,
+                                  "type": "rect",
+                                  "x0": "2024-04-08",
+                                  "x1": "2024-04-29 00:00:00",
+                                  "xref": "x",
+                                  "y0": 0,
+                                  "y1": 1,
+                                  "yref": "y domain"
+                                },
+                                {
+                                  "line": {
+                                    "color": "#64748B",
+                                    "dash": "dash"
+                                  },
+                                  "type": "line",
+                                  "x0": "2024-04-08",
+                                  "x1": "2024-04-08",
+                                  "y0": 0,
+                                  "y1": 1,
+                                  "yref": "paper"
+                                }
+                              ],
+                              "font": {
+                                "family": "Segoe UI, Arial, sans-serif",
+                                "size": 11.5,
+                                "color": "#475569"
+                              },
+                              "margin": {
+                                "l": 4,
+                                "r": 8,
+                                "t": 28,
+                                "b": 8
+                              },
+                              "legend": {
+                                "title": {
+                                  "text": ""
+                                },
+                                "font": {
+                                  "size": 11,
+                                  "color": "#475569"
+                                },
+                                "orientation": "h",
+                                "y": 1.13,
+                                "x": 0
+                              },
+                              "hoverlabel": {
+                                "font": {
+                                  "color": "#FFFFFF"
+                                },
+                                "bgcolor": "#0F172A"
+                              },
+                              "paper_bgcolor": "#FFFFFF",
+                              "plot_bgcolor": "#FFFFFF",
+                              "height": 295,
+                              "separators": ",.",
+                              "colorway": [
+                                "#2563EB",
+                                "#94A3B8",
+                                "#059669",
+                                "#0F172A",
+                                "#64748B"
+                              ],
+                              "hovermode": "closest",
+                              "bargap": 0.32,
+                              "xaxis": {
+                                "tickfont": {
+                                  "size": 11,
+                                  "color": "#64748B"
+                                },
+                                "showgrid": false,
+                                "automargin": true,
+                                "linecolor": "#E2E8F0",
+                                "tickformat": "%d/%m/%Y",
+                                "hoverformat": "%d/%m/%Y"
+                              },
+                              "yaxis": {
+                                "title": {
+                                  "text": "Đơn vị"
+                                },
+                                "tickfont": {
+                                  "size": 11,
+                                  "color": "#64748B"
+                                },
+                                "gridcolor": "#E2E8F0",
+                                "griddash": "dot",
+                                "zerolinecolor": "#E2E8F0",
+                                "automargin": true
+                              }
+                            }
+                          },
+                          "complete": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "column",
+                "children": [
+                  {
+                    "type": "container",
+                    "key": "ri_panel_forecast_metrics",
+                    "children": [
+                      {
+                        "type": "html",
+                        "props": {
+                          "body": "<div class=\"ri-panel-head\"><div><div class=\"ri-panel-title\">Chất lượng &amp; diễn giải</div><p class=\"ri-panel-sub\">Tính trên toàn bộ origins và tuần đích trong bộ lọc</p></div></div>",
+                          "unsafe_allow_javascript": false
+                        }
+                      },
+                      {
+                        "type": "grid",
+                        "key": "ri_forecast_scores",
+                        "children": [
+                          {
+                            "type": "metric",
+                            "props": {
+                              "label": "MAE",
+                              "value": "1,577 đv",
+                              "help": "Trung bình độ lớn sai số; cùng đơn vị lượng bán.",
+                              "label_visibility": "visible"
+                            }
+                          },
+                          {
+                            "type": "metric",
+                            "props": {
+                              "label": "RMSE",
+                              "value": "1,685 đv",
+                              "help": "Căn trung bình bình phương sai số; nhạy hơn với sai số lớn.",
+                              "label_visibility": "visible"
+                            }
+                          },
+                          {
+                            "type": "metric",
+                            "props": {
+                              "label": "WAPE",
+                              "value": "283,8 %",
+                              "help": "Tổng độ lớn sai số / tổng doanh số thực tế; không xác định nếu mẫu số bằng 0.",
+                              "label_visibility": "visible"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "type": "html",
+                        "props": {
+                          "body": "<div class=\"ri-insight-row\"><span class=\"ri-kicon\">i</span><div><div class=\"ri-insight-title\">Ranh giới origin</div><div class=\"ri-insight-body\">Actual sau origin chỉ hiển thị để hậu kiểm, không dùng fit lại mô hình.</div></div></div><div class=\"ri-insight-row\"><span class=\"ri-kicon\">i</span><div><div class=\"ri-insight-title\">Origin 08/04/2024</div><div class=\"ri-insight-body\">Tổng dự báo ba tuần: 5,54 đv (actual hậu kiểm đủ 3 tuần: 0,00 đv).</div></div></div>",
+                          "unsafe_allow_javascript": false
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "ri_panel_forecast_table",
+            "children": [
+              {
+                "type": "container",
+                "key": "ri_section_forecast_read",
+                "children": [
+                  {
+                    "type": "subheader",
+                    "props": {
+                      "body": "Chi tiết dự báo"
+                    }
+                  },
+                  {
+                    "type": "caption",
+                    "props": {
+                      "body": "Bảng đối chiếu tuần đích, dự báo H1–H3 đã lưu và sai số hậu kiểm."
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "dataframe",
+                "key": "pro_forecast_table",
+                "props": {
+                  "column_config": {
+                    "target_week": {
+                      "label": "Tuần đích",
+                      "type_config": {
+                        "type": "text"
+                      }
+                    },
+                    "horizon": {
+                      "label": "Horizon",
+                      "type_config": {
+                        "type": "number",
+                        "format": "%d"
+                      }
+                    },
+                    "prediction": {
+                      "label": "Dự báo (đv)",
+                      "type_config": {
+                        "type": "number",
+                        "format": "%.2f"
+                      }
+                    },
+                    "actual": {
+                      "label": "Thực tế quan sát (đv)",
+                      "type_config": {
+                        "type": "text"
+                      }
+                    },
+                    "forecast_error": {
+                      "label": "Sai số dự báo − thực tế (đv)",
+                      "type_config": {
+                        "type": "number",
+                        "format": "%.2f"
+                      }
+                    },
+                    "method": {
+                      "label": "Phương pháp",
+                      "type_config": {
+                        "type": "text"
+                      }
+                    }
+                  },
+                  "hide_index": true,
+                  "alt": "Dữ liệu chi tiết"
+                },
+                "data": {
+                  "columns": [
+                    {
+                      "name": "target_week",
+                      "type": "large_string"
+                    },
+                    {
+                      "name": "horizon",
+                      "type": "int64"
+                    },
+                    {
+                      "name": "prediction",
+                      "type": "double"
+                    },
+                    {
+                      "name": "actual",
+                      "type": "int64"
+                    },
+                    {
+                      "name": "forecast_error",
+                      "type": "double"
+                    },
+                    {
+                      "name": "method",
+                      "type": "large_string"
+                    }
+                  ],
+                  "row_count": 3,
+                  "column_count": 6,
+                  "complete": true,
+                  "preview": {
+                    "rows": [
+                      [
+                        "15/04/2024",
+                        1,
+                        1.8461538461538463,
+                        0,
+                        1.8461538461538463,
+                        "ma_26"
+                      ],
+                      [
+                        "22/04/2024",
+                        2,
+                        1.8461538461538463,
+                        0,
+                        1.8461538461538463,
+                        "ma_26"
+                      ],
+                      [
+                        "29/04/2024",
+                        3,
+                        1.8461538461538463,
+                        0,
+                        1.8461538461538463,
+                        "ma_26"
+                      ]
+                    ]
+                  },
+                  "url": "../../media/12cf93864de68d436e2de44a4c8938c5"
+                }
+              },
+              {
+                "type": "columns",
+                "children": [
+                  {
+                    "type": "column",
+                    "children": []
+                  },
+                  {
+                    "type": "column",
+                    "children": [
+                      {
+                        "type": "download_button",
+                        "key": "pro_forecast_table_csv",
+                        "props": {
+                          "label": "Xuất CSV",
+                          "icon": ":material/download:",
+                          "type": "secondary",
+                          "disabled": false,
+                          "url": "../../media/454d43df8a7f2f58a369c93914622be5.csv",
+                          "file_name": "forecast.csv",
+                          "mime": "text/csv",
+                          "on_click": "rerun"
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "container",
+            "key": "graduation_complete",
+            "children": [
+              {
+                "type": "caption",
+                "props": {
+                  "body": "VN2 Intelligence · Hệ thống hỗ trợ quyết định tồn kho dựa trên dữ liệu đã kiểm chứng trong SQLite. Không phải số liệu vận hành kho trực tuyến."
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "sidebar",
+        "children": [
+          {
+            "type": "container",
+            "key": "ri_sidebar_foot",
+            "children": [
+              {
+                "type": "html",
+                "props": {
+                  "body": "<div class=\"ri-sb-meta\"><b>Đồ án tốt nghiệp · v1.1</b>VN2 Inventory Competition</div>",
+                  "unsafe_allow_javascript": false
+                }
+              },
+              {
+                "type": "popover",
+                "props": {
+                  "label": "Hướng dẫn sử dụng",
+                  "type": "secondary",
+                  "icon": ":material/help:",
+                  "disabled": false,
+                  "open": false
+                },
+                "children": [
+                  {
+                    "type": "markdown",
+                    "props": {
+                      "body": "Chọn cửa hàng, sản phẩm, khoảng thời gian và mô hình ở thanh lọc ngang phía trên. Dự báo và đơn hàng đọc từ kết quả đã lưu; tồn kho là mô phỏng lịch sử VN2."
+                    }
+                  },
+                  {
+                    "type": "download_button",
+                    "key": "professional_manual",
+                    "props": {
+                      "label": "Tải tài liệu hướng dẫn",
+                      "type": "secondary",
+                      "disabled": false,
+                      "url": "../../media/c6192cac5dd73f703422c760f8741a6f.bin",
+                      "file_name": "RETAIL_REDESIGN_GUIDE.md",
+                      "on_click": "rerun"
+                    }
+                  }
+                ]
+              },
+              {
+                "type": "container",
+                "key": "ri_sidebar_note",
+                "children": [
+                  {
+                    "type": "caption",
+                    "props": {
+                      "body": ":material/science: Mô phỏng lịch sử VN2 · Không phải kho trực tuyến"
+                    }
+                  },
+                  {
+                    "type": "caption",
+                    "props": {
+                      "body": "Doanh số quan sát ≠ nhu cầu tiềm ẩn."
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "event",
+        "children": []
+      },
+      {
+        "type": "bottom",
+        "children": []
+      }
+    ]
+  },
+  "actions": [
+    {
+      "key": "ge_store",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Cửa hàng"
+    },
+    {
+      "key": "ge_product",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Sản phẩm"
+    },
+    {
+      "key": "ge_dates",
+      "kind": "value",
+      "type": "date_input",
+      "label": "Phạm vi thời gian"
+    },
+    {
+      "key": "ge_forecast_model",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Mô hình / chính sách đã lưu"
+    },
+    {
+      "key": "pro_reset",
+      "kind": "trigger",
+      "type": "button",
+      "label": "Đặt lại"
+    },
+    {
+      "key": "ge_forecast_pair",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Chuỗi cần dự báo"
+    },
+    {
+      "key": "ge_forecast_origin",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Thời điểm dự báo — tuần đã biết"
+    },
+    {
+      "key": "pro_lookback",
+      "kind": "value",
+      "type": "selectbox",
+      "label": "Số tuần lịch sử hiển thị"
+    },
+    {
+      "key": "pro_forecast_table_csv",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Xuất CSV"
+    },
+    {
+      "key": "professional_manual",
+      "kind": "trigger",
+      "type": "download_button",
+      "label": "Tải tài liệu hướng dẫn"
+    }
+  ]
+}

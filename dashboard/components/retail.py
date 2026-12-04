@@ -38,7 +38,7 @@ def page_header(
 ) -> None:
     """Render edge-to-edge white topbar, intro header, and inline page help."""
     crumb = breadcrumb or title
-    with st.container(key='ri_topbar'):
+    with st.container(key='ri_topbar', height=60):
         st.html(
             '<div class="ri-topbar-inner">'
             '<div class="ri-crumb">'

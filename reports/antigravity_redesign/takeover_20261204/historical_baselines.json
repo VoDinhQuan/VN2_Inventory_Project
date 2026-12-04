@@ -1,0 +1,12 @@
+[
+  {
+    "baseline": "reports/retail_redesign/20261204/protected_before.json",
+    "files": 2113,
+    "changed": []
+  },
+  {
+    "baseline": "reports/antigravity_redesign/baseline_hashes.json",
+    "files": 186,
+    "changed": []
+  }
+]

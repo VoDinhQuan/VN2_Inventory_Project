@@ -1,0 +1,6 @@
+{
+  "error": "TimeoutError('Locator.wait_for: Timeout 30000ms exceeded.\\nCall log:\\n  - waiting for locator(\".st-key-pro_forecast_table\") to be visible\\n')",
+  "pages": [],
+  "actions": [],
+  "js_errors": []
+}

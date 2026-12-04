@@ -1,0 +1,260 @@
+{
+  "status": "passed",
+  "pages": [
+    {
+      "page": "overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "width": 1440,
+      "document_width": 1440,
+      "topbar": {
+        "x": 242,
+        "y": 0,
+        "width": 1142,
+        "height": 30.59375,
+        "top": 0,
+        "right": 1384,
+        "bottom": 30.59375,
+        "left": 242
+      },
+      "filters": {
+        "x": 270,
+        "y": 135.203125,
+        "width": 1142,
+        "height": 88.5,
+        "top": 135.203125,
+        "right": 1412,
+        "bottom": 223.703125,
+        "left": 270
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 0,
+        "width": 242,
+        "height": 900,
+        "top": 0,
+        "right": 242,
+        "bottom": 900,
+        "left": 0
+      },
+      "clipped_metrics": [],
+      "plot_count": 3,
+      "screenshot": "overview_1440_top.png"
+    },
+    {
+      "page": "analysis",
+      "viewport": [
+        1440,
+        900
+      ],
+      "width": 1440,
+      "document_width": 1440,
+      "topbar": {
+        "x": 242,
+        "y": 0,
+        "width": 1142,
+        "height": 30.59375,
+        "top": 0,
+        "right": 1384,
+        "bottom": 30.59375,
+        "left": 242
+      },
+      "filters": {
+        "x": 270,
+        "y": 135.203125,
+        "width": 1142,
+        "height": 88.5,
+        "top": 135.203125,
+        "right": 1412,
+        "bottom": 223.703125,
+        "left": 270
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 0,
+        "width": 242,
+        "height": 900,
+        "top": 0,
+        "right": 242,
+        "bottom": 900,
+        "left": 0
+      },
+      "clipped_metrics": [],
+      "plot_count": 3,
+      "screenshot": "analysis_1440_top.png"
+    },
+    {
+      "page": "forecast",
+      "viewport": [
+        1440,
+        900
+      ],
+      "width": 1440,
+      "document_width": 1440,
+      "topbar": {
+        "x": 242,
+        "y": 0,
+        "width": 1142,
+        "height": 30.59375,
+        "top": 0,
+        "right": 1384,
+        "bottom": 30.59375,
+        "left": 242
+      },
+      "filters": {
+        "x": 270,
+        "y": 135.203125,
+        "width": 1142,
+        "height": 88.5,
+        "top": 135.203125,
+        "right": 1412,
+        "bottom": 223.703125,
+        "left": 270
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 0,
+        "width": 242,
+        "height": 900,
+        "top": 0,
+        "right": 242,
+        "bottom": 900,
+        "left": 0
+      },
+      "clipped_metrics": [],
+      "plot_count": 1,
+      "screenshot": "forecast_1440_top.png"
+    },
+    {
+      "page": "compare",
+      "viewport": [
+        1440,
+        900
+      ],
+      "width": 1440,
+      "document_width": 1440,
+      "topbar": {
+        "x": 242,
+        "y": 0,
+        "width": 1142,
+        "height": 30.59375,
+        "top": 0,
+        "right": 1384,
+        "bottom": 30.59375,
+        "left": 242
+      },
+      "filters": {
+        "x": 270,
+        "y": 135.203125,
+        "width": 1142,
+        "height": 88.5,
+        "top": 135.203125,
+        "right": 1412,
+        "bottom": 223.703125,
+        "left": 270
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 0,
+        "width": 242,
+        "height": 900,
+        "top": 0,
+        "right": 242,
+        "bottom": 900,
+        "left": 0
+      },
+      "clipped_metrics": [],
+      "plot_count": 4,
+      "screenshot": "compare_1440_top.png"
+    },
+    {
+      "page": "inventory",
+      "viewport": [
+        1440,
+        900
+      ],
+      "width": 1440,
+      "document_width": 1440,
+      "topbar": {
+        "x": 242,
+        "y": 0,
+        "width": 1142,
+        "height": 30.59375,
+        "top": 0,
+        "right": 1384,
+        "bottom": 30.59375,
+        "left": 242
+      },
+      "filters": {
+        "x": 270,
+        "y": 135.203125,
+        "width": 1142,
+        "height": 88.5,
+        "top": 135.203125,
+        "right": 1412,
+        "bottom": 223.703125,
+        "left": 270
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 0,
+        "width": 242,
+        "height": 900,
+        "top": 0,
+        "right": 242,
+        "bottom": 900,
+        "left": 0
+      },
+      "clipped_metrics": [],
+      "plot_count": 4,
+      "screenshot": "inventory_1440_top.png"
+    },
+    {
+      "page": "orders",
+      "viewport": [
+        1440,
+        900
+      ],
+      "width": 1440,
+      "document_width": 1440,
+      "topbar": {
+        "x": 242,
+        "y": 0,
+        "width": 1142,
+        "height": 30.59375,
+        "top": 0,
+        "right": 1384,
+        "bottom": 30.59375,
+        "left": 242
+      },
+      "filters": {
+        "x": 270,
+        "y": 135.203125,
+        "width": 1142,
+        "height": 88.5,
+        "top": 135.203125,
+        "right": 1412,
+        "bottom": 223.703125,
+        "left": 270
+      },
+      "sidebar": {
+        "x": 0,
+        "y": 0,
+        "width": 242,
+        "height": 900,
+        "top": 0,
+        "right": 242,
+        "bottom": 900,
+        "left": 0
+      },
+      "clipped_metrics": [],
+      "plot_count": 0,
+      "screenshot": "orders_1440_top.png"
+    }
+  ],
+  "actions": [],
+  "js_errors": [],
+  "seconds": 33.60974139999598
+}

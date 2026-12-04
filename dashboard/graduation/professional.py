@@ -70,6 +70,7 @@ def chart(
     percent: bool = False,
     shortage_color: str = tokens.DANGER,
     inside_container: bool = True,
+    alt: str | None = None,
 ) -> None:
     """Render styled Plotly chart inside clean Enterprise card shell."""
     fig.update_layout(
@@ -143,7 +144,8 @@ def chart(
                 f'{badge_html}'
                 '</div>'
             )
-        st.plotly_chart(fig, width='stretch', key=key, alt=title, config={'displayModeBar': False})
+        description = alt or title or 'Biểu đồ ' + ', '.join(trace.name for trace in fig.data if trace.name)
+        st.plotly_chart(fig, width='stretch', key=key, alt=description, config={'displayModeBar': False})
 
     if inside_container:
         with st.container(key='pro_chart_' + key):

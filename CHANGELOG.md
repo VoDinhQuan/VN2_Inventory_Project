@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-04 — Hoàn thiện Antigravity Final Redesign
+
+- Tiếp quản WIP `0a0e51ff` trên `ui/antigravity-final-redesign`, giữ thiết kế/sáu trang/entry. Sửa bốn file UI có mục tiêu: alt, header, scope/date, state/reset, metrics wrap, missing actual, projected inventory, policy context và trạng thái.
+- Bổ sung HANDOVER cập nhật theo mốc, manual, Playwright harness/dependency QA và runner snapshot byte-exact cho reference V1; giữ guard/source/manifest nghiên cứu nguyên vẹn. Root full-suite failure20-vs18 references được công khai, không che bằng thay tests.
+- Full336 trong profile V1 đạt/3warnings/copy guard0; live UI44 đạt, Playwright18 desktop/45 plots/45 actions và EDA nâng cao đạt; HTTP21/12 browser CSV/SQL16 configs và SHA2.437 files kiểm chứng. Không thay ML/data/DB/results, không train nghiên cứu hoặc Official Test mới.
+- Evidence run riêng dưới `reports/antigravity_redesign/takeover_20261204/`, giữ toàn bộ before/after_v1/prototype của Antigravity. Không push/merge; chưa chứng nhận production/cài sạch/accessibility toàn diện hoặc bảo vệ vô điều kiện.
+
 ## 2026-12-04 — Retail Analytics Redesign
 
 - Nhánh `ui/retail-redesign-20261204` từ `c443cbba`; đối chiếu HTML preview trong Downloads, giữ bản/SHA riêng. Shell sáu trang có workspace trắng, nhóm sidebar, navy/slate cards và design system native + CSS theo key/ARIA công khai.

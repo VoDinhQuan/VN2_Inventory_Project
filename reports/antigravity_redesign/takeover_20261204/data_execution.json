@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/verify_retail_redesign.py",
+    "--baseline",
+    "reports\\antigravity_redesign\\takeover_20261204\\protected_before.json",
+    "--http-csv",
+    "reports\\antigravity_redesign\\takeover_20261204\\browser_acceptance\\downloads\\orders_original.csv",
+    "--output",
+    "reports\\antigravity_redesign\\takeover_20261204\\data_acceptance"
+  ],
+  "exit_code": 0,
+  "seconds": 32.48969710001256
+}

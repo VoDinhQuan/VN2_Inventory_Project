@@ -1,0 +1,5 @@
+{
+  "status": "failed",
+  "scope": "independent QA query, no database writes",
+  "reason": "Initial probe incorrectly selected end_inventory from SimulationResults. Physical schema stores it in InventoryStates. Final verifier uses the documented run/SKU/as_of_week join; original failed probe is not acceptance evidence."
+}

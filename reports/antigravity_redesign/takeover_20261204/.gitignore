@@ -1,0 +1,4 @@
+# Preserve evidence; copied QA workspaces are disposable independent environments.
+!*.log
+# Large raw Playwright traces remain local under the root *.zip ignore rule.
+**/workspace/

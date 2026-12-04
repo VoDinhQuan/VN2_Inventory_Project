@@ -1,0 +1,6 @@
+{
+  "error": "TimeoutError('Locator.inner_text: Timeout 30000ms exceeded.\\nCall log:\\n  - waiting for get_by_role(\"option\").first\\n')",
+  "pages": [],
+  "actions": [],
+  "js_errors": []
+}

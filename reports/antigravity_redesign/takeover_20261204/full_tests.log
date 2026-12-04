@@ -1,0 +1,97 @@
+...................................................F.................... [ 21%]
+..................EF.................................................... [ 42%]
+........................................................................ [ 64%]
+........................................................................ [ 85%]
+................................................                         [100%]
+=================================== ERRORS ====================================
+_______ ERROR at setup of test_real_import_values_costs_and_idempotence _______
+
+tmp_path_factory = TempPathFactory(_given_basetemp=None, _trace=<pluggy._tracing.TagTracerSub object at 0x000002DD93E2C350>, _basetemp=WindowsPath('C:/Users/admin/AppData/Local/Temp/pytest-of-admin/pytest-85'), _retention_count=3, _retention_policy='all')
+
+    @pytest.fixture(scope='module')
+    def real_db(tmp_path_factory):
+        path=tmp_path_factory.mktemp('real-vn2')/'real.sqlite3'
+>       audit=import_project(path)
+              ^^^^^^^^^^^^^^^^^^^^
+
+tests\test_database.py:125: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\repositories\importer.py:106: in import_project
+    manifest=verify_frozen(run)
+             ^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+run = WindowsPath('C:/Users/admin/Documents/VN2_Inventory_Project/results/official_test/20261127T195727_7863611b')
+
+    def verify_frozen(run: Path) -> dict:
+        """Reject modified source/config/model/manifest before continuing a run."""
+        if sha256(run/'manifest.json')!=(run/'manifest.sha256').read_text(): raise ValueError('Manifest changed')
+        m=json.loads((run/'manifest.json').read_text(encoding='utf-8'))
+        for group in ['source_hashes','models']:
+            if not all(sha256(ROOT/k)==v for k,v in m[group].items()): raise ValueError(f'Frozen {group} changed')
+>       if reference_hashes()!=m['data_hashes']: raise ValueError('Raw reference changed')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: Raw reference changed
+
+src\experiment_tracking.py:45: ValueError
+================================== FAILURES ===================================
+____________________ test_reference_checksums_match_phase0 ____________________
+
+    def test_reference_checksums_match_phase0():
+        baseline = json.loads((ROOT / "reports/phase0_audit.json").read_text(encoding="utf-8"))
+        hashes = reference_hashes()
+>       assert len(hashes) == 18
+E       AssertionError: assert 20 == 18
+E        +  where 20 = len({'reference/papers/VN2_Winner_Report.pdf': '72a37eb5ede5e684deb4b50aa29fe058462c30c8069744a4fc335267f04b2251', 'refere...Data/Week 0 - 2024-04-08 - Initial State.csv': 'e8a8367d198dc993e0ba878cc0ed24ab400b14d9e8b3e940d6b0a92a48724e96', ...})
+
+tests\test_data_integrity.py:58: AssertionError
+________________________ test_failed_import_rolls_back ________________________
+
+tmp_path = WindowsPath('C:/Users/admin/AppData/Local/Temp/pytest-of-admin/pytest-85/test_failed_import_rolls_back0')
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x000002DDEC053A10>
+
+    def test_failed_import_rolls_back(tmp_path,monkeypatch):
+        import src.repositories.importer as module
+        def fail(*args,**kwargs):
+            raise RuntimeError('Injected failure before metrics; rollback all imported rows')
+        monkeypatch.setattr(module,'_import_metrics',fail)
+        path=tmp_path/'failed.sqlite3'
+>       with pytest.raises(RuntimeError,match='Injected failure'):import_project(path)
+                                                                  ^^^^^^^^^^^^^^^^^^^^
+
+tests\test_database.py:154: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src\repositories\importer.py:106: in import_project
+    manifest=verify_frozen(run)
+             ^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+run = WindowsPath('C:/Users/admin/Documents/VN2_Inventory_Project/results/official_test/20261127T195727_7863611b')
+
+    def verify_frozen(run: Path) -> dict:
+        """Reject modified source/config/model/manifest before continuing a run."""
+        if sha256(run/'manifest.json')!=(run/'manifest.sha256').read_text(): raise ValueError('Manifest changed')
+        m=json.loads((run/'manifest.json').read_text(encoding='utf-8'))
+        for group in ['source_hashes','models']:
+            if not all(sha256(ROOT/k)==v for k,v in m[group].items()): raise ValueError(f'Frozen {group} changed')
+>       if reference_hashes()!=m['data_hashes']: raise ValueError('Raw reference changed')
+                                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       ValueError: Raw reference changed
+
+src\experiment_tracking.py:45: ValueError
+============================== warnings summary ===============================
+tests/test_forecasting.py::test_schema_training_vocab_and_excludes_labels
+  C:\Users\admin\Documents\VN2_Inventory_Project\src\forecasting.py:62: Pandas4Warning: Constructing a Categorical with a dtype and values containing non-null entries not in that dtype's categories is deprecated and will raise in a future version.
+    x[c]=v if family=='catboost' else pd.Categorical(v,categories=self.categories[c])
+
+tests/test_model_inference.py::test_fit_cutoff_roundtrip_shap_and_prediction_invariance[lightgbm]
+tests/test_model_inference.py::test_fit_cutoff_roundtrip_shap_and_prediction_invariance[lightgbm]
+  C:\Users\admin\Documents\VN2_Inventory_Project\.venv\Lib\site-packages\lightgbm\sklearn.py:1106: LGBMDeprecationWarning: The argument 'eval_set' is deprecated, use 'eval_X' and 'eval_y' instead.
+    eval_set = _validate_eval_set_Xy(eval_set=eval_set, eval_X=eval_X, eval_y=eval_y)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+ERROR tests/test_database.py::test_real_import_values_costs_and_idempotence
+FAILED tests/test_data_integrity.py::test_reference_checksums_match_phase0 - ...
+FAILED tests/test_database.py::test_failed_import_rolls_back - ValueError: Ra...
+2 failed, 333 passed, 3 warnings, 1 error in 276.86s (0:04:36)

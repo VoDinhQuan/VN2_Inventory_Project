@@ -1,0 +1,2 @@
+# Optional browser QA only; the application does not import Playwright.
+playwright==1.65.3

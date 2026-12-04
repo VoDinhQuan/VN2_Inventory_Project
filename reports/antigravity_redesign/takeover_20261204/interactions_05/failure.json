@@ -1,0 +1,6 @@
+{
+  "error": "TimeoutError('Locator.wait_for: Timeout 30000ms exceeded.\\nCall log:\\n  - waiting for get_by_text(\"Không có dữ liệu lịch sử trong thời gian này.\") to be visible\\n')",
+  "pages": [],
+  "actions": [],
+  "js_errors": []
+}
