@@ -43,7 +43,7 @@ def _default_column_config(
             )
         elif col in {"WAPE"}:
             config[col] = st.column_config.NumberColumn(label, format="percent")
-        elif col in {"Orders", "orders", "on_hand", "pipeline", "inventory_position", "lost_sales", "served", "demand", "end_inventory", "receipts", "start_inventory", "total_sales", "units", "priority", "horizon", "store_id", "product_id", "Store", "Product", "total_orders_weeks1_6", "terminal_pipeline", "n", "n_forecast", "decision_count"}:
+        elif col in {"Orders", "orders", "on_hand", "pipeline", "inventory_position", "lost_sales", "served", "demand", "end_inventory", "receipts", "start_inventory", "total_sales", "units", "priority", "horizon", "store_id", "product_id", "Store", "Product", "total_orders_weeks1_6", "terminal_pipeline", "n", "n_forecast", "decision_count", "n_pairs", "expected_pairs"}:
             config[col] = st.column_config.NumberColumn(label, format="%d", pinned=pinned)
         elif col in {"MAE", "RMSE", "Bias", "MASE", "average_inventory", "forecast_h1", "forecast_h2", "forecast_h3", "projected_before_receipt", "projected_lead_lost", "target_inventory", "inventory_base", "shortage_risk_units", "prediction", "adi", "cv2_positive", "importance", "mean_abs_shap", "forecast_next", "forecast_error", "decision_runtime_s"}:
             config[col] = st.column_config.NumberColumn(label, format="%.2f")

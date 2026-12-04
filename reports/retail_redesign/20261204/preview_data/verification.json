@@ -1,0 +1,89 @@
+{
+  "status": "passed",
+  "checks": {
+    "preservation": {
+      "files": 2113,
+      "changed": []
+    },
+    "metrics": [
+      {
+        "experiment": "EXP01",
+        "max_absolute_difference": 0.0
+      },
+      {
+        "experiment": "EXP02",
+        "max_absolute_difference": 0.0
+      },
+      {
+        "experiment": "EXP03",
+        "max_absolute_difference": 8.881784197001252e-16
+      },
+      {
+        "experiment": "EXP03B",
+        "max_absolute_difference": 4.547473508864641e-13
+      },
+      {
+        "experiment": "EXP04",
+        "max_absolute_difference": 4.440892098500626e-16
+      },
+      {
+        "experiment": "EXP04S",
+        "max_absolute_difference": 2.220446049250313e-16
+      },
+      {
+        "experiment": "EXP05",
+        "max_absolute_difference": 0.0
+      },
+      {
+        "experiment": "EXP05MS",
+        "max_absolute_difference": 0.0
+      },
+      {
+        "experiment": "EXP05S",
+        "max_absolute_difference": 8.881784197001252e-16
+      },
+      {
+        "experiment": "EXP06",
+        "max_absolute_difference": 0.0
+      },
+      {
+        "experiment": "EXP06S",
+        "max_absolute_difference": 2.220446049250313e-16
+      },
+      {
+        "experiment": "EXP07",
+        "max_absolute_difference": 0.0
+      },
+      {
+        "experiment": "EXP08",
+        "max_absolute_difference": 0.0
+      },
+      {
+        "experiment": "EXP08N",
+        "max_absolute_difference": 9.094947017729282e-13
+      },
+      {
+        "experiment": "EXP10",
+        "max_absolute_difference": 9.094947017729282e-13
+      },
+      {
+        "experiment": "EXP11",
+        "max_absolute_difference": 4.440892098500626e-16
+      }
+    ],
+    "http_export": {
+      "rows": 599,
+      "same_template_order": true,
+      "same_saved_quantities": true,
+      "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f"
+    },
+    "database": {
+      "sha256": "3d2c374a32bc3bdbdc9f774a4e68f63b20607a8f97d0356e8f8a60d3c3e5d4c7",
+      "integrity": [
+        {
+          "quick_check": "ok"
+        }
+      ]
+    }
+  }
+}

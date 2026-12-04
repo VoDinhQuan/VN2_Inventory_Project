@@ -10,10 +10,12 @@ import plotly.graph_objects as go
 import streamlit as st
 from dashboard.components.common import LABELS, context
 from dashboard.components.tables import data_table
+from dashboard.components.retail import section
 from dashboard.graduation.professional import chart as render_chart, metric, number, insights, STATUS_STYLES
 from dashboard.services import professional as pro
 from dashboard.services import data, decisions
 from dashboard.services import graduation as service
+from dashboard.services import retail
 from dashboard.utils.exports import vn2_csv
 
 
@@ -35,6 +37,9 @@ def shared_filters(stamp: data.Revision) -> dict:
     with d:st.button('Đặt lại',icon=':material/restart_alt:',on_click=reset,key='pro_reset',width='stretch')
     if len(period)!=2:
         st.info('Chọn đủ ngày bắt đầu và kết thúc.');st.stop()
+    with st.container(key='ri_filter_scope'):
+        st.caption('Bộ lọc dùng chung cho 6 trang · '+number(len(choices if product is None else choices.loc[choices.product_id.eq(product)]))+
+                   ' cặp thực tế · Lịch sử và tuần chấm điểm được tách riêng trong từng trang.')
     return {'run_id':service.run_id(stamp,'EXP01'),'store':store,'product':product,
             'start':str(period[0]),'end':str(period[1]),'pair_keys':None}
 
@@ -43,7 +48,8 @@ def table(frame: pd.DataFrame, *, key: str | None=None, export: str | None=None,
           best_directions: dict[str, str] | None=None) -> None:
     data_table(frame,title='Dữ liệu chi tiết',labels={**LABELS,'forecast_next':'Dự báo tuần tiếp (đv)','status':'Trạng thái tuần',
         'forecast_error':'Sai số dự báo − thực tế (đv)','method':'Phương pháp',
-        'decision_runtime_s':'Tổng thời gian replay (giây)','decision_count':'Số kỳ quyết định'},key=key,export_filename=export,searchable=searchable,
+        'decision_runtime_s':'Tổng thời gian replay (giây)','decision_count':'Số kỳ quyết định',
+        'actual':'Thực tế quan sát (đv)','n_pairs':'Cặp có cả actual/forecast','expected_pairs':'Cặp trong bộ lọc'},key=key,export_filename=export,searchable=searchable,
         status_styles=STATUS_STYLES if 'status' in frame.columns else None, best_directions=best_directions)
 
 
@@ -67,11 +73,15 @@ def empty(frame: pd.DataFrame, text: str='Không có dữ liệu trong phạm vi
 
 def overview() -> None:
     stamp, scope = context()
-    meta = model_picker(stamp, 'ra_overview_model')
+    heading, control = st.columns([1.1, 1.4], vertical_alignment='bottom')
+    with control:
+        meta = model_picker(stamp, 'ra_overview_model')
     rows = data.score_rows(stamp, meta['run_id'], scope)
     stats = data.summarize(rows)
     pairs = data.scoped_pairs(stamp, scope)
-    st.caption('VN2 • Kết quả mô phỏng đã lưu, không phải dữ liệu thời gian thực. Cấu hình đang xem là lựa chọn để đối chiếu, không gắn nhãn phương pháp đề xuất từ kết quả test.')
+    with heading:
+        section('Hiệu quả vận hành mô phỏng',
+                'Tuần chấm điểm 3–8 giao bộ lọc. Không chọn lại cấu hình từ test.', 'overview')
     cols = st.columns(4)
     values = [number(pairs.store_id.nunique()), number(pairs.product_id.nunique()),
               number(stats['total_cost'], 1, 'EUR') if stats else '—',
@@ -82,13 +92,18 @@ def overview() -> None:
     for i, (col, label, value) in enumerate(zip(cols, ['Cửa hàng', 'Sản phẩm', 'Chi phí tồn kho', 'Mức độ phục vụ'], values)):
         with col:
             metric(label, value, icon=['store', 'category', 'payments', 'verified'][i],
-                   key=f'overview_{i}', help=helps[i])
+                   key=f'overview_{i}', help=helps[i],
+                   note=['Danh mục theo bộ lọc', 'Danh mục theo bộ lọc', 'Lưu kho + thiếu hàng · EUR', 'Lượng phục vụ / nhu cầu mô phỏng'][i])
     empty(rows, 'Khoảng thời gian này chưa có kết quả mô phỏng được chấm điểm. Chọn thời gian có các tuần kiểm thử đã lưu.')
     st.caption(f"Phạm vi chấm điểm thực tế: {rows.week_start.min():%d/%m/%Y} – {rows.week_start.max():%d/%m/%Y} · {meta['experiment_id']} · {meta['model_name']} + {meta['policy_name']}.")
     board, reduction = pro.benchmark_comparison(service.comparison(stamp, scope), meta['run_id'])
     with st.container(key='ra_saving'):
-        st.markdown('**Tiết kiệm chi phí so với Benchmark: ' + number(reduction * 100, 2, '%') + '**')
-        st.caption('1 − chi phí cấu hình / chi phí Benchmark trên cùng SKU và tuần chấm điểm. Giá trị âm nghĩa là chi phí cao hơn; không suy ra cải thiện trên mọi mục tiêu.')
+        tone = 'green' if reduction > 0 else 'red' if reduction < 0 else 'gray'
+        st.markdown('**Chênh lệch so với đối chứng** · Tiết kiệm chi phí: :' + tone + '[**' + number(reduction * 100, 2, '%') + '**]')
+        if not board.empty:
+            reference = board.loc[board.experiment_id.eq('EXP01')].iloc[0]
+            gap = (stats['fill_rate'] - reference.fill_rate) * 100
+            st.caption('Fill rate: '+number(gap,2)+' điểm % so với Benchmark. Tiết kiệm = 1 − chi phí cấu hình / chi phí Benchmark; giá trị âm là chi phí tăng. Cùng SKU và tuần chấm điểm.')
     weekly = rows.groupby('week_start', as_index=False)[['holding_cost', 'shortage_cost']].sum()
     weekly['total_cost'] = weekly.holding_cost + weekly.shortage_cost
     left, right = st.columns([2, 1])
@@ -100,30 +115,41 @@ def overview() -> None:
         if stats['total_cost'] > 0:
             pie = px.pie(names=['Lưu kho', 'Thiếu hàng'],
                          values=[stats['holding_cost'], stats['shortage_cost']], hole=.67,
-                         color_discrete_sequence=['#2563EB', '#D97706'])
+                         color_discrete_sequence=['#2563EB', '#DC2626'])
             render_chart(pie, 'Cơ cấu chi phí (EUR)', 'ge_mix', height=290)
         else:
             st.info('Không phát sinh chi phí trong phạm vi này; không có cơ cấu chi phí để vẽ.')
-    if not board.empty:
-        a, b = st.columns(2)
-        with a:
-            render_chart(px.bar(board, x='total_cost', y='method_label', orientation='h'),
-                         'Chi phí so với đối chứng', 'ra_reference_cost', x_title='EUR', y_title='Cấu hình', height=260)
-        with b:
-            fig = px.bar(board, x='fill_rate', y='method_label', orientation='h')
-            fig.update_xaxes(tickformat='.0%', range=[0, 1])
-            render_chart(fig, 'Mức phục vụ so với đối chứng', 'ra_reference_service',
-                         x_title='Tỷ lệ đáp ứng', y_title='Cấu hình', height=260)
     peak = weekly.loc[weekly.total_cost.idxmax()]
     notes = [f"Tuần {peak.week_start:%d/%m/%Y} có chi phí cao nhất trong phạm vi: {number(peak.total_cost, 1)} EUR."]
     if not board.empty:
         notes.extend(pro.comparison_insights(board)[:2])
-    insights(notes)
-    st.subheader('Sản phẩm cần chú ý theo chi phí thiếu hàng')
+    section('Nhu cầu đầu vào & dự báo', 'Doanh số CSV là nhu cầu đầu vào mô phỏng VN2; không phải nhu cầu tiềm ẩn đã được phục hồi.', 'overview_demand')
+    left, right = st.columns([2, 1])
+    with left:
+        horizon = st.selectbox('Horizon đối chiếu', [3, 1, 2], format_func=lambda h:f'H{h} · Sau {h} tuần', key='ri_overview_horizon')
+        demand = retail.demand_comparison(stamp, meta['run_id'], scope, horizon)
+        if demand.empty:
+            st.info('Chưa có actual và dự báo khớp horizon trong khoảng này. Không thay dữ liệu thiếu bằng 0.')
+        else:
+            fig = go.Figure()
+            fig.add_scatter(x=demand.week_start,y=demand.actual,name='Thực tế quan sát',mode='lines+markers',line={'color':'#0F172A','width':2})
+            fig.add_scatter(x=demand.week_start,y=demand.prediction,name=f'Dự báo H{horizon}',mode='lines+markers',line={'color':'#2563EB','width':2,'dash':'dash'})
+            render_chart(fig,'Thực tế so với dự báo đã lưu','ri_overview_demand',x_title='Tuần đích',y_title='Đơn vị',height=285)
+            st.caption(f'Mỗi SKU–tuần chỉ xuất hiện một lần ở H{horizon}. H1/H2 có thể chưa phủ các tuần cuối do chỉ có 6 kỳ ra quyết định; không nối thêm dự báo.')
+            if demand.n_pairs.lt(demand.expected_pairs).any():
+                st.warning('Một số tuần chưa đủ cặp có cả actual và forecast. Đồ thị chỉ cộng các cặp khớp; xem coverage khi xuất bảng.')
+    with right:
+        insights(notes)
+        st.caption('Các nhận định mô tả kết quả đã lưu. Chi phí thấp hơn có thể đi kèm mức phục vụ thấp hơn.')
+    with st.expander('Đối chiếu chi tiết với Official Benchmark',key='ri_reference',on_change='rerun') as reference_panel:
+        if reference_panel.open and not board.empty:
+            table(board[['experiment_id','model_name','total_cost','fill_rate']],key='ri_reference_table')
+            if not demand.empty:table(demand,key='ri_demand_table',export='actual_forecast_coverage.csv')
+    section('Danh sách cần chú ý', 'Ưu tiên xem các cặp có chi phí thiếu hàng lớn nhất trong mô phỏng.', 'attention')
     attention = (rows.groupby(['store_id', 'product_id'], as_index=False)
                  .agg(lost_sales=('lost_sales', 'sum'), shortage_cost=('shortage_cost', 'sum'))
                  .sort_values('shortage_cost', ascending=False).head(10))
-    table(attention)
+    table(attention,key='ri_attention',export='shortage_attention.csv')
 
 
 def analysis() -> None:
@@ -131,6 +157,7 @@ def analysis() -> None:
     history = data.observations_scoped(stamp, scope, include_test=False)
     st.caption('Chỉ dữ liệu lịch sử. Doanh số quan sát không đồng nghĩa nhu cầu thật; cờ hết hàng không xác định lượng cầu mất.')
     empty(history, 'Không có dữ liệu lịch sử trong thời gian này. Hãy chọn các tuần lịch sử.')
+    section('Hồ sơ dữ liệu lịch sử', f'{history.week_start.min():%d/%m/%Y} – {history.week_start.max():%d/%m/%Y} · Không gồm Official Test.', 'data_profile')
     known = history.in_stock.dropna()
     summary = [
         ('Cửa hàng', number(history.store_id.nunique()), 'store', 'Số cửa hàng có quan sát trong bộ lọc.'),
@@ -168,7 +195,8 @@ def analysis() -> None:
                          'Phân bố lượng bán theo quan sát', 'ra_histogram',
                          x_title='Lượng bán (đơn vị / cặp / tuần)', y_title='Số quan sát')
             st.caption('Giữ cả quan sát bằng 0 và giá trị lớn; không loại outlier để làm đẹp phân phối.')
-    with st.expander('Bảng dữ liệu lịch sử', expanded=False):
+    section('Tra cứu quan sát gốc', 'Tìm theo nội dung bảng, sắp xếp cột và tải CSV từ phạm vi đang xem. Không điền thiếu hoặc loại outlier.', 'lookup')
+    with st.expander('Bảng dữ liệu lịch sử', expanded=True):
         table(history, key='pro_history_table', export='historical_sales.csv', searchable=True)
     with st.expander('Chi tiết phân nhóm và chất lượng', key='ge_details', on_change='rerun') as detail:
         if detail.open:
@@ -198,18 +226,13 @@ def forecast() -> None:
     point=frame.loc[frame.forecast_origin.eq(pd.Timestamp(origin))&frame['quantile'].eq(-1)].sort_values('horizon')
     empty(point)
     with history_col:lookback=st.selectbox('Số tuần lịch sử hiển thị',[13,26,52],index=1,key='pro_lookback')
+    section('Dự báo tại thời điểm đã chọn', f'Cửa hàng {pair[0]} · Sản phẩm {pair[1]} · Origin {pd.Timestamp(origin):%d/%m/%Y}. Chỉ đọc forecast artifacts đã lưu.', 'forecast_result')
     for h,col in zip([1,2,3],st.columns(3)):
         row=point.loc[point.horizon.eq(h)]
         with col:metric(f'Dự báo sau {h} tuần',number(row.prediction.iloc[0],2,'đv') if len(row) else '—',
-                        icon='timeline',help='Dự báo đã lưu cho chuỗi và origin đang xem; không fit mới.',key=f'h{h}')
+                        icon='timeline',help='Dự báo đã lưu cho chuỗi và origin đang xem; không fit mới.',key=f'h{h}',
+                        note=f'Tuần đích {row.target_week.iloc[0]:%d/%m/%Y}' if len(row) else 'Chưa có dự báo')
     st.caption('Dự báo H1–H3 đã lưu. Actual sau thời điểm dự báo chỉ hiển thị để đánh giá hậu nghiệm; bộ lọc thời gian áp dụng cho tuần đích.')
-    metrics=service.point_metrics(frame);cols=st.columns(3)
-    for col,name in zip(cols,['MAE','RMSE','WAPE']):
-        value=metrics.get(name,float('nan'));col.metric(name,number(value*100,1,'%') if name=='WAPE' else number(value,3,'đv'),
-            help={'MAE':'Trung bình độ lớn sai số; cùng đơn vị lượng bán.',
-                  'RMSE':'Căn trung bình bình phương sai số; nhạy hơn với sai số lớn.',
-                  'WAPE':'Tổng độ lớn sai số / tổng doanh số thực tế; không xác định nếu mẫu số bằng 0.'}[name])
-    st.caption('Sai số trên chuỗi và toàn bộ origins đã lưu trong phạm vi lọc; không tính từ chỉ ba điểm đang xem.')
     past=data.observations_scoped(stamp,{**scope,'store':pair[0],'product':pair[1],
                                        'start':data.date_bounds(stamp)[0],'end':origin},include_test=True).tail(lookback)
     fig=go.Figure()
@@ -218,7 +241,21 @@ def forecast() -> None:
     fig.add_scatter(x=point.target_week,y=point.actual,name='Thực tế hậu kiểm',line={'dash':'dot','color':'#0F172A'})
     fig.add_vrect(x0=origin,x1=str(point.target_week.max()),fillcolor='#DBEAFE',opacity=.35,line_width=0,layer='below')
     fig.add_shape(type='line',x0=origin,x1=origin,y0=0,y1=1,yref='paper',line={'color':'#64748B','dash':'dash'})
-    render_chart(fig,'Lịch sử và dự báo H1–H3','ge_forecast_plot',x_title='Tuần',y_title='Đơn vị',height=350)
+    left, right = st.columns([2.3, 1])
+    with left:
+        render_chart(fig,'Lịch sử và dự báo H1–H3','ge_forecast_plot',x_title='Tuần',y_title='Đơn vị',height=350)
+    with right:
+        with st.container(border=True,key='ri_panel_forecast_metrics'):
+            st.subheader('Chất lượng dự báo')
+            metrics=service.point_metrics(frame)
+            for name in ['MAE','RMSE','WAPE']:
+                value=metrics.get(name,float('nan'))
+                st.metric(name,number(value*100,1,'%') if name=='WAPE' else number(value,3,'đv'),
+                    help={'MAE':'Trung bình độ lớn sai số; cùng đơn vị lượng bán.',
+                          'RMSE':'Căn trung bình bình phương sai số; nhạy hơn với sai số lớn.',
+                          'WAPE':'Tổng độ lớn sai số / tổng doanh số thực tế; không xác định nếu mẫu số bằng 0.'}[name])
+            st.caption('Chuỗi đang xem, toàn bộ origins và tuần đích trong bộ lọc; có các horizon chung actual. Không chỉ ba điểm trên biểu đồ.')
+    section('Đọc kết quả dự báo', 'Đường navy: doanh số quan sát. Đường xanh: forecast đã lưu. Vùng xanh: sau origin, chỉ hậu kiểm actual chấm đoạn; không dùng để fit lại.', 'forecast_read')
     display=point[['target_week','horizon','prediction','actual']].copy()
     display['forecast_error']=display.prediction-display.actual;display['method']=meta['model_name']
     table(display,key='pro_forecast_table',export='forecast.csv')
@@ -229,22 +266,13 @@ def compare() -> None:
     stamp,scope=context();frame=service.comparison(stamp,scope)
     st.caption('Năm đại diện minh họa kết quả đã lưu; tab đầy đủ giữ cả 16 cấu hình. Chi phí và sai số cùng giao tuần chấm điểm 3–8 và bộ lọc SKU. Đây không phải lựa chọn mô hình mới; nhiều horizon có thể chung một actual.')
     empty(frame,'Không có kết quả chấm điểm trong thời gian đã chọn.')
+    section('Các mục tiêu được đánh giá riêng', 'Giá trị tốt nhất của từng chỉ số có thể thuộc các cấu hình khác nhau. Không chọn lại mô hình trên kết quả kiểm thử.', 'compare_objectives')
     reps=frame.loc[frame.experiment_id.isin(service.REPRESENTATIVES)].copy()
     reps['Mô hình']=reps.experiment_id.map(service.REPRESENTATIVES)
     for col,label,value,icon in zip(st.columns(4),['Chi phí thấp nhất','MAE thấp nhất','Phục vụ cao nhất','Cấu hình có kết quả'],
         [number(frame.total_cost.min(),1,'EUR'),number(frame.MAE.min(),3,'đv'),number(frame.fill_rate.max()*100,1,'%'),str(len(frame))],
         ['payments','straighten','verified','layers']):
         with col:metric(label,value,icon=icon,help='Tính trên toàn bộ cấu hình có dữ liệu trong phạm vi lọc, mỗi chỉ số có thể thuộc mô hình khác nhau.',key='compare_'+icon)
-    sort=st.selectbox('Sắp xếp bảng theo',['experiment_id','total_cost','MAE','fill_rate'],
-        format_func=lambda c:{'experiment_id':'Mã cấu hình','total_cost':'Chi phí tăng dần','MAE':'MAE tăng dần','fill_rate':'Mức phục vụ giảm dần'}[c],key='pro_compare_sort')
-    tabs=st.tabs(['Năm đại diện','Toàn bộ 16 cấu hình'],key='pro_compare_tabs',on_change='rerun')
-    directions={'MAE':'min','RMSE':'min','WAPE':'min','total_cost':'min','fill_rate':'max'}
-    st.caption('Ô xanh đánh dấu giá trị tốt nhất của từng cột trong bảng đang mở; có thể thuộc các cấu hình khác nhau. Chi phí và phục vụ thuộc tổ hợp mô hình + chính sách, không chỉ thuật toán dự báo.')
-    with tabs[0]:
-        if tabs[0].open:table(reps.sort_values(sort,ascending=sort!='fill_rate')[['experiment_id','Mô hình','MAE','RMSE','WAPE','total_cost','fill_rate','cost_reduction']],key='pro_reps',export='representatives.csv',best_directions=directions)
-    with tabs[1]:
-        if tabs[1].open:
-            table(frame.sort_values(sort,ascending=sort!='fill_rate')[['experiment_id','model_name','policy_name','MAE','RMSE','WAPE','total_cost','fill_rate','cost_reduction']],key='pro_all_models',export='all_models.csv',best_directions=directions)
     a,b=st.columns(2)
     with a:render_chart(px.bar(reps,x='MAE',y='Mô hình',orientation='h'),'Sai số dự báo của năm đại diện','pro_compare_error',x_title='MAE (đơn vị)',height=320)
     with b:render_chart(px.bar(reps,x='total_cost',y='Mô hình',orientation='h'),'Chi phí tồn kho','ge_compare_cost',x_title='EUR',height=320)
@@ -256,6 +284,16 @@ def compare() -> None:
                        'Chi phí thấp có đi cùng phục vụ cao?','pro_compare_scatter',x_title='Chi phí (EUR)',y_title='Mức phục vụ',percent=True)
     st.caption('Chi phí thấp có thể đi kèm phục vụ thấp; bảng này không dùng để chọn lại mô hình bằng Official Test.')
     insights(pro.comparison_insights(frame))
+    section('Bảng đối chiếu thực nghiệm', 'Năm đại diện trên đồ thị; mở tab đầy đủ để xem cả kết quả thuận lợi và bất lợi. Ô xanh chỉ giá trị tốt nhất theo từng cột.', 'comparison_table')
+    sort=st.selectbox('Sắp xếp bảng theo',['experiment_id','total_cost','MAE','fill_rate'],
+        format_func=lambda c:{'experiment_id':'Mã cấu hình','total_cost':'Chi phí tăng dần','MAE':'MAE tăng dần','fill_rate':'Mức phục vụ giảm dần'}[c],key='pro_compare_sort')
+    tabs=st.tabs(['Năm đại diện','Toàn bộ 16 cấu hình'],key='pro_compare_tabs',on_change='rerun')
+    directions={'MAE':'min','RMSE':'min','WAPE':'min','total_cost':'min','fill_rate':'max'}
+    with tabs[0]:
+        if tabs[0].open:table(reps.sort_values(sort,ascending=sort!='fill_rate')[['experiment_id','Mô hình','MAE','RMSE','WAPE','total_cost','fill_rate','cost_reduction']],key='pro_reps',export='representatives.csv',best_directions=directions)
+    with tabs[1]:
+        if tabs[1].open:
+            table(frame.sort_values(sort,ascending=sort!='fill_rate')[['experiment_id','model_name','policy_name','MAE','RMSE','WAPE','total_cost','fill_rate','cost_reduction']],key='pro_all_models',export='all_models.csv',best_directions=directions)
     with st.expander('Đặc điểm phương pháp và thời gian xử lý',key='ra_runtime',on_change='rerun') as runtime:
         if runtime.open:
             st.markdown('Moving Average dễ giải thích nhưng phản ứng chậm khi mức bán đổi. Croston tách lượng bán khác 0 và khoảng cách giữa chúng; không mặc định xử lý được mọi xu hướng. LightGBM/CatBoost học quan hệ từ nhiều chuỗi và feature; độ phức tạp cao hơn không bảo đảm chi phí thấp hơn.')
@@ -309,6 +347,7 @@ def inventory() -> None:
     snapshot['status'] = pro.inventory_status(snapshot)
     snapshot['total_cost'] = snapshot.holding_cost + snapshot.shortage_cost
     stats = data.summarize(snapshot)
+    section('Trạng thái cuối tuần', f'Snapshot {pd.Timestamp(week):%d/%m/%Y} · {meta["experiment_id"]} · Tồn và chi phí là kết quả mô phỏng đã lưu.', 'inventory_snapshot')
     summary = [
         ('Tồn cuối tuần', number(snapshot.end_inventory.sum(), 0, 'đv'), 'inventory_2', 'Tổng on-hand tại snapshot cuối tuần.'),
         ('Hàng đang về', number(snapshot.pipeline.sum(), 0, 'đv'), 'local_shipping', 'Tổng pipeline tại snapshot; chưa tính là tồn đã nhận.'),
@@ -326,15 +365,18 @@ def inventory() -> None:
                 metric(label, value, icon=icon, help=help_text, key=f'inventory_{offset+i}')
     trend = rows.groupby('week_start', as_index=False)[['end_inventory', 'lost_sales']].sum()
     trend = trend.rename(columns={'end_inventory': 'Tồn cuối tuần', 'lost_sales': 'Thiếu hàng'})
-    render_chart(px.line(trend, x='week_start', y=['Tồn cuối tuần', 'Thiếu hàng'], labels=LABELS),
-                 'Diễn biến tồn và thiếu hàng', 'ge_inventory_trend', x_title='Tuần', y_title='Đơn vị', height=280)
-    a, b = st.columns(2)
+    section('Luồng hàng & chi phí', 'Đồ thị bao quát các tuần mô phỏng trong bộ lọc; có thể gồm tuần khởi tạo 1–2. Hàng đang về chưa phải tồn có thể bán.', 'inventory_flow')
+    a, b = st.columns([1.4, 1])
     weekly = rows.groupby('week_start', as_index=False)[['orders', 'receipts', 'holding_cost', 'shortage_cost']].sum()
     with a:
+        render_chart(px.line(trend, x='week_start', y=['Tồn cuối tuần', 'Thiếu hàng'], labels=LABELS),
+                     'Diễn biến tồn và thiếu hàng', 'ge_inventory_trend', x_title='Tuần', y_title='Đơn vị', height=280)
+    with b:
         cost = weekly.rename(columns={'holding_cost': 'Lưu kho', 'shortage_cost': 'Thiếu hàng'})
         render_chart(px.bar(cost, x='week_start', y=['Lưu kho', 'Thiếu hàng']),
                      'Chi phí lưu kho và thiếu hàng theo tuần', 'ra_inventory_cost', x_title='Tuần', y_title='EUR', height=280)
-    with b:
+    a, b = st.columns(2)
+    with a:
         flow = weekly.rename(columns={'orders': 'Đặt hàng', 'receipts': 'Nhận hàng'})
         render_chart(px.bar(flow, x='week_start', y=['Đặt hàng', 'Nhận hàng'], barmode='group'),
                      'Hàng đặt và hàng nhận theo tuần', 'pro_receipts', x_title='Tuần', y_title='Đơn vị', height=280)
@@ -343,10 +385,12 @@ def inventory() -> None:
     ranked.product_id = ranked.product_id.astype(str)
     fig = px.bar(ranked, x='total_cost', y='product_id', orientation='h')
     fig.update_yaxes(autorange='reversed')
-    render_chart(fig, 'Top sản phẩm phát sinh chi phí trong khoảng lọc', 'ra_inventory_top',
-                 x_title='EUR', y_title='Sản phẩm', height=280)
+    with b:
+        render_chart(fig, 'Top sản phẩm phát sinh chi phí trong khoảng lọc', 'ra_inventory_top',
+                     x_title='EUR', y_title='Sản phẩm', height=280)
     insights([f'Tuần {pd.Timestamp(week):%d/%m/%Y}: {number(snapshot.lost_sales.gt(0).sum())} cặp có nhu cầu chưa đáp ứng. Màu đỏ chỉ thiếu đã xảy ra trong mô phỏng; không suy ra xác suất thiếu trong tương lai.',
               'Dự báo trống nghĩa là không có forecast đã lưu tại snapshot; không thay bằng số 0 hoặc gắn nhãn tồn cao khi chưa có ngưỡng nghiệp vụ.'])
+    section('Tra cứu tồn kho theo sản phẩm', 'Đỏ: lost sales đã xảy ra. Forecast trống là chưa có artifact tại snapshot, không thay bằng 0.', 'inventory_table')
     table(snapshot[['store_id', 'product_id', 'week_start', 'demand', 'end_inventory', 'pipeline', 'forecast_next',
                     'lost_sales', 'status', 'holding_cost', 'shortage_cost', 'total_cost']],
           key='pro_inventory_table', export='inventory_snapshot.csv', searchable=True)
@@ -382,10 +426,14 @@ def order_detail(stamp: data.Revision, scope: dict, meta: dict, prefix: str='ge'
     selected=data.select(full,scope,None)
     if selected.empty:st.info('Không có sản phẩm phù hợp bộ lọc.');return
     selected=selected.copy();selected['status']=pro.order_status(selected)
-    only_positive=st.checkbox('Chỉ hiển thị cặp cần đặt hàng',key=prefix+'_only_positive',
-        help='Chỉ lọc bảng xem với lượng đặt đã lưu > 0. CSV VN2 vẫn đủ toàn bộ template.')
+    section('Quyết định đặt hàng đã lưu', f'Đặt đầu tuần {pd.Timestamp(week):%d/%m/%Y}, dùng thông tin đến {pd.Timestamp(origin):%d/%m/%Y}. Xem và xuất, không gửi đơn thực tế.', prefix+'_order')
+    search_col, positive_col = st.columns([2, 1], vertical_alignment='bottom')
+    with search_col:
+        q=st.text_input('Tìm cửa hàng hoặc sản phẩm',key=prefix+'_search',placeholder='Nhập mã cửa hàng hoặc sản phẩm')
+    with positive_col:
+        only_positive=st.checkbox('Chỉ hiển thị cặp cần đặt hàng',key=prefix+'_only_positive',
+            help='Chỉ lọc bảng xem với lượng đặt đã lưu > 0. CSV VN2 vẫn đủ toàn bộ template.')
     selected=pro.filter_order_candidates(selected,only_positive)
-    q=st.text_input('Tìm cửa hàng hoặc sản phẩm',key=prefix+'_search',placeholder='Nhập mã cửa hàng hoặc sản phẩm')
     if q.strip():selected=selected.loc[selected[['store_id','product_id']].astype(str).apply(lambda c:c.str.contains(q.strip(),regex=False)).any(axis=1)]
     if selected.empty:
         st.info('Không tìm thấy cặp khớp từ khóa hoặc điều kiện cần đặt hàng.')
@@ -397,6 +445,8 @@ def order_detail(stamp: data.Revision, scope: dict, meta: dict, prefix: str='ge'
         [number(selected.Orders.sum(),0,'đv'),number(selected.Orders.gt(0).sum()),pd.Timestamp(week).strftime('%d/%m/%Y'),number(lead,0,'tuần')],
         ['shopping_cart','inventory_2','calendar_month','local_shipping']):
         with col:metric(label,value,icon=icon,help='Tính trên các cặp phù hợp bộ lọc và tìm kiếm đang xem. Không gửi đơn thực tế.',key=prefix+'_'+icon)
+    detail_slot=st.container()
+    section('Danh sách đề xuất', 'Chọn một dòng để cập nhật phần giải thích ở trên. Tìm kiếm chỉ lọc bảng; file VN2 luôn giữ đủ danh mục gốc.', prefix+'_order_list')
     shown=selected[['store_id','product_id','on_hand','pipeline','forecast_h1','forecast_h2','forecast_h3','Orders','status']]
     event=data_table(shown,'Danh sách đề xuất — chọn một dòng để giải thích',
         {**LABELS,'status':'Trạng thái theo dự báo'},key=prefix+'_order_table',on_select='rerun',selection_mode='single-row',status_styles=STATUS_STYLES)
@@ -405,12 +455,13 @@ def order_detail(stamp: data.Revision, scope: dict, meta: dict, prefix: str='ge'
         st.caption('Danh sách đã đổi theo bộ lọc. Vui lòng chọn lại dòng muốn giải thích.');positions=[]
     if not positions:st.caption('Chưa chọn dòng: đang hiển thị dòng đầu tiên trong danh sách hiện tại.')
     picked=pro.choose_row(selected,positions)
-    with st.container(border=True,key='pro_decision_'+prefix):
+    with detail_slot, st.container(border=True,key='pro_decision_'+prefix):
         st.subheader(f'Giải thích • Cửa hàng {int(picked.store_id)} / Sản phẩm {int(picked.product_id)}')
         st.caption(f"Phương pháp: {meta['model_name']} • Chính sách: {meta['policy_name']} • Mọi số liệu tại origin {origin}.")
         a,b,c=st.columns(3)
         a.metric('Tồn hiện tại',number(picked.on_hand,0,'đv'));b.metric('Hàng đang về',number(picked.pipeline,0,'đv'));c.metric('Mức tồn mục tiêu',number(picked.target_inventory,2,'đv'))
-        st.markdown(f"Cơ sở tồn kho của chính sách: **{number(picked.inventory_base,2)} đv**. Để đạt mức mục tiêu **{number(picked.target_inventory,2)} đv**, sau quy tắc làm tròn của chính sách, lượng đặt đã lưu là **{number(picked.Orders)} đv**.")
+        st.markdown(f"**Lượng đặt đã lưu: {number(picked.Orders)} đv** · Cơ sở tồn kho: {number(picked.inventory_base,2)} đv → Mức mục tiêu: {number(picked.target_inventory,2)} đv.")
+        st.caption(f'Dự báo H1: {number(picked.forecast_h1,2)} · H2: {number(picked.forecast_h2,2)} · H3: {number(picked.forecast_h3,2)} đv. Tuần nhận hàng: {pd.Timestamp(picked.arrival_week):%d/%m/%Y}.')
         st.caption('Tồn dự kiến trước hàng mới: '+number(picked.projected_before_receipt,2,'đv')+'. Order-up-to dùng tồn hiện tại + toàn bộ hàng đang về làm cơ sở; không dùng tồn dự kiến thay thế.')
         with st.expander('Công thức và đối chiếu chi tiết'):
             st.info('Công thức chính sách: '+str(picked.policy_formula_vi))

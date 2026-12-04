@@ -1,0 +1,29 @@
+/* Retail workspace: semantic theme lives in config.toml / styles.tokens. */
+.st-key-ri_topbar {background:#FFFFFF;border:1px solid #E2E8F0;border-radius:8px;padding:10px 16px;margin-bottom:4px}
+.st-key-ri_topbar p {font-size:12px;color:#475569;margin-bottom:0}
+.st-key-ri_header {padding-top:6px;padding-bottom:6px}
+.st-key-ri_header h1 {letter-spacing:-.7px;line-height:1.2;margin-bottom:2px}
+.st-key-ri_header p {color:#64748B}
+.st-key-pro_subtitle {max-width:920px}
+.st-key-pro_filter {background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:12px 16px;box-shadow:0 1px 2px #0F172A05;margin-bottom:4px}
+.st-key-ri_filter_scope p {font-size:12px;color:#64748B;margin-bottom:0}
+[class*="st-key-pro_metric_"] {background:#FFFFFF;border:1px solid #E2E8F0;border-radius:10px;padding:16px 18px 12px;box-shadow:0 2px 4px #0F172A04;min-height:112px}
+[class*="st-key-ri_metric_note_"] p {font-size:11px;color:#475569;margin-bottom:0}
+[class*="st-key-pro_chart_"] {background:#FFFFFF;border-radius:10px;padding:16px 18px 8px;box-shadow:0 2px 4px #0F172A04}
+[class*="st-key-pro_chart_"] h3 {font-size:15px;line-height:1.4;padding-top:0}
+[class*="st-key-ri_section_"] {margin-top:8px}
+[class*="st-key-ri_section_"] h3 {font-size:17px;letter-spacing:-.2px;padding-bottom:0}
+[class*="st-key-ri_section_"] p {font-size:12px;color:#64748B;margin-bottom:4px}
+[class*="st-key-ri_panel_"] {background:#FFFFFF;border-radius:10px;padding:18px;box-shadow:0 2px 4px #0F172A04}
+[class*="st-key-ri_panel_"] h3 {font-size:16px;padding-top:0}
+.st-key-pro_insights {background:#FFFFFF;border:1px solid #E2E8F0;border-top:3px solid #2563EB;border-radius:10px;padding:16px 18px}
+.st-key-pro_insights p {font-size:13px;line-height:1.6}
+.st-key-ra_saving {background:#FFFFFF;border:1px solid #E2E8F0;border-left:3px solid #2563EB;border-radius:10px;padding:12px 18px}
+[class*="st-key-pro_decision_"] {background:#FFFFFF;border-radius:10px;border-top:3px solid #2563EB;padding:18px}
+[class*="st-key-pro_decision_"] h3 {font-size:17px;padding-top:0}
+.st-key-graduation_complete {border-top:1px solid #E2E8F0;margin-top:20px;padding-top:12px}
+.st-key-ri_sidebar_note {border-top:1px solid #334155;padding-top:12px}
+.st-key-ri_sidebar_note p {font-size:12px;color:#CBD5E1}
+body:has(.st-key-ri_header) a[aria-current="page"] {background:#1D4ED8;color:#FFFFFF;border-radius:7px}
+@media (min-width:1600px) {[class*="st-key-pro_chart_"] {padding:20px 22px 10px}}
+@media (max-width:640px) {.st-key-pro_filter {padding:10px}[class*="st-key-pro_metric_"] {min-height:110px}}

@@ -1,0 +1,15 @@
+{
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-m",
+    "pytest",
+    "tests",
+    "audit_tools/phase13_1/tests",
+    "--junitxml=reports\\retail_redesign\\20261204\\full_tests.xml",
+    "-q"
+  ],
+  "exit_code": 0,
+  "seconds": 267.4832400000305
+}

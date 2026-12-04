@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "scripts/verify_retail_redesign.py",
+    "--baseline",
+    "reports\\retail_redesign\\20261204\\protected_before.json",
+    "--http-csv",
+    "reports\\retail_redesign\\20261204\\http_acceptance\\orders.csv",
+    "--output",
+    "reports\\retail_redesign\\20261204\\data_verified"
+  ],
+  "exit_code": 0,
+  "seconds": 20.591559900029097
+}

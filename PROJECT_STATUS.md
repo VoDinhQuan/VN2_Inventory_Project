@@ -1,8 +1,16 @@
 # Trạng thái dự án VN2
 
-Cập nhật: 03/12/2026, Asia/Saigon.
+Cập nhật: 04/12/2026, Asia/Saigon.
 
 V1 qua Phase0–12 được bảo toàn; Phase13 audit ban đầu có Independent Review PARTIAL PASS. Phase13.1 khắc phục công cụ trong namespace mới, bản chốt schema13.1.1 đạt PASS trong phạm vi remediation. Trên nhánh riêng `ui/enterprise-dashboard-redesign`, **UI Redesign V2 (VN2 Intelligence — Enterprise Inventory Intelligence Dashboard)** đã hoàn tất nâng cấp giao diện cho toàn bộ 12 trang Streamlit từ kết quả V1 đã khóa, không thay đổi dữ liệu gốc, mô hình, simulator hay Official Test; nghiên cứu V2 (Phase 14–20) vẫn giữ nguyên trạng thái chưa triển khai.
+
+## Retail Analytics Redesign — 04/12/2026
+
+- Nhánh riêng `ui/retail-redesign-20261204`, base `c443cbba`, workspace sạch trước sửa. Đã đọc và render file HTML preview người dùng chỉ ở Downloads; lưu nguyên bản/SHA, chỉ dùng bố cục, không dùng dữ liệu minh họa.
+- Hoàn thiện shell sáu trang: thanh workspace trắng, menu ba nhóm, navy/slate/cards; tổ chức lại KPI, chart grid, tra cứu, panel metric cạnh forecast và giải thích đơn trước bảng. Actual/forecast tổng quan dùng một horizon, H3 mặc định phủ score tuần 3–8; không đếm trùng actual hoặc tự điền thiếu.
+- Lượt full suite sau đối chiếu preview **331 pass, 0 failure/error/skip**, 3 cảnh báo V1; pytest 230,02 giây, subprocess 233,04 giây, source hashes không đổi trong khi chạy. Có 39 kiểm thử UI riêng đạt, gồm 9 regression mới; collection đủ 331 ID duy nhất. Mypy 7 file và pip check đạt.
+- Chrome sáu trang × ba viewport 1280/1440/1920 đạt, không JS error/tràn ngang toàn trang; ảnh đầu/giữa trang và click chọn thực đúng SKU 182. Đã xem ảnh thật cả sáu trang. HTTP21 thao tác/CSV599 đạt; SQL/NumPy đối soát 16 cấu hình và snapshot 2.113 file giữ nguyên SHA, không thay nghiên cứu/DB/Official hoặc thesis.
+- Hướng dẫn `docs/RETAIL_REDESIGN_GUIDE.md`, design system cùng thư mục docs; bằng chứng mới `reports/retail_redesign/20261204/`. Launcher giữ `graduation_app.py`; Enterprise 12 trang lưu đối chiếu. Không train/tune nghiên cứu hoặc ra quyết định Official mới, không đóng 19 findings gốc, không merge/push. Chưa chứng nhận cài sạch, accessibility, bảo mật public hoặc khắc phục cold deep link; dùng URL gốc → sidebar.
 
 ## Graduation Final — 03/12/2026
 

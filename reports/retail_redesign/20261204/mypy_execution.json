@@ -1,0 +1,20 @@
+{
+  "command": [
+    "C:\\Users\\admin\\Documents\\VN2_Inventory_Project\\.venv\\Scripts\\python.exe",
+    "-X",
+    "utf8",
+    "-m",
+    "mypy",
+    "--explicit-package-bases",
+    "dashboard/components/retail.py",
+    "dashboard/components/tables.py",
+    "dashboard/services/retail.py",
+    "dashboard/graduation/professional.py",
+    "dashboard/graduation/views.py",
+    "dashboard/graduation_app.py",
+    "scripts/verify_retail_redesign.py",
+    "--ignore-missing-imports",
+    "--follow-imports=silent"
+  ],
+  "exit_code": 0
+}

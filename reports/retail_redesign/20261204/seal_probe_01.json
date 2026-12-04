@@ -1,0 +1,4 @@
+{
+  "status": "failed",
+  "reason": "UnicodeDecodeError while reading pip_check.log as UTF-8; PowerShell redirect produced UTF-16 BOM. Original log retained. No application or research data changed."
+}

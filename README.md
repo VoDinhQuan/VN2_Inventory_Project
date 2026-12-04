@@ -1,5 +1,19 @@
 # Retail Inventory Intelligence — VN2
 
+## Giao diện hiện hành — Retail Analytics Redesign, 04/12/2026
+
+Sáu trang tiếng Việt trên nhánh `ui/retail-redesign-20261204`: Tổng quan, Phân tích dữ liệu, Dự báo, So sánh, Tồn kho và Đặt hàng. Tổ chức lại layout chung, KPI/biểu đồ/bảng, actual–forecast tổng quan theo một horizon và giải thích quyết định chọn dòng. Dữ liệu, models và kết quả nghiên cứu được bảo toàn.
+
+Mở `run_dashboard.bat` hoặc chạy từ thư mục dự án:
+
+```powershell
+.venv/Scripts/python.exe -m streamlit run dashboard/graduation_app.py --server.address=127.0.0.1
+```
+
+[Hướng dẫn sáu trang và demo](docs/RETAIL_REDESIGN_GUIDE.md) · [Design system](docs/RETAIL_REDESIGN_DESIGN_SYSTEM.md) · [Kế hoạch/bằng chứng run mới](reports/retail_redesign/20261204/PLAN.md). Dùng URL gốc và sidebar. Đây là hệ thống dùng tồn kho mô phỏng lịch sử, không phải kho trực tuyến. `dashboard/app.py` vẫn là entry Enterprise 12 trang lưu cho đối chiếu; launcher mở đúng bản sáu trang.
+
+[Báo cáo triển khai](reports/retail_redesign/20261204/IMPLEMENTATION_REPORT.md) · [QA và giới hạn kiểm chứng](reports/retail_redesign/20261204/QA_REPORT.md). Full suite 331 test đạt; Chrome kiểm sáu trang tại 1280/1440/1920 px, HTTP/CSV và checksum tài sản được kiểm riêng trong run này.
+
 ## Graduation Final — lộ trình đồ án gọn
 
 Nhánh `graduation/ml-simplified-final` giữ nguyên website Retail Analytics 1.1 và toàn bộ nghiên cứu đã khóa. Trọng tâm trình bày: LightGBM, CatBoost; Official Benchmark, MA26, Croston; Order-up-to. Năm đại diện là EXP01/02/03/06S/05S, còn đủ 16 cấu hình trong phần nâng cao. Không phải một lần huấn luyện hay chọn lại mô hình trên test.

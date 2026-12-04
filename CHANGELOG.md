@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-04 — Retail Analytics Redesign
+
+- Nhánh `ui/retail-redesign-20261204` từ `c443cbba`; đối chiếu HTML preview trong Downloads, giữ bản/SHA riêng. Shell sáu trang có workspace trắng, nhóm sidebar, navy/slate cards và design system native + CSS theo key/ARIA công khai.
+- Tổ chức lại cả sáu trang; bổ sung actual/forecast một horizon với coverage, mặc định H3 đủ tuần 3–8; panel metric cạnh dự báo, đồ thị trước bảng so sánh, lưới tồn–chi phí, giải thích đơn đặt trước danh sách. Giữ full-template CSV và các chức năng nâng cao.
+- Full331 tests đạt/3 cảnh báo V1 sau cập nhật preview, 39 UI tests riêng đạt (9 regression mới), collection/XML kiểm chứng; mypy7 file/pip check đạt. HTTP21, Chrome18 tổ hợp desktop và chọn dòng thực; SQL16 cấu hình/CSV599 và SHA2.113 file kiểm nguyên vẹn.
+- Thêm hướng dẫn/design system, công cụ QA và báo cáo run mới; không đổi research/source data/models/simulator/Official/DB/thesis, không đóng findings hoặc push/merge. Không coi ảnh prototype, kết quả UI hoặc runtime chụp một lượt là bằng chứng nghiên cứu mới hay chứng nhận production.
+
 ## 2026-12-03 — Graduation ML Simplified Final
 
 - Giữ commit scope remote `a010896b` trên nhánh yêu cầu `graduation/ml-simplified-final`; website Retail Analytics/launcher và production research không thay. Thu gọn đường học/trình bày về hai họ ML, ba đối chứng, năm cấu hình và Order-up-to; giữ đủ 16 cấu hình.

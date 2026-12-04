@@ -1,4 +1,7 @@
-"""VN2 Intelligence — Enterprise Retail Demand Forecasting & Inventory Optimization.
+"""Legacy Enterprise workspace retained for research traceability and regression.
+
+The redesigned six-page Retail Analytics application is graduation_app.py,
+also used by run_dashboard.bat. This twelve-page entry is an optional archive.
 
 Run from workspace root:
     .venv\\Scripts\\python.exe -m streamlit run dashboard/app.py --server.address=127.0.0.1

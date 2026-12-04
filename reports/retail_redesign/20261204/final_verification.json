@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "scope": "retail UI acceptance, not research readiness",
+  "executed_tests": 331,
+  "collected_tests": 331,
+  "unique_test_ids": 331,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "collection_matches_xml": true,
+  "source_hashes_match_final_execution": true,
+  "http_checks": 21,
+  "desktop_page_viewports": 18,
+  "row_selection": {
+    "status": "passed",
+    "expected_product": 182,
+    "detail_title": "Giải thích • Cửa hàng 0 / Sản phẩm 182",
+    "gesture": "real Chrome canvas second-row click"
+  },
+  "protected_files": 2113,
+  "official_configurations": 16,
+  "csv": {
+    "rows": 599,
+    "same_template_order": true,
+    "same_saved_quantities": true,
+    "sha256": "50143c5d11109c1ba66745af2bea7def1945f64b3118a8bd53f8c02d32d6565f"
+  },
+  "database": {
+    "sha256": "3d2c374a32bc3bdbdc9f774a4e68f63b20607a8f97d0356e8f8a60d3c3e5d4c7",
+    "integrity": [
+      {
+        "quick_check": "ok"
+      }
+    ]
+  },
+  "max_metric_cost_absolute_difference": 9.094947017729282e-13,
+  "freeze_tag_sha": "4083d592b0efb1a8741c2831eaef6be66b7e1a00"
+}
